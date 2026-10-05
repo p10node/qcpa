@@ -1,0 +1,205 @@
+bsearch       O0= 49 opt=  38 worst=  47 spread=1.24 n_opt=100/720 default=0.884 | full-surrogate prec R2=0.71 argmin=1.000 pos R2=0.81 argmin=1.000 | SA-QUBO valid=True 1.000 | B=20: rand=1.000 ga=1.000 hill=0.884 prec=1.000 pos=0.950 | qaoa k=4: p1_uniform=0.86/0.00,p1_warm=0.95/0.21,p2_uniform=0.95/0.00,p2_warm=1.00/0.38 (14s table, 720 opt calls)
+bubble        O0= 36 opt=  25 worst=  32 spread=1.28 n_opt= 80/720 default=0.781 | full-surrogate prec R2=0.68 argmin=1.000 pos R2=0.62 argmin=1.000 | SA-QUBO valid=True 1.000 | B=20: rand=1.000 ga=1.000 hill=0.781 prec=1.000 pos=0.898 | qaoa k=4: p1_uniform=1.00/0.00,p1_warm=1.00/0.64,p2_uniform=1.00/0.14,p2_warm=1.00/0.90 (14s table, 720 opt calls)
+checksum      O0= 30 opt=  21 worst=  25 spread=1.19 n_opt=228/720 default=0.913 | full-surrogate prec R2=0.60 argmin=1.000 pos R2=0.92 argmin=1.000 | SA-QUBO valid=True 1.000 | B=20: rand=1.000 ga=1.000 hill=0.955 prec=1.000 pos=0.971 | qaoa k=4: p1_uniform=1.00/0.00,p1_warm=1.00/0.62,p2_uniform=1.00/0.02,p2_warm=1.00/0.67 (14s table, 720 opt calls)
+dot           O0= 29 opt=  19 worst=  22 spread=1.16 n_opt= 60/720 default=0.905 | full-surrogate prec R2=0.61 argmin=1.000 pos R2=0.86 argmin=1.000 | SA-QUBO valid=True 1.000 | B=20: rand=1.000 ga=0.983 hill=0.905 prec=0.967 pos=0.950 | qaoa k=4: p1_uniform=1.00/0.00,p1_warm=1.00/0.63,p2_uniform=1.00/0.12,p2_warm=1.00/0.85 (14s table, 720 opt calls)
+fib           O0= 35 opt=  26 worst=  31 spread=1.19 n_opt=228/720 default=0.929 | full-surrogate prec R2=0.76 argmin=1.000 pos R2=0.87 argmin=1.000 | SA-QUBO valid=True 1.000 | B=20: rand=1.000 ga=1.000 hill=0.929 prec=1.000 pos=0.966 | qaoa k=4: p1_uniform=1.00/0.04,p1_warm=1.00/0.61,p2_uniform=1.00/0.00,p2_warm=1.00/0.65 (14s table, 722 opt calls)
+gcd_lcm       O0= 36 opt=  23 worst=  30 spread=1.30 n_opt= 48/720 default=0.852 | full-surrogate prec R2=0.66 argmin=1.000 pos R2=0.81 argmin=0.958 | SA-QUBO valid=True 1.000 | B=20: rand=0.972 ga=1.000 hill=0.852 prec=0.933 pos=0.910 | qaoa k=4: p1_uniform=1.00/0.02,p1_warm=1.00/0.63,p2_uniform=1.00/0.01,p2_warm=1.00/0.64 (14s table, 722 opt calls)
+histogram     O0= 47 opt=  40 worst=  42 spread=1.05 n_opt=120/720 default=0.952 | full-surrogate prec R2=0.71 argmin=1.000 pos R2=0.68 argmin=1.000 | SA-QUBO valid=True 1.000 | B=20: rand=1.000 ga=0.992 hill=0.952 prec=1.000 pos=0.968 | qaoa k=4: p1_uniform=1.00/0.03,p1_warm=1.00/0.64,p2_uniform=1.00/0.14,p2_warm=1.00/0.89 (14s table, 722 opt calls)
+matmul        O0= 48 opt=  37 worst=  49 spread=1.32 n_opt=132/720 default=0.804 | full-surrogate prec R2=0.78 argmin=1.000 pos R2=0.80 argmin=1.000 | SA-QUBO valid=True 1.000 | B=20: rand=1.000 ga=1.000 hill=0.804 prec=1.000 pos=0.899 | qaoa k=4: p1_uniform=1.00/0.03,p1_warm=1.00/0.62,p2_uniform=1.00/0.00,p2_warm=1.00/0.65 (14s table, 722 opt calls)
+prefix        O0= 29 opt=  13 worst=  16 spread=1.23 n_opt= 48/720 default=0.867 | full-surrogate prec R2=0.54 argmin=1.000 pos R2=0.40 argmin=1.000 | SA-QUBO valid=True 1.000 | B=20: rand=0.952 ga=0.976 hill=0.867 prec=0.908 pos=0.887 | qaoa k=4: p1_uniform=1.00/0.00,p1_warm=1.00/0.64,p2_uniform=1.00/0.14,p2_warm=1.00/0.90 (14s table, 722 opt calls)
+statemachine  O0= 42 opt=  25 worst=  30 spread=1.20 n_opt=  3/720 default=0.862 | full-surrogate prec R2=0.71 argmin=1.000 pos R2=0.79 argmin=0.926 | SA-QUBO valid=True 1.000 | B=20: rand=0.962 ga=0.962 hill=0.862 prec=0.950 pos=0.926 | qaoa k=4: p1_uniform=0.96/0.02,p1_warm=0.96/0.62,p2_uniform=1.00/0.04,p2_warm=0.96/0.64 (14s table, 722 opt calls)
+stencil       O0= 47 opt=  30 worst=  35 spread=1.17 n_opt= 80/720 default=0.909 | full-surrogate prec R2=0.89 argmin=1.000 pos R2=0.82 argmin=1.000 | SA-QUBO valid=True 1.000 | B=20: rand=1.000 ga=1.000 hill=0.909 prec=1.000 pos=0.949 | qaoa k=4: p1_uniform=1.00/0.00,p1_warm=1.00/0.23,p2_uniform=1.00/0.00,p2_warm=0.97/0.65 (14s table, 722 opt calls)
+strops        O0= 45 opt=  33 worst=  36 spread=1.09 n_opt=210/720 default=0.943 | full-surrogate prec R2=0.68 argmin=1.000 pos R2=0.87 argmin=1.000 | SA-QUBO valid=True 1.000 | B=20: rand=1.000 ga=1.000 hill=0.943 prec=0.990 pos=0.981 | qaoa k=4: p1_uniform=1.00/0.00,p1_warm=1.00/0.63,p2_uniform=1.00/0.12,p2_warm=1.00/0.85 (14s table, 722 opt calls)
+CROSS {'consensus_order': ['instcombine<no-verify-fixpoint>', 'gvn', 'loop-mssa(licm)', 'loop(loop-rotate)', 'simplifycfg', 'early-cse'], 'consensus_mean_ratio': 0.9916341780376867, 'consensus_optimal_frac': 0.8333333333333334, 'leave_one_out_ratio_mean': 0.984262383165892, 'leave_one_out_optimal_frac': 0.6666666666666666, 'default_mean_ratio': 0.8833843380232068, 'default_optimal_frac': 0.0}
+{
+  "n_programs": 12,
+  "k": 6,
+  "n_orders": 720,
+  "spread_mean": 1.2020448219704514,
+  "spread_max": 1.3243243243243243,
+  "frac_optimal_orders_mean": 0.15474537037037037,
+  "default_ratio_mean": 0.8833843380232068,
+  "default_optimal_frac": 0.0,
+  "O2_vs_opt_mean": 3.0083798702019524,
+  "table_time_mean_s": 14.189389038245281,
+  "opt_calls_total": 8656,
+  "surrogate_full_precedence": {
+    "ratio_mean": 1.0,
+    "ci_lo": 1.0,
+    "ci_hi": 1.0,
+    "optimal_frac": 1.0,
+    "r2_mean": 0.6939137796338212,
+    "r2_min": 0.5445544554455446,
+    "spearman_mean": 0.8198914618917725
+  },
+  "surrogate_full_position": {
+    "ratio_mean": 0.9903549382716049,
+    "ci_lo": 0.9764371141975309,
+    "ci_hi": 1.0,
+    "optimal_frac": 0.8333333333333334,
+    "r2_mean": 0.7691214720979395,
+    "r2_min": 0.39603960396039606,
+    "spearman_mean": 0.8722857879816571
+  },
+  "qubo_sa": {
+    "valid_frac": 1.0,
+    "ratio_mean": 1.0,
+    "matches_surrogate_argmin_frac": 1.0,
+    "n_vars": 36,
+    "time_mean_s": 0.03171797916729702
+  },
+  "budgets": {
+    "20": {
+      "random": {
+        "ratio_mean": 0.9905909419798308,
+        "optimal_frac": 0.75
+      },
+      "ga": {
+        "ratio_mean": 0.992823488114816,
+        "optimal_frac": 0.6666666666666666
+      },
+      "hill": {
+        "ratio_mean": 0.8868428360469222,
+        "optimal_frac": 0.0
+      },
+      "precedence": {
+        "ratio_mean": 0.9789370539288841,
+        "optimal_frac": 0.5833333333333334,
+        "r2_all_mean": -0.21137573085083153,
+        "best_seen_ratio_mean": 0.9967948717948718
+      },
+      "position": {
+        "ratio_mean": 0.9379148699618395,
+        "optimal_frac": 0.0,
+        "r2_all_mean": -4.409806398861523,
+        "best_seen_ratio_mean": 0.9967948717948718
+      }
+    },
+    "60": {
+      "random": {
+        "ratio_mean": 0.9978632478632479,
+        "optimal_frac": 0.9166666666666666
+      },
+      "ga": {
+        "ratio_mean": 0.9978632478632479,
+        "optimal_frac": 0.9166666666666666
+      },
+      "hill": {
+        "ratio_mean": 0.8868428360469222,
+        "optimal_frac": 0.0
+      },
+      "precedence": {
+        "ratio_mean": 0.992628205128205,
+        "optimal_frac": 0.8333333333333334,
+        "r2_all_mean": 0.5567984051709036,
+        "best_seen_ratio_mean": 0.9989316239316239
+      },
+      "position": {
+        "ratio_mean": 0.985481843259621,
+        "optimal_frac": 0.5833333333333334,
+        "r2_all_mean": 0.5783401071286315,
+        "best_seen_ratio_mean": 0.9989316239316239
+      }
+    },
+    "120": {
+      "random": {
+        "ratio_mean": 0.9989316239316239,
+        "optimal_frac": 0.9166666666666666
+      },
+      "ga": {
+        "ratio_mean": 1.0,
+        "optimal_frac": 1.0
+      },
+      "hill": {
+        "ratio_mean": 0.8868428360469222,
+        "optimal_frac": 0.0
+      },
+      "precedence": {
+        "ratio_mean": 0.9972222222222222,
+        "optimal_frac": 0.9166666666666666,
+        "r2_all_mean": 0.6561592536463408,
+        "best_seen_ratio_mean": 1.0
+      },
+      "position": {
+        "ratio_mean": 0.9885307850585628,
+        "optimal_frac": 0.6666666666666666,
+        "r2_all_mean": 0.7140845610210412,
+        "best_seen_ratio_mean": 1.0
+      }
+    },
+    "360": {
+      "random": {
+        "ratio_mean": 0.9978632478632479,
+        "optimal_frac": 0.9166666666666666
+      },
+      "ga": {
+        "ratio_mean": 1.0,
+        "optimal_frac": 1.0
+      },
+      "hill": {
+        "ratio_mean": 0.8868428360469222,
+        "optimal_frac": 0.0
+      },
+      "precedence": {
+        "ratio_mean": 0.9947649572649572,
+        "optimal_frac": 0.8333333333333334,
+        "r2_all_mean": 0.6828043648701466,
+        "best_seen_ratio_mean": 1.0
+      },
+      "position": {
+        "ratio_mean": 0.9903549382716049,
+        "optimal_frac": 0.8333333333333334,
+        "r2_all_mean": 0.7596250444947272,
+        "best_seen_ratio_mean": 1.0
+      }
+    }
+  },
+  "qaoa": {
+    "k": 4,
+    "n_vars": 16,
+    "default_ratio_mean": 0.9781164092567601,
+    "surrogate_r2_mean": 0.8418888112611914,
+    "surrogate_argmin_ratio_mean": 1.0,
+    "frac_optimal_orders_mean": 0.47916666666666674,
+    "p1_uniform": {
+      "ratio_mean": 0.9847619047619048,
+      "p_valid_mean": 0.012541666666666666,
+      "p_optimal_mean": 0.006166666666666667,
+      "optimal_frac": 0.8333333333333334
+    },
+    "p1_warm": {
+      "ratio_mean": 0.9922807017543859,
+      "p_valid_mean": 0.5592499999999999,
+      "p_optimal_mean": 0.36874999999999997,
+      "optimal_frac": 0.8333333333333334
+    },
+    "p2_uniform": {
+      "ratio_mean": 0.9956140350877193,
+      "p_valid_mean": 0.062083333333333345,
+      "p_optimal_mean": 0.045625,
+      "optimal_frac": 0.9166666666666666
+    },
+    "p2_warm": {
+      "ratio_mean": 0.9938888888888889,
+      "p_valid_mean": 0.7232083333333333,
+      "p_optimal_mean": 0.47491666666666665,
+      "optimal_frac": 0.8333333333333334
+    }
+  },
+  "cross_program": {
+    "consensus_order": [
+      "instcombine<no-verify-fixpoint>",
+      "gvn",
+      "loop-mssa(licm)",
+      "loop(loop-rotate)",
+      "simplifycfg",
+      "early-cse"
+    ],
+    "consensus_mean_ratio": 0.9916341780376867,
+    "consensus_optimal_frac": 0.8333333333333334,
+    "leave_one_out_ratio_mean": 0.984262383165892,
+    "leave_one_out_optimal_frac": 0.6666666666666666,
+    "default_mean_ratio": 0.8833843380232068,
+    "default_optimal_frac": 0.0
+  }
+}

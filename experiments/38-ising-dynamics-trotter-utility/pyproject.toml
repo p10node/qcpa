@@ -1,0 +1,29 @@
+[project]
+name = "ising-dynamics-trotter-utility"
+version = "0.1.0"
+description = "Hamiltonian simulation at laptop scale: Trotter error, entanglement growth, MPS and sparse-Pauli-dynamics cost, and a noisy simulated device on TFIM quenches and the kicked-Ising utility circuit"
+requires-python = ">=3.12,<3.15"
+dependencies = [
+    "qcore[aer,quimb]",
+    "numpy>=2.0",
+    "scipy>=1.14",
+    "networkx>=3.3",
+    "matplotlib>=3.9",
+]
+
+[tool.uv.sources]
+qcore = { path = "../../qcore", editable = true }
+
+[dependency-groups]
+dev = ["pytest>=8"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/ising_dynamics"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+filterwarnings = ["ignore:Couldn't import `kahypar`:UserWarning"]

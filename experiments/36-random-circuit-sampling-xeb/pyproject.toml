@@ -1,0 +1,26 @@
+[project]
+name = "random-circuit-sampling-xeb"
+version = "0.1.0"
+description = "Random-circuit sampling and linear XEB on a laptop: statevector vs tensor-network cost crossover, MPS bond dimension vs depth, noisy XEB vs classical spoofers"
+requires-python = ">=3.12,<3.15"
+dependencies = [
+    "qcore[aer,quimb]",
+    "matplotlib>=3.9",
+]
+
+[tool.uv.sources]
+qcore = { path = "../../qcore", editable = true }
+
+[dependency-groups]
+dev = ["pytest>=8"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/rcs_xeb"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+filterwarnings = ["ignore:Couldn't import `kahypar`:UserWarning"]

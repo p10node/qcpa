@@ -1,0 +1,26 @@
+[project]
+name = "sb-community"
+version = "0.1.0"
+description = "Simulated bifurcation for modularity maximisation vs Louvain, SA and QAOA"
+requires-python = ">=3.12,<3.15"
+dependencies = [
+    "qcore[aer,anneal]",
+    "matplotlib>=3.9",
+    "scikit-learn>=1.5",
+]
+
+[tool.uv.sources]
+qcore = { path = "../../qcore", editable = true }
+
+[dependency-groups]
+dev = ["pytest>=8"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/sb_community"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

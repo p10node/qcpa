@@ -1,0 +1,3054 @@
+label,text
+feat,allow easy select and edit prices in il calculator
+fix,Remove duplicated constants
+fix,Catch for when user doesn't have an nft profile pic
+fix,SAFEMOON warning's misdirection
+fix,Fix Leaderboard sort
+refactor,Format changes from yarn prettier
+fix,Key naming
+feat,Farm Auctions
+feat,smart router updates
+fix,Link inside Booster tooltip cannot be clicked in mobile
+fix,Fix BSCScanIcon color
+feat,Staked only on history page
+feat,Menu remove live status
+feat,List KRS IFO
+fix,Token selection with same but non-checksummed address causes both sides to be selected with same token
+feat,Farm Auction 9 farms
+fix,Nft market link in landing page
+fix,Alignment of connect wallet modal in wide mobile screens
+feat,Community auctions
+fix,Fix harvest action
+refactor,Convert Global State to Local State and add Config Provider
+fix,Hiccup ipfs link
+fix,Filter out nft's that are on sale when creating profile
+fix,Revert allow origin
+feat,Add tvl to static props
+fix,slippage not working with token has fee on transfer
+feat,Add mCOIN/UST
+refactor,(apr) Remove intermediate array in Earn APR Card and create cake per year constant
+fix,tooltip refactor for buyCrypto entry
+fix,(farms) Stake and harvest buttons stuck when transaction rejected
+refactor,Remove old history reducer actions
+feat,zk testnet farms
+fix,il balance not correct when price goes out of range
+refactor,Change a link to router link to not refresh page
+fix,Skeleton in ifo card not disappear when no account is connected
+fix,Style system bg
+feat,Add View Tutorial link at Cake pool
+fix,Pattern change for windows developer
+fix,Transaction description in recent trxs can be off if slippage is too high and add translation support
+feat,Add scanning risks for input token
+fix,Show cake balance in boosted proxy address
+fix,Open orders still visible after executed
+feat,wagmi v1
+refactor,Move hooks
+feat,add multichain support to user ifo data queries
+feat,Fix Page styles and banner on trading competition
+feat,Add REEF pool and farm
+fix,Sentry user state still exist after account deactivated by inactivity
+fix,Network support modal shown in all chains supported pages when wallet network is other than bsc and eth
+refactor,Add cleanup function to intersection observer
+fix,Missing toast translations in minting
+feat,Lottery rework
+feat,Prediction PNL statistics
+fix,Wallet connect qr code problems and make error messages human readable
+fix,"""FARMING"" not shown"
+fix,(toasts) Add missing translations
+feat,Support urlQuery for mp
+fix,Use ledger timestamp for aptos pools instead of client timestamp
+feat,NYA pool is finished
+fix,Update farm test
+refactor,Use intersection observer in pools and farms
+fix,Broobee img
+fix,price jumping when reset to current
+feat,kind reminder when MM has temporary liquidity issue
+fix,Stable Pair page token price display has missing decimals
+fix,BNB pool APY
+feat,Remove BBT-BNB
+feat,List ERTHA
+fix,Reverse pools apr
+refactor,Pool providers with fallback
+refactor,Clean up trade hook
+feat,Update menu entries and uikit version
+fix,Profile api env
+fix,Conditional for handling fee row if a user's fee time has expired
+refactor,Move reader cake contract calls to pcs nodes for better ux
+fix,Undefined nickname is displayed when winner has no profile
+fix,Take into account skipped pools
+fix,ifo page crash
+feat,Remove RDNT-BNB LP
+fix,Reduce prediction dust by tenth and set max balance to zero if it is lower than
+fix,Add catches for zero vol users
+fix,Fix no margin between buttons in desktop on squad landing page
+feat,Improve filters
+fix,Fix token name
+feat,List TRIVIA
+fix,Pool APY when farm is against BUSD
+fix,Usd value for aptos tokens
+fix,Add rarity sort
+fix,Warning in profile pic selection when same nft token id with different collection
+fix,quoter trade not auto revalidate
+refactor,Remove ENS related code
+feat,Adding migration v1 warning banner component
+fix,Last selected language cannot be seen after refresh
+feat,Add CAKE commit info when finished
+feat,Sync the CMS with constants folder
+feat,Add new BCOIN pool address
+fix,Activity page title
+fix,Duplicate css attributes in bridge
+fix,Update swipper active slide on drag
+refactor,refactor Chainlink oracle contract imports and typings
+feat,Integrate new menu
+fix,Fix condition for link to pb id rather than tokenid
+refactor,Make initial state calculation once in useLast hook
+feat,Add mainnet URLs
+feat,Migrate user transactions to fetchWithCatchTxError
+fix,Render warning in stake modal
+feat,change the pool order
+feat,Add tenet IFO
+fix,ROI calculator min max price issue
+fix,Add missing translations in team battle and fix test to check translations with return
+fix,Token address casing
+feat,Sort farm auction winner
+feat,Block countdown hook
+fix,Make a proposal page crashed when accessing without account connected
+feat,Aptos Farms
+fix,Pool status (#220)
+fix,Remove js.cookie use js-cookie
+fix,Don't show edit button of slippage tolerance when in mm
+fix,Unreachable code after return statement
+fix,Ens avatar hook gives error on bsc network
+fix,Remove redundant margin
+fix,modal context initial value
+fix,Calculating position with house
+fix,Sort by APR not sorting high APR properly
+fix,Missing error message on farm approvals
+fix,Increase withdrawAll threshold - make it trigger more easily
+fix,Nftfromcollections state will have duplicate data after new fetch
+feat,List HFT
+fix,Fix multiplier tooltip
+fix,Crash when voting power details open when in cast vote modal while casting vote
+fix,Fix ROICalculator Base APR
+feat,Remove text
+fix,Block number compare
+feat,Space id integration
+fix,Redundant calls to rpc providers when initializing
+fix,PancakeBunny Item listing stuck in loading and traits crash
+fix,Add missing translations in IFO
+fix,Unstake tx wait undefined error
+fix,"Get token pair link in farms, apr and staked sections"
+fix,Filter sends request without parameters when no active filter left
+feat,Show credit start block IFO pool
+fix,Locate assets link still visible on not enough token modal
+feat,Change harvest button text when there is pending transaction
+feat,UBXT - 1800
+fix,Logout issue
+fix,Run integration tests only on PR to develop branch
+fix,Missing parameter
+fix,Remove obsolete collectibles test
+fix,Dar volume rank
+feat,Bring back gas settings to bsc
+feat,"Enable ApyModal to handle any token, price and custom link labels"
+fix,Add translation to claim modal title in trading competition
+feat,Add fallback configuration to v3 candidate pools
+fix,Achivements reducer's addAchievements
+fix,Finished pools apr modal still available
+fix,loading user data in eth
+feat,Affiliates program layout (UI only)
+feat,Add ERA banner
+fix,remove subMenu
+feat,Add charts on swap page
+feat,Add translation for page title and add ts files for testing
+fix,cifo requirements
+fix,Fix missing translation
+feat,Add hard refresh button
+feat,Multicall v2
+feat,List MIX farm and pool
+feat,"Add BTT, TRX, WIN BUSD pairs"
+refactor,"Remove redundant sub-expressions, use for each and overwritten css properties"
+fix,Staked only inactive farms
+fix,Missing unstake translation in bcake migrate modal
+fix,Pottery missing image
+fix,Fix ViewAll button minWidth
+feat,List IFO PEEL
+fix,Avoid Object.fromEntries error
+fix,info token realted pool fees usd issue
+feat,Fan token TC
+fix,(pools) Simplify pool cards harvest actions dom
+feat,Use BIG_ZERO for conditional initializers
+feat,Dodo pool and farm
+fix,Link to pool
+refactor,BNB balance hook
+fix,(farms) Missing validations and add numeric keyboard support for mobile
+feat,Replace the data provider by redux
+feat,List santos
+fix,Yarn prettier changes on bug report
+fix,(ifo banner): Fix ifo banner and status in other chains
+refactor,Use memoized selectors in lottery hooks
+fix,Set price with decimals in mobile cannot be placed
+fix,Farm pairs that doesn't contain tracked base is not visible when removing liquidity
+feat,List tAPT-whUSDC LP
+fix,Earned cake usd price 0 when price is loading
+feat,List Hoop pool and farm
+fix,Round farm staking balances below 0.0000001 to 10dp
+fix,Foldable text align text with icon
+feat,Integrate profile subgraph
+feat,Remove user gas fee for bsc
+fix,Busd price crash
+feat,Make pools control container looks like farms container
+fix,Add account checks to Profile/Collectibles calls that require accounts
+fix,Multiple banner still shows fade effect when only one item
+fix,Wrong v2 token order on pair detail page causes incorrect balance displayed
+feat,New look for collections page
+fix,broken image on farm page
+fix,Modal bottom style
+feat,modal to bottom action sheet on mobile and fixing bottom button issue
+feat,Customized v3 pool fallbacks and tvl references
+fix,Fix casing
+refactor,Deprecate big number
+fix,Closed proposal orderDirection
+feat,List HIGH
+fix,Add missing translations in error toasts
+fix,Token list messed up on localstorage redux
+fix,Total locked info not visible in pools table
+feat,moonpay onramp integration
+fix,fetcher export
+fix,Apr shows value other than 0 when position is inactive
+fix,type error
+fix,Not show collect win after polling predictions
+fix,Basic max token
+refactor,Remove duplicate isTradeBetter util
+refactor,Use flat insteadof flatmap in farms public data fetch
+fix,Rename info path
+fix,Dark theme header on nft market
+fix,IFO percentage display
+feat,Add v2 pool fallback api
+fix,Wrong property assignments
+fix,page crash when filtering v2 candidate pools
+refactor,Separate auto pool row components to not make redundant calculations in manual ones
+fix,Boost farms not available on harvest card homepage
+refactor,Remove duplicate toggleview
+fix,WBNB-BNB chart text
+feat,Farms displays both LP and CAKE rewards
+fix,Fix Step1 Multiplier show 0x
+fix,Clean up CHAIN_ID
+feat,Add Average lock duration
+fix,Remove user data from farms and pools after logout
+feat,Add migration warning on cake emission
+fix,Flexible cake withdraw bug
+fix,Remove prediction user state in redux when logout
+feat,Add default apr to add liquidity
+fix,lp fee not accurate with axlUSDC
+fix,Success toast appears before transaction is successful
+fix,Migrate text incorrectly displayed
+refactor,Use simple rpc provider for contract calls that making no user transaction
+fix,Manage yours section shows skeleton when no account connected
+fix,Use static gas values & wrap calls in try/catch to fix error handling
+fix,Pools tag auto/locked shown for manual pools when account not connected
+refactor,Move toasts to context to support components
+feat,Add warning modals for specific tokens when swapping
+fix,Type for gasPrice
+fix,Farmconfig workflow excluded files paths
+refactor,Make tooltip options prop optional and remove default prop pass
+refactor,Inline local variable
+fix,Update helmet x2
+feat,Add stableswap bnb wrap helper for add/remove liquidity
+feat,Add gas fee warning for newbies
+fix,Transactions shows bscscan logo on other chains
+feat,Add xMARK
+fix,Key warning in common bases component
+fix,Avoid crash page
+feat,Update SAFEMOON warning
+feat,Remove nft user state and achievement state
+feat,Calculate distribution ratio via onchain data
+refactor,Remove duplicate release chart and bunny components
+fix,Lock file and ci
+fix,Token image case
+fix,farm apr differs when switching bases
+fix,Aptos pool staking balance
+feat,List GQ
+feat,Add GMT pool and farm
+feat,List SDAO
+feat,add syrup pool apy
+fix,Fix ifo function properties return type
+feat,Aptos farm
+refactor,Remove duplicate confirmation pending content
+fix,Liquidity urls not correctly constructed
+feat,Rename noperps to perps
+feat,Add eslint report analysis
+fix,Currency search handle enter keyboard event for native currency of different chains
+feat,Update chainlinkOracleBNB contract address
+fix,Cake display
+fix,Skip login if no connector
+fix,Add max gas amount
+fix,Only show once on mobile tooltip highlight
+feat,Updated UI Kit
+fix,Unapproved archived farms cannot be enabled again to unstake lp's
+feat,View all history
+feat,Add lpAprs json file and github action to update it
+feat,Deeplink metamask
+feat,subMenu component support mobile scroll
+fix,wagmi bigint on cache
+refactor,Use optional chaining for profile
+feat,Add vestingStartTime
+fix,Avoid address undefined in nft
+fix,Fix rangeTag issue on remove liquidity
+fix,Avoid showing incorrect price format in confirm modal
+fix,Tooltip not visible when hover in modals
+fix,Modal close on overlay click cannot be disabled
+fix,Fix StableSwap direct pair swap
+feat,List APT-MOVELP
+feat,Add function to estimate gas limit
+feat,Merge common hook and utils
+feat,Add Message at Edit Profile
+fix,Not show trade info for wrap and unwrap
+feat,Move ReactMarkdown to uikit
+fix,Import from path not library
+fix,Farm order
+feat,Add ditto
+feat,Aptos bridge
+refactor,Remove legacy next image
+fix,Disclaimers disappear when global claim check ondismiss
+fix,Confirm error shown everytime in swap
+fix,RFOX PID
+feat,List MONI farms and pools
+fix,Add missing props on apt logo
+feat,Add lottery promo components and data fetching to homepage
+fix,Vault Extend modal flickers when max selected
+feat,Add icon to the profile page which hides the username
+feat,Add collection filter to all activity component
+fix,Cake price in webpage title shows 0 when loading fresh restart
+fix,Links in traits table
+fix,define the locale setting in test environment
+fix,Missing translation on modals max button
+fix,Menu item
+fix,(prediction) The results on house round shown differently between card panel and history tab
+feat,List WOOP
+refactor,Remove duplicate intersection observer
+fix,Network name when add on metamask
+fix,Update to use correct theme color
+fix,Add totalDays in period calculation
+feat,Make pottery status pot open in menu when before lock
+fix,Numpad appears after clicking max
+feat,Updated pool card
+fix,"Crash when changing accounts, avoid flashing and set inital state statically"
+fix,Aptos farm
+fix,PriceHelperLpsConfig serialize
+fix,Apy calc price rate apply setting
+feat,Move to finished pool
+fix,Add null check to onDismiss before calling it
+fix,Aptos farm prices
+feat,ENS integration
+fix,Binance tag
+fix,Claimable status
+fix,Max cake entry for hard cap
+fix,Auto earning cell loading indicator uses wrong variable
+fix,Incorrect next round
+fix,Translation key missing for connect modal component
+feat,Add useTokenUsdcPrice hook
+feat,Show cake price when user is disconnected
+fix,Balance component
+feat,ScanRisk's tooltip click to show on mobile
+feat,Make teams page static and remove teams state from redux
+feat,nft Collections & Profile header
+feat,(farms) Use balance for usd amounts instead of different components
+fix,No padding when owner information not available in mobile
+feat,Support testnet switch
+fix,Unapproved pool does not show enable button
+feat,Update TokenPocket.tsx
+feat,List CSIX Pool
+feat,List GMI
+fix,Prevent crash on same token address
+fix,SWR fallback undefined override
+fix,Increase gas limit to 250k because GMI pool fails on deposit
+fix,useLayoutEffect warning on server
+feat,Transaction submitted toast and tx link for success toast for user transactions
+feat,Collections page
+fix,info token data empty id query
+refactor,Remove subgraph market call
+feat,Add refunding amount
+feat,Redirect to pools
+fix,homepage horizontal overflow issue
+fix,Wrong result amount in collection listing
+fix,Fix prize being cut on mobile
+fix,Ifo blink problems on contribute and stepper
+fix,Keep auction label after end
+fix,(IFO) ~Infinity LP shown when price loading in Achivements
+feat,Replace API price with farms price for CAKE where still in use within the app
+fix,Avoid re-enable for approval nfts
+fix,Bunny slider image in firefox
+feat,Support competition 'FINISHED' state
+feat,Compound Button and Modal for Cake Pool
+feat,CHAMP pool
+feat,Add loading indicator for staked only when user data is loaded
+fix,Overflow in homepage in mobile
+feat,Allow to get all common pairs externally
+feat,"When two EndsBlock are the same, only one is displayed"
+feat,PB traits
+fix,Handle voting error when api is not stable
+refactor,Run stale issues flow only on pcs repo
+refactor,Remove redundant div in predictions positions
+feat,CNY theme
+feat,Persist state
+fix,KALM achievement
+feat,List BlueMove IFO
+fix,Circle svg distribution issue in firefox
+fix,Timer shows 0 without time indicator and translations
+fix,Use correct token for decimalisation in stakedTokenBalance
+fix,swap hook reverted issue
+feat,IFO pool table row
+feat,UserMenu improve
+refactor,Make getlpsymbol generic
+refactor,Updated lottery components
+feat,Use WBNB as prefered currency if useful
+refactor,Add bnb suffix to prediction config
+feat,Aptos farm v2
+fix,Url construction wrong when output token selected as input token and vice versa
+feat,Pass focus when clicking currency input panel
+feat,Pre enable IFO
+fix,Rename images
+feat,List IFO MGP
+feat,add multichain support to user vault data queries
+fix,Identical conditions
+fix,Cannot switch network when accessing page via url with query
+fix,payload maybe not an object
+fix,Changes on logic files cause pr to run farm config workflow
+fix,Cake pool card mode AddIcon
+feat,Add auction core tags to table view
+fix,Don't show v2 trade when rfq quote is refetching
+fix,Banner mobile style
+feat,Add lp apr stable swap add liquidity
+refactor,Remove duplicate token logo component
+fix,Profile image shape
+refactor,Use contract
+fix,Temporarily remove google node due to connection issues
+fix,Images for τDoge
+feat,token highlights for ETH
+feat,List APX-BNB LP Farm
+refactor,Remove unused props on buyticketmodal
+fix,Default BNB
+feat,V3 Airdrop
+fix,Position tag background
+feat,Show wnative token balance in wallet info modal if exist
+feat,try fallback nodes
+fix,protocol fee not excluded
+fix,allow failure on lm pool fetching
+feat,Add scan risk
+fix,Subgraph health indicator crash
+fix,Seller profile pics
+feat,Add METIS warning
+fix,Swap modal trade info text should contain amount and symbol and remove duplicate swap modal headers
+feat,Show total amount collected
+fix,Storybook build
+feat,Cross chain farming
+fix,Error happens when ordering without filter
+feat,Add metadata fetch to fetchUserNfts reducer
+refactor,Change useRefresh to useRefreshEffect
+fix,Bet count on market poll data
+fix,Enable contract couldn't refresh view after approval
+fix,(lottery banner): Missing current lottery fetch causes banner always shows preparing
+fix,Voting cache on not closed state
+fix,Transaction updater not handling failed transactions
+fix,Uncontrolled input warning in swap
+feat,MIX and CGG
+feat,List SD pool
+feat,Enable Syrup Pool
+fix,Marking Old CTX pool as finished
+feat,Prepare CHZ pools
+feat,List farm auction 29
+feat,SWTH - 16:00 JST
+feat,Red alarm
+feat,Add useShowOnceAirdropModal hook
+fix,Lottery matching numbers
+fix,Fix subgraph healthy show status
+feat,add AMA text for top farm bid
+refactor,use single call instead of swr
+fix,Woo pool
+feat,add us citizen confirm modal for perpetual swap
+fix,Filter Pool only staked token is CAKE
+feat,add skeleton for lock cake table view
+fix,Ifo and pools page crash intermittently when cake vault is in flexible mode
+feat,Add nickname and ablePerps
+fix,(tokens) Change project links to https
+fix,Competition page without account shows to start battle
+fix,Menu item active highlight for liquidity not working
+feat,Add nftMetadata fetch and update types
+fix,Wallet connect modal is not on the correct layer
+feat,List farm auction 26 winner
+fix,Menu height css
+fix,Make history chart x axis visible in dark mode
+refactor,Remove duplicate swap sdk util functions
+fix,Change lottery banner
+fix,Apr mismatch on liquidity page
+fix,specific section is not displayed in Prediction page
+feat,Add IFO key word
+feat,Use on chain token per block data and use uikit types
+fix,nav submenu hover issue on mobile
+refactor,Better code splitting and typesafe token
+feat,IFO placeholder page
+fix,(prediction) Typo in fallback of setpositioncard
+feat,(farms) Use Text component instead of Subtle and Title
+fix,precision issue
+feat,"Add translation support transaction records for zap, liquidity, approve and limit order"
+fix,Activate NFT entry on bottom nav
+fix,Fix earned text color to disabled after wallet disconnect
+feat,Add call helpers for nft market
+fix,Error & pause notification Back button not visible in mobile when screen size is small
+fix,Remove cache on block on update reminder
+fix,Unconnected user on bunny page
+feat,allow to add liquidity when initial liquidity is not provided
+feat,Add callout for profile & teams
+refactor,Use block explorer name from package
+fix,Nuls-bnb IMG
+fix,Button not available when not approved
+fix,ETERN priceHelper
+fix,Add new UBXT farm
+fix,Apr mismatch on liquidity page and farm
+fix,Fix tvl data
+fix,Filter non installed wallets in mobile dapp browser
+feat,List FROYO
+feat,Update Buy and Sell modals
+feat,Transfer page
+fix,Connected account path is shown when viewing other users profile in profile header
+fix,Typo in price impact message in add liquidity
+fix,Need help image component position
+refactor,Split state hooks
+fix,ForSale table data update based on props
+fix,Fix radio UI on mobile
+fix,Treasury and buyback fee constants
+fix,Blocks cell in rows shows infinite skeleton when starts counts down
+fix,Fix expand logic
+fix,Not compatible syntax
+fix,Display stake balance correctly when lp price is too high that causes little lp's staked
+fix,Align lottery jackpot and staking card when no price or no cake winning available
+fix,Prices on IFO
+refactor,Remove unused and null match1ticket prop
+fix,cross chain loading
+fix,Allow multihop pure stable swaps
+feat,Filtering farming pools & farms
+fix,allow to supply only one stable token
+fix,Achievement title
+fix,Theme cookie
+feat,Add All History card past round selector and details viewer
+fix,Remove unused typechain
+fix,Undefined user data
+fix,Fix tooltip placement
+fix,Dashboard claim amount formatting
+fix,Invisible view bscscan button text on mobile nft activity transaction details
+fix,Avoid undefined call matchMedia
+feat,Farm add Skeleton effect
+feat,Support third party collections
+refactor,Move src to apps/web
+feat,IFO card title
+fix,Phishing warning text
+fix,only show migration entry on bsc
+fix,Enable scroll in small screen
+refactor,Remove duplicate filter token component
+feat,Add check for unclaimed bets on V1
+fix,Contribute input max
+refactor,Remove fetching cake pool data in fetchIfoPools when in pools page
+fix,Temp TVL fix
+fix,BSC wallet sign message only accept string
+fix,CMS data mapping
+fix,Max Token entry min zero
+fix,Migrate bugs
+feat,List farm auction 25
+feat,Show CAKE spent info and tooltip
+feat,Move SDAO to finished pool
+feat,List HOOK
+feat,Add Terms of service
+fix,Profile team nullable
+feat,Add Private Sale
+refactor,Move staked only and view mode settings to redux
+fix,Collect winnings button not displayed in bet results
+feat,IPFS Gateway
+fix,IFO token bugs and grammar
+fix,Vesting schedule tooltip text
+feat,Use ledger timestamp for aptos ifo instead of client
+fix,Remove warning in markdown component
+feat,Use lightweight charts in v2
+fix,Redux migration
+fix,Farm auctions pid
+feat,New layout
+fix,Scroll to hash
+feat,Info stableSwap fee display adjustment
+fix,supported chain incorrectly configured
+fix,Manually hiding stake button for CTX Pool
+fix,Modal transition issue
+refactor,Remove deprecated getGasPrice and use hook and fix gas settings not applied to the transactions when changed
+feat,Add stable swap output estimation with & without fee
+fix,Update TV name
+feat,Use only core proposals to put tag on voting link
+fix,Add cache name in getting multiple from MC
+fix,Charts in small size mobile phones
+feat,New menu integration
+feat,List Farms Action 20
+feat,Add farm auction 14 whitelist and banner
+feat,Wordings updates on BSC Swap Page
+fix,Annual roi calculation in deposit modal
+refactor,Sentry log for call with gas price hook
+fix,Page overflow fixed
+feat,Only attempt to setup network once
+fix,shouldShowWarningToken error
+fix,All pools shown
+feat,Add user activity table and fetches
+fix,missing currency logo display
+fix,Homepage links refresh website and firefox scroll to top
+refactor,Use intl numberformat instead of numbro to reduce bundle size
+fix,Auction cake burn font size too large for different languages in mobile
+fix,Not show max duration recommend when user lock below 52 weeks
+fix,Update APR formular
+feat,Trading Reward
+fix,Chart queries return error
+feat,Add Preview Link
+fix,Lottery card active approve cake button when no wallet is connected
+feat,Perpetual link add light or dark mode
+fix,Farm card and row liquidity and details translations
+feat,Last updated hook
+feat,hard multi reset to x1
+feat,Make multiple banners shuffled to show a random banner each time homepage visited
+feat,Profile view setup
+fix,Decimal formatting on contribute modal
+fix,Also fix cakeBnbLpBalance
+refactor,Use ethers bignumbers constants
+feat,Muitiple banners system
+refactor,Use css text transform for upper and lower case
+fix,Minor format fix
+refactor,bCake calculator
+fix,Missing error translation in wrap
+feat,list XCAD farms and pools
+feat,Add new pool
+fix,Basic max token on Card
+feat,Add Convert To Lock note
+feat,Support multichain in transaction updater
+refactor,Sync pools table harvest action with farms table
+fix,Make ifo questions translations testable
+fix,Handle simulation error on Liquidity
+feat,Auction 18 whitelist
+feat,Hook to get latest price from chainlink oracle
+fix,Unstake nonbsc undefined
+feat,Auto update refinement
+fix,Modalv2 unmount animation
+feat,ADX - 1800
+feat,List KRS
+fix,deeplink on dapp
+fix,Do not show set profile pic button for unregistered users
+fix,(predictioncard) Adapt prediction promotion card to different languages
+feat,Replace use-wallet by web3-react
+fix,Cake Pool slider reset after ROI
+fix,Fix color for Lottery Input
+feat,allow to display apr with new farms
+feat,Update link
+feat,Show team rank back
+feat,Add skeleton while loading
+fix,use own stable swap pool config instead of depending on farms
+fix,Missing verification hash
+feat,Add expert mode setting
+feat,Enable deploy previews based on branch
+feat,Add support for add token to wallet button for other wallet apps
+fix,Individual page crash
+fix,missing quote when gas estimation failed
+refactor,clarify stable swap related types
+fix,Fix double pbanner on profile page
+feat,Save profile data to local storage
+refactor,"Rename ""ShowBUSD"" to ""ShowUSDPrice"""
+feat,support zksync info
+fix,Missing page titles
+fix,Error after logout when in nft token page
+feat,Update og image
+fix,Catch localstorage exceeded quota
+feat,Make links in farm pair dropdown menu more descriptive
+feat,Porto IFO
+fix,Better serialization in state
+fix,Ifo disclaimer modal closed by overlay click
+fix,(pools) Bounty modal shows obsolete values when it is open for a while
+feat,Filter container
+fix,Update share image
+fix,Pair info url
+fix,tokenOfOwner collection index incorrect
+fix,Pool menu link
+fix,Nft bunny ids
+feat,Add Trading reward nav status
+feat,List EDU pool and farm
+feat,Add addresses
+feat,Setting button optimization
+feat,Pottery wording
+fix,Farm view setting change view of pool or vice versa
+fix,add chianId for v3PromotionFarms
+fix,Add token into wallet helper
+fix,Nfts collections style
+feat,Add on sale tab for squad
+feat,Add dynamic menu status to aptos
+fix,Tab active should highlight when active
+feat,Hide new pool when start block too far
+fix,(prediction/history): History list is not available
+fix,update mercuryo widget
+feat,List CEEK farms & Farm Auction 19 winner farms
+refactor,Address helper
+fix,Unconnected step state
+feat,list STG
+refactor,(error) Make error messages unified
+feat,List farm auction 30 winners
+fix,New tBTC pool
+fix,Tokens list when disconnected
+fix,Fix CAKE required panel align on mobile
+fix,Recents transactions can be seen from another account on the same device
+feat,add CHZ fan token farms
+fix,Select token mobile css
+refactor,Use memoize for translation regex check
+feat,Provide more token lists options
+feat,Quick action buttons to add liquidity
+feat,Add simple api validation and cache
+feat,Add Coinbase Wallet and Blocto Wallet
+feat,navigate to profile after claim
+feat,Add link to collection in activity row
+feat,Bridge meta title
+fix,missing border on small devices
+fix,UI minor fix
+refactor,Remove duplicate footer config
+fix,Add useAuth return
+fix,Filters not cleared after first clear
+fix,Tooltip targeting
+refactor,Change string literals to variables in gql requests
+fix,IFO text alignment
+fix,Has stable swap alternative not works in opposite direction
+feat,Chainlink chart
+feat,Mobox trading competition
+fix,Missing translations in swap/exchange
+feat,List unshETH
+feat,Calculate and store token & quoteToken prices in farms redux
+fix,Use token's chainid instead of globals
+feat,Add campaign icon for ETH swap
+feat,Update styles and remove extended config
+fix,Addd entry type payload
+fix,Added two pools to emergency unstake list
+fix,MTRG Img
+refactor,Remove warning and call dispatch only when chain id different
+fix,tusd token test case
+fix,Liquidity page css
+feat,Support default active for mp search
+fix,Max value
+fix,Border overflow in action panel in farm/pools table
+fix,Info chart warning when hover
+fix,Modal title error
+feat,List RDNT-BNB LP
+feat,Set FarmCard animation shadow border-radius value to FarmCard border-radius value
+fix,liquidity calculation error when switching base token with quote token
+fix,Remove SAFEMOON from frontend package
+feat,list XCAD syrup pool
+fix,Affilaite Problem
+feat,Handle TW on desktop and add deeplink
+feat,List new pool and farm
+feat,MoD TC UI details
+fix,New pools name cell not visible
+feat,List IDIA
+fix,Vcake in cake benefits
+feat,Handle small amounts in bcake proxy balance warning
+fix,Add manual auction start date to auction winner farms
+feat,Cake Aptos bridge
+fix,Ifo banner keeps being alive after ifo ends
+fix,Incorrect token symbol
+fix,Roi calculator ROI token value
+fix,Avoid APR mismatch for pairs with different decimals
+feat,Update thunder token image
+fix,Fetch user bets on load
+fix,Collection card key warning
+feat,New ROI calculator modal
+fix,Farm types filter error
+fix,bnb logo
+fix,Can return contract check in useContract hook
+refactor,Token array removal
+fix,(farms) Pair info link
+refactor,Split refresh context
+feat,Update Aptos APR
+feat,Sync miniprogram connecting status
+fix,Foldable section click blocking inner section
+feat,Add missing data into tthe config
+fix,SD pool apr
+fix,position sorting
+refactor,Support BNB/SnBNB
+feat,Add bROOBEE
+fix,Add margin to farm controls on small screens
+fix,Round shows cancelled incorrectly
+fix,Make a profile doesn't show collectible after minting in set profile picture
+fix,Sell flow type errors
+refactor,Remove BigNumber.js
+fix,Use pid to lptoken price
+fix,(pools) Add missing colons in details descriptions in pools table
+fix,Missing max translation on remove liquidity
+fix,Bet results history displayed decimal amount and make it configurable
+fix,Scrolling global settings in mobile
+feat,Static farm pool
+feat,Add analytics and balancer title
+fix,Register token with token list logo uri
+fix,Eth gas price undefined
+feat,Binance token pair ticker
+refactor,Break out farm fetch into own helper
+fix,Add deadline limit
+fix,SafePal&BinanceWallet no show AddToWalletButton
+feat,Add whitelist auction 13
+fix,Number of visible items increasing when toggling staked only
+fix,Info watchlists
+fix,Fix typos and make translations test compatible
+feat,Show pottery timer
+refactor,Mono migration patch 2
+fix,User added tokens logos is not visible on token search modal list
+refactor,Use css text transform for uppercase instead of toLocaleUppercase
+fix,Farm hint shown when another account active
+refactor,Remove unused imports
+feat,List WBNB-stkBNB LP
+fix,avoid isloading retrigger skeleton
+fix,Show add liquidity when both currencies is selected
+fix,Import row height when symbol is too long
+fix,Fix addLiquidityV2 percent issue
+refactor,Pool card
+fix,Key warning in transactions modal
+refactor,Typed dispatch
+fix,Staked only setting persistent storage missing in farms
+feat,Add coming soon markers on homepage for lottery components
+feat,Fetch collection individually
+fix,tsc handle error
+fix,To be able to unset when booster is active and no LP
+feat,Support on action
+refactor,Pools block limits calls
+feat,Use final endpoint for collections
+refactor,"Remove duplicate import list, fix style issues"
+fix,Price per fee shown NaN in old ifos
+feat,Add links on nft HP
+fix,Farms userdata reset after harvest until next fetch
+fix,Avoid getItem undefined error
+fix,Add i18n ids
+fix,Recent transaction modals discrepancy in transaction lists
+feat,WalletConnect v2
+feat,Add swiper to wallet intro
+fix,Remove ternary operation
+feat,Add log swap type
+fix,apr calculator crash
+fix,Remove arrows underneath lottery past draws search button
+feat,Show OnBoardingModal
+fix,Lottery user ticket amount info text not translated correctly
+feat,MBOX - 1800
+feat,list farm auction winner 33
+fix,Checksum addresses
+feat,Add newest collections section to nft overview page
+fix,Wrong Tooltip placement in add liquidity in mobile
+fix,Nftcard page shows overflow with user owned nfts in mobile
+fix,Setting apply to remove liquidity
+fix,Prevent crash when price denominator is 0
+feat,Added tasks placeholder
+feat,Add Kanit font
+fix,pointer event block blocto
+fix,Fix profile subMenu marginBottom
+fix,Fix color attribute shared styles
+fix,Info page shows wrong info when access stableswap page with different chain name
+feat,New Blog add Card UI
+fix,Ownership not visible when market data is empty
+feat,Add C98 farm and pool
+fix,Media queries off by 1px
+fix,Clean the auth hook
+feat,Blog default language get from localStorage
+feat,Add flex layout for farms and pools
+feat,Add auction five winner farms
+refactor,Use context for swap supported feature instead of props
+feat,Stake and unstake add percent input button
+feat,Tree shake
+feat,add pools package
+refactor,Percentage of total when total amount 0
+fix,Token pocket multi chain harvest
+fix,Typos variables and functions
+feat,Update position reminder
+feat,(earnaprcard) Load earn apr card only visible to reduce amount of requests
+fix,hook import
+fix,Coinbase eager connect keep deeplink on mobile
+fix,(farms) Missing translation in search input placeholder text
+fix,incorrect slippage when stable token is not 18 decimals
+feat,List LVL
+fix,Menu body height
+fix,User state still visible when wallet disconnects with Auto-Lock or WalletConnect
+feat,Update wording
+refactor,Yarn prettier changes
+fix,(tag) Add missing tag translation
+feat,Navigation V3
+fix,stkBNB should be core
+feat,Add polygon zkevm info
+fix,Fix vesting balance display decimals
+feat,Add IFO NFT warning text
+feat,Team overview
+fix,Sort and order options defaulted when clicking filter clear button
+feat,Blink pool back to 1X
+fix,user gas undefined
+fix,cannot stake after approved token to pool
+fix,Mobile Pool card staking component loading gets stuck and NaN in roi calculator balance
+feat,Use node calls to populate recent User and Public Lottery data
+feat,Using contract tracking Trading Competition Menu status and slider banner
+feat,Replace GA by GTAG
+feat,fiat on ramp integration
+fix,(select) Dropdown is not closed when clicking outside of the element
+fix,temp set community apy to -
+feat,Optimization blog
+refactor,Remove duplicate observer ref
+feat,Remove snow effect
+feat,add new chains for fiat onramp
+feat,Affiliate program phase 1.5
+feat,add new syrup pool
+refactor,Remove timestamp store data from user redux and don't use delete operator
+feat,Set ANKR to finishedPools
+feat,Monorepo turbo part 1
+fix,Bugs when wallet is not connected
+refactor,Address input select
+feat,List Fuse-WETH LP
+refactor,Extract block number polling into its own hook
+feat,Rebase farm multipliers
+fix,Stake modal max sets to wrong value and balance shows staking limit instead of user balance when there is limit
+feat,Add sushi
+feat,List farm auction 29 winners
+fix,Update earning and harvest after finish
+fix,error when tick range not valid
+feat,Aptos Bridge default gas
+fix,modal overflow style
+refactor,Remove redundant div container in farms
+fix,Use thumbnail image
+feat,Unstoppable domain integration
+fix,Update Language locales based on Crowdin
+fix,Temp fix for UST farms APY
+fix,Ifo pool credit end
+feat,Create shared ProfileCell component linking to user profiles
+fix,For Sale table sorting
+fix,Sorting by token id with trait filter
+feat,Vrt farm and pool
+fix,Progress until start
+fix,Avg pool balance and auto cake pool staked cell loading indicators are wrong
+feat,Merry Christmas!
+feat,Add SafePal connector
+fix,Update key to avoid conflicts with old system
+fix,Wrong tab bar in info
+fix,Temporarily disable state updater
+feat,Use click to show on mobile
+fix,Pool components contains different cake price
+feat,Add ETH banner
+fix,Withdraw decimals
+fix,Use big zero in predections
+fix,Update Lp apr workflow format command
+fix,Config and translation
+feat,PancakeSwap X Aptos banner
+fix,Missing items in Collection listing
+fix,Eth farm loading after connected wallet
+fix,Missing public pool data on step 2
+fix,Use legacy image only when placeholder blur
+feat,Ez pool and farm
+fix,Pool sous ID
+fix,Fix top position highlighting + remove dotted border on timer
+fix,(prediction) Prevent swipe in set position when slider is active only
+fix,More from this collection swiper sometimes get stuck
+fix,Admin check
+fix,Redux getDefaultMiddleware
+fix,Requesting Chain Id everytime before making request to node
+fix,Unlock button was old format
+feat,add next image
+refactor,(nft owner): Use simple rpc provider even when account connected
+feat,Remove duplicate code
+refactor,Use accurate timer for countdown hook
+feat,Add CAKE locked tooltip
+feat,Bump up bridge version 0.0.24
+feat,Support for BSC Wallet signing
+fix,(lottery) Ticket modal shows skeletons for balance and warnings when no account is connected
+fix,Error with null profile
+fix,(IFO) Total committed shows 0 when cake price is loading
+feat,List xALGO
+refactor,(Harvest Card): Use router link to not refresh page
+feat,ATA 16:00
+fix,Chainlink chart crash with swr compare loop
+fix,Pool balance acc
+fix,I18n interpolation
+fix,Update roi in lock modal
+fix,Fix Spacer width
+feat,Add Panurai to NFTs
+fix,Add price sort on nft sale
+fix,Claim button is visible even after the claiming deadline passed
+feat,Auction 19 whitelist
+fix,Nested a warnings
+fix,Prevent translation set not found
+fix,price invert
+feat,IF - 1800
+fix,Avoid exception when parsing v3 amount is undefined
+fix,Item links urls
+fix,Nft details page price precision distort display when too many
+feat,New trading reward UI
+fix,Pool withdraw fee after period is over
+refactor,Ifo user credit selector
+fix,Old buttons
+feat,Price to BN helper
+fix,remove duplicated pools
+feat,Add blog url link
+fix,Avoid totalSupply undefined
+fix,stableswap decimal error
+feat,activate the new boost farm
+feat,Add NFT details infos
+fix,Set language to local storage only when response success
+fix,Blink achievement icon
+feat,Custom page meta
+refactor,Use isAddress instead of toLowerCase to create token prices keys
+feat,Lowest price
+feat,Nav config
+fix,Fix broken page on tablet
+fix,Add user agent as data attribute
+fix,(predictions) Use bignumber in set position to avoid precision errors
+fix,Sync APY with Farm
+fix,Revert PR to fix images
+fix,Disclaimers can't be dismissed when going back
+fix,ROI calculator min max price
+fix,Add rawApr to useIfoWithApr
+fix,Fix subMenu active status
+fix,(prediction) Reduce speed of swiper to make smooth transition between cards
+fix,Pools card performance fee shows 0 when loading
+fix,Make imports absolute and move view hooks to main
+fix,Extend duration check based on current duration causes locked vault to not extend
+fix,Warning on list filter dropdown menu
+fix,Missing order cancellation transaction translation
+fix,Eslint warning
+fix,Not using the best amm quote when swap with exact output
+feat,List RDNT
+fix,(pools) Remove redundant set pending state call in vault stake modal
+feat,List ZBC-CAKE v3
+fix,Update lp apr workflow
+feat,Add more perpetual language
+fix,Responsive mode is broken
+fix,recalculate Popover position for user menu
+feat,Add FAQs
+feat,EGLD-BNB LP
+feat,Fetch nfts
+fix,Lp apr for busd-bnb pair when adding liquidity
+feat,token highlight list
+fix,Use themed background gradient for next tier
+fix,Styled div syntax error
+refactor,Stake modal confirm logic
+feat,Get locales data from API
+fix,Prevent TypeError in Nft Collection
+fix,Token decimal value
+feat,Update menu
+fix,Prediction leaderboard fetching state when filter
+feat,Add TPT
+fix,Proxy harvest
+feat,Add Ledger connector
+fix,disable swap button if token is not approved
+fix,cake apr not mocked
+fix,dev build error due to splitChunks not turned on
+refactor,Add resizable panes
+feat,USD value for Ethereum
+fix,Page crash on individial nft page after visiting an own token page
+feat,Add MoD TC campaign ids
+fix,Avoid decimal error when toFix
+fix,Add new labels
+fix,Add earned translation on farm rows harvest action
+feat,Liquid staking
+feat,DG 1800
+fix,Pool profile requirement info not visible
+feat,Modal to Bottom action sheet on mobile with swipe down feature
+fix,Avoid throwing invariant error in trade
+fix,Add viewport-fit to support env safe area
+refactor,Mobile pages hidden instead of unmounted
+feat,Add BFI
+fix,update cake to burn
+feat,Make proposals static and remove votes state from redux
+fix,TW deeplink https
+refactor,Remove masterchef calls for cake vault user balance
+feat,Update UIKit
+feat,IFO card
+fix,Avoid tickets.map undefined
+fix,Locked Pool min duration extend
+fix,Trading competition contract makes calls on different chains resulting error
+fix,Bail out if we do not have achievement in config
+feat,Remove TC banner
+fix,Prize claim button still available after claim
+fix,callWithEstimateGas missing account
+feat,Ifo UI update
+fix,Collection listings not updated in session
+fix,Update showing Migrate logic
+fix,v3 info search limit issue
+fix,Binance wallet auto connect
+fix,Make default values constant to avoid infinite rerendering
+fix,Intl object not found
+fix,Remove liquidity v2 leaks state between lp's
+feat,Update menu config
+fix,Min width prop error on modals
+feat,Add Anchor
+feat,update nodes
+fix,(lottery) Add missing translation for select in history chart
+feat,Stake & untake LP percent button highlight
+fix,Token logo checksum
+fix,(pools) BountyModal stays open after error with invalid figures
+refactor,Deprecate usePriceBnbBusd
+fix,IFO achievement status check
+feat,Add event time infos
+feat,Fetch teams
+feat,Axelar router
+fix,Replace contract with new one
+feat,Add bsc link to round result
+refactor,Use isaddress to check connected account
+fix,Page title is wrong when viewing other account profile
+feat,Info Page Rename Old TUSD
+refactor,Use cached big number in farms fetching
+fix,improve error handling when loading translations
+feat,Allow enabling of finished pools
+fix,Lock duration hook name typo and date translation
+fix,Fix Farm APR card
+refactor,Change name of nft fetch for different addresses and use account in the user one
+refactor,Use props instead of hooks inside in modal to reduce calculation and memory
+fix,Add easyv1 icon
+refactor,Lazy load ifo questions image
+fix,info token price chart issue
+fix,Quick fix for snaphost breaking change
+fix,upload 3 community images
+fix,Security warning on token project link
+fix,filter farm sorting issue
+feat,add dark theme
+fix,Add missing translation to add liquidity
+refactor,Use state in intersection observer instead of ref hook
+refactor,Simplify lp7dApr hook
+feat,List CAPS-ETH
+feat,Clean up
+refactor,Scroll to top on history change
+fix,Unsafe optional chaining
+fix,WalletConnect provider
+fix,APR formula and block query
+fix,Minor UI update
+feat,Add small amount warning for Unlimited Sale
+fix,Extend button alignment
+fix,module file path
+feat,PancakeSquad landing
+fix,Nft activity metadata uniq function iteratee
+fix,Cake benefits title's case and disconnect wallet height
+feat,renew and after lock improvement
+fix,Make Boosted Apr calculation based on cake rewards apr
+feat,Add bCFX
+feat,List WOM
+feat,Timer component
+feat,Add More chains
+refactor,Remove duplicate utils functions in pools
+refactor,Use activechain hook where chainId is needed
+fix,Round card transition on prediction
+feat,No autoFocus on Mobile
+fix,Jsdoc warning when inspect code
+fix,History not loaded on collect winnings
+feat,Add Cliff and VestingEnd time
+fix,pool table view ROI calculator mobile issue
+feat,Support perpetuals eth link
+fix,changeset ignore pkg
+feat,NFT video and gif
+fix,Order still visible after executed in open orders tab
+fix,Missing margin lottery won card
+fix,TC score wording
+refactor,Merge multicall
+feat,Fiat onramp
+feat,Blog add blog localStorage
+fix,Show unlocks in 0 seconds when pool position is unlocked
+fix,Typos and missing translations
+feat,Make NFT Default collections order random and add order by collection option
+fix,"Ticket input numeric keyboard, non-integer values, empty value confirm button active"
+feat,Revert CAKE/block value to 20
+fix,Broken View ifo link shown in vesting component when ifo is active
+fix,Show collection bunnies disregarding market data
+refactor,Remove redundant ref in select component
+fix,Update address
+feat,More testnet
+refactor,Use swr for to fetch current lottery without fetching graph data
+feat,Add Cake Prediction
+fix,callWithEstimateGas params
+fix,Home page top pools cake pool apy
+fix,Should not increase earnings for finished pool
+fix,eth farm info path when wallet unconnected
+fix,Missing translations in faq section
+fix,Leftover items from previous language in mobile menu navigation
+fix,Chart on Predictions is no longer responsive
+fix,Fix market data attribution by adding in collectionAddress condition
+fix,Remove white space in env (encoding issues)
+feat,Add bMXX
+refactor,Remove duplicate total token component
+fix,Image not found on get modal
+fix,Add lottery progress translations
+fix,Remove relience on state NFTs in MoreFromThisCollection
+refactor,Use props instead of hooks inside modal to reduce calculation and memory
+fix,info pool page chainId issue
+fix,Disable eager connect for BSC
+feat,Limit order add expiry cancellation
+feat,Trust Wallet IOS use injected connector
+feat,support ETH native token for mm linked pools
+fix,Show zero balance instead of loading
+refactor,Make fetchProfile async thunk
+feat,List ankrbnb
+fix,Update vesting title to Unlimited Sale
+fix,Farm auction banner text not visible overlaps with background image
+feat,Add stable swap warning to swap tab
+feat,Show token amounts inside LP in farms
+fix,Remove verification
+fix,Pass className to Page component so it can be restyled
+fix,Pool APR skeleton when pool not yet started
+fix,Missing subgraph health indicator when no order
+refactor,Add locale and keep old code
+fix,Quick fix to vai apy and tvl
+fix,Add extra space to ticket symbol and remove redundant div
+fix,Comp APY
+refactor,Remove redundant sort order
+feat,Show Boosted APR of address
+feat,PancakeSwap version spec
+fix,Handle prices lower than 3 decimal
+fix,Don't return old trade when currency change
+fix,PB page margins
+fix,APY calculations on poosl with duplicate symbols
+fix,Unsupported Switch network flow
+fix,Twt pool token name
+fix,locales workflow env
+feat,add multichain support to cake vault queries
+feat,Buy Cake link
+fix,IFO fee display
+fix,Skeleton shown when round number is empty in history
+feat,Add tooltips at Pool card & Lock Modal
+fix,Card header image
+feat,Aptos Bridge version 10
+fix,Balance rounding when choosing max results insufficient balance error
+fix,Axlusdc farm lp token price and pool apr
+fix,Show warning modal after token list is ready
+feat,SFUND farm and pool
+refactor,Add dependency array to blocks from timestamps hook
+fix,Chain id update
+refactor,(IFO): Move gas price to constant
+fix,Auction dates
+fix,Use inputMode = decimal
+fix,Typing problem
+refactor,Remove duplicate debounced change handler
+fix,Handle bunnies metadata call when error
+fix,Minting for squad
+feat,Add auto earnings interest breakdown to pool cards
+fix,Remove duplicate padding property in tooltip
+fix,Bunny defense code
+feat,List farm auction 31
+refactor,Prepare patch 3
+feat,(liquidity) Add lp reward apr info to the lps in liquidity pages
+feat,List ALCS pool
+refactor,Remove duplicate farm component type
+feat,"""MAX"" not disappear and button highlight when clicked"
+feat,get min max price by query
+feat,Add QuickInputButton
+refactor,Move theme settings to the user state
+fix,Minus zero displayed in lp rewards apr in roi calculator in farms
+fix,Avoid undefined of autoplay error
+feat,Add usePriceCakeUsdc
+feat,Add voting admin address
+fix,Modal percentage button
+fix,Add DarkTheme for TimePicker
+fix,Farm quote token
+fix,Trust asset address checksum
+refactor,Use Countup prefix and suffix props in Balance component
+fix,Merge conflict
+fix,Missing translations in transaction updater
+feat,Add trust wallet asset logo
+feat,add new stable lps
+feat,Edit profile pic flow
+feat,Set IFO TRIVIA to finished
+fix,"Increase translation limit, add and fix translations for hide and details"
+feat,update farm price test
+feat,support multiple MM for mm linked pool
+refactor,Remove compound props from pools
+feat,Add farm apr to liquidity page
+fix,price is not accurate for stable pair
+feat,CHR 1400
+fix,Setup profile link in trading competition
+fix,Use simple rpc provider to check ifo allowance
+fix,Staking limit row visible after it is over
+feat,Rise wallet
+fix,Low native balance check threshold is too low
+fix,theme dark
+feat,Add IOTX
+feat,Add time to liquidity history in mobile
+feat,Update front-bnb farm x1
+fix,Stableswap info url
+fix,Missing date translations
+feat,Add 5 new farms
+fix,Update Aptos Lps APR
+feat,Rename Old TUSD
+feat,List SFUND
+feat,API Tokens endpoint
+fix,Vesting card remaining problem
+fix,Same filter applied to different collection makes return no result
+fix,Update lp aprs
+feat,Add success toast to farm staking card in home page
+feat,List wormhole USDC
+fix,Voting scores might return empty
+fix,Correct LP USD price for non-stablecoin farms
+fix,Fix time select on light theme
+fix,Top farms by apr shows finished farms and cake pool
+feat,List Farm Auction 23
+feat,(pools) Add link to bscscan countdown and max stake info in pools cards details
+fix,Token detail and user profile pages not show updated market data
+feat,Fetch additional data from graph when lottery history is missing rounds
+fix,Username availability check hangs intermittently
+fix,Error in retrieving wallets with multiple nfts
+feat,Update hosting time
+fix,Tooltip text decoration not visible in safari
+refactor,Use ToastDescriptionWithTx in updater
+fix,Busd price returns false instead of bigNumber
+fix,Small screen improvements
+fix,Open round card shows wrong entered position after refresh
+fix,Address helper
+refactor,Move PaginationButton to uikit
+fix,First token removed when second token selected on different chain
+refactor,Remove release block number
+feat,Add coin helper group
+refactor,Remplace Input component by UI-kit Input
+feat,List Squad IFO
+fix,(prediction) Show correct bnb balance with precision
+fix,Annual roi calculation shows NaN when apr is loading in stake modal
+fix,Minting stage bug
+fix,Mitigate discrepancy between last price of live round card and expired round card
+fix,ROI calculator chart issue on ETH
+fix,quote sorting and css issues
+fix,Config tokens names
+fix,Fix recent lottery rounds claiming bug
+fix,Swap url contains with native token of other chains won't work
+feat,Enhance farm query search
+feat,DERI 1800
+feat,Trading Competition NFT
+fix,multicall chunk config types
+fix,Corner style in some modals
+feat,Select a team (mock)
+feat,Directly use red alarm api and Modal content change for risk scanner
+feat,Add lp rewards apr info to the first step of add liquidity
+fix,(ifo nft) Fix missing page titles
+refactor,Use activeweb3react / web3react to reduce rerenders based on the needs
+fix,Make view item link relative instead of absolute
+fix,Missing translation in currency list
+feat,Add LP farms data to a global data context
+fix,Better cake and bnb pricing display on multichain
+fix,Support many stable swap farms
+fix,LP Apr query returns error
+fix,Hardcoded exchange links
+feat,change from using blocks to timestamp
+feat,List DPT
+fix,Avoid initial state calculation on each render in last updated hook
+feat,Redux structure
+feat,Add max stake limit ends block countdown
+feat,Show price with fee per token after finished
+feat,Fetch collections
+feat,Added acknoledgement
+feat,Update blog
+fix,Show unknown risk when token is not in token lists
+fix,Invalid date on farm auction hosting data after hosting period ends
+feat,"Participants count, Subgraph Indicator, share images"
+feat,Hot collections card
+fix,Ifo vesting card time
+feat,List Farms
+fix,BCake boosted calculator and display issue
+feat,List High pool
+feat,Truncate wallet address helper
+fix,Add dual farm option in config file
+fix,page error when switching to chains do not support pools
+feat,List RPG farm and pool
+fix,Change owners to items listed
+fix,Add fallback price helper for missing usd
+fix,Limit order cannot be switched to open to executed when open orders tab is open
+refactor,Update fixed number helper to be same as bignumber
+fix,Mark auction only farms is community
+fix,Handle nft api error
+fix,Redux user data preloading stale data bypassing initialization
+fix,Cycle import in bunny known placeholder
+refactor,Interopolate even when missing key
+fix,Commit token image
+feat,Add POTS pool and farm
+fix,Fix various issues
+feat,Fully switch to custom node
+fix,Dev script
+fix,safe app tx value undefined
+fix,newest arrivals and single card for bunny id on collection page
+feat,update lottery history api link
+refactor,Remove unused state hooks
+feat,Upgrade widget version
+feat,List farm auction winner 31
+refactor,Use same default input output currency constants
+refactor,Warning Modal Support Multiple Chains
+feat,add wrong network and pending message to menu
+feat,Add IFO in Aptos
+feat,Make vault timer update per second that passes
+feat,List PENDLE
+fix,Return type of farm actions props
+feat,Disable cake pool extend button when current lock week is 52
+feat,Add tooltips for the vault
+refactor,Separate pools row manual apr cell from auto one to not make redundant calculations
+feat,Add nft drop twitter link
+fix,Update APY decimals
+fix,Collection listing order by token id load more
+feat,Remove prediction coin switcher tooltip preference from local storage after logout
+fix,add community images back
+feat,Order Proposals by end ASC
+fix,Swap import token
+feat,Hide Your shares percentage when totalSupplyAt is zero
+fix,Use Diff timestamp
+feat,Add typing for farm config
+fix,ens name as Recipient
+fix,Fix userdata for farm cards
+fix,Collection page crash on non PB collections
+fix,Tap to tooltip triggers multihop toggling and fix typo in tooltip text
+fix,Add check for collections not being empty object
+fix,Reclaim button not visible in historical bets
+refactor,(farm auction): Move css constants out of function component
+feat,Add cake modal input empty
+feat,Use debank tvl response for tvl calc on home
+feat,add price invert button in roi calculator
+fix,Incorrect enable contract address
+fix,Derived swap price chart data
+feat,IFO background using png image
+fix,Overlay still visible after closing the settings with button
+refactor,Use memoized function for full decimal multiplier
+feat,Add admin
+fix,Add Enable Pool button
+fix,Update contribute md
+fix,Swiper moves to next round card after removing earliest card
+feat,coming version
+fix,Hovered price can't be removed after mouse leaving
+feat,Add 'See More' button & req when user has hit the lottery req graph limit
+feat,Added tests
+feat,Add/Remove LP add percentButton
+fix,Avoid unexpected re-rendering in component using translation
+fix,Limit staking to 10 bnb
+feat,Add invert price button to farm v3 staked cards
+fix,(farms) Farm data and cake price cannot be seen for very long time
+fix,Gif or Video thumbnails not shown in activity row
+fix,Fetch allowance called without an account
+fix,Display the correct amount for the best round in Predictions History
+feat,info test endpoint and types adjustment
+fix,Not able to route through v2 if v3 pools available while no vali…
+refactor,Make create proposal initial state run once
+fix,Avoid TypeError undefined marketData?.currentAskPrice
+fix,PB Bunny total count shows old api data on page header
+fix,Avoid collection.address error
+fix,Dollop identifier
+feat,Add configuration for UNFI
+feat,Change to Hashdit
+fix,Tooltips are not visible completely in mobile
+feat,All collections activity component
+feat,add apr breakdown on each position
+feat,Collection traits
+refactor,Use orderBy instead of sort
+fix,Staking Token Decimals
+feat,(home) Change lottery card and add prediction beta card to home page
+feat,Add liq filter for token highlight list
+fix,Pools data fetch
+feat,Hide ankr pool
+fix,Add liquidity pair distribution
+fix,User only can withdraw when status is unlock
+fix,Low native balance warning
+feat,Feature/individual squadlike nft
+feat,Remind phishing banner once in every day
+fix,Swap toggle chart triggers effect on each render
+feat,Add SafePal chrome extension to wallet modal
+fix,bake liquility bug
+feat,Update UIKit and stepper api usage
+fix,Local injected eager connect
+fix,Faqs detail button not aligned to the right
+feat,farm APR tooltip for bCake
+fix,Safari regex lookbehind not supported
+feat,Show affiliate modal
+fix,Add liquidity overview page to the token list fetchers
+feat,List SDAO cross chain farming
+fix,stake limit information not displayed on aptos
+fix,Nft card placeholder image has excessive height
+feat,Aptos add useCatchTxError
+refactor,Integrate VotedTag into Tags
+fix,Remove BLK from syrup list
+feat,Add Celer coin
+fix,Confirm modal mobile styles
+fix,SIS pool APR
+fix,Profile icon next to address clickable
+feat,Use the helpicon for the cake locked tooltip
+fix,Remove trust wallet chain checking
+fix,Status live color
+fix,Lottery you won card after claim
+feat,Subgraph health indicator
+fix,Support IFO pool
+fix,Use const instead of let in get wallet nfts
+fix,Module resolution error
+fix,Fix usePriceBnbBusd hook to use quoteToken price
+fix,Title use translations
+refactor,AvgBalance busd hook
+feat,Porto IFO banner
+feat,Token list enable
+feat,Vesting weeks to days
+fix,(harvestcard) NaN shown in harvest card when earnings being loaded
+fix,Use ledger timestamp in ifo progress steps
+feat,Update useEagerConnect logic
+fix,Put lottery burn at 20%
+fix,Farm card LP amount display
+fix,Wrap animation in css function
+fix,egld label
+feat,Two new farms
+fix,Remove custom multicall type
+fix,Fix some styling bugs on Safari
+fix,remove account info in farm tip
+fix,Crash when single asset deposit
+feat,Use the same ToTop button
+feat,Confirm limit order modal
+fix,pass down enabled
+feat,Aptos pool table view
+fix,Initial token search freezes the app couple of second
+fix,Finished competition banners size in mobile
+fix,Extend button to not disable if at least 1 week can be extended
+refactor,uikit css vars
+feat,Add the BNB pool
+feat,Fetch pool's public data in global state
+fix,Language Dropdown appears intermittently when tapping its potential visible area
+feat,List axlUSDC-USDT farm
+refactor,Transform user data to use big_zero
+fix,add theme cache
+feat,MP webview
+feat,Hydrate/dehydrate options for usePersistState
+fix,Excessive margin ifo info links in mobile
+fix,Farm pools row maximum update depth
+feat,Update Voting
+fix,Bug bounty link
+fix,Token highlight loading on eth
+fix,Prevent undefined TypeError
+feat,Changes gas settings wording
+refactor,Use type from ContextApi in menu config
+fix,update pid for hard pool
+fix,Ondone button warning on proxy button
+fix,info token img path
+fix,Claim button on IFO
+fix,Fix BNB apy
+feat,Better MM error message
+refactor,Bump up graphql and graphql-request
+fix,Cannot open roi calculator via apy button on mobile
+refactor,Remove unused toggle prop on search input
+feat,"(pools) Adds profit over time calculations, based on previous earnings since last user action"
+fix,IFO max entry formatting
+feat,Use lightweight charts for swap instead of recharts
+refactor,Replace BigNumber.js
+fix,Pools max
+refactor,Remove code comments in top token movers
+feat,Flesh out collectibles page
+feat,Add subgraph health indicators
+fix,NFT drop account change modal appear
+feat,Add Ends in cell
+fix,Hide Trading Reward Token List
+fix,Wrong Until ticket sale progress when no wallet connected
+fix,Token list sorting ref
+fix,Avoid adding extra decimal in input when price inve…
+feat,Compatible with h5
+feat,Card state for house wins
+fix,Bnb balance undefined when changing account
+refactor,Make ifo card translated texts testable
+feat,"TRX, WIN, BTT"
+fix,Allow petra connector id override
+fix,Pools table name cell doesn't show skeleton for pools with end when loading
+fix,zksync Currency logo path
+fix,Set minimal gas limit @ 200k
+refactor,Remove global constant objects
+feat,Change modal font size
+feat,APR use TooltipText and show deatil of APR
+feat,apr breakdown
+fix,Error message from estimatedCalls missing
+fix,Check approval based on final amount
+fix,Remove NFT words for generic usage
+fix,Swap modal doesn't show insufficient input token info after price change
+fix,Hide warning icon when is wrong network
+fix,Trading competition menu shows soon when loading page
+fix,Dirty fix for ETH farms
+feat,Show user nfts on collection inside manage nft card on nft detail page
+refactor,Block countdown hook
+fix,ts-node version
+fix,Put back xs check for help button for smaller devices
+fix,Strengthen the round limit of getRoundIdsArray
+fix,Avoid throwing undefined when collection returns null
+feat,Close WalletConnect session on logout
+fix,Make subgraph health indicator text not selectable
+fix,Blocto keep connection after disconnect
+feat,Get address count and trade count dynamic
+fix,Prevent filtering zero liquidity v3 pools
+fix,Toast typo
+feat,Update asset list
+feat,Farm auction 7
+fix,IFO vesting total release amount
+fix,(nft overview): Remove placeholder on hot collections
+fix,Duplicate translation key
+fix,Fix lottery page crash
+feat,Game auction winners
+fix,Temp fix for alxusdc pool apr
+fix,Pottery lock date in deposit card
+fix,Fix infinite loop for mp
+feat,Add blocto connector
+fix,buy crypto css issues
+fix,Ethereum farm apr
+feat,reset store after switching chain
+fix,V3 info UI details
+fix,Prevent crash on unsupported network
+refactor,Seperate user account activity from another address activity
+fix,(pools) Add missing translations
+fix,Add Fewcha tx options
+feat,trading competition MoD
+fix,ifo information
+refactor,Move prediction user settings to redux
+refactor,Move Apr to widget
+fix,Use sentry error boundry on top
+fix,Block countdown
+feat,Enable pancakeswap token list by default
+fix,Missing more translations and add test that checks strings in json
+fix,Empty multiplier tag in farms card when loading
+fix,Move all wallets installed as getter
+feat,List agEUR-USDT LP
+fix,useBUSDPrice more checking
+feat,Enable stableswap wrap helper and update smart router address
+fix,Language selector dropdown appears when scrolling in mobile
+fix,Update ROI calculate modal when prop is changed
+fix,Update cake and bnb busd price hooks to use v2 farm
+fix,Page titles
+feat,MoD TC starting period
+fix,Icons updated
+feat,Bump wagmi version
+fix,Vote mobile modal
+fix,remove dollar symbol from apy
+fix,Add missing fetch collection
+fix,failed to verify pools config
+fix,Enable emergency withdraw option for ach pool
+feat,Add soon tag to voting menu
+refactor,Updated useTheme hook
+fix,Temp remove metamask connector ready
+fix,Collection list stays at old scroll position when page changes
+fix,More chunks
+fix,Recents transactions modal shows empty when no wallet connected
+fix,Not updating from indexeddb from version bump
+fix,Add icon
+refactor,Import ethers per package
+fix,Eth first time message
+feat,Lock-end notifications for CAKE Pool
+fix,TC pairs text
+fix,Sort field not updated when using table sort function
+fix,Temporarily remove Porto farm
+fix,(cake pool): Expected roi calculation in other languages
+feat,List nabox
+fix,Reset lottery user state when logout
+fix,get pool chainid
+fix,Wrong url shown in browser when switching between stable and normal swap
+fix,Previous account data shown when change account
+fix,Lp shows active tag when loading
+fix,Conditions for auto-updates
+feat,Add perp entry
+fix,Farms liquidity links
+fix,Total profile creation cost
+fix,Update lintstagedrc json format
+refactor,Move get currency price logic to common
+fix,Farm APR
+feat,Add tooltip to aptos pool end stat
+feat,Farm api
+refactor,Move common pool modals from pools card to components
+fix,Transaction list order
+fix,Stableswap token url and refetch loading
+fix,Fix confirmSwap's tooltip placement on mobile
+fix,"Typos, translation and css"
+fix,Missing translations
+feat,Factor discount into lottery max ticket buying
+feat,Bump blockto v2
+fix,(pools) Auto cake pool and manual one are in the wrong order in total staked
+fix,Farm sort by earned
+feat,raise the MM linked expiry limit to 25
+fix,uncaught exception when making multicall to non existing address
+refactor,Use more visible colors for chainlink chart round dots
+fix,Owner info not available for unconnected users when nft is not listed
+feat,Add show last to lottery history chart
+fix,PollFarmsWithUserData not fetch data when chainId is not BSC
+fix,Page title stays the same when switch to Home page from Menu
+feat,Latest NFTs
+fix,Pancake Bunny traits components cannot be shown if page accessed via activity row link
+fix,Unexpected cursor jump when typing in swap fields
+fix,Handle inactive profiles
+fix,token image broken
+fix,MoreFromThisCollection price and other fixes
+feat,PerpetualLangs add japanese
+feat,Add bBadger pool
+fix,Chart timewindow
+fix,Avoid isToken undefined
+fix,Negative numbers when balance is less than dust
+feat,update lottery
+feat,Show usd amount in swap currency input
+fix,Confirm modal slippage tolerance decimal digit
+feat,bCake V3
+feat,Routing api
+fix,Add transationSpeed option
+fix,Sell modal crash when no collection is found yet
+feat,Integrate with abitype
+fix,Lottery selectors not trigger rerender after user tickets fetch
+feat,List farm auction 24 winner
+refactor,Use swr for refresh hooks that doesn't dispatch to redux
+fix,Menu language
+fix,Easter '21 Champions IPFS
+fix,Add CI version of infoClient
+fix,Fix dom key warning
+feat,Stake and unstake LP show USD price
+feat,Lottery V2
+fix,typos in contributing document
+refactor,Remove redundant react fragments and div
+refactor,Separate price helper lps
+fix,Vote count
+fix,Menu utils test and add more language support to perpetuals
+feat,Update Text
+fix,ROI calculator chart data endpoint
+feat,Add a TWT pool
+fix,Fixes EasterEgg bunnies reposition on rerenders
+feat,Add skeleton to activity row item column
+fix,No Lp found message when lp's are loading
+fix,Taint canvas CORS
+fix,Soon cards entry start time
+fix,Import token row not collapsed correctly when token symbol is too long
+fix,Profile picture not updated after change in profile page header
+feat,Prediction & Vault achievement
+feat,List ZBC
+feat,List PRIMAL
+feat,Automatically get LP addresses for auction farms
+feat,List BCOIN
+feat,Default gasPrice on BetBull/BetBear
+feat,Add input validation to auction history archive
+fix,Balance loading indicator missing when user selects token in swap input
+fix,Axl finished pool
+feat,Add ComingSoon Section
+fix,Disable scroll top behavior on same page navigation
+fix,Add project link
+fix,ifo page crash on mobile
+feat,Snapshot metadata deprecated
+fix,Cannot show approval screen on the wallet connected when bsc wallet is installed
+fix,Missing Farm Auctions page title
+fix,Cake locked amount in tooltip
+feat,Galaxy NFT
+feat,Hook for getting BNB in BUSD
+feat,List farm auction 28 winner
+fix,add txHash cache for mm confirm model
+feat,exchange BNB logo
+refactor,Remove duplicate deserialize farm
+feat,refactor and new package
+feat,Save user profile and avatar to cookie
+fix,(pools) Non staked Cake vault shown when staked only selected
+fix,wrap for native currencies
+fix,Incorrect snapshot URL
+fix,Update format
+fix,Fetch data for non PB collections
+fix,Toggle correctly for path /liquidity
+feat,Add 2nd anniversary claiming modal
+feat,List YEL farms
+fix,per sorting
+fix,Hide WC button if in TW browser
+fix,Don't clear connectorIdv2 when user switching account
+feat,StartTime and endTime use tooltip
+fix,Harvest all translation in homepage
+feat,List METIS farm and pool
+feat,add translation
+feat,Add LIVE tag to IFO
+refactor,(pool) Dont fetch user farm data in pools
+feat,(farmstakingcard) Remove duplicate farm balance requests
+feat,Farms - Polygon Zkevm
+fix,(prediction) Add missing timer label translation
+feat,Add axlUSDC pool
+fix,Sentry issue
+feat,Add anniversary claiming modal
+fix,(auth) Eager connection happens even after successful logout
+refactor,Remove duplicate button tab menu
+feat,MATH - 12:00
+fix,cannot route through whitelisted pools
+refactor,Use userActivity interface and remove UserNftInitializationState
+fix,Banner apy shows nan when first load
+fix,Get threshold points from ifo contract
+feat,New IFO format
+fix,Warn IFO stake when credit end instead of disable
+fix,Fix Token is sometimes displayed incorrectly
+feat,Wallet Modal generic
+fix,Correct testnet masterchef tokens
+fix,Components with old theme values
+fix,NAN cakebnblp display
+feat,Filter News tag
+fix,Chart button visible when chain is not supported
+fix,Default language undefined
+fix,Aptos pool reset to 0
+fix,Memoize farm selector to avoid infinite rerenders
+fix,Max button on swap page
+refactor,Use farm package prices and v3 farms to calculate pool prices
+feat,add slippage warning to stable swap liquidity
+feat,Astronaut bunny image
+feat,Add foldable text component
+fix,Link margin
+fix,Nested a tags warning in cake booster card
+fix,Format of Cake benefits numbers
+fix,Conditional state-setting based on the node value currentLotteryId
+feat,List INSUR
+fix,Fix typo in ifo tooltip
+feat,TITAN 1800
+fix,Anniversary check throws error when wallet network and page network is not the same
+fix,Genshiro site url
+fix,Ifos data in history page fetch delaying and vesting information not updated on history page
+fix,"Document title hook name, renamed hook and used prettier"
+feat,Apy/Apr in same col
+feat,BMXX - 18:00
+fix,(pools) Sync poolcard and pooltable detail links
+fix,Unrecognized prop warning
+fix,Typo for profile tasks
+feat,Update Stable IFO desc
+fix,Nft modal mobile style
+fix,Step intro not working in wallet modal
+feat,Add farm types filter
+feat,Increase font size
+fix,Harvest all button in homepage creates multiple transactions with same nonce value
+feat,Limit orders
+refactor,Remove duplicate deserialize farm data
+fix,Use mm quote count down only when there is a trade
+fix,(teams) Add missing description translation in team list card
+feat,Add burn helpIcon
+fix,LP Apr script
+feat,Add liquidity modal and harvest all to farms
+fix,Migration page new cake pool add cake button gets stuck at loading
+fix,Change text color in dark mode
+feat,Prepare next IFO
+fix,Lottery translations
+fix,logger log itself
+fix,Remove duplicate SubNav
+fix,Fuse token image case
+fix,Fix sorting attr and loading state for pb collection
+feat,Add Agreement
+fix,Contract hooks cause unnecessary rerenders and requests even signer not used
+fix,Wallet Connect message signing
+feat,TokenVesting add priceUsd of claimable
+fix,Unnecessary forwarding when manage pool clicked in import page
+refactor,Disconnect observer when component unmounted
+feat,Add winning farm auction farms
+feat,(home) Add prediction promotion card to home page
+fix,Fix address display issue
+feat,Move token decimals to constant and improve all earnings calculation
+feat,Sentry setup
+fix,LPs APR script
+fix,Unsync lm data on retrigger check
+fix,Translation missing
+fix,Missing max button translation on swap
+fix,Update SAFEMOON new address message
+fix,3rd party items fetching
+fix,Sort Latest Pool
+fix,Change ONE pool and farm logos
+feat,Mint starter
+fix,(Aprcalculatormodal) No space between modal bullet and text in bullet list
+fix,Order by liquidity in pools and token list
+refactor,Use pinata for video urls
+fix,Add raw LP token totals to fetchFarms and re-calculate LP token price
+fix,coin switcher frame issue
+fix,Fuse checksum
+feat,Rename ThunderCore
+feat,v3 onchain fallback
+fix,Into page url
+feat,Add WATCH
+fix,Security warning
+fix,hide token rates when cannot get price
+fix,Restored missing code
+fix,page crash after switching prices on roi calculator
+fix,All collections link points to overview instead of collection list
+feat,Add Vote Admin
+feat,Update achievement images
+feat,Use sc for offering token amounts
+feat,404 page
+feat,Add perpetual banner
+refactor,Change pancake rabbits name to pancake bunnies
+fix,Update bBADGER poolid
+fix,Memoize selector to avoid infinite renders
+fix,Balance in stake modal when withdraw
+feat,Add community tags to auction winner farms
+fix,Wrong TranslationID
+feat,Add USDC and remove DAI as a valid base
+fix,Lock CAKE Modal
+feat,"TabMenu, achievements & kill unused profile code"
+feat,Trait page setup
+feat,Add usePrevious hook
+feat,Auction 10 farms
+fix,Remove locked user data UI when logging out
+fix,decimals with 0 in useToken
+fix,Gas margin on auto cake pool
+fix,Timer translations
+feat,XEND - 1600
+fix,Fix color and missing
+feat,Add on sale soon button to lottery card
+fix,minor setup fix for smart router pkg
+fix,Consolidate Fewcha error
+feat,Trading Reward (UI only)
+feat,Bel pool
+fix,Dvision bidder name
+fix,Cake withdrawal Modal mess with flexible and locked
+fix,Refresh translation function on first load when other language selected
+fix,Click listener stays active after unmount
+feat,new v3 farm auction config
+fix,Check IntersectionObserver
+feat,Move lowestPriceToken logic into redux
+fix,Number of bidders in #3 auction
+feat,Add AXS farm and token
+feat,List THG
+fix,Blink campaign icon
+fix,estimate gas by passing gas price for AA
+fix,Security warning on project links
+fix,APR loading on farms page
+feat,Added token decimals
+feat,Network switcher
+fix,Missing translation in wallet modal
+feat,Return to liquidity detail page instead of overview after increase liquidity
+feat,Use bignumber zero and ten from cache
+fix,Hide loading when mm trade
+fix,Lint and skip subgraph health e2e check
+fix,Total staked cake amount
+fix,Incorrect token info url from hot token list
+refactor,Remove unused detail button on lottery
+feat,Prepare publish wagmi pkg
+fix,Url not defined
+fix,Harvest card shows to collect farm when only cake pool exists
+refactor,Remove duplicate transaction error and confirmation modal content components
+fix,contract address not correct
+feat,Prompt to add BSC network to user wallet
+feat,Ifo Squad move to finished
+fix,"Remove extra ""/"""
+feat,Implement unknown risk only when risk below high
+refactor,Remove setting default tooltip option
+feat,Remove PANCAKE_TOP100 in DEFAULT_LIST_OF_LISTS
+feat,List farm auction 20 winners
+feat,Update New CAKE/block value to 18
+fix,Previous inactive state
+feat,Add RACA
+feat,FE chain query human readable
+feat,New images on farm cards
+fix,Unused import
+fix,Farms archive unknow problem
+feat,Add initial block to redux
+feat,Update Bridge
+refactor,Fix sonar bugs
+feat,New banners
+feat,Use Balance component so that staked values animate their ticking up & down
+feat,Add og image api app
+fix,(prediction) Wrong buffer phase let users to bet until the very end of the open round
+feat,Add BOR
+fix,Old token amount input shown when re-open the add liquidity page
+fix,Fix harvest collect desc
+feat,Add ARV farm
+fix,Trade not updated if outdated
+fix,Modal container minWidth not recognized in dom warning
+feat,(pools) Add infinite scroll and lazy loading pool cards
+fix,Fix stableLP & Farm Auction tootip placement on mobile
+feat,Changer banner text
+fix,Collection ssg redux state overrided
+feat,Warning IFO
+feat,More prize money
+fix,Display wrong USDC value
+feat,List farm auction winner 32
+fix,Tooltip on mobile
+fix,Eager connect SafePal
+feat,Add dynamic cake to burn info for ifos
+feat,Migrate to next js
+feat,Flexible side pool
+feat,Replace Auction banner with Squad banner
+feat,UI fixes for ifo
+fix,Fix confirm window UI in Mobile
+feat,add us citizen confirm modal for perpetual submenu
+feat,Only show v1 farm in BSC
+fix,Cake winnings section Locked when no wallet and remove cake prize in dollar when 0
+refactor,Encapsulate Pool UI logic
+fix,Funds to raise info not shown when ifo is live
+feat,Add allowance approve button to lock modals
+feat,Add PotsFarmBanner to homepage
+refactor,Use farm lptoken price property
+feat,farm on zksync
+feat,Lottery allocations update
+feat,API migration v2
+feat,Multipiler tooltip to show total multiplier and cake per second
+fix,(farms) Error when put amount with decimals more than 18
+feat,Add hasUserLimit check for Pool
+refactor,Remove BigNumber
+feat,Make disabling zap from prompt easier
+refactor,Change name of translate argument to t to make them testable
+fix,Urls with hash not working
+refactor,Migrate mono patch 1
+fix,Lp symbol typo
+fix,"Missing pagination, order and mobile view columns"
+feat,Trading competition menu add soon tag
+fix,More from collection not visible when token page accessed directly
+feat,Sorting on Syrup Pools
+feat,add apr
+fix,MCB farm bnb-wbnb
+fix,Aptos pools token usd values
+feat,List HAY
+refactor,Remove BigNumber.js from set position card
+feat,Allow different visual arrangement of ApproveConfirmButtons
+feat,Show ankr pool
+feat,Update farm test
+fix,Hot fix snapshot limit 8 strategies
+feat,More decimal on prize
+fix,Avoid null TypeError null
+fix,wbnb link and remove tx err stuck
+refactor,Move swap warnings show check method to utils
+fix,minor fix after pnpm
+fix,Add missing translations in team battle
+feat,StableSwap info page
+feat,Display fiat value
+fix,Eth token highlight list
+fix,Staking limit fetching logic
+fix,Ifo contribute modal approve success toast is missing
+feat,hide token icons on mobile devices
+fix,IFO token
+feat,Add farm config
+fix,Risk modal mobile bottom style
+feat,POPEN 1400
+fix,Allow one coin adding in liquidity
+fix,Add missing translation for history chart
+fix,Winner row height in winners component when no profile
+fix,Use promise all in farm fetch
+feat,Token per Block
+feat,add total cakes & add tickets number
+feat,Add farmTypes filter
+feat,Add contribute option on IFO
+fix,Remove weekly CAKE reward per farm row from footer
+refactor,Use autocolumn from uikit
+fix,Lint warning in ActionPanel
+fix,Use same view bscscan text
+fix,"Use checksummed address for selector, fake attributes property"
+refactor,Use mm quote count down hook
+feat,Add browser tab visibility check for useRefresh hook
+fix,Use checksummed address when accessing collection
+fix,HelpButton in pools page header and live-finished control for small screens
+feat,Add LIEN
+fix,Some translations already available
+refactor,Use farm booster constants from sc
+feat,Display disabled commit button on pre ifo period
+feat,Remove profile state from redux
+fix,LP APRs script after migration
+feat,Prod cookie domain
+fix,(pools) Add missing translation of max percentage button text
+fix,Lottery bunny resize in safari mobile
+fix,Show APR in calculator
+feat,Make isCommunity data fetched from farm auction on chain contract
+feat,List GAL pool and farm
+feat,Shared farm & pool header comp
+fix,Migration link
+fix,Add index values for ranking
+fix,Fix tokenSwitch click area
+feat,Display mbox rank
+fix,Price per token unlimited sale
+fix,individual lp apr not correct
+feat,Trust wallet campaign banner
+fix,Perdiction switch button style
+refactor,Farms APY
+fix,crash on wrong network
+refactor,On chain quoting
+fix,Confirmation modal dismiss button uses default on dismiss instead of custom
+fix,LP Apr's not visible on some farms
+fix,Farm auction end day 7 to 10
+feat,Add HOOP cIFO
+fix,Use Flexible APY for Flexible Tab
+fix,Minor fixes to ticket-retrieving node calls
+fix,Prediction height in mobile
+fix,Avoid NAN usd
+feat,Add FROYO
+feat,Get farm and pools data on HP
+fix,Blink contract
+fix,Token image references
+fix,Loaded from indexeddb after fetch
+fix,Improve voting display after migration
+fix,"When the value is 0, the highlight is wrongly marked"
+feat,List GQ pool
+feat,v3 banner
+fix,Decimal error in pool cake usd price
+fix,package import path
+fix,CardView APR use tooltipText
+feat,"Add bscscan countdown and under 1 mins to show ""< 1m"""
+feat,update new pool
+fix,Nft loading problem in profile creation
+feat,List farm auction 28
+fix,Add missing error when approving token when estimate gas failure
+fix,bCake harvest tooltip issue
+fix,Testnet check chain undefined
+fix,FUSE farm order
+fix,UseMatchBreakPoint prevMinWidth
+fix,NULS Farm
+fix,dev warning
+feat,Add token USD price
+feat,Add links on hp collections
+fix,"Remove eth conversions, sg response is just a string"
+feat,Add WithdrawableDate and remaining period change to 'days'
+feat,Add error message on approve/confirm
+fix,Promoted pool card blinking on mobile
+refactor,Reduce prediction render
+feat,Add buttons to import pool component instead of text link
+fix,Correct adddress weth and eth comparison
+fix,Image flickers in pb nft details page
+fix,"Page title shows ""false"" when loading"
+feat,Error message and handle
+fix,Farm context undefined on dev
+feat,add hard farm pool
+fix,Farms not visible after switching network back
+refactor,Remove pancake toggle redundant wrapper in global settings
+feat,Update squad images and avatar image handling for hot collections
+fix,v3 tooltip link
+fix,Broken pb nft detail link in activity row
+fix,Wrong placement on example lottery on iphone 5 width devices
+feat,MTRG - 18:00
+fix,Voting CommunityTag
+fix,Pool config test not triggered
+feat,Add ITAM warning
+fix,Claimable achievements throws error when fetching
+fix,Wrong improt
+refactor,Make get token address multichain compatible
+refactor,remove v2 Info remaining redux
+feat,List farm auction 27 winner
+fix,USD amount on CAKE winnings
+feat,Change pricePerTokenWithFee's precision from 2 to 4
+fix,Locked Pool renew duration 1 week after add cake
+refactor,Remove unused and broken reducer
+fix,Trade volume fix 2
+fix,Pancake bunny page shows non tradable nft on cheapest to buy after it is sold
+fix,Align farm details between card and tableview
+fix,Get back old BLK pool
+refactor,Run update lp apr only on pcs repo
+feat,smart router integration phase1 latest
+feat,add lp output estimation with fee deducted
+feat,Localstorage change to IndexedDB
+fix,Blocto request account popup unintentionally
+feat,Bundle analyzer
+refactor,Reduce multicall size for pool user balances fetch
+feat,List CAKE token
+refactor,Remove unused farm hooks
+fix,Remove trading reward token mark on v2 tokens
+feat,Include LP rewards APR into farm APR
+fix,Temp update fetch lp aprs script
+feat,Claim modal xmas NFT
+feat,Liquidity pair default set to BNB and CAKE
+fix,Fix swap deeplink
+refactor,Remove zap in hook
+fix,Aptos build
+feat,Sort farm CHR
+fix,updateLPsAPR part2
+feat,Add whitelist auction 12
+feat,Transfer NFT
+feat,Add button to generate downloadable sharing image
+fix,Fix TeamRanks section UI
+fix,Update updateLPsAPR
+fix,Update staking eth
+feat,List SDAO-BNB LP farm
+feat,Get bnb balance hook
+fix,Web3 utf8ToHex must be called to allow hex-like usernames registration
+fix,Interval leakage in top token movers
+fix,Prediction page UI
+feat,List ARENA
+fix,Missing await rule sonar
+fix,Active reward campaigns not filtered correctly
+fix,Add cancellable to winnings popup to abort call when rerender
+feat,farm adjustment related to BCake calculator
+fix,Missing auction hosting ends info in community farms
+feat,add support for exact output
+fix,Lottery tickets match
+fix,Url is not constructed properly when switch button used
+feat,RAMP pool and RUSD farm boost
+fix,Subgraph indicator status colors
+feat,Add gitattributes file
+fix,Dynamic fetching of NFTs
+fix,Farmv3 tvl timeout
+fix,Catch for zero staking limit & handling for unstaking
+refactor,Use swr in collection lowest price stat box
+fix,wrong query condition in token transaction
+feat,Add tokens package
+fix,Wrong page title of info tokens
+fix,Lottery details fetch issue
+fix,bCake bootedcard tooltip mobile issue
+fix,Import token modal appears if accessing swap page with unsupported network
+feat,Add percentButton
+fix,min max
+feat,Remove migration notification and change Finished text
+fix,Remove HARD(coded) code for dual pool
+fix,Should call _uniqueId in view ticket modal lottery
+feat,List MGP farm and pool
+fix,farm APR tooptip style
+fix,Remove user tickets from current round when logout
+refactor,Pool providers code reuse
+feat,Add bridge link
+fix,Params not updated
+fix,update balances when block height increases
+fix,Non cake pool apy and total staked
+feat,Add Warning modal
+fix,Edit profile shows cake required error when costs loading
+feat,Add user requirement
+fix,Avoid localstorage null called
+fix,Participant data in team ranks
+fix,PB nft media gets stuck and countdown has to be waited for sale data
+feat,Unify confirm button text when pending transaction
+fix,Roundup maxGasAmount
+fix,Stableswap axlusdc volume
+feat,List farm auction 26
+feat,Style 'no activity' state. Improve loading conditions
+feat,Add footer
+fix,(nft review): Redundant space between token id and link
+feat,Update UI
+feat,Add FUSE pool and farm
+fix,Sleepy size (SM)
+fix,Yarn prettier changes
+feat,Add enable button to swap required cake for change profile pic
+fix,(apymodal) Long grid titles shown together in another languages
+feat,Add roobee pool
+fix,IFO image
+fix,Only match farm loading key instead of global
+feat,"Use random, dedicated node urls"
+fix,Avoid hybrid error
+feat,Add NULS-BUSD
+fix,Fix title placement
+fix,Update Unstake title
+fix,UI and predictions view-changing bugs
+refactor,Remove deprecated serialize token
+fix,Add liquidity v2 leaks state between lp's
+fix,(farms) Disable cancel button on deposit and withdraw modals when pending confirmation
+fix,XED ticker
+fix,UseIsWindowVisible hook initial state value calculated on each render
+feat,Turn Risk API cache to 1 min
+fix,Order by collection in collections page
+fix,NaN warning and Add numeric keyboard support for ios of past lottery searcher
+fix,Crash v3 claim
+fix,Error thrown when nft has no attributes
+feat,Add filterTagArray
+fix,Swiper doesn't work after clicking back button on round card on mobile
+feat,Auto reload when app updates
+fix,No v1 claim modal title
+fix,Polygon quoting issue
+refactor,Move PoolTable into widget
+fix,Liquidity page crash
+fix,Remove UBXT farm
+refactor,Remove duplicate has vesting and not tokens components
+fix,Swap modal warning style
+fix,(farm auction): Unknown account error when accessing page directly with account
+feat,Update menu for new Info
+fix,Wrong total staked order that staking token is not Cake
+feat,Remove tag from prediction and change label
+feat,Update translation
+feat,Add link to brand page to the footer
+fix,Lottery - use sequence of node calls to fetch ticket data rather than multicall
+feat,smart router
+fix,Pool decimals for end block
+fix,Token amounts not ordered correctly in transaction list
+fix,Chunk voters
+fix,Boosted farms not visible when staked only option selected
+feat,Add vesting time info
+fix,Trading competition text changes
+fix,Pools selectors memoization
+feat,Add CMC list
+fix,price data issue for stableSwap
+fix,Slippage doesn't show correct decimals
+fix,Trust Wallet connector
+fix,Duplicate liquidity pairs
+fix,Add remaining global settings tooltips placements
+fix,Eager connect based on connector
+feat,Add user readable error messages to zap
+fix,RPC setting overrided
+fix,Update cursor color in editor
+fix,Missing translations in add liquidity
+fix,Max stake per user shown when pool is finished
+feat,(farms) Show staked lp token amount in usd
+feat,"User Activity action, graph query and sorting hook"
+fix,Update bsc testnet rpc
+fix,Add staking limit for TPT
+fix,Update stableswap subgraph
+feat,Make overview sexier
+feat,Blur no active on chain token
+fix,Change Cakebusd price checks against 0 equality to greater than
+feat,Add add to metamask icon to swap page
+feat,Transform JSBI to bigint
+refactor,Merge same conditions
+fix,View info link in token vesting doesn't point to the ifo component
+feat,NFT buy flow
+fix,V3 banner link
+fix,Finished competitions show double prizes info grid
+feat,Fetch collections data from the api
+fix,Remove zero display
+feat,Add vote now tag to voting menu link if there is active proposal
+refactor,Remove payout row from expired cards
+fix,Lottery timer
+feat,Stake inactive position
+fix,hide slippage when not available
+feat,Better wrong network switcher
+fix,Quick for for community pools APY
+fix,Hide ticket shortcut button when the percentage buy is less than 1
+fix,Eth token list overlapped
+fix,Manual pools action panel actions has excessive height
+fix,bsw token image
+feat,Add new actions to fire after successful buy/sell/transfer events
+feat,Dynamic status tags for menu items
+feat,Staked only toggle now works for finished pools
+feat,Customizable v2 pool provider
+fix,(pools) Cake vault card actions margin top to be aligned with other pool cards
+refactor,Remove bscscan config from constants
+feat,Update footer blog url
+fix,Quickfix for ETH quote token
+fix,force chain id
+feat,Proposals filter in session
+fix,Global Settings modal scroll in mobile
+feat,Use hardcoded start time calculate start in until specified hours left
+refactor,Use balanced number instead of full one for readability in buy ticket modal
+fix,add price helper for XCAD syrup pool
+feat,Nft activity section for collections and individual nfts
+feat,PAN-128 country warning vercel
+feat,Add structure to type contract calls
+refactor,Remove bignumber in constants
+fix,Fix 265 - Unable to view lottery tickets from past draws
+fix,MM Trade cannot be turned off after fetched
+refactor,Use locale lowercase only in translations
+feat,Move to _app.tsx
+fix,All eth pools shown when loading
+fix,(import token): Import token modal on cancel button redirects to 404 not found page
+fix,Avoid resize ifo section when loading
+feat,Change to ENV
+fix,DropdownMenu will overlay BottomNav
+fix,Min token displayed decimals is in wrong precision
+fix,Dark theme phishing banner
+fix,Use Exact out for more precise usd price
+fix,Switch token onclick and icon
+feat,Update 8pay project wallet address
+fix,Update all hooks dependencies
+fix,Query only tradable NFTs for lowest price
+fix,Avoid flashing when searching token by address
+feat,List auction farm 12
+refactor,Remove array index as key usage
+fix,prediction Leaderboard zIndex issue
+feat,Update FAQs + add Apply link
+feat,List BTT
+fix,Round switcher input accepts non-numeric values
+fix,TLV on LP
+fix,Page title when accessing from another page
+feat,Use ledger timestamp for farms pending rewards instead of client time
+fix,Trade battle shows live without account connected
+fix,Fix tokenLogo issue on ETH
+fix,Hide TradingView button and fix Limit tokenPairs visable
+fix,User exist
+fix,"Revert ""refactor: Remove legacy next image"""
+fix,cake reward not updated when stake time changed
+fix,(trading battle) Banner text not visible in dark mode
+fix,Lottery banner blinking while prize is counting up in mobile
+feat,Get regular cake per block from sc
+feat,Add updateAptosLpsAPR script
+refactor,Change profile contract hook method name
+fix,Predictions v1 claiming
+fix,Fix Prize Pot cake price for historic rounds
+fix,Revenue Sharing Pool lastTokenTimestamp
+fix,Owner card shows profile address when nft is set to profile picture
+fix,Pancake Bunny Nft cheapest price and for sale card shows obsolete data which causes error when buy
+feat,sync cake price in il calculator
+feat,Add links on cards
+feat,List aBNBc farms and ANKR pool
+refactor,(nft constant): Rename collection to pancakecollection
+feat,Wallet modal v2
+refactor,Add default_gas to constants
+feat,List farm auction 21 winners
+fix,No liquidity crash
+fix,Add emergency withdraw notice text to stake modal
+fix,Small issue on eth or mm
+fix,Fix how does it work buttons
+fix,Remove farm schedule from farm auctions
+fix,bcake multipler decimal issue
+fix,Load for no market data
+fix,Image url issue
+fix,No cache on api when no liquidity
+fix,invalid info page url on ethereum
+refactor,(earn asset card) Move asset list to constant since pools configuration is constant
+feat,Add cake token zk testnet
+fix,Swap token table trade select same token with un-checksummed address
+fix,Quick range input stays highlighted when range changes
+feat,Farm auction 15
+refactor,Migrate lotteryUtils from js to ts
+feat,Hook to save value to local storage
+feat,Axs pools
+feat,Add trustwallet deeplink IOS
+feat,WMX farm and pool
+feat,Farm Auction five
+feat,Read theme from binance app
+refactor,Remove unnecessary data fetch in useLpApr hook
+feat,Update FUSE image
+fix,Hard decimal (dirty fix)
+fix,Tradingcompetition mobox
+fix,Avoid undefined from provider
+feat,Vote space name
+refactor,Move routes inside index
+feat,List Pools
+refactor,Farm config
+fix,Comment format in env files
+fix,Zap token amount optional
+feat,Add token amount validations to pool stake modal
+feat,PageSection component
+feat,"SafepalWallet hide ""Add to TrustWallet"""
+fix,Use simple rpc provider when signer not needed
+feat,Allow APY calculator to handle performance fee deductions
+fix,Onchain query out of gas
+feat,Show house on live round
+fix,Swap chart shows wrong price difference when hover
+feat,Add user farm data in the redux state
+fix,Anniversary error when network change
+fix,Prediction shows old user data when switching account
+fix,unstake bug
+feat,List ID
+feat,List GM
+fix,Trigger wallet data fetch when account change
+fix,Fix step icon
+fix,binance wallet package path
+fix,Cannot go back on prediction card on ios
+feat,skeleton with transition
+feat,Trading Competition 'CLAIM' & 'OVER' state
+feat,farm on Arbitrum
+feat,BSC mm linked pools
+feat,Import token with logo
+feat,Use ms target time for countdown instead of block time
+feat,Add busd cake price info to farm card
+feat,Add spent info
+feat,ONE - 1800
+fix,Migration Total staked amount
+fix,Crowdin location
+fix,optional warning
+fix,NetworkSupportModal button style
+feat,Add import token warning modal
+fix,Menu stories
+fix,Cannot switch to eth info
+fix,Show last lottery results instead of first in past draws when wallet is not connected
+fix,(pools) Total staked shows symbol only when loading
+feat,Improve address type
+feat,Add finished trading competitions
+fix,hide stake limit countdown if it is the same as pool end time
+feat,Add next pot lock time countdown to pottery page
+fix,Prediction Insufficient wording
+fix,Key warning on collections list
+fix,farm auction v3 info page
+fix,Remove 0 teams point in leaderboard page
+fix,(remove liquidity): Many liquidities not visible by default
+feat,Add APX pool and farm
+feat,support v3 for token highlight
+feat,Add edit button to slippage tolerance row
+feat,Add usd price of cake for each matched numbers in lottery pot
+fix,Update migration text
+fix,Use the balance component on the HP
+refactor,Remove block state from redux
+feat,Active and Inactive buttons for Farms and Pools Page
+fix,transaction table chainId should get from url
+fix,Translation variable data in ifo card
+fix,(lottery) How To Play Pool Allocation not shown properly in other languages
+fix,Add CHAIN_ID to workflow vars
+feat,Add other cross-chain protocol links
+feat,LpApr get from github json
+feat,List peel shell
+fix,Fix header bottom wave
+fix,Ifo private sale tooltip li position
+fix,Adjust individual page for own NFTs
+fix,syrup bug
+refactor,Removed dead code
+fix,Swap sets limit order state when loading page
+feat,OIN - 14:00
+fix,Dark theme on auctions page
+fix,TokenPerBlock parsing for APY
+fix,Price loading indicators
+feat,Add username selection and profile creation
+fix,Wrong type of value set to width prop when device width is not a isMd
+feat,DAR IFO
+fix,Prediction text sonar warnings
+feat,Update url
+feat,Check price impact on usd price
+feat,TC Menu soon
+fix,Newest api response may be null
+fix,Trading Competition styles for small devices
+fix,Farm table history integration test
+fix,PB token distribution and rarity info by using on chain data
+feat,Testnet swap
+fix,Page crash
+fix,Squad ifo voting article url
+fix,Collect winnings button still enabled after claim
+fix,Stake limit endTime
+fix,Earned not updated after harvest
+feat,Handle metamask json error
+fix,Coingecko list cannot be loaded in eth
+refactor,Move lint-staged to dev dependency
+feat,New syrup pool cards
+feat,Add rugpull warning
+refactor,Renamed contract
+feat,whitelist ankr pools
+feat,Connect Affiliate API
+fix,(voting) Error when get null vote metadata from subgraph
+feat,Add farm modal button animation
+fix,add stable swap tips in confirm swap modal
+fix,Auction hosting seconds
+refactor,Move username visibility and expert mode acknowledge settings to redux
+feat,Eth farms 2
+refactor,Fix potential null profile error and use memo
+feat,Support walletOfOwner
+feat,Token pair image
+fix,farm page for linea testnet
+fix,Scroll to hash id
+fix,(predictions) Swiper moves when trying to move slider in set position card
+feat,TradingView Chart
+fix,Remove duplicate CAKE
+feat,Update new version
+fix,Log tx more defense
+feat,Add doc link to wallet provider error toast
+feat,DPT IFO
+fix,Sonar security hotspot
+feat,Add copy token address button to currency input panel
+fix,TW token logo url
+refactor,Remove duplicate ifo components
+fix,normal pools not displayed
+feat,Add HARD cake pool
+fix,Missing loading indicator user stats in profile
+fix,currency possible undefined after token list disable
+feat,Add contract link
+fix,Set profile and list buttons still seen after logout on user nft
+fix,Fix enable button is displayed when don't input anything
+feat,Update info page warning text
+refactor,Memoize isAddress
+feat,Farm chain id
+feat,Hide the MAX button when it is clicked
+feat,Add common token
+refactor,Remove duplicate token sorting
+feat,Add footer from uikit
+fix,Avoid truncateHash throw null error
+fix,Prevent crash when cannot get proposal on ssg
+feat,Use next-themes
+fix,Pottery round bug
+feat,List CO IFO
+fix,Exchange link
+feat,Add Français language
+feat,Add TVL
+fix,Query params from previous network causes to tokens to not get loaded
+fix,Feature request template
+feat,Paginate collections frontend and requests
+fix,Pools history page
+fix,Aptos farm prices for apt cake lp
+fix,Show correct amount to reactivate
+fix,Redirect problem
+fix,Custom error component show network modal error on other chains
+fix,"Auto scrolling ticket input to view, iOS numeric keypad"
+fix,Farm table stake lp button not showing when 0
+feat,Add BEL
+refactor,Remove unused reducers
+fix,Prevent crash when missing currentRound
+feat,HTB - 1800
+feat,Market structure
+fix,SUGGESTED_BASES when chainId is not supported
+feat,Set farm booster activate gas limit
+feat,Generate Static nft pages data
+fix,cake vault missing on ifo page
+fix,(pools) Countdown link should have start block before pool started
+feat,Add accountAddress param to user profile routing
+fix,Cake price shouldn't affect amount
+feat,Route structure (wip)
+fix,Buycrypto not fit small mobile phones
+feat,Add list of unknown translation keys instead of one per file
+feat,List attributes
+feat,List PEX
+fix,Change CAKE price
+fix,Avoid add large number in week input
+fix,Integration test
+refactor,Remove duplicate tokens pages static path getters
+feat,AvengerDAO integration
+fix,Sonar security warning
+feat,Add latinise for non-ascii named tokens search in farms
+fix,locales workflow env with branch
+feat,Update emissions per block
+fix,Visual bugs on the IFO
+feat,Trading competition
+feat,Update default og image
+feat,Add finished tags and grayfilter when Ifo pool card finished but still active
+fix,Swingby Img
+fix,Prevent rerender from HashRoute
+fix,Fix localisation data for modal and make perf fee condition more explicit
+fix,Fix error page
+feat,make Burned Balance value user friendly
+fix,marginBottom use safe area
+fix,Table color in dark mode
+refactor,Use default strategy to reduce voting request
+refactor,Remove unused breakpoint props in action panel
+fix,(farms) Use getBalanceAmount instead of getBalanceNumber
+fix,Find dom node warning in strict mode in toast and bump up react transition group
+feat,TDOGE 18:00
+feat,Connect real data to individual NFT page
+fix,Incorrect lp fee display
+fix,Missing user readable error messages
+fix,filter bsc testnet login
+refactor,Remove redundant div block
+feat,Network Switch add Arbitrum
+feat,Lottery amountin USD hook
+feat,Utility to get user cake balance in cake-bnb lp
+fix,Global settings icon smaller than language icon
+fix,Pottery status number visible next to next draw date title
+fix,Missing translations and file name with space
+fix,Finished pools shows apr skeleton instead of zero
+feat,List OLE
+feat,Shuffle cards and fetch data only when no data available in state
+feat,Add USD to sell amount
+feat,Add BTT old warning
+fix,Bump up swiper and reduce memory and use same amount of swiper cards
+fix,Farm ordering
+fix,Default tokens cannot switch when adding liquidity
+feat,Add pattern and numeric input keyboard in mobile
+fix,remove vai farm
+fix,pool length check condition
+feat,Move views folder to root
+refactor,Remove unused constant
+fix,Excessive space in pool table stake component
+fix,Manage nft cards still shows user nfts after logout
+feat,Add whitelist auction 11
+fix,Fix potential prize grid nan/0 shown
+fix,start block
+fix,Remove wrong farm
+feat,Add translations for earn cards in home page
+refactor,Use account hook
+fix,Security warning when inspect code
+feat,Add proxy worker
+fix,Progress step key warning
+fix,Remove limit order local storage data after disconnect
+fix,Fix typos in translations json
+fix,Select link
+fix,Harvest all gas limit for boosted farms
+fix,Missing translations in full position card
+fix,JSODOM comments
+feat,add wallet connect v2 id to ledger
+feat,Add bOPEN
+fix,PoolCard height adjusting to siblings
+fix,show the burned balance with or without a wallet
+feat,Check approval again
+fix,updateLPsAPR script
+fix,(pools) Remove redundant box shadow in styled card
+fix,Farms routing
+feat,Optimize UI
+fix,Exchange chart height increases infinitely
+refactor,Move price helper fetch to pools
+fix,unit test failed when no test cases found
+feat,List ACH
+feat,Add Pools
+feat,CHESS - 1400
+fix,Sort by quantity
+feat,Add bunny count to manage yours title
+feat,"Improve ""never executes"" desc"
+feat,Add search on overview page
+feat,Adapt wallet modal hook usage for translation support
+fix,Swr hooks rerenders before fetch although isValidating is not used
+feat,List Aptos Farm and BNB pool
+fix,Ifo terms and conditions link opens in the same tab
+refactor,Pool config now contains token decimals
+feat,Click to edit profile avatar
+fix,Avoid using account resources to get all pair reserves
+fix,updateLPsAPR package deps issue
+fix,ESM loader for lp update script
+refactor,Remove v1 to v2 migration
+feat,Split client and server node
+fix,(farms) Disable stake lp button on finished farms
+feat,Update countdown helpers to handle two lottery draws daily
+fix,(pools) Pools table layout in larger screens
+fix,Position of info icon in calculating card
+fix,Chain url
+refactor,Add missing keys to iterated components
+feat,Dollar value of LP in liquidity page
+feat,Farm pid
+feat,Update Telegram link
+feat,Add new sorting option for Latest
+fix,Help button link shows not found before redirect
+fix,Bsc wallet sign
+fix,Dirty quickfix for pools based on ETH tokens
+feat,Remove account dependency
+fix,Exact matched tokens not on top in currency search
+fix,RoiCalculatorModal details cannot be expanded on safari mobile due to safari navigation bar
+fix,Poll block inactive
+fix,Expected roi input validation and error message
+feat,Naos pool
+feat,List 5 v3 farms
+fix,Prod cookie domain
+feat,Make it clear that voting power includes CAKE before XX block
+feat,Enable network switch
+feat,Use 4 digit precision when showing prediction price difference
+feat,Add error toasts and modal to remove and add liquidity
+feat,List pStake
+feat,add liquid staking banner
+fix,Guard for possible undefined marketData
+fix,stable lp apr 7days
+fix,Fix Liquidity settings content
+fix,reth farm issue
+fix,Infinite redirect loop in development mode in info page with different network than bsc
+fix,Don't override nft collection name from db
+feat,Token logo use multiple resources
+feat,Token pair share
+feat,Show USD price
+fix,Translation is not visible when language is selected before when refresh or enter the webpage
+refactor,Use Number.isNaN instead of global method
+fix,Collection listing page scroll to top button renders on each scroll event
+fix,"SafePal no show ""Add to Wallet"""
+feat,update INJ image
+fix,Add back block as a deps of useSousEarnings
+feat,List ESPL IFO
+fix,useHover hook
+feat,Affiliate program 2
+fix,Sonar reliability issues
+fix,Farms typescript error
+fix,LP balance decimals ui
+fix,Deploy action
+fix,Timer shows more time remaining than actual and use timeouts to trigger phase changes
+feat,List Farm Auction 23 winner
+refactor,Remove redundant harvest property
+fix,Do not remove transactions in local storage when chain change and handle multiple chains
+feat,List CHAMP
+feat,add axlusdc-usdt stable pair
+feat,Arbitrum info
+fix,using emergecywithdraw old blk pool
+fix,Pool image
+feat,Menu competition status set to live
+fix,No collectibles nft error not shown when setting profile picture and add pancake collectibles page
+feat,Swap and Liquidity add bridge notice
+feat,Revert lottery claim check
+feat,Migration page integration
+feat,Add auction 13
+feat,Change pool collect modal title to Collect from Harvest when compound available
+feat,List CCAR
+feat,(uikit) Bump up uikit version to 0.29.2
+refactor,Updated farm stake component
+fix,"You won not disappear on lottery page, claim amount not updated on lottery card"
+fix,(prediction) Setting position exceeds decimal limit when using percentage buttons
+feat,US citizen
+fix,Black icon and texts in dark theme
+fix,Locked roi should depends on locked duration
+feat,Prompt Zap is available
+fix,Claimable round when house wins
+refactor,Remove space data from proposal/vote fetch
+fix,postinstall path
+feat,List AXL pool
+feat,Add US warning modal for IFO
+feat,Show zkEVM in info page
+fix,Hide deposit by cohort and remaining period
+feat,Testnet logo opacity
+feat,Update Admin Address
+feat,Add Opera option
+feat,Calculating card
+fix,Farms page crash when order by multiplier when farms being loaded
+fix,Duplicate nft on more section
+fix,Clear profile state on logout
+fix,stableswap chart
+fix,Add missing translations in menu item status
+fix,Fix token size on mobile when token name too long
+feat,Play nft media only when its visible for browser performance
+refactor,Add more packages and add test
+feat,Update Stargate UI
+fix,cannot get pools on chains other than bsc
+fix,Finished farms by pool endblock instead of isFinished not shown properly
+fix,Avoid collectionName undefined
+fix,Add timeout when graphql server is unresponsive
+feat,Show Affiliate Landing
+fix,Useswrinfinite issue
+fix,Claimed amount in tooltip round card
+fix,Swiper error on mobile chart when clicking dots
+fix,getBetHistory query syntax error
+feat,Add optional decimalsToAppear argument to getFullDisplayBalance
+feat,MX -1800
+feat,Close BSC & Aptos IFO
+fix,"Click ""I understand"" to trigger the checkbox"
+fix,Fix tooltip click issue
+fix,(pools) Help icon in cake vault row shows default date when there is no earnings
+feat,User nft loading state updated and no-nfts state has UI
+feat,Add testnet subgraph
+feat,Bump LayerZero Widget
+feat,Add route type to identify trade with stable swap
+fix,Missing farming translation
+feat,move the finished pool down
+feat,Add poolLength check
+feat,Add ifo pool selectors
+feat,Revenue sharing pool
+fix,"Fix ""Trade Now"" icon color"
+feat,add multichain support to pools user data queries
+fix,(pools) Zero with decimals shown in amount when bunny slider moved back to zero
+fix,Add liquidity shows undefined in address bar when selecting token
+feat,implement amm algorithm to get the accurate expected LP output
+fix,No nfts inside wallet doesn't show warning in change profile modal
+fix,Scam v3 Lp
+fix,Apr calculator for vaults
+fix,WC rpc missing
+feat,List TRIVIA IFO
+feat,Change block emissions text
+fix,Latest price from chart not updating when changing tokens
+fix,Missing translation in buy crypto
+fix,(pools) Remove redundant empty space in mobile and tablets in action panel
+feat,Cache URI data
+fix,No NFT History shown for user activity when loading
+feat,Add actions to cards and split cards by link/action
+feat,Add AOG pool
+refactor,Remove duplicate round response
+fix,Expert mode modal width in desktop and remove maxWidth property from modals
+fix,line chart default color
+fix,Intersection observer cannot detect new mounted element after re-render
+fix,Keep chainId as backward compatible
+fix,Sid name
+refactor,Change input pattern to inputmode for better approach
+fix,Fix bugs in Live and Finished phases
+fix,Update deps on lottery views hooks
+feat,Add gelato logo
+feat,Top Trader
+refactor,Rework pools config
+feat,Reanimate farm auctions banner
+fix,Available Languages
+feat,List TINC
+fix,Non-ERC721Enumerable collections breaks NFT profile page and reduce calls
+fix,Collect winnings button pops up again after successful claim
+fix,Default liquidity tokens not loaded intermittently when changing network
+fix,Refresh block number hook doesn't call the block number swr hook
+fix,try catch on chain total supply in collection
+feat,List Farm Auction 24 whitelist
+fix,Disable account change event listener for blocto in-app browser
+refactor,(multiplier) Remove redundant div in multiplier tooltip
+feat,Add Online Store
+fix,hide end time when data is not ready
+feat,Add migration banner
+feat,Make IFO and Auction banner automatically appear
+fix,Farm auction page keep loading
+refactor,Farm page
+feat,List CSIX
+feat,CYC 1800
+fix,Fix smol headings
+feat,Helper function to format display of ethers' formatUnits
+fix,Avoid initial state calculation on each render in pools
+fix,Add busd cake value to lottery page
+feat,List WOM IFO
+fix,Selected value is not translated in select component
+refactor,Use promise all lottery previous round
+refactor,Use relative path for exchange links
+fix,Vault card roi calculator doesn't show roi
+feat,Campaign tooltip shows automatically every-time on page loaded
+fix,Don't appear ROIComputer when APR of PoolCard clicke on the mobile
+feat,Fetch isFinished from onchain endblock
+feat,Add pool fallback api endpoint
+fix,Hide lp rewards apr when not tracked
+fix,limit end time not displayed
+feat,List farm auction 11 farms
+fix,WOM farm config
+feat,Add NAOS farm
+feat,can trigger disconnect on mp page
+fix,Native StableLP
+refactor,Remove redundant divs on past lottery round
+refactor,Use memoized selector for earliest epoch
+fix,Uikit https warning
+fix,Achievement stuff
+fix,Wide add cake to lock pool modal in desktop
+fix,Review stage shows skeleton in amount wallet when no account connected
+fix,Numberformat compact not shown properly in mobile safari pre 14.7
+feat,Add table view to collections page
+fix,Past pools with BNB token
+refactor,Change get lp modal name and make it generic
+fix,Image url
+fix,info chart fetch logic
+fix,Eager connect not working with bsc extension
+fix,Catch error on Pools thunk action
+fix,(collectmodal) NaN showed in usd price when earning token price is loading
+fix,use vercel env to show phishing banner
+feat,Tag on farm card
+feat,Sell flow
+fix,Tally period month display
+refactor,Remove duplicate confirm price impact alert
+feat,Use ledger timestamp for pool stats info
+fix,Apr shows loading in finished farms
+feat,Axelar bridge
+feat,Add cake benefits card to wallet info modal
+feat,Add preview page for trading competition
+fix,PercentButton only appears when maxAmount has balance
+fix,Profile links in user menu doesn't work
+feat,List XCV
+fix,NFT activity page layout issue
+fix,Update ticket sale progress bar to be based on 12 hr period not 6
+fix,Stable swap cannot fallback to v2 when insufficient liquidity balance
+feat,Add profile pic tag
+refactor,Integrate the background of OutlineTag into UIKit.
+fix,(menu) Add missing translation in menu
+feat,Use lightweight charts in prediction chainlink
+fix,Image CORS cache
+feat,Infinite loading for squad on sale & recent listing filter
+fix,Undefined profile nft
+fix,Breadcrumbs redirects to swap info pages when in stableswap
+refactor,Use singleton info client
+fix,Round card arrow svgs disappears on ios browsers after making app on foreground again
+feat,Add common tokens
+fix,Slider cannot set to max by sliding it to the right
+fix,Make sure cache invalid on position update reminder
+feat,Add Celer usdc as trade base
+fix,prevent subgraph error blocking quote
+feat,List CO farm and pool
+fix,checking ethers reject error code
+fix,Subgraph endpoint + typo
+fix,Rename CHAIN_ID workflow var
+fix,Missing translations in remove liquidity and swap
+fix,farm cake price oracle chain id
+fix,Add old MIR to OldSyrups
+fix,Update staked pool compare
+fix,Emit disconnect when try to connect blocto error
+fix,Community tag for BCOIN and SHEESHA farms
+feat,List BNBx-BNB
+refactor,Remove unused pool types
+feat,Add currency select to stable swap
+feat,Introduce use scroll to hash hook
+fix,(useAuth) Translations not applied to error messages when language changes
+fix,Fix menu highlight
+refactor,Show farm tags in mobile in column
+refactor,Change translation to comply with testing
+fix,apr precision issues
+fix,User info fetch when wallet is not connected
+fix,Only show banner when domain is canonical
+fix,Refundable status
+feat,(balance input) Add decimal check to balance input
+feat,Rename Aptos token symbol
+feat,Add new bg gradient style to pool cards and accent farm card
+feat,List ETERN & BLT Farm
+fix,Token list page crash
+feat,Show fetching best price
+fix,HP max APY
+fix,(farms) Fix farm symbol when has lowercase characters
+feat,Individual NFT Page
+refactor,Sync bet status
+feat,Add farm auctions banner to home
+fix,Chainlink chart crash
+fix,Farm deposit modal
+fix,Number of tickets bought
+refactor,Remove duplicate get token modal
+fix,rename hard image
+fix,Optional position contract
+fix,Workflow env var
+feat,Add Binance tag for pool
+fix,Pool Lock end tag only show in BSC
+fix,User balance not available in cake pool roi modal
+feat,Show IfoCardDetail when vesting
+fix,Profile creation
+fix,Fix BoostedActionPanel broken on mobile
+feat,Add StableSwap in testnet
+fix,Pool expected roi shows old value when it is smaller than 0.00
+fix,Update display amount
+fix,Tap to tooltip causes other elements to react
+feat,list ANTEX pool
+fix,Missing variable caused by merge
+fix,Fetch voting infinite loop
+feat,Add farms for auction 7 winners
+feat,List CAPS
+refactor,Integrate IconButton
+fix,To burn tooltip position in round card in mobile
+feat,add multichain support to cake pool user data query
+fix,Typo on uikit
+fix,No 'approve' state on the dashboard lottery modal. Fixes #310
+feat,Add a generic system for emergency withdraw in pools
+refactor,"Hide ""Add to MetaMask"" if no MetaMask in scope"
+feat,Add window visible listener to not fetch for sale data when is hidden
+refactor,Fetching status
+refactor,Toast to uikit
+feat,Focus input on search modal
+refactor,Remove collections from redux and use swr
+feat,"Show edit numbers button only when approved, rename button from Approve to Enable"
+fix,Use farms data to get the cake price
+feat,Catch more wallets user reject error
+fix,Swap sdk packages
+fix,Collection page sorting
+fix,Typo Italian
+fix,Rarity percentage calc
+fix,Farm community tag fix
+fix,Fix address undefined TypeError
+fix,Farm earnings still visible after disconnect from wallet
+fix,Add missing translation in footer of swap/liquidity pages
+fix,Monkey patch console.warn
+fix,max staking limit not displayed correctly
+fix,Invalid quote when pool liquidity is not enough
+refactor,Use path instead of uikit library for all widgets
+fix,Fix getLP placement
+fix,Lottery total prize shows 0 when cake price loading
+fix,Tabs not visible in wallet modal and don't load swiper for each page
+feat,V3 priceChart precision improvement
+fix,Charts button not visible at first sight on desktop
+feat,Remove pointer-events
+fix,Liquidity type mismatch
+fix,Increase timeout on farmFetch to 9s
+feat,Top Traders
+fix,Aptos coin sort before compare
+feat,Update bridge URL
+feat,Socials add youtube link
+feat,Support pools link
+fix,Boost button not fully clickable
+feat,SKILL - 1400
+feat,add wagmi package
+fix,Order table not refreshed after action
+fix,(poolcard) Earning token dolar balance shows usd text only when price is loading
+fix,cannot edit cake price
+refactor,Reduce chart rerenders
+fix,zIndex menu
+fix,(lotterybanner) Adapt lottery banner and promotion to different languages
+fix,Buttons are moving when larger digits in timer on menu in prediction mobile
+fix,Add getGasPrice helper and chainid consts to set gas based on chainid
+fix,Contract errors when accessing bsc only supported page with another chain
+fix,(pools & farms) To top shows the first row item under the fixed header
+refactor,Remove redundant local variables
+fix,Cypress command path in markdown file
+feat,Add USDT in Common tokens
+feat,Profile creation step 1 work
+fix,Handle chainId accurately
+fix,Typing error
+feat,Rename to bridge
+feat,Add log
+fix,Empty lowest price row in transfer stage for non bunny nfts
+fix,Update market button link
+fix,Add Liquidity connect wallet button been disabled
+fix,build error
+fix,encode sqrtRatioX96 directly from price to improve precision
+fix,Activity overflow when screen width is too small
+fix,(pools) Help button can be clicked beyond its size
+feat,mm linked pools
+fix,Remove empty lp fee row from stableswap confirm modal
+feat,Bring back username visibility toggle
+fix,Global settings tooltips not visible correctly in mobile
+feat,Add whitelist token
+fix,do not average tvl
+feat,Add team backgrounds
+fix,Border color of liquidity pool info
+fix,Use the Balance component instead of Value
+feat,List WMX IFO
+refactor,Remove redundant multiply
+refactor,Make edit profile modal title translation testable
+feat,Replace SWGb farm with SWG farm
+fix,Handle wrapped token info on swap detail modal
+fix,Add hotcross img
+feat,"Your Score, podium, global ranking"
+feat,Fetch multiplier from contract
+fix,Remove redux token list migration
+feat,Add pools to the redux store
+fix,Deploy action install pkg
+feat,Update APRs
+fix,Prediction Leaderboard button missing in mobile
+refactor,Move states to jotai and remove unused functions in swap
+feat,Enable eth
+fix,Increase display decimal for fee
+fix,(profile creation): Nfts that have not nft role in profile contract shown when selecting p.p
+fix,Skip block retry error
+fix,Wallet info shows 0 balance for cake and bnb when fetching
+fix,info multichain pair page
+fix,Typos in various places
+fix,(lottery) History chart tooltip legend colors
+feat,IFO UI improvement
+fix,Profile nft should merge sale with collection and token id
+fix,missing block number
+fix,failed to get quote switching from bsc to eth
+feat,Multi claim
+fix,Reduce amount of requests on both live and past ifos
+fix,Auto earnings breakdown tooltip
+fix,Finished pool in config
+fix,gas wei on quote api
+fix,Lottery key
+fix,SubTitle use safeArea
+feat,Add meta title
+fix,total tx not fetching on static build
+fix,(farms) Harvest button is enabled when 0
+feat,Update profile contract address
+feat,Use API for NFTs data
+fix,Remove queries only when chainid change
+refactor,Move public pools polling to pools view
+refactor,Remove duplicate import token row
+fix,Fix viewProjectSite position on mobile
+feat,Add switch network error toast
+feat,Add contract info
+fix,Fix page title
+feat,Add skeleton to pottery prize when loading
+fix,Add sorting to bet history filter
+fix,Typo on tooltip hook
+refactor,Reduce amount of render when props are the same
+refactor,Remove redundant ref in trading view component
+fix,Approval request check in collection
+fix,DAR IFO releaseBlockNumber
+fix,Add live status on nft entry
+fix,User can click claim in vesting card when isVestingInitialized false
+fix,Config unit test not running
+fix,Nft Media with video not shown when low power mode enabled in mobile
+refactor,Move transaction cleanup on logout to reset user state action

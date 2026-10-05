@@ -1,0 +1,27 @@
+[project]
+name = "fuzz-corpus-minimization"
+version = "0.1.0"
+description = "Fuzzing seed-corpus minimisation (afl-cmin) as weighted set cover: exactly-one vs slack QUBO encodings solved by simulated bifurcation, simulated annealing and QAOA against afl-cmin, greedy set cover and an exact ILP, on real edge-coverage bitmaps of pure-Python stdlib parsers; plus fair sampling over the set of minimum corpora"
+requires-python = ">=3.12,<3.15"
+dependencies = [
+    "qcore[aer,anneal]",
+    "numpy>=2.0",
+    "scipy>=1.14",
+    "matplotlib>=3.9",
+]
+
+[tool.uv.sources]
+qcore = { path = "../../qcore", editable = true }
+
+[dependency-groups]
+dev = ["pytest>=8"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/fuzzmin"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

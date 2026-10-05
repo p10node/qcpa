@@ -1,0 +1,1977 @@
+{
+ "name": "exp34-wsqaoa",
+ "timestamp": "2026-10-04T18:53:43.061685+00:00",
+ "backend": "fake_fez",
+ "fake": true,
+ "shots": 4000,
+ "opt_level": 3,
+ "dd": false,
+ "twirl": false,
+ "args": {
+  "backend": "fake:fez",
+  "shots": 4000,
+  "opt_level": 3,
+  "seed": 0,
+  "dd": false,
+  "twirl": false,
+  "allow_swaps": true,
+  "submit": false,
+  "no_wait": false,
+  "job": null,
+  "out": "/Users/pierreneter/WD/workplace--pierreneter/oss/qcpa/experiments/34-noisy-warm-start-qaoa/results/hardware",
+  "n": [
+   8,
+   12,
+   16
+  ],
+  "per_n": 2,
+  "n_assign": 2,
+  "maxiter": 100,
+  "max_circuits": 24,
+  "params": null,
+  "hw_backend": "<qiskit_ibm_runtime.fake_provider.backends.fez.fake_fez.FakeFez object at 0x10efe2ba0>",
+  "hw_fake": true
+ },
+ "estimated_qpu_s": 33.599999999999994,
+ "calibration": {
+  "n_qubits": 35,
+  "readout_error_median": 0.00634765625,
+  "readout_error_max": 0.022705078125,
+  "t1_median_us": 130.24456360807682,
+  "t2_median_us": 91.44599425726835,
+  "two_qubit_error_median": 0.0034132086874705536,
+  "two_qubit_error_max": 1.0,
+  "two_qubit_pairs": 140,
+  "last_update": "2025-02-26 15:16:25-05:00"
+ },
+ "usage_before": null,
+ "items": [
+  {
+   "label": "reg3_n8_0/qaoa_p1",
+   "meta": {
+    "instance": "reg3_n8_0",
+    "group": "maxcut_n8",
+    "kind": "maxcut",
+    "n": 8,
+    "layout_group": "reg3_n8_0",
+    "warm": [
+     0.9,
+     0.1,
+     0.1,
+     0.9,
+     0.1,
+     0.1,
+     0.9,
+     0.9
+    ],
+    "warm_eps": 0.1,
+    "warm_bits": "10010011",
+    "arm": "qaoa_p1",
+    "p": 1,
+    "x": [
+     0.5983989828521984,
+     0.3750677347313221
+    ],
+    "gamma": 0.5983989828521984,
+    "beta": 0.3750677347313221,
+    "energy_noiseless": -8.150611500373895,
+    "ratio_noiseless_opt": 0.8150611500373894,
+    "nfev": 33,
+    "angles_source": "COBYLA rhobeg 0.3 \u2264 100 evals from linear ramp, qcore aer (noiseless)",
+    "readme_x_max_abs_diff": 0.0,
+    "n_gates_logical": 28,
+    "n_2q_logical": 12
+   },
+   "exact": {
+    "emin": -10.0,
+    "emax": 0.0,
+    "n_optimal_bitstrings": 6,
+    "uniform": {
+     "p_optimal": 0.0234375,
+     "n_optimal_bitstrings": 6,
+     "mean_ratio": 0.6000000000000001,
+     "best_of_shots_ratio": 1.0,
+     "p_any_optimal_in_shots": 1.0
+    },
+    "maxcut": 10.0,
+    "gw_cut": 10.0,
+    "gw_optimal": true,
+    "greedy_local_search_ratio": 1.0,
+    "readme_results_json": {
+     "ratio": 0.8150611500373879,
+     "p_opt": 0.23204340086517267
+    }
+   },
+   "ops": {
+    "sx": 113,
+    "rz": 71,
+    "cz": 60,
+    "measure": 8,
+    "x": 3
+   },
+   "n_2q": 60,
+   "depth_2q": 37,
+   "swaps": null,
+   "physical_qubits": [
+    126,
+    125,
+    124,
+    117,
+    143,
+    123,
+    122,
+    136
+   ],
+   "duration_s": 5.676000000000002e-06,
+   "shots": 0,
+   "counts": null
+  },
+  {
+   "label": "reg3_n8_0/wsqaoa_p1",
+   "meta": {
+    "instance": "reg3_n8_0",
+    "group": "maxcut_n8",
+    "kind": "maxcut",
+    "n": 8,
+    "layout_group": "reg3_n8_0",
+    "warm": [
+     0.9,
+     0.1,
+     0.1,
+     0.9,
+     0.1,
+     0.1,
+     0.9,
+     0.9
+    ],
+    "warm_eps": 0.1,
+    "warm_bits": "10010011",
+    "arm": "wsqaoa_p1",
+    "p": 1,
+    "x": [
+     0.4361904102808013,
+     0.4911127141057803
+    ],
+    "gamma": 0.4361904102808013,
+    "beta": 0.4911127141057803,
+    "energy_noiseless": -9.690266285005347,
+    "ratio_noiseless_opt": 0.9690266285005347,
+    "nfev": 33,
+    "angles_source": "COBYLA rhobeg 0.3 \u2264 100 evals from linear ramp, qcore aer (noiseless)",
+    "readme_x_max_abs_diff": 0.0,
+    "n_gates_logical": 44,
+    "n_2q_logical": 12
+   },
+   "exact": {
+    "emin": -10.0,
+    "emax": 0.0,
+    "n_optimal_bitstrings": 6,
+    "uniform": {
+     "p_optimal": 0.0234375,
+     "n_optimal_bitstrings": 6,
+     "mean_ratio": 0.6000000000000001,
+     "best_of_shots_ratio": 1.0,
+     "p_any_optimal_in_shots": 1.0
+    },
+    "maxcut": 10.0,
+    "gw_cut": 10.0,
+    "gw_optimal": true,
+    "greedy_local_search_ratio": 1.0,
+    "readme_results_json": {
+     "ratio": 0.9690266285005356,
+     "p_opt": 0.8019802692578906
+    }
+   },
+   "ops": {
+    "sx": 127,
+    "rz": 90,
+    "cz": 60,
+    "measure": 8,
+    "x": 6
+   },
+   "n_2q": 60,
+   "depth_2q": 37,
+   "swaps": null,
+   "physical_qubits": [
+    126,
+    125,
+    124,
+    117,
+    143,
+    123,
+    122,
+    136
+   ],
+   "duration_s": 5.7240000000000014e-06,
+   "shots": 0,
+   "counts": null
+  },
+  {
+   "label": "reg3_n8_0/ws_product",
+   "meta": {
+    "instance": "reg3_n8_0",
+    "group": "maxcut_n8",
+    "kind": "maxcut",
+    "n": 8,
+    "layout_group": "reg3_n8_0",
+    "warm": [
+     0.9,
+     0.1,
+     0.1,
+     0.9,
+     0.1,
+     0.1,
+     0.9,
+     0.9
+    ],
+    "warm_eps": 0.1,
+    "warm_bits": "10010011",
+    "arm": "ws_product",
+    "p": 0,
+    "n_gates_logical": 8,
+    "n_2q_logical": 0
+   },
+   "exact": {
+    "emin": -10.0,
+    "emax": 0.0,
+    "n_optimal_bitstrings": 6,
+    "uniform": {
+     "p_optimal": 0.0234375,
+     "n_optimal_bitstrings": 6,
+     "mean_ratio": 0.6000000000000001,
+     "best_of_shots_ratio": 1.0,
+     "p_any_optimal_in_shots": 1.0
+    },
+    "maxcut": 10.0,
+    "gw_cut": 10.0,
+    "gw_optimal": true,
+    "greedy_local_search_ratio": 1.0,
+    "readme_results_json": {
+     "ratio": 0.8559999999999995,
+     "p_opt": 0.4410976599999997
+    }
+   },
+   "ops": {
+    "sx": 16,
+    "rz": 16,
+    "measure": 8
+   },
+   "n_2q": 0,
+   "depth_2q": 0,
+   "swaps": 0,
+   "physical_qubits": [
+    126,
+    125,
+    136,
+    117,
+    124,
+    123,
+    122,
+    143
+   ],
+   "duration_s": 1.608e-06,
+   "shots": 0,
+   "counts": null
+  },
+  {
+   "label": "reg3_n8_1/qaoa_p1",
+   "meta": {
+    "instance": "reg3_n8_1",
+    "group": "maxcut_n8",
+    "kind": "maxcut",
+    "n": 8,
+    "layout_group": "reg3_n8_1",
+    "warm": [
+     0.9,
+     0.1,
+     0.9,
+     0.1,
+     0.1,
+     0.9,
+     0.1,
+     0.9
+    ],
+    "warm_eps": 0.1,
+    "warm_bits": "10100101",
+    "arm": "qaoa_p1",
+    "p": 1,
+    "x": [
+     0.6156166561445684,
+     0.39270771355528017
+    ],
+    "gamma": 0.6156166561445684,
+    "beta": 0.39270771355528017,
+    "energy_noiseless": -8.30940094545037,
+    "ratio_noiseless_opt": 0.830940094545037,
+    "nfev": 34,
+    "angles_source": "COBYLA rhobeg 0.3 \u2264 100 evals from linear ramp, qcore aer (noiseless)",
+    "readme_x_max_abs_diff": 0.0,
+    "n_gates_logical": 28,
+    "n_2q_logical": 12
+   },
+   "exact": {
+    "emin": -10.0,
+    "emax": 0.0,
+    "n_optimal_bitstrings": 8,
+    "uniform": {
+     "p_optimal": 0.03125,
+     "n_optimal_bitstrings": 8,
+     "mean_ratio": 0.6000000000000001,
+     "best_of_shots_ratio": 1.0,
+     "p_any_optimal_in_shots": 1.0
+    },
+    "maxcut": 10.0,
+    "gw_cut": 10.0,
+    "gw_optimal": true,
+    "greedy_local_search_ratio": 1.0,
+    "readme_results_json": {
+     "ratio": 0.8309400945450366,
+     "p_opt": 0.32176647883318377
+    }
+   },
+   "ops": {
+    "sx": 138,
+    "rz": 84,
+    "cz": 71,
+    "measure": 8,
+    "x": 3
+   },
+   "n_2q": 71,
+   "depth_2q": 47,
+   "swaps": null,
+   "physical_qubits": [
+    123,
+    146,
+    141,
+    145,
+    142,
+    144,
+    136,
+    143
+   ],
+   "duration_s": 6.780000000000007e-06,
+   "shots": 0,
+   "counts": null
+  },
+  {
+   "label": "reg3_n8_1/wsqaoa_p1",
+   "meta": {
+    "instance": "reg3_n8_1",
+    "group": "maxcut_n8",
+    "kind": "maxcut",
+    "n": 8,
+    "layout_group": "reg3_n8_1",
+    "warm": [
+     0.9,
+     0.1,
+     0.9,
+     0.1,
+     0.1,
+     0.9,
+     0.1,
+     0.9
+    ],
+    "warm_eps": 0.1,
+    "warm_bits": "10100101",
+    "arm": "wsqaoa_p1",
+    "p": 1,
+    "x": [
+     0.43734406316934593,
+     0.49219453902786353
+    ],
+    "gamma": 0.43734406316934593,
+    "beta": 0.49219453902786353,
+    "energy_noiseless": -9.696568797902087,
+    "ratio_noiseless_opt": 0.9696568797902086,
+    "nfev": 34,
+    "angles_source": "COBYLA rhobeg 0.3 \u2264 100 evals from linear ramp, qcore aer (noiseless)",
+    "readme_x_max_abs_diff": 0.0,
+    "n_gates_logical": 44,
+    "n_2q_logical": 12
+   },
+   "exact": {
+    "emin": -10.0,
+    "emax": 0.0,
+    "n_optimal_bitstrings": 8,
+    "uniform": {
+     "p_optimal": 0.03125,
+     "n_optimal_bitstrings": 8,
+     "mean_ratio": 0.6000000000000001,
+     "best_of_shots_ratio": 1.0,
+     "p_any_optimal_in_shots": 1.0
+    },
+    "maxcut": 10.0,
+    "gw_cut": 10.0,
+    "gw_optimal": true,
+    "greedy_local_search_ratio": 1.0,
+    "readme_results_json": {
+     "ratio": 0.9696568797902086,
+     "p_opt": 0.804313695597253
+    }
+   },
+   "ops": {
+    "sx": 153,
+    "rz": 100,
+    "cz": 73,
+    "measure": 8,
+    "x": 4
+   },
+   "n_2q": 73,
+   "depth_2q": 47,
+   "swaps": null,
+   "physical_qubits": [
+    123,
+    146,
+    141,
+    145,
+    142,
+    144,
+    136,
+    143
+   ],
+   "duration_s": 6.924000000000007e-06,
+   "shots": 0,
+   "counts": null
+  },
+  {
+   "label": "reg3_n8_1/ws_product",
+   "meta": {
+    "instance": "reg3_n8_1",
+    "group": "maxcut_n8",
+    "kind": "maxcut",
+    "n": 8,
+    "layout_group": "reg3_n8_1",
+    "warm": [
+     0.9,
+     0.1,
+     0.9,
+     0.1,
+     0.1,
+     0.9,
+     0.1,
+     0.9
+    ],
+    "warm_eps": 0.1,
+    "warm_bits": "10100101",
+    "arm": "ws_product",
+    "p": 0,
+    "n_gates_logical": 8,
+    "n_2q_logical": 0
+   },
+   "exact": {
+    "emin": -10.0,
+    "emax": 0.0,
+    "n_optimal_bitstrings": 8,
+    "uniform": {
+     "p_optimal": 0.03125,
+     "n_optimal_bitstrings": 8,
+     "mean_ratio": 0.6000000000000001,
+     "best_of_shots_ratio": 1.0,
+     "p_any_optimal_in_shots": 1.0
+    },
+    "maxcut": 10.0,
+    "gw_cut": 10.0,
+    "gw_optimal": true,
+    "greedy_local_search_ratio": 1.0,
+    "readme_results_json": {
+     "ratio": 0.8559999999999997,
+     "p_opt": 0.4412288799999997
+    }
+   },
+   "ops": {
+    "sx": 16,
+    "rz": 16,
+    "measure": 8
+   },
+   "n_2q": 0,
+   "depth_2q": 0,
+   "swaps": 0,
+   "physical_qubits": [
+    123,
+    145,
+    141,
+    146,
+    142,
+    144,
+    136,
+    143
+   ],
+   "duration_s": 1.608e-06,
+   "shots": 0,
+   "counts": null
+  },
+  {
+   "label": "reg3_n12_0/qaoa_p1",
+   "meta": {
+    "instance": "reg3_n12_0",
+    "group": "maxcut_n12",
+    "kind": "maxcut",
+    "n": 12,
+    "layout_group": "reg3_n12_0",
+    "warm": [
+     0.1,
+     0.1,
+     0.1,
+     0.9,
+     0.9,
+     0.1,
+     0.9,
+     0.9,
+     0.1,
+     0.9,
+     0.9,
+     0.1
+    ],
+    "warm_eps": 0.1,
+    "warm_bits": "000110110110",
+    "arm": "qaoa_p1",
+    "p": 1,
+    "x": [
+     0.5814074756481351,
+     0.35862018946718505
+    ],
+    "gamma": 0.5814074756481351,
+    "beta": 0.35862018946718505,
+    "energy_noiseless": -12.010381743503121,
+    "ratio_noiseless_opt": 0.7506488589689451,
+    "nfev": 36,
+    "angles_source": "COBYLA rhobeg 0.3 \u2264 100 evals from linear ramp, qcore aer (noiseless)",
+    "n_gates_logical": 42,
+    "n_2q_logical": 18
+   },
+   "exact": {
+    "emin": -16.0,
+    "emax": 0.0,
+    "n_optimal_bitstrings": 2,
+    "uniform": {
+     "p_optimal": 0.00048828125,
+     "n_optimal_bitstrings": 2,
+     "mean_ratio": 0.5625,
+     "best_of_shots_ratio": 0.9911362979373816,
+     "p_any_optimal_in_shots": 0.8582374766935073
+    },
+    "maxcut": 16.0,
+    "gw_cut": 16.0,
+    "gw_optimal": true,
+    "greedy_local_search_ratio": 1.0
+   },
+   "ops": {
+    "sx": 178,
+    "rz": 111,
+    "cz": 92,
+    "measure": 12
+   },
+   "n_2q": 92,
+   "depth_2q": 43,
+   "swaps": null,
+   "physical_qubits": [
+    144,
+    127,
+    146,
+    136,
+    137,
+    141,
+    125,
+    123,
+    124,
+    147,
+    142,
+    143
+   ],
+   "duration_s": 6.348000000000004e-06,
+   "shots": 0,
+   "counts": null
+  },
+  {
+   "label": "reg3_n12_0/wsqaoa_p1",
+   "meta": {
+    "instance": "reg3_n12_0",
+    "group": "maxcut_n12",
+    "kind": "maxcut",
+    "n": 12,
+    "layout_group": "reg3_n12_0",
+    "warm": [
+     0.1,
+     0.1,
+     0.1,
+     0.9,
+     0.9,
+     0.1,
+     0.9,
+     0.9,
+     0.1,
+     0.9,
+     0.9,
+     0.1
+    ],
+    "warm_eps": 0.1,
+    "warm_bits": "000110110110",
+    "arm": "wsqaoa_p1",
+    "p": 1,
+    "x": [
+     0.4223898884450523,
+     0.5074537445806222
+    ],
+    "gamma": 0.4223898884450523,
+    "beta": 0.5074537445806222,
+    "energy_noiseless": -15.52546560559339,
+    "ratio_noiseless_opt": 0.9703416003495868,
+    "nfev": 27,
+    "angles_source": "COBYLA rhobeg 0.3 \u2264 100 evals from linear ramp, qcore aer (noiseless)",
+    "n_gates_logical": 66,
+    "n_2q_logical": 18
+   },
+   "exact": {
+    "emin": -16.0,
+    "emax": 0.0,
+    "n_optimal_bitstrings": 2,
+    "uniform": {
+     "p_optimal": 0.00048828125,
+     "n_optimal_bitstrings": 2,
+     "mean_ratio": 0.5625,
+     "best_of_shots_ratio": 0.9911362979373816,
+     "p_any_optimal_in_shots": 0.8582374766935073
+    },
+    "maxcut": 16.0,
+    "gw_cut": 16.0,
+    "gw_optimal": true,
+    "greedy_local_search_ratio": 1.0
+   },
+   "ops": {
+    "sx": 197,
+    "rz": 133,
+    "cz": 92,
+    "measure": 12,
+    "x": 11
+   },
+   "n_2q": 92,
+   "depth_2q": 43,
+   "swaps": null,
+   "physical_qubits": [
+    144,
+    127,
+    146,
+    136,
+    137,
+    141,
+    125,
+    123,
+    124,
+    147,
+    142,
+    143
+   ],
+   "duration_s": 6.348000000000004e-06,
+   "shots": 0,
+   "counts": null
+  },
+  {
+   "label": "reg3_n12_0/ws_product",
+   "meta": {
+    "instance": "reg3_n12_0",
+    "group": "maxcut_n12",
+    "kind": "maxcut",
+    "n": 12,
+    "layout_group": "reg3_n12_0",
+    "warm": [
+     0.1,
+     0.1,
+     0.1,
+     0.9,
+     0.9,
+     0.1,
+     0.9,
+     0.9,
+     0.1,
+     0.9,
+     0.9,
+     0.1
+    ],
+    "warm_eps": 0.1,
+    "warm_bits": "000110110110",
+    "arm": "ws_product",
+    "p": 0,
+    "n_gates_logical": 12,
+    "n_2q_logical": 0
+   },
+   "exact": {
+    "emin": -16.0,
+    "emax": 0.0,
+    "n_optimal_bitstrings": 2,
+    "uniform": {
+     "p_optimal": 0.00048828125,
+     "n_optimal_bitstrings": 2,
+     "mean_ratio": 0.5625,
+     "best_of_shots_ratio": 0.9911362979373816,
+     "p_any_optimal_in_shots": 0.8582374766935073
+    },
+    "maxcut": 16.0,
+    "gw_cut": 16.0,
+    "gw_optimal": true,
+    "greedy_local_search_ratio": 1.0
+   },
+   "ops": {
+    "sx": 24,
+    "rz": 24,
+    "measure": 12
+   },
+   "n_2q": 0,
+   "depth_2q": 0,
+   "swaps": 0,
+   "physical_qubits": [
+    144,
+    127,
+    146,
+    136,
+    137,
+    141,
+    125,
+    123,
+    124,
+    147,
+    142,
+    143
+   ],
+   "duration_s": 1.608e-06,
+   "shots": 0,
+   "counts": null
+  },
+  {
+   "label": "reg3_n12_1/qaoa_p1",
+   "meta": {
+    "instance": "reg3_n12_1",
+    "group": "maxcut_n12",
+    "kind": "maxcut",
+    "n": 12,
+    "layout_group": "reg3_n12_1",
+    "warm": [
+     0.1,
+     0.9,
+     0.9,
+     0.1,
+     0.1,
+     0.9,
+     0.9,
+     0.9,
+     0.9,
+     0.1,
+     0.9,
+     0.1
+    ],
+    "warm_eps": 0.1,
+    "warm_bits": "011001111010",
+    "arm": "qaoa_p1",
+    "p": 1,
+    "x": [
+     0.6041219785828015,
+     0.38088546791213534
+    ],
+    "gamma": 0.6041219785828015,
+    "beta": 0.38088546791213534,
+    "energy_noiseless": -12.302719678588936,
+    "ratio_noiseless_opt": 0.820181311905929,
+    "nfev": 37,
+    "angles_source": "COBYLA rhobeg 0.3 \u2264 100 evals from linear ramp, qcore aer (noiseless)",
+    "n_gates_logical": 42,
+    "n_2q_logical": 18
+   },
+   "exact": {
+    "emin": -15.0,
+    "emax": 0.0,
+    "n_optimal_bitstrings": 6,
+    "uniform": {
+     "p_optimal": 0.00146484375,
+     "n_optimal_bitstrings": 6,
+     "mean_ratio": 0.5999999999999999,
+     "best_of_shots_ratio": 0.9998106135518181,
+     "p_any_optimal_in_shots": 0.9971592032772862
+    },
+    "maxcut": 15.0,
+    "gw_cut": 15.0,
+    "gw_optimal": true,
+    "greedy_local_search_ratio": 1.0
+   },
+   "ops": {
+    "sx": 252,
+    "rz": 127,
+    "cz": 127,
+    "measure": 12,
+    "x": 1
+   },
+   "n_2q": 127,
+   "depth_2q": 53,
+   "swaps": null,
+   "physical_qubits": [
+    145,
+    144,
+    143,
+    126,
+    127,
+    125,
+    146,
+    124,
+    136,
+    142,
+    141,
+    123
+   ],
+   "duration_s": 7.404000000000009e-06,
+   "shots": 0,
+   "counts": null
+  },
+  {
+   "label": "reg3_n12_1/wsqaoa_p1",
+   "meta": {
+    "instance": "reg3_n12_1",
+    "group": "maxcut_n12",
+    "kind": "maxcut",
+    "n": 12,
+    "layout_group": "reg3_n12_1",
+    "warm": [
+     0.1,
+     0.9,
+     0.9,
+     0.1,
+     0.1,
+     0.9,
+     0.9,
+     0.9,
+     0.9,
+     0.1,
+     0.9,
+     0.1
+    ],
+    "warm_eps": 0.1,
+    "warm_bits": "011001111010",
+    "arm": "wsqaoa_p1",
+    "p": 1,
+    "x": [
+     0.4334525510673961,
+     0.48862859947094994
+    ],
+    "gamma": 0.4334525510673961,
+    "beta": 0.48862859947094994,
+    "energy_noiseless": -14.504305149458865,
+    "ratio_noiseless_opt": 0.9669536766305911,
+    "nfev": 38,
+    "angles_source": "COBYLA rhobeg 0.3 \u2264 100 evals from linear ramp, qcore aer (noiseless)",
+    "n_gates_logical": 66,
+    "n_2q_logical": 18
+   },
+   "exact": {
+    "emin": -15.0,
+    "emax": 0.0,
+    "n_optimal_bitstrings": 6,
+    "uniform": {
+     "p_optimal": 0.00146484375,
+     "n_optimal_bitstrings": 6,
+     "mean_ratio": 0.5999999999999999,
+     "best_of_shots_ratio": 0.9998106135518181,
+     "p_any_optimal_in_shots": 0.9971592032772862
+    },
+    "maxcut": 15.0,
+    "gw_cut": 15.0,
+    "gw_optimal": true,
+    "greedy_local_search_ratio": 1.0
+   },
+   "ops": {
+    "sx": 266,
+    "rz": 141,
+    "cz": 127,
+    "measure": 12,
+    "x": 4
+   },
+   "n_2q": 127,
+   "depth_2q": 53,
+   "swaps": null,
+   "physical_qubits": [
+    145,
+    144,
+    143,
+    126,
+    127,
+    125,
+    146,
+    124,
+    136,
+    142,
+    141,
+    123
+   ],
+   "duration_s": 7.476000000000009e-06,
+   "shots": 0,
+   "counts": null
+  },
+  {
+   "label": "reg3_n12_1/ws_product",
+   "meta": {
+    "instance": "reg3_n12_1",
+    "group": "maxcut_n12",
+    "kind": "maxcut",
+    "n": 12,
+    "layout_group": "reg3_n12_1",
+    "warm": [
+     0.1,
+     0.9,
+     0.9,
+     0.1,
+     0.1,
+     0.9,
+     0.9,
+     0.9,
+     0.9,
+     0.1,
+     0.9,
+     0.1
+    ],
+    "warm_eps": 0.1,
+    "warm_bits": "011001111010",
+    "arm": "ws_product",
+    "p": 0,
+    "n_gates_logical": 12,
+    "n_2q_logical": 0
+   },
+   "exact": {
+    "emin": -15.0,
+    "emax": 0.0,
+    "n_optimal_bitstrings": 6,
+    "uniform": {
+     "p_optimal": 0.00146484375,
+     "n_optimal_bitstrings": 6,
+     "mean_ratio": 0.5999999999999999,
+     "best_of_shots_ratio": 0.9998106135518181,
+     "p_any_optimal_in_shots": 0.9971592032772862
+    },
+    "maxcut": 15.0,
+    "gw_cut": 15.0,
+    "gw_optimal": true,
+    "greedy_local_search_ratio": 1.0
+   },
+   "ops": {
+    "sx": 24,
+    "rz": 24,
+    "measure": 12
+   },
+   "n_2q": 0,
+   "depth_2q": 0,
+   "swaps": 0,
+   "physical_qubits": [
+    141,
+    142,
+    146,
+    124,
+    126,
+    125,
+    147,
+    123,
+    143,
+    145,
+    144,
+    136
+   ],
+   "duration_s": 1.608e-06,
+   "shots": 0,
+   "counts": null
+  },
+  {
+   "label": "reg3_n16_0/qaoa_p1",
+   "meta": {
+    "instance": "reg3_n16_0",
+    "group": "maxcut_n16",
+    "kind": "maxcut",
+    "n": 16,
+    "layout_group": "reg3_n16_0",
+    "warm": [
+     0.1,
+     0.9,
+     0.9,
+     0.1,
+     0.1,
+     0.9,
+     0.1,
+     0.9,
+     0.1,
+     0.1,
+     0.9,
+     0.9,
+     0.9,
+     0.1,
+     0.9,
+     0.1
+    ],
+    "warm_eps": 0.1,
+    "warm_bits": "0110010100111010",
+    "arm": "qaoa_p1",
+    "p": 1,
+    "x": [
+     0.6155210680380677,
+     0.3926951466536219
+    ],
+    "gamma": 0.6155210680380677,
+    "beta": 0.3926951466536219,
+    "energy_noiseless": -16.618802129242276,
+    "ratio_noiseless_opt": 0.7554000967837399,
+    "nfev": 34,
+    "angles_source": "COBYLA rhobeg 0.3 \u2264 100 evals from linear ramp, qcore aer (noiseless)",
+    "n_gates_logical": 56,
+    "n_2q_logical": 24
+   },
+   "exact": {
+    "emin": -22.0,
+    "emax": 0.0,
+    "n_optimal_bitstrings": 4,
+    "uniform": {
+     "p_optimal": 6.103515625e-05,
+     "n_optimal_bitstrings": 4,
+     "mean_ratio": 0.5454545454545454,
+     "best_of_shots_ratio": 0.9487479047935844,
+     "p_any_optimal_in_shots": 0.2166283727718742
+    },
+    "maxcut": 22.0,
+    "gw_cut": 22.0,
+    "gw_optimal": true,
+    "greedy_local_search_ratio": 1.0
+   },
+   "ops": {
+    "sx": 293,
+    "rz": 170,
+    "cz": 147,
+    "measure": 16,
+    "x": 1
+   },
+   "n_2q": 147,
+   "depth_2q": 53,
+   "swaps": null,
+   "physical_qubits": [
+    118,
+    78,
+    77,
+    98,
+    87,
+    109,
+    84,
+    97,
+    88,
+    110,
+    86,
+    91,
+    89,
+    90,
+    111,
+    85
+   ],
+   "duration_s": 7.380000000000009e-06,
+   "shots": 0,
+   "counts": null
+  },
+  {
+   "label": "reg3_n16_0/wsqaoa_p1",
+   "meta": {
+    "instance": "reg3_n16_0",
+    "group": "maxcut_n16",
+    "kind": "maxcut",
+    "n": 16,
+    "layout_group": "reg3_n16_0",
+    "warm": [
+     0.1,
+     0.9,
+     0.9,
+     0.1,
+     0.1,
+     0.9,
+     0.1,
+     0.9,
+     0.1,
+     0.1,
+     0.9,
+     0.9,
+     0.9,
+     0.1,
+     0.9,
+     0.1
+    ],
+    "warm_eps": 0.1,
+    "warm_bits": "0110010100111010",
+    "arm": "wsqaoa_p1",
+    "p": 1,
+    "x": [
+     0.4206769701077412,
+     0.5162731347850154
+    ],
+    "gamma": 0.4206769701077412,
+    "beta": 0.5162731347850154,
+    "energy_noiseless": -21.422265387693358,
+    "ratio_noiseless_opt": 0.9737393358042435,
+    "nfev": 40,
+    "angles_source": "COBYLA rhobeg 0.3 \u2264 100 evals from linear ramp, qcore aer (noiseless)",
+    "n_gates_logical": 88,
+    "n_2q_logical": 24
+   },
+   "exact": {
+    "emin": -22.0,
+    "emax": 0.0,
+    "n_optimal_bitstrings": 4,
+    "uniform": {
+     "p_optimal": 6.103515625e-05,
+     "n_optimal_bitstrings": 4,
+     "mean_ratio": 0.5454545454545454,
+     "best_of_shots_ratio": 0.9487479047935844,
+     "p_any_optimal_in_shots": 0.2166283727718742
+    },
+    "maxcut": 22.0,
+    "gw_cut": 22.0,
+    "gw_optimal": true,
+    "greedy_local_search_ratio": 1.0
+   },
+   "ops": {
+    "sx": 316,
+    "rz": 196,
+    "cz": 151,
+    "measure": 16,
+    "x": 11
+   },
+   "n_2q": 151,
+   "depth_2q": 54,
+   "swaps": null,
+   "physical_qubits": [
+    118,
+    78,
+    77,
+    98,
+    87,
+    109,
+    84,
+    97,
+    88,
+    110,
+    86,
+    91,
+    89,
+    90,
+    111,
+    85
+   ],
+   "duration_s": 7.608000000000011e-06,
+   "shots": 0,
+   "counts": null
+  },
+  {
+   "label": "reg3_n16_0/ws_product",
+   "meta": {
+    "instance": "reg3_n16_0",
+    "group": "maxcut_n16",
+    "kind": "maxcut",
+    "n": 16,
+    "layout_group": "reg3_n16_0",
+    "warm": [
+     0.1,
+     0.9,
+     0.9,
+     0.1,
+     0.1,
+     0.9,
+     0.1,
+     0.9,
+     0.1,
+     0.1,
+     0.9,
+     0.9,
+     0.9,
+     0.1,
+     0.9,
+     0.1
+    ],
+    "warm_eps": 0.1,
+    "warm_bits": "0110010100111010",
+    "arm": "ws_product",
+    "p": 0,
+    "n_gates_logical": 16,
+    "n_2q_logical": 0
+   },
+   "exact": {
+    "emin": -22.0,
+    "emax": 0.0,
+    "n_optimal_bitstrings": 4,
+    "uniform": {
+     "p_optimal": 6.103515625e-05,
+     "n_optimal_bitstrings": 4,
+     "mean_ratio": 0.5454545454545454,
+     "best_of_shots_ratio": 0.9487479047935844,
+     "p_any_optimal_in_shots": 0.2166283727718742
+    },
+    "maxcut": 22.0,
+    "gw_cut": 22.0,
+    "gw_optimal": true,
+    "greedy_local_search_ratio": 1.0
+   },
+   "ops": {
+    "sx": 32,
+    "rz": 32,
+    "measure": 16
+   },
+   "n_2q": 0,
+   "depth_2q": 0,
+   "swaps": 0,
+   "physical_qubits": [
+    118,
+    84,
+    77,
+    111,
+    78,
+    98,
+    87,
+    97,
+    88,
+    109,
+    86,
+    91,
+    89,
+    90,
+    110,
+    85
+   ],
+   "duration_s": 1.608e-06,
+   "shots": 0,
+   "counts": null
+  },
+  {
+   "label": "reg3_n16_1/qaoa_p1",
+   "meta": {
+    "instance": "reg3_n16_1",
+    "group": "maxcut_n16",
+    "kind": "maxcut",
+    "n": 16,
+    "layout_group": "reg3_n16_1",
+    "warm": [
+     0.1,
+     0.9,
+     0.9,
+     0.9,
+     0.1,
+     0.9,
+     0.9,
+     0.1,
+     0.1,
+     0.1,
+     0.9,
+     0.9,
+     0.1,
+     0.9,
+     0.9,
+     0.1
+    ],
+    "warm_eps": 0.1,
+    "warm_bits": "0111011000110110",
+    "arm": "qaoa_p1",
+    "p": 1,
+    "x": [
+     0.598468635797938,
+     0.37510305661771526
+    ],
+    "gamma": 0.598468635797938,
+    "beta": 0.37510305661771526,
+    "energy_noiseless": -16.301223080475502,
+    "ratio_noiseless_opt": 0.7762487181178811,
+    "nfev": 34,
+    "angles_source": "COBYLA rhobeg 0.3 \u2264 100 evals from linear ramp, qcore aer (noiseless)",
+    "n_gates_logical": 56,
+    "n_2q_logical": 24
+   },
+   "exact": {
+    "emin": -21.0,
+    "emax": 0.0,
+    "n_optimal_bitstrings": 2,
+    "uniform": {
+     "p_optimal": 3.0517578125e-05,
+     "n_optimal_bitstrings": 2,
+     "mean_ratio": 0.5714285714285714,
+     "best_of_shots_ratio": 0.9492292321446446,
+     "p_any_optimal_in_shots": 0.11491551493746499
+    },
+    "maxcut": 21.0,
+    "gw_cut": 21.0,
+    "gw_optimal": true,
+    "greedy_local_search_ratio": 1.0
+   },
+   "ops": {
+    "sx": 261,
+    "rz": 152,
+    "cz": 136,
+    "measure": 16,
+    "x": 10
+   },
+   "n_2q": 136,
+   "depth_2q": 69,
+   "swaps": null,
+   "physical_qubits": [
+    129,
+    128,
+    136,
+    146,
+    137,
+    126,
+    121,
+    122,
+    143,
+    145,
+    127,
+    124,
+    125,
+    144,
+    147,
+    123
+   ],
+   "duration_s": 9.244000000000017e-06,
+   "shots": 0,
+   "counts": null
+  },
+  {
+   "label": "reg3_n16_1/wsqaoa_p1",
+   "meta": {
+    "instance": "reg3_n16_1",
+    "group": "maxcut_n16",
+    "kind": "maxcut",
+    "n": 16,
+    "layout_group": "reg3_n16_1",
+    "warm": [
+     0.1,
+     0.9,
+     0.9,
+     0.9,
+     0.1,
+     0.9,
+     0.9,
+     0.1,
+     0.1,
+     0.1,
+     0.9,
+     0.9,
+     0.1,
+     0.9,
+     0.9,
+     0.1
+    ],
+    "warm_eps": 0.1,
+    "warm_bits": "0111011000110110",
+    "arm": "wsqaoa_p1",
+    "p": 1,
+    "x": [
+     0.42509468500381103,
+     0.5036839689130465
+    ],
+    "gamma": 0.42509468500381103,
+    "beta": 0.5036839689130465,
+    "energy_noiseless": -20.366277801652835,
+    "ratio_noiseless_opt": 0.9698227524596588,
+    "nfev": 37,
+    "angles_source": "COBYLA rhobeg 0.3 \u2264 100 evals from linear ramp, qcore aer (noiseless)",
+    "n_gates_logical": 88,
+    "n_2q_logical": 24
+   },
+   "exact": {
+    "emin": -21.0,
+    "emax": 0.0,
+    "n_optimal_bitstrings": 2,
+    "uniform": {
+     "p_optimal": 3.0517578125e-05,
+     "n_optimal_bitstrings": 2,
+     "mean_ratio": 0.5714285714285714,
+     "best_of_shots_ratio": 0.9492292321446446,
+     "p_any_optimal_in_shots": 0.11491551493746499
+    },
+    "maxcut": 21.0,
+    "gw_cut": 21.0,
+    "gw_optimal": true,
+    "greedy_local_search_ratio": 1.0
+   },
+   "ops": {
+    "sx": 282,
+    "rz": 178,
+    "cz": 136,
+    "measure": 16,
+    "x": 14
+   },
+   "n_2q": 136,
+   "depth_2q": 69,
+   "swaps": null,
+   "physical_qubits": [
+    129,
+    128,
+    136,
+    146,
+    137,
+    126,
+    121,
+    122,
+    143,
+    145,
+    127,
+    124,
+    125,
+    144,
+    147,
+    123
+   ],
+   "duration_s": 9.340000000000016e-06,
+   "shots": 0,
+   "counts": null
+  },
+  {
+   "label": "reg3_n16_1/ws_product",
+   "meta": {
+    "instance": "reg3_n16_1",
+    "group": "maxcut_n16",
+    "kind": "maxcut",
+    "n": 16,
+    "layout_group": "reg3_n16_1",
+    "warm": [
+     0.1,
+     0.9,
+     0.9,
+     0.9,
+     0.1,
+     0.9,
+     0.9,
+     0.1,
+     0.1,
+     0.1,
+     0.9,
+     0.9,
+     0.1,
+     0.9,
+     0.9,
+     0.1
+    ],
+    "warm_eps": 0.1,
+    "warm_bits": "0111011000110110",
+    "arm": "ws_product",
+    "p": 0,
+    "n_gates_logical": 16,
+    "n_2q_logical": 0
+   },
+   "exact": {
+    "emin": -21.0,
+    "emax": 0.0,
+    "n_optimal_bitstrings": 2,
+    "uniform": {
+     "p_optimal": 3.0517578125e-05,
+     "n_optimal_bitstrings": 2,
+     "mean_ratio": 0.5714285714285714,
+     "best_of_shots_ratio": 0.9492292321446446,
+     "p_any_optimal_in_shots": 0.11491551493746499
+    },
+    "maxcut": 21.0,
+    "gw_cut": 21.0,
+    "gw_optimal": true,
+    "greedy_local_search_ratio": 1.0
+   },
+   "ops": {
+    "sx": 32,
+    "rz": 32,
+    "measure": 16
+   },
+   "n_2q": 0,
+   "depth_2q": 0,
+   "swaps": 0,
+   "physical_qubits": [
+    128,
+    129,
+    136,
+    144,
+    137,
+    126,
+    122,
+    121,
+    143,
+    146,
+    127,
+    124,
+    125,
+    145,
+    147,
+    123
+   ],
+   "duration_s": 1.608e-06,
+   "shots": 0,
+   "counts": null
+  },
+  {
+   "label": "assign3x3_0/qaoa_p1",
+   "meta": {
+    "instance": "assign3x3_0",
+    "group": "assign_3x3",
+    "kind": "assignment",
+    "n": 9,
+    "layout_group": "assign3x3_0",
+    "warm": [
+     0.1,
+     0.1,
+     0.9,
+     0.9,
+     0.1,
+     0.1,
+     0.1,
+     0.9,
+     0.1
+    ],
+    "warm_eps": 0.1,
+    "warm_bits": "001100010",
+    "arm": "qaoa_p1",
+    "p": 1,
+    "x": [
+     0.45350437011542555,
+     0.442254643715572
+    ],
+    "gamma": 0.45350437011542555,
+    "beta": 0.442254643715572,
+    "energy_noiseless": 26.377816513106737,
+    "ratio_noiseless_opt": 0.9094905389942358,
+    "nfev": 36,
+    "angles_source": "COBYLA rhobeg 0.3 \u2264 100 evals from linear ramp, qcore aer (noiseless)",
+    "readme_x_max_abs_diff": 0.0,
+    "n_gates_logical": 45,
+    "n_2q_logical": 18
+   },
+   "exact": {
+    "emin": 9.0,
+    "emax": 201.0,
+    "n_optimal_bitstrings": 2,
+    "uniform": {
+     "p_optimal": 0.00390625,
+     "n_optimal_bitstrings": 2,
+     "mean_ratio": 0.7421875,
+     "best_of_shots_ratio": 0.9999999991725753,
+     "p_any_optimal_in_shots": 0.999999841196347,
+     "p_feasible": 0.01171875
+    },
+    "optimal_cost": 9.0,
+    "greedy_cost": 10.0,
+    "greedy_optimal": false,
+    "n_feasible": 6,
+    "readme_results_json": {
+     "ratio": 0.9094905389942354,
+     "p_opt": 0.039768212419270144,
+     "p_feas": 0.11123474262727388
+    }
+   },
+   "ops": {
+    "sx": 182,
+    "rz": 111,
+    "cz": 90,
+    "measure": 9,
+    "x": 1
+   },
+   "n_2q": 90,
+   "depth_2q": 55,
+   "swaps": null,
+   "physical_qubits": [
+    145,
+    141,
+    124,
+    142,
+    123,
+    122,
+    144,
+    136,
+    143
+   ],
+   "duration_s": 7.71600000000001e-06,
+   "shots": 0,
+   "counts": null
+  },
+  {
+   "label": "assign3x3_0/wsqaoa_p1",
+   "meta": {
+    "instance": "assign3x3_0",
+    "group": "assign_3x3",
+    "kind": "assignment",
+    "n": 9,
+    "layout_group": "assign3x3_0",
+    "warm": [
+     0.1,
+     0.1,
+     0.9,
+     0.9,
+     0.1,
+     0.1,
+     0.1,
+     0.9,
+     0.1
+    ],
+    "warm_eps": 0.1,
+    "warm_bits": "001100010",
+    "arm": "wsqaoa_p1",
+    "p": 1,
+    "x": [
+     0.567927022235005,
+     0.4946584506985467
+    ],
+    "gamma": 0.567927022235005,
+    "beta": 0.4946584506985467,
+    "energy_noiseless": 13.450030117341917,
+    "ratio_noiseless_opt": 0.9768227598055108,
+    "nfev": 31,
+    "angles_source": "COBYLA rhobeg 0.3 \u2264 100 evals from linear ramp, qcore aer (noiseless)",
+    "readme_x_max_abs_diff": 0.0,
+    "n_gates_logical": 63,
+    "n_2q_logical": 18
+   },
+   "exact": {
+    "emin": 9.0,
+    "emax": 201.0,
+    "n_optimal_bitstrings": 2,
+    "uniform": {
+     "p_optimal": 0.00390625,
+     "n_optimal_bitstrings": 2,
+     "mean_ratio": 0.7421875,
+     "best_of_shots_ratio": 0.9999999991725753,
+     "p_any_optimal_in_shots": 0.999999841196347,
+     "p_feasible": 0.01171875
+    },
+    "optimal_cost": 9.0,
+    "greedy_cost": 10.0,
+    "greedy_optimal": false,
+    "n_feasible": 6,
+    "readme_results_json": {
+     "ratio": 0.9768227598055093,
+     "p_opt": 0.0003033727100911017,
+     "p_feas": 0.7812984357819772
+    }
+   },
+   "ops": {
+    "sx": 190,
+    "rz": 126,
+    "cz": 90,
+    "measure": 9,
+    "x": 4
+   },
+   "n_2q": 90,
+   "depth_2q": 55,
+   "swaps": null,
+   "physical_qubits": [
+    145,
+    141,
+    124,
+    142,
+    123,
+    122,
+    144,
+    136,
+    143
+   ],
+   "duration_s": 7.78800000000001e-06,
+   "shots": 0,
+   "counts": null
+  },
+  {
+   "label": "assign3x3_0/ws_product",
+   "meta": {
+    "instance": "assign3x3_0",
+    "group": "assign_3x3",
+    "kind": "assignment",
+    "n": 9,
+    "layout_group": "assign3x3_0",
+    "warm": [
+     0.1,
+     0.1,
+     0.9,
+     0.9,
+     0.1,
+     0.1,
+     0.1,
+     0.9,
+     0.1
+    ],
+    "warm_eps": 0.1,
+    "warm_bits": "001100010",
+    "arm": "ws_product",
+    "p": 0,
+    "n_gates_logical": 9,
+    "n_2q_logical": 0
+   },
+   "exact": {
+    "emin": 9.0,
+    "emax": 201.0,
+    "n_optimal_bitstrings": 2,
+    "uniform": {
+     "p_optimal": 0.00390625,
+     "n_optimal_bitstrings": 2,
+     "mean_ratio": 0.7421875,
+     "best_of_shots_ratio": 0.9999999991725753,
+     "p_any_optimal_in_shots": 0.999999841196347,
+     "p_feasible": 0.01171875
+    },
+    "optimal_cost": 9.0,
+    "greedy_cost": 10.0,
+    "greedy_optimal": false,
+    "n_feasible": 6,
+    "readme_results_json": {
+     "ratio": 0.9267708333333332,
+     "p_opt": 5.977799999999998e-05,
+     "p_feas": 0.38759909399999964
+    }
+   },
+   "ops": {
+    "sx": 18,
+    "rz": 18,
+    "measure": 9
+   },
+   "n_2q": 0,
+   "depth_2q": 0,
+   "swaps": 0,
+   "physical_qubits": [
+    122,
+    141,
+    145,
+    124,
+    123,
+    136,
+    144,
+    142,
+    143
+   ],
+   "duration_s": 1.608e-06,
+   "shots": 0,
+   "counts": null
+  },
+  {
+   "label": "assign3x3_1/qaoa_p1",
+   "meta": {
+    "instance": "assign3x3_1",
+    "group": "assign_3x3",
+    "kind": "assignment",
+    "n": 9,
+    "layout_group": "assign3x3_1",
+    "warm": [
+     0.1,
+     0.9,
+     0.1,
+     0.9,
+     0.1,
+     0.1,
+     0.1,
+     0.1,
+     0.9
+    ],
+    "warm_eps": 0.1,
+    "warm_bits": "010100001",
+    "arm": "qaoa_p1",
+    "p": 1,
+    "x": [
+     0.4497800572241211,
+     0.44669332441481047
+    ],
+    "gamma": 0.4497800572241211,
+    "beta": 0.44669332441481047,
+    "energy_noiseless": 30.940105263737177,
+    "ratio_noiseless_opt": 0.9060981826738244,
+    "nfev": 38,
+    "angles_source": "COBYLA rhobeg 0.3 \u2264 100 evals from linear ramp, qcore aer (noiseless)",
+    "readme_x_max_abs_diff": 0.0,
+    "n_gates_logical": 45,
+    "n_2q_logical": 18
+   },
+   "exact": {
+    "emin": 10.0,
+    "emax": 233.0,
+    "n_optimal_bitstrings": 1,
+    "uniform": {
+     "p_optimal": 0.001953125,
+     "n_optimal_bitstrings": 1,
+     "mean_ratio": 0.7376681614349776,
+     "best_of_shots_ratio": 0.9999945970584126,
+     "p_any_optimal_in_shots": 0.9995984342765536,
+     "p_feasible": 0.01171875
+    },
+    "optimal_cost": 10.0,
+    "greedy_cost": 13.0,
+    "greedy_optimal": false,
+    "n_feasible": 6,
+    "readme_results_json": {
+     "ratio": 0.9060981826738218,
+     "p_opt": 0.020292699640139404,
+     "p_feas": 0.10862468180164189
+    }
+   },
+   "ops": {
+    "sx": 182,
+    "rz": 110,
+    "cz": 90,
+    "measure": 9,
+    "x": 3
+   },
+   "n_2q": 90,
+   "depth_2q": 55,
+   "swaps": null,
+   "physical_qubits": [
+    145,
+    141,
+    124,
+    142,
+    123,
+    122,
+    144,
+    136,
+    143
+   ],
+   "duration_s": 7.71600000000001e-06,
+   "shots": 0,
+   "counts": null
+  },
+  {
+   "label": "assign3x3_1/wsqaoa_p1",
+   "meta": {
+    "instance": "assign3x3_1",
+    "group": "assign_3x3",
+    "kind": "assignment",
+    "n": 9,
+    "layout_group": "assign3x3_1",
+    "warm": [
+     0.1,
+     0.9,
+     0.1,
+     0.9,
+     0.1,
+     0.1,
+     0.1,
+     0.1,
+     0.9
+    ],
+    "warm_eps": 0.1,
+    "warm_bits": "010100001",
+    "arm": "wsqaoa_p1",
+    "p": 1,
+    "x": [
+     0.5541010563695058,
+     0.4942967548453312
+    ],
+    "gamma": 0.5541010563695058,
+    "beta": 0.4942967548453312,
+    "energy_noiseless": 16.946409007214232,
+    "ratio_noiseless_opt": 0.9688501838241513,
+    "nfev": 34,
+    "angles_source": "COBYLA rhobeg 0.3 \u2264 100 evals from linear ramp, qcore aer (noiseless)",
+    "readme_x_max_abs_diff": 0.0,
+    "n_gates_logical": 63,
+    "n_2q_logical": 18
+   },
+   "exact": {
+    "emin": 10.0,
+    "emax": 233.0,
+    "n_optimal_bitstrings": 1,
+    "uniform": {
+     "p_optimal": 0.001953125,
+     "n_optimal_bitstrings": 1,
+     "mean_ratio": 0.7376681614349776,
+     "best_of_shots_ratio": 0.9999945970584126,
+     "p_any_optimal_in_shots": 0.9995984342765536,
+     "p_feasible": 0.01171875
+    },
+    "optimal_cost": 10.0,
+    "greedy_cost": 13.0,
+    "greedy_optimal": false,
+    "n_feasible": 6,
+    "readme_results_json": {
+     "ratio": 0.96885018382415,
+     "p_opt": 0.0002909092308526181,
+     "p_feas": 0.7715045169644389
+    }
+   },
+   "ops": {
+    "sx": 191,
+    "rz": 128,
+    "cz": 90,
+    "measure": 9,
+    "x": 4
+   },
+   "n_2q": 90,
+   "depth_2q": 55,
+   "swaps": null,
+   "physical_qubits": [
+    145,
+    141,
+    124,
+    142,
+    123,
+    122,
+    144,
+    136,
+    143
+   ],
+   "duration_s": 7.78800000000001e-06,
+   "shots": 0,
+   "counts": null
+  },
+  {
+   "label": "assign3x3_1/ws_product",
+   "meta": {
+    "instance": "assign3x3_1",
+    "group": "assign_3x3",
+    "kind": "assignment",
+    "n": 9,
+    "layout_group": "assign3x3_1",
+    "warm": [
+     0.1,
+     0.9,
+     0.1,
+     0.9,
+     0.1,
+     0.1,
+     0.1,
+     0.1,
+     0.9
+    ],
+    "warm_eps": 0.1,
+    "warm_bits": "010100001",
+    "arm": "ws_product",
+    "p": 0,
+    "n_gates_logical": 9,
+    "n_2q_logical": 0
+   },
+   "exact": {
+    "emin": 10.0,
+    "emax": 233.0,
+    "n_optimal_bitstrings": 1,
+    "uniform": {
+     "p_optimal": 0.001953125,
+     "n_optimal_bitstrings": 1,
+     "mean_ratio": 0.7376681614349776,
+     "best_of_shots_ratio": 0.9999945970584126,
+     "p_any_optimal_in_shots": 0.9995984342765536,
+     "p_feasible": 0.01171875
+    },
+    "optimal_cost": 10.0,
+    "greedy_cost": 13.0,
+    "greedy_optimal": false,
+    "n_feasible": 6,
+    "readme_results_json": {
+     "ratio": 0.9195515695067259,
+     "p_opt": 5.904899999999998e-05,
+     "p_feas": 0.3875990939999997
+    }
+   },
+   "ops": {
+    "sx": 18,
+    "rz": 18,
+    "measure": 9
+   },
+   "n_2q": 0,
+   "depth_2q": 0,
+   "swaps": 0,
+   "physical_qubits": [
+    122,
+    141,
+    145,
+    124,
+    123,
+    136,
+    144,
+    142,
+    143
+   ],
+   "duration_s": 1.608e-06,
+   "shots": 0,
+   "counts": null
+  }
+ ]
+}

@@ -1,0 +1,1648 @@
+hot         n= 6 s=0 edges=  8 | opt=1 fifo=3 wl=1 gfvs=1 | 2PL ab=5 waits=2 mk=24 | rounds fifo=3/10 gfvs=2/7 | SA lin=1 fvs=1 | audit rho=0.76 proxy_opt=True
+hot         n= 6 s=1 edges=  5 | opt=0 fifo=1 wl=1 gfvs=0 | 2PL ab=0 waits=2 mk=9 | rounds fifo=2/7 gfvs=1/6 | SA lin=0 fvs=0 | audit rho=0.97 proxy_opt=True
+hot         n= 6 s=2 edges= 10 | opt=1 fifo=3 wl=3 gfvs=2 | 2PL ab=8 waits=21 mk=25 | rounds fifo=3/10 gfvs=2/8 | SA lin=1 fvs=1 | audit rho=0.68 proxy_opt=True
+hot         n= 6 s=3 edges= 15 | opt=2 fifo=4 wl=4 gfvs=2 | 2PL ab=6 waits=19 mk=26 | rounds fifo=4/15 gfvs=2/8 | SA lin=2 fvs=2 | audit rho=0.64 proxy_opt=True
+hot         n= 6 s=4 edges=  9 | opt=2 fifo=2 wl=2 gfvs=2 | 2PL ab=6 waits=0 mk=22 | rounds fifo=2/8 gfvs=2/8 | SA lin=2 fvs=2 | audit rho=0.63 proxy_opt=True
+hot         n= 8 s=0 edges= 36 | opt=5 fifo=6 wl=5 gfvs=5 | 2PL ab=27 waits=45 mk=49 | rounds fifo=5/21 gfvs=4/17 | SA lin=6 fvs=5 | audit rho=0.31 proxy_opt=True
+hot         n= 8 s=1 edges= 27 | opt=3 fifo=6 wl=3 gfvs=3 | 2PL ab=10 waits=4 mk=27 | rounds fifo=4/22 gfvs=4/14 | SA lin=3 fvs=3 | audit rho=0.55 proxy_opt=True
+hot         n= 8 s=2 edges= 18 | opt=2 fifo=6 wl=4 gfvs=2 | 2PL ab=7 waits=5 mk=19 | rounds fifo=4/18 gfvs=3/11 | SA lin=2 fvs=2 | audit rho=0.67 proxy_opt=True
+hot         n= 8 s=3 edges= 23 | opt=3 fifo=6 wl=5 gfvs=3 | 2PL ab=9 waits=23 mk=27 | rounds fifo=4/19 gfvs=3/12 | SA lin=3 fvs=3 | audit rho=0.70 proxy_opt=True
+hot         n= 8 s=4 edges= 27 | opt=2 fifo=5 wl=3 gfvs=2 | 2PL ab=15 waits=19 mk=40 | rounds fifo=3/15 gfvs=2/10 | SA lin=4 fvs=2 | audit rho=0.63 proxy_opt=True
+hot         n=12 s=0 edges= 61 | opt=7 fifo=8 wl=7 gfvs=7 | 2PL ab=31 waits=34 mk=40 | rounds fifo=4/26 gfvs=4/23 | SA lin=8 fvs=7
+hot         n=12 s=1 edges= 57 | opt=3 fifo=10 wl=8 gfvs=3 | 2PL ab=23 waits=38 mk=37 | rounds fifo=6/32 gfvs=4/18 | SA lin=6 fvs=3
+hot         n=12 s=2 edges= 58 | opt=6 fifo=8 wl=7 gfvs=6 | 2PL ab=41 waits=33 mk=45 | rounds fifo=5/32 gfvs=5/24 | SA lin=6 fvs=6
+hot         n=12 s=3 edges= 86 | opt=8 fifo=10 wl=8 gfvs=8 | 2PL ab=43 waits=60 mk=59 | rounds fifo=5/35 gfvs=5/29 | SA lin=8 fvs=8
+hot         n=12 s=4 edges= 68 | opt=6 fifo=10 wl=8 gfvs=7 | 2PL ab=38 waits=80 mk=58 | rounds fifo=6/42 gfvs=5/26 | SA lin=7 fvs=6
+hot         n=16 s=0 edges=123 | opt=8 fifo=12 wl=9 gfvs=9 | 2PL ab=75 waits=41 mk=66 | rounds fifo=7/51 gfvs=7/43
+hot         n=16 s=1 edges= 92 | opt=6 fifo=12 wl=12 gfvs=7 | 2PL ab=63 waits=45 mk=57 | rounds fifo=5/39 gfvs=5/30
+hot         n=16 s=2 edges=110 | opt=8 fifo=11 wl=11 gfvs=8 | 2PL ab=75 waits=42 mk=73 | rounds fifo=6/43 gfvs=6/35
+hot         n=16 s=3 edges= 87 | opt=6 fifo=14 wl=12 gfvs=6 | 2PL ab=58 waits=53 mk=57 | rounds fifo=4/42 gfvs=3/24
+hot         n=16 s=4 edges=112 | opt=8 fifo=11 wl=10 gfvs=8 | 2PL ab=62 waits=41 mk=58 | rounds fifo=7/50 gfvs=6/35
+hot         n=24 s=0 edges=268 | opt=None fifo=19 wl=15 gfvs=15 | 2PL ab=270 waits=177 mk=138 | rounds fifo=10/101 gfvs=8/68
+hot         n=24 s=1 edges=240 | opt=None fifo=21 wl=19 gfvs=15 | 2PL ab=192 waits=275 mk=115 | rounds fifo=10/136 gfvs=8/63
+hot         n=24 s=2 edges=267 | opt=None fifo=21 wl=18 gfvs=14 | 2PL ab=139 waits=152 mk=106 | rounds fifo=11/117 gfvs=8/65
+hot         n=24 s=3 edges=207 | opt=None fifo=20 wl=16 gfvs=11 | 2PL ab=78 waits=112 mk=54 | rounds fifo=8/85 gfvs=6/50
+hot         n=24 s=4 edges=248 | opt=None fifo=19 wl=17 gfvs=13 | 2PL ab=133 waits=137 mk=100 | rounds fifo=9/94 gfvs=8/62
+hot         n=32 s=0 edges=561 | opt=None fifo=27 wl=25 gfvs=21 | 2PL ab=423 waits=357 mk=174 | rounds fifo=15/229 gfvs=16/164
+hot         n=32 s=1 edges=434 | opt=None fifo=27 wl=23 gfvs=20 | 2PL ab=233 waits=196 mk=135 | rounds fifo=12/170 gfvs=11/104
+hot         n=32 s=2 edges=501 | opt=None fifo=28 wl=24 gfvs=19 | 2PL ab=376 waits=341 mk=177 | rounds fifo=13/193 gfvs=14/133
+hot         n=32 s=3 edges=449 | opt=None fifo=27 wl=28 gfvs=22 | 2PL ab=336 waits=301 mk=140 | rounds fifo=14/197 gfvs=13/124
+hot         n=32 s=4 edges=510 | opt=None fifo=27 wl=24 gfvs=21 | 2PL ab=239 waits=268 mk=118 | rounds fifo=16/196 gfvs=16/164
+warm        n= 6 s=0 edges= 17 | opt=2 fifo=5 wl=3 gfvs=2 | 2PL ab=4 waits=16 mk=26 | rounds fifo=5/18 gfvs=3/9 | SA lin=2 fvs=2 | audit rho=0.69 proxy_opt=True
+warm        n= 6 s=1 edges=  9 | opt=1 fifo=4 wl=2 gfvs=1 | 2PL ab=12 waits=13 mk=26 | rounds fifo=2/10 gfvs=2/7 | SA lin=1 fvs=1 | audit rho=0.81 proxy_opt=True
+warm        n= 6 s=2 edges=  4 | opt=0 fifo=1 wl=1 gfvs=0 | 2PL ab=2 waits=3 mk=16 | rounds fifo=2/7 gfvs=1/6 | SA lin=0 fvs=0 | audit rho=0.93 proxy_opt=True
+warm        n= 6 s=3 edges=  2 | opt=0 fifo=1 wl=1 gfvs=0 | 2PL ab=1 waits=0 mk=13 | rounds fifo=2/7 gfvs=1/6 | SA lin=0 fvs=0 | audit rho=0.77 proxy_opt=True
+warm        n= 6 s=4 edges=  6 | opt=1 fifo=3 wl=2 gfvs=1 | 2PL ab=3 waits=0 mk=15 | rounds fifo=2/9 gfvs=2/7 | SA lin=1 fvs=1 | audit rho=0.80 proxy_opt=True
+warm        n= 8 s=0 edges= 13 | opt=2 fifo=3 wl=2 gfvs=3 | 2PL ab=7 waits=7 mk=28 | rounds fifo=3/12 gfvs=3/12 | SA lin=3 fvs=2 | audit rho=0.60 proxy_opt=True
+warm        n= 8 s=1 edges=  8 | opt=1 fifo=2 wl=1 gfvs=1 | 2PL ab=3 waits=13 mk=23 | rounds fifo=2/10 gfvs=2/9 | SA lin=2 fvs=1 | audit rho=0.50 proxy_opt=True
+warm        n= 8 s=2 edges= 16 | opt=1 fifo=5 wl=2 gfvs=1 | 2PL ab=6 waits=5 mk=24 | rounds fifo=3/15 gfvs=2/9 | SA lin=1 fvs=1 | audit rho=0.67 proxy_opt=True
+warm        n= 8 s=3 edges= 15 | opt=2 fifo=3 wl=2 gfvs=2 | 2PL ab=9 waits=19 mk=28 | rounds fifo=3/13 gfvs=3/11 | SA lin=2 fvs=2 | audit rho=0.65 proxy_opt=True
+warm        n= 8 s=4 edges=  8 | opt=1 fifo=1 wl=1 gfvs=1 | 2PL ab=5 waits=3 mk=12 | rounds fifo=2/9 gfvs=2/9 | SA lin=1 fvs=1 | audit rho=0.73 proxy_opt=True
+warm        n=12 s=0 edges= 41 | opt=4 fifo=10 wl=10 gfvs=4 | 2PL ab=10 waits=35 mk=33 | rounds fifo=5/32 gfvs=4/19 | SA lin=5 fvs=4
+warm        n=12 s=1 edges= 25 | opt=2 fifo=8 wl=4 gfvs=2 | 2PL ab=8 waits=9 mk=24 | rounds fifo=3/22 gfvs=2/14 | SA lin=2 fvs=2
+warm        n=12 s=2 edges= 36 | opt=3 fifo=7 wl=3 gfvs=3 | 2PL ab=21 waits=13 mk=30 | rounds fifo=4/26 gfvs=3/16 | SA lin=4 fvs=3
+warm        n=12 s=3 edges= 59 | opt=5 fifo=9 wl=9 gfvs=5 | 2PL ab=20 waits=78 mk=46 | rounds fifo=6/37 gfvs=5/23 | SA lin=6 fvs=5
+warm        n=12 s=4 edges= 70 | opt=6 fifo=10 wl=8 gfvs=7 | 2PL ab=46 waits=43 mk=58 | rounds fifo=6/43 gfvs=7/34 | SA lin=7 fvs=6
+warm        n=16 s=0 edges= 42 | opt=2 fifo=9 wl=4 gfvs=3 | 2PL ab=12 waits=5 mk=26 | rounds fifo=5/32 gfvs=4/22
+warm        n=16 s=1 edges= 49 | opt=5 fifo=8 wl=7 gfvs=5 | 2PL ab=19 waits=14 mk=29 | rounds fifo=5/32 gfvs=4/24
+warm        n=16 s=2 edges= 45 | opt=3 fifo=9 wl=8 gfvs=3 | 2PL ab=21 waits=36 mk=39 | rounds fifo=4/32 gfvs=3/20
+warm        n=16 s=3 edges= 48 | opt=4 fifo=8 wl=7 gfvs=5 | 2PL ab=27 waits=32 mk=34 | rounds fifo=4/29 gfvs=3/22
+warm        n=16 s=4 edges=129 | opt=7 fifo=14 wl=14 gfvs=7 | 2PL ab=64 waits=43 mk=58 | rounds fifo=8/78 gfvs=8/44
+warm        n=24 s=0 edges=102 | opt=None fifo=12 wl=12 gfvs=10 | 2PL ab=44 waits=53 mk=43 | rounds fifo=6/52 gfvs=6/45
+warm        n=24 s=1 edges=227 | opt=None fifo=19 wl=16 gfvs=12 | 2PL ab=133 waits=103 mk=84 | rounds fifo=10/108 gfvs=10/75
+warm        n=24 s=2 edges=107 | opt=None fifo=14 wl=13 gfvs=10 | 2PL ab=66 waits=73 mk=52 | rounds fifo=6/62 gfvs=6/46
+warm        n=24 s=3 edges=167 | opt=None fifo=18 wl=14 gfvs=8 | 2PL ab=70 waits=70 mk=53 | rounds fifo=8/93 gfvs=7/47
+warm        n=24 s=4 edges=164 | opt=None fifo=17 wl=15 gfvs=8 | 2PL ab=90 waits=85 mk=75 | rounds fifo=8/85 gfvs=7/48
+warm        n=32 s=0 edges=340 | opt=None fifo=27 wl=16 gfvs=14 | 2PL ab=229 waits=294 mk=94 | rounds fifo=10/150 gfvs=9/81
+warm        n=32 s=1 edges=251 | opt=None fifo=24 wl=16 gfvs=16 | 2PL ab=85 waits=179 mk=77 | rounds fifo=9/107 gfvs=9/86
+warm        n=32 s=2 edges=240 | opt=None fifo=25 wl=15 gfvs=13 | 2PL ab=128 waits=67 mk=89 | rounds fifo=7/107 gfvs=6/59
+warm        n=32 s=3 edges=361 | opt=None fifo=26 wl=20 gfvs=18 | 2PL ab=145 waits=164 mk=83 | rounds fifo=11/158 gfvs=10/97
+warm        n=32 s=4 edges=187 | opt=None fifo=22 wl=17 gfvs=11 | 2PL ab=95 waits=91 mk=55 | rounds fifo=6/79 gfvs=6/55
+cool        n= 6 s=0 edges=  2 | opt=0 fifo=1 wl=1 gfvs=0 | 2PL ab=0 waits=6 mk=13 | rounds fifo=2/7 gfvs=1/6 | SA lin=0 fvs=0 | audit rho=0.77 proxy_opt=True
+cool        n= 6 s=1 edges=  0 | opt=0 fifo=0 wl=0 gfvs=0 | 2PL ab=0 waits=0 mk=9 | rounds fifo=1/6 gfvs=1/6 | SA lin=0 fvs=0 | audit rho=1.00 proxy_opt=True
+cool        n= 6 s=2 edges=  2 | opt=0 fifo=0 wl=0 gfvs=0 | 2PL ab=2 waits=0 mk=15 | rounds fifo=1/6 gfvs=1/6 | SA lin=0 fvs=0 | audit rho=1.00 proxy_opt=True
+cool        n= 6 s=3 edges=  1 | opt=0 fifo=0 wl=1 gfvs=0 | 2PL ab=0 waits=0 mk=9 | rounds fifo=1/6 gfvs=1/6 | SA lin=0 fvs=0 | audit rho=1.00 proxy_opt=True
+cool        n= 6 s=4 edges=  0 | opt=0 fifo=0 wl=0 gfvs=0 | 2PL ab=0 waits=0 mk=8 | rounds fifo=1/6 gfvs=1/6 | SA lin=0 fvs=0 | audit rho=1.00 proxy_opt=True
+cool        n= 8 s=0 edges=  0 | opt=0 fifo=0 wl=0 gfvs=0 | 2PL ab=0 waits=0 mk=9 | rounds fifo=1/8 gfvs=1/8 | SA lin=0 fvs=0 | audit rho=1.00 proxy_opt=True
+cool        n= 8 s=1 edges=  1 | opt=0 fifo=0 wl=0 gfvs=0 | 2PL ab=1 waits=0 mk=13 | rounds fifo=1/8 gfvs=1/8 | SA lin=0 fvs=0 | audit rho=1.00 proxy_opt=True
+cool        n= 8 s=2 edges=  2 | opt=0 fifo=1 wl=0 gfvs=0 | 2PL ab=0 waits=7 mk=10 | rounds fifo=2/9 gfvs=1/8 | SA lin=0 fvs=0 | audit rho=1.00 proxy_opt=True
+cool        n= 8 s=3 edges=  0 | opt=0 fifo=0 wl=0 gfvs=0 | 2PL ab=0 waits=0 mk=9 | rounds fifo=1/8 gfvs=1/8 | SA lin=0 fvs=0 | audit rho=1.00 proxy_opt=True
+cool        n= 8 s=4 edges=  2 | opt=0 fifo=0 wl=1 gfvs=0 | 2PL ab=2 waits=6 mk=15 | rounds fifo=1/8 gfvs=1/8 | SA lin=0 fvs=0 | audit rho=1.00 proxy_opt=True
+cool        n=12 s=0 edges=  5 | opt=1 fifo=1 wl=1 gfvs=1 | 2PL ab=0 waits=1 mk=10 | rounds fifo=2/13 gfvs=2/13 | SA lin=1 fvs=1
+cool        n=12 s=1 edges=  4 | opt=0 fifo=3 wl=2 gfvs=0 | 2PL ab=1 waits=6 mk=14 | rounds fifo=2/15 gfvs=1/12 | SA lin=0 fvs=0
+cool        n=12 s=2 edges=  4 | opt=1 fifo=1 wl=1 gfvs=1 | 2PL ab=1 waits=0 mk=14 | rounds fifo=2/13 gfvs=2/13 | SA lin=1 fvs=1
+cool        n=12 s=3 edges=  2 | opt=0 fifo=0 wl=0 gfvs=0 | 2PL ab=1 waits=2 mk=18 | rounds fifo=1/12 gfvs=1/12 | SA lin=0 fvs=0
+cool        n=12 s=4 edges=  1 | opt=0 fifo=1 wl=0 gfvs=0 | 2PL ab=1 waits=0 mk=17 | rounds fifo=2/13 gfvs=1/12 | SA lin=0 fvs=0
+cool        n=16 s=0 edges=  2 | opt=0 fifo=2 wl=2 gfvs=0 | 2PL ab=0 waits=0 mk=9 | rounds fifo=2/18 gfvs=1/16
+cool        n=16 s=1 edges=  9 | opt=0 fifo=2 wl=1 gfvs=0 | 2PL ab=3 waits=12 mk=16 | rounds fifo=2/18 gfvs=1/16
+cool        n=16 s=2 edges= 13 | opt=2 fifo=4 wl=3 gfvs=2 | 2PL ab=4 waits=0 mk=22 | rounds fifo=3/23 gfvs=3/19
+cool        n=16 s=3 edges=  8 | opt=1 fifo=4 wl=3 gfvs=1 | 2PL ab=8 waits=5 mk=20 | rounds fifo=3/21 gfvs=2/17
+cool        n=16 s=4 edges= 13 | opt=2 fifo=4 wl=2 gfvs=2 | 2PL ab=8 waits=5 mk=23 | rounds fifo=3/21 gfvs=2/18
+cool        n=24 s=0 edges= 21 | opt=None fifo=7 wl=4 gfvs=2 | 2PL ab=10 waits=5 mk=20 | rounds fifo=3/33 gfvs=2/26
+cool        n=24 s=1 edges= 22 | opt=None fifo=6 wl=2 gfvs=3 | 2PL ab=7 waits=17 mk=24 | rounds fifo=3/31 gfvs=2/27
+cool        n=24 s=2 edges= 13 | opt=None fifo=6 wl=6 gfvs=1 | 2PL ab=8 waits=7 mk=18 | rounds fifo=2/30 gfvs=2/25
+cool        n=24 s=3 edges= 22 | opt=None fifo=6 wl=4 gfvs=3 | 2PL ab=8 waits=10 mk=22 | rounds fifo=3/32 gfvs=2/27
+cool        n=24 s=4 edges= 42 | opt=None fifo=12 wl=9 gfvs=7 | 2PL ab=15 waits=22 mk=32 | rounds fifo=5/48 gfvs=4/34
+cool        n=32 s=0 edges= 16 | opt=None fifo=6 wl=4 gfvs=3 | 2PL ab=9 waits=13 mk=19 | rounds fifo=3/39 gfvs=2/35
+cool        n=32 s=1 edges= 27 | opt=None fifo=12 wl=9 gfvs=3 | 2PL ab=11 waits=25 mk=23 | rounds fifo=3/48 gfvs=2/35
+cool        n=32 s=2 edges= 35 | opt=None fifo=15 wl=7 gfvs=4 | 2PL ab=9 waits=28 mk=21 | rounds fifo=3/51 gfvs=2/36
+cool        n=32 s=3 edges= 30 | opt=None fifo=7 wl=6 gfvs=2 | 2PL ab=12 waits=25 mk=31 | rounds fifo=4/43 gfvs=3/35
+cool        n=32 s=4 edges= 32 | opt=None fifo=13 wl=9 gfvs=4 | 2PL ab=14 waits=30 mk=26 | rounds fifo=3/48 gfvs=2/36
+write-heavy n= 6 s=0 edges= 21 | opt=3 fifo=4 wl=4 gfvs=3 | 2PL ab=3 waits=16 mk=23 | rounds fifo=5/16 gfvs=4/12 | SA lin=3 fvs=3 | audit rho=0.37 proxy_opt=True
+write-heavy n= 6 s=1 edges= 18 | opt=3 fifo=4 wl=4 gfvs=3 | 2PL ab=10 waits=7 mk=26 | rounds fifo=4/15 gfvs=4/12 | SA lin=3 fvs=3 | audit rho=0.63 proxy_opt=True
+write-heavy n= 6 s=2 edges= 18 | opt=3 fifo=4 wl=3 gfvs=3 | 2PL ab=6 waits=3 mk=20 | rounds fifo=4/13 gfvs=4/12 | SA lin=4 fvs=3 | audit rho=1.00 proxy_opt=True
+write-heavy n= 6 s=3 edges= 26 | opt=4 fifo=5 wl=5 gfvs=4 | 2PL ab=12 waits=1 mk=30 | rounds fifo=5/19 gfvs=5/16 | SA lin=4 fvs=4 | audit rho=0.63 proxy_opt=True
+write-heavy n= 6 s=4 edges=  8 | opt=1 fifo=1 wl=1 gfvs=1 | 2PL ab=3 waits=10 mk=21 | rounds fifo=2/7 gfvs=2/7 | SA lin=1 fvs=1 | audit rho=0.72 proxy_opt=True
+write-heavy n= 8 s=0 edges= 15 | opt=3 fifo=4 wl=3 gfvs=3 | 2PL ab=4 waits=9 mk=17 | rounds fifo=2/12 gfvs=2/11 | SA lin=3 fvs=3 | audit rho=0.52 proxy_opt=True
+write-heavy n= 8 s=1 edges= 34 | opt=4 fifo=5 wl=5 gfvs=4 | 2PL ab=11 waits=18 mk=31 | rounds fifo=4/16 gfvs=4/15 | SA lin=6 fvs=4 | audit rho=0.47 proxy_opt=True
+write-heavy n= 8 s=2 edges= 38 | opt=4 fifo=6 wl=5 gfvs=4 | 2PL ab=13 waits=16 mk=35 | rounds fifo=6/25 gfvs=5/18 | SA lin=4 fvs=4 | audit rho=0.48 proxy_opt=True
+write-heavy n= 8 s=3 edges= 33 | opt=4 fifo=6 wl=6 gfvs=4 | 2PL ab=21 waits=3 mk=37 | rounds fifo=4/20 gfvs=5/18 | SA lin=4 fvs=4 | audit rho=0.51 proxy_opt=True
+write-heavy n= 8 s=4 edges= 21 | opt=3 fifo=3 wl=3 gfvs=3 | 2PL ab=9 waits=12 mk=28 | rounds fifo=4/14 gfvs=3/12 | SA lin=3 fvs=3 | audit rho=0.53 proxy_opt=True
+write-heavy n=12 s=0 edges= 85 | opt=8 fifo=9 wl=10 gfvs=8 | 2PL ab=49 waits=30 mk=62 | rounds fifo=6/38 gfvs=6/31 | SA lin=8 fvs=8
+write-heavy n=12 s=1 edges= 70 | opt=6 fifo=9 wl=9 gfvs=6 | 2PL ab=48 waits=66 mk=64 | rounds fifo=7/44 gfvs=5/25 | SA lin=6 fvs=6
+write-heavy n=12 s=2 edges= 81 | opt=7 fifo=10 wl=9 gfvs=8 | 2PL ab=42 waits=75 mk=60 | rounds fifo=7/45 gfvs=7/35 | SA lin=9 fvs=7
+write-heavy n=12 s=3 edges= 78 | opt=7 fifo=9 wl=8 gfvs=7 | 2PL ab=58 waits=44 mk=58 | rounds fifo=8/42 gfvs=8/40 | SA lin=7 fvs=7
+write-heavy n=12 s=4 edges= 75 | opt=8 fifo=9 wl=8 gfvs=8 | 2PL ab=15 waits=59 mk=33 | rounds fifo=6/36 gfvs=6/33 | SA lin=8 fvs=8
+write-heavy n=16 s=0 edges=136 | opt=8 fifo=12 wl=11 gfvs=9 | 2PL ab=64 waits=27 mk=56 | rounds fifo=9/67 gfvs=9/53
+write-heavy n=16 s=1 edges=150 | opt=11 fifo=13 wl=11 gfvs=11 | 2PL ab=65 waits=41 mk=54 | rounds fifo=12/85 gfvs=11/72
+write-heavy n=16 s=2 edges=108 | opt=9 fifo=14 wl=10 gfvs=9 | 2PL ab=42 waits=42 mk=55 | rounds fifo=8/56 gfvs=7/41
+write-heavy n=16 s=3 edges=113 | opt=8 fifo=12 wl=12 gfvs=9 | 2PL ab=71 waits=104 mk=64 | rounds fifo=6/52 gfvs=7/41
+write-heavy n=16 s=4 edges=145 | opt=11 fifo=13 wl=11 gfvs=11 | 2PL ab=83 waits=50 mk=79 | rounds fifo=9/63 gfvs=8/50
+write-heavy n=24 s=0 edges=270 | opt=None fifo=19 wl=18 gfvs=17 | 2PL ab=117 waits=147 mk=96 | rounds fifo=11/106 gfvs=10/84
+write-heavy n=24 s=1 edges=348 | opt=None fifo=21 wl=20 gfvs=17 | 2PL ab=255 waits=242 mk=131 | rounds fifo=12/136 gfvs=12/106
+write-heavy n=24 s=2 edges=292 | opt=None fifo=18 wl=18 gfvs=18 | 2PL ab=166 waits=147 mk=86 | rounds fifo=11/105 gfvs=10/93
+write-heavy n=24 s=3 edges=289 | opt=None fifo=19 wl=19 gfvs=17 | 2PL ab=248 waits=253 mk=143 | rounds fifo=11/117 gfvs=11/91
+write-heavy n=24 s=4 edges=283 | opt=None fifo=18 wl=19 gfvs=16 | 2PL ab=165 waits=267 mk=115 | rounds fifo=11/106 gfvs=9/79
+write-heavy n=32 s=0 edges=424 | opt=None fifo=27 wl=27 gfvs=23 | 2PL ab=230 waits=229 mk=106 | rounds fifo=12/164 gfvs=13/133
+write-heavy n=32 s=1 edges=420 | opt=None fifo=27 wl=24 gfvs=22 | 2PL ab=243 waits=240 mk=116 | rounds fifo=12/157 gfvs=12/119
+write-heavy n=32 s=2 edges=424 | opt=None fifo=27 wl=23 gfvs=20 | 2PL ab=252 waits=239 mk=104 | rounds fifo=12/166 gfvs=10/106
+write-heavy n=32 s=3 edges=306 | opt=None fifo=26 wl=22 gfvs=19 | 2PL ab=158 waits=158 mk=85 | rounds fifo=11/138 gfvs=10/96
+write-heavy n=32 s=4 edges=504 | opt=None fifo=26 wl=26 gfvs=21 | 2PL ab=382 waits=357 mk=155 | rounds fifo=15/207 gfvs=13/131
+QAOA hot         s=0 opt=1 edges=4 linear_p1_uniform=0/0.00 linear_p1_warm=0/0.38 linear_p2_uniform=0/0.00 linear_p2_warm=1/0.67 fvs_p1_uniform=0/0.01 fvs_p1_warm=0/0.76 fvs_p2_uniform=0/0.77 fvs_p2_warm=0/0.91
+QAOA hot         s=1 opt=0 edges=4 linear_p1_uniform=0/0.00 linear_p1_warm=0/0.49 linear_p2_uniform=0/0.00 linear_p2_warm=0/0.78 fvs_p1_uniform=0/0.00 fvs_p1_warm=0/0.80 fvs_p2_uniform=0/0.75 fvs_p2_warm=0/0.92
+QAOA warm        s=0 opt=1 edges=5 linear_p1_uniform=0/0.00 linear_p1_warm=0/0.30 linear_p2_uniform=0/0.01 linear_p2_warm=0/0.46 fvs_p1_uniform=0/0.01 fvs_p1_warm=0/0.76 fvs_p2_uniform=0/0.76 fvs_p2_warm=0/0.88
+QAOA warm        s=1 opt=0 edges=1 linear_p1_uniform=0/0.00 linear_p1_warm=0/0.63 linear_p2_uniform=0/0.10 linear_p2_warm=0/0.88 fvs_p1_uniform=0/0.56 fvs_p1_warm=0/0.84 fvs_p2_uniform=0/0.81 fvs_p2_warm=0/0.96
+QAOA write-heavy s=0 opt=1 edges=4 linear_p1_uniform=1/0.00 linear_p1_warm=0/0.35 linear_p2_uniform=0/0.01 linear_p2_warm=0/0.66 fvs_p1_uniform=0/0.00 fvs_p1_warm=0/0.75 fvs_p2_uniform=0/0.79 fvs_p2_warm=0/0.90
+QAOA write-heavy s=1 opt=1 edges=5 linear_p1_uniform=2/0.00 linear_p1_warm=0/0.30 linear_p2_uniform=0/0.02 linear_p2_warm=0/0.46 fvs_p1_uniform=0/0.00 fvs_p1_warm=0/0.72 fvs_p2_uniform=0/0.78 fvs_p2_warm=0/0.89
+{
+  "hot_n6": {
+    "n_batches": 5,
+    "edges_mean": 9.4,
+    "density_mean": 0.31333333333333335,
+    "exact": {
+      "abort_rate_mean": 0.2,
+      "time_mean_s": 0.00016651659680064768,
+      "time_max_s": 0.0002987080079037696
+    },
+    "fifo": {
+      "abort_rate_mean": 0.4333333333333333,
+      "ci_lo": 0.29999999999999993,
+      "ci_hi": 0.5666666666666667,
+      "time_mean_s": 7.667986210435629e-07,
+      "excess_mean": 1.4,
+      "optimal_frac": 0.2
+    },
+    "writers_last": {
+      "abort_rate_mean": 0.36666666666666664,
+      "ci_lo": 0.19999999999999998,
+      "ci_hi": 0.5333333333333333,
+      "time_mean_s": 2.6082037948071956e-06,
+      "excess_mean": 1.0,
+      "optimal_frac": 0.4
+    },
+    "greedy_fvs": {
+      "abort_rate_mean": 0.2333333333333333,
+      "ci_lo": 0.1,
+      "ci_hi": 0.3333333333333333,
+      "time_mean_s": 8.478359959553927e-05,
+      "excess_mean": 0.2,
+      "optimal_frac": 0.8
+    },
+    "two_pl": {
+      "aborts": 5.0,
+      "waits": 8.8,
+      "makespan": 21.2,
+      "abort_rate_mean": 0.8333333333333334
+    },
+    "rounds": {
+      "fifo": {
+        "rounds_mean": 2.8,
+        "executions_per_txn": 1.6666666666666667
+      },
+      "greedy_fvs": {
+        "rounds_mean": 1.8,
+        "executions_per_txn": 1.2333333333333332
+      },
+      "exact": {
+        "rounds_mean": 1.8,
+        "executions_per_txn": 1.2
+      }
+    },
+    "qubo": {
+      "linear": {
+        "n_vars": 36,
+        "valid_frac": 1.0,
+        "abort_rate_mean": 0.2,
+        "excess_mean": 0.0,
+        "optimal_frac": 1.0,
+        "time_mean_s": 0.060145783401094374
+      },
+      "fvs": {
+        "n_vars": 36,
+        "valid_frac": 1.0,
+        "abort_rate_mean": 0.2,
+        "excess_mean": 0.0,
+        "optimal_frac": 1.0,
+        "time_mean_s": 0.057319682999514045,
+        "energy_optimal_frac": 1.0
+      }
+    },
+    "audit": {
+      "n": 5,
+      "spearman_mean": 0.7333970435216225,
+      "spearman_min": 0.6262626262626263,
+      "proxy_argmin_optimal_frac": 1.0,
+      "proxy_argmin_excess_mean": 0.0,
+      "frac_orders_optimal_mean": 0.13972222222222222
+    }
+  },
+  "hot_n8": {
+    "n_batches": 5,
+    "edges_mean": 26.2,
+    "density_mean": 0.46785714285714286,
+    "exact": {
+      "abort_rate_mean": 0.375,
+      "time_mean_s": 0.0014086414012126625,
+      "time_max_s": 0.0031157499906839803
+    },
+    "fifo": {
+      "abort_rate_mean": 0.725,
+      "ci_lo": 0.675,
+      "ci_hi": 0.75,
+      "time_mean_s": 7.666007149964571e-07,
+      "excess_mean": 2.8,
+      "optimal_frac": 0.0
+    },
+    "writers_last": {
+      "abort_rate_mean": 0.5,
+      "ci_lo": 0.4,
+      "ci_hi": 0.6,
+      "time_mean_s": 3.241602098569274e-06,
+      "excess_mean": 1.0,
+      "optimal_frac": 0.4
+    },
+    "greedy_fvs": {
+      "abort_rate_mean": 0.375,
+      "ci_lo": 0.275,
+      "ci_hi": 0.5,
+      "time_mean_s": 0.00012889180216006934,
+      "excess_mean": 0.0,
+      "optimal_frac": 1.0
+    },
+    "two_pl": {
+      "aborts": 13.6,
+      "waits": 19.2,
+      "makespan": 32.4,
+      "abort_rate_mean": 1.7
+    },
+    "rounds": {
+      "fifo": {
+        "rounds_mean": 4.0,
+        "executions_per_txn": 2.375
+      },
+      "greedy_fvs": {
+        "rounds_mean": 3.2,
+        "executions_per_txn": 1.6
+      },
+      "exact": {
+        "rounds_mean": 3.2,
+        "executions_per_txn": 1.6
+      }
+    },
+    "qubo": {
+      "linear": {
+        "n_vars": 64,
+        "valid_frac": 1.0,
+        "abort_rate_mean": 0.45,
+        "excess_mean": 0.6,
+        "optimal_frac": 0.6,
+        "time_mean_s": 0.08470442480174825
+      },
+      "fvs": {
+        "n_vars": 64,
+        "valid_frac": 1.0,
+        "abort_rate_mean": 0.375,
+        "excess_mean": 0.0,
+        "optimal_frac": 1.0,
+        "time_mean_s": 0.12150551680242642,
+        "energy_optimal_frac": 1.0
+      }
+    },
+    "audit": {
+      "n": 5,
+      "spearman_mean": 0.5725712743664993,
+      "spearman_min": 0.3057159514086743,
+      "proxy_argmin_optimal_frac": 1.0,
+      "proxy_argmin_excess_mean": 0.0,
+      "frac_orders_optimal_mean": 0.0623611111111111
+    }
+  },
+  "hot_n12": {
+    "n_batches": 5,
+    "edges_mean": 66.0,
+    "density_mean": 0.5,
+    "exact": {
+      "abort_rate_mean": 0.5,
+      "time_mean_s": 0.05069463340332732,
+      "time_max_s": 0.0873284590052208
+    },
+    "fifo": {
+      "abort_rate_mean": 0.7666666666666667,
+      "ci_lo": 0.7,
+      "ci_hi": 0.8333333333333334,
+      "time_mean_s": 1.016803435049951e-06,
+      "excess_mean": 3.2,
+      "optimal_frac": 0.0
+    },
+    "writers_last": {
+      "abort_rate_mean": 0.6333333333333333,
+      "ci_lo": 0.6,
+      "ci_hi": 0.6666666666666666,
+      "time_mean_s": 4.533003084361553e-06,
+      "excess_mean": 1.6,
+      "optimal_frac": 0.4
+    },
+    "greedy_fvs": {
+      "abort_rate_mean": 0.5166666666666667,
+      "ci_lo": 0.3833333333333333,
+      "ci_hi": 0.6166666666666667,
+      "time_mean_s": 0.00024111699312925338,
+      "excess_mean": 0.2,
+      "optimal_frac": 0.8
+    },
+    "two_pl": {
+      "aborts": 35.2,
+      "waits": 49.0,
+      "makespan": 47.8,
+      "abort_rate_mean": 2.9333333333333336
+    },
+    "rounds": {
+      "fifo": {
+        "rounds_mean": 5.2,
+        "executions_per_txn": 2.783333333333333
+      },
+      "greedy_fvs": {
+        "rounds_mean": 4.6,
+        "executions_per_txn": 2.0
+      },
+      "exact": {
+        "rounds_mean": 4.6,
+        "executions_per_txn": 1.9666666666666668
+      }
+    },
+    "qubo": {
+      "linear": {
+        "n_vars": 144,
+        "valid_frac": 1.0,
+        "abort_rate_mean": 0.5833333333333333,
+        "excess_mean": 1.0,
+        "optimal_frac": 0.4,
+        "time_mean_s": 0.2937970252009109
+      },
+      "fvs": {
+        "n_vars": 144,
+        "valid_frac": 1.0,
+        "abort_rate_mean": 0.5,
+        "excess_mean": 0.0,
+        "optimal_frac": 1.0,
+        "time_mean_s": 0.43812943319499026,
+        "energy_optimal_frac": 1.0
+      }
+    }
+  },
+  "hot_n16": {
+    "n_batches": 5,
+    "edges_mean": 104.8,
+    "density_mean": 0.43666666666666665,
+    "exact": {
+      "abort_rate_mean": 0.45,
+      "time_mean_s": 0.7888984334014821,
+      "time_max_s": 1.1363265409891028
+    },
+    "fifo": {
+      "abort_rate_mean": 0.75,
+      "ci_lo": 0.7,
+      "ci_hi": 0.8125,
+      "time_mean_s": 1.0997988283634187e-06,
+      "excess_mean": 4.8,
+      "optimal_frac": 0.0
+    },
+    "writers_last": {
+      "abort_rate_mean": 0.675,
+      "ci_lo": 0.6,
+      "ci_hi": 0.7375,
+      "time_mean_s": 6.191799184307456e-06,
+      "excess_mean": 3.6,
+      "optimal_frac": 0.0
+    },
+    "greedy_fvs": {
+      "abort_rate_mean": 0.475,
+      "ci_lo": 0.4125,
+      "ci_hi": 0.5375,
+      "time_mean_s": 0.00037433359830174595,
+      "excess_mean": 0.4,
+      "optimal_frac": 0.6
+    },
+    "two_pl": {
+      "aborts": 66.6,
+      "waits": 44.4,
+      "makespan": 62.2,
+      "abort_rate_mean": 4.1625
+    },
+    "rounds": {
+      "fifo": {
+        "rounds_mean": 5.8,
+        "executions_per_txn": 2.8125
+      },
+      "greedy_fvs": {
+        "rounds_mean": 5.4,
+        "executions_per_txn": 2.0875
+      },
+      "exact": {
+        "rounds_mean": 5.2,
+        "executions_per_txn": 1.9375
+      }
+    }
+  },
+  "hot_n24": {
+    "n_batches": 5,
+    "edges_mean": 246.0,
+    "density_mean": 0.44565217391304346,
+    "fifo": {
+      "abort_rate_mean": 0.8333333333333334,
+      "ci_lo": 0.7999999999999999,
+      "ci_hi": 0.8666666666666668,
+      "time_mean_s": 6.997986929491163e-07
+    },
+    "writers_last": {
+      "abort_rate_mean": 0.7083333333333333,
+      "ci_lo": 0.6583333333333333,
+      "ci_hi": 0.7583333333333333,
+      "time_mean_s": 4.949598223902285e-06
+    },
+    "greedy_fvs": {
+      "abort_rate_mean": 0.5666666666666667,
+      "ci_lo": 0.5083333333333333,
+      "ci_hi": 0.6166666666666667,
+      "time_mean_s": 0.0007240331993671134
+    },
+    "two_pl": {
+      "aborts": 162.4,
+      "waits": 170.6,
+      "makespan": 102.6,
+      "abort_rate_mean": 6.766666666666667
+    },
+    "rounds": {
+      "fifo": {
+        "rounds_mean": 9.6,
+        "executions_per_txn": 4.441666666666667
+      },
+      "greedy_fvs": {
+        "rounds_mean": 7.6,
+        "executions_per_txn": 2.5666666666666673
+      }
+    }
+  },
+  "hot_n32": {
+    "n_batches": 5,
+    "edges_mean": 491.0,
+    "density_mean": 0.4949596774193548,
+    "fifo": {
+      "abort_rate_mean": 0.85,
+      "ci_lo": 0.84375,
+      "ci_hi": 0.8625,
+      "time_mean_s": 6.250018486753107e-07
+    },
+    "writers_last": {
+      "abort_rate_mean": 0.775,
+      "ci_lo": 0.7375,
+      "ci_hi": 0.825,
+      "time_mean_s": 6.808200851082802e-06
+    },
+    "greedy_fvs": {
+      "abort_rate_mean": 0.64375,
+      "ci_lo": 0.61875,
+      "ci_hi": 0.66875,
+      "time_mean_s": 0.001283991601667367
+    },
+    "two_pl": {
+      "aborts": 321.4,
+      "waits": 292.6,
+      "makespan": 148.8,
+      "abort_rate_mean": 10.04375
+    },
+    "rounds": {
+      "fifo": {
+        "rounds_mean": 14.0,
+        "executions_per_txn": 6.15625
+      },
+      "greedy_fvs": {
+        "rounds_mean": 14.0,
+        "executions_per_txn": 4.30625
+      }
+    }
+  },
+  "warm_n6": {
+    "n_batches": 5,
+    "edges_mean": 7.6,
+    "density_mean": 0.2533333333333333,
+    "exact": {
+      "abort_rate_mean": 0.13333333333333333,
+      "time_mean_s": 0.00013775820552837105,
+      "time_max_s": 0.000334249998559244
+    },
+    "fifo": {
+      "abort_rate_mean": 0.4666666666666667,
+      "ci_lo": 0.2333333333333333,
+      "ci_hi": 0.7,
+      "time_mean_s": 6.918009603396058e-07,
+      "excess_mean": 2.0,
+      "optimal_frac": 0.0
+    },
+    "writers_last": {
+      "abort_rate_mean": 0.29999999999999993,
+      "ci_lo": 0.19999999999999998,
+      "ci_hi": 0.4,
+      "time_mean_s": 2.416799543425441e-06,
+      "excess_mean": 1.0,
+      "optimal_frac": 0.0
+    },
+    "greedy_fvs": {
+      "abort_rate_mean": 0.13333333333333333,
+      "ci_lo": 0.03333333333333333,
+      "ci_hi": 0.23333333333333334,
+      "time_mean_s": 7.459140324499458e-05,
+      "excess_mean": 0.0,
+      "optimal_frac": 1.0
+    },
+    "two_pl": {
+      "aborts": 4.4,
+      "waits": 6.4,
+      "makespan": 19.2,
+      "abort_rate_mean": 0.7333333333333334
+    },
+    "rounds": {
+      "fifo": {
+        "rounds_mean": 2.6,
+        "executions_per_txn": 1.7
+      },
+      "greedy_fvs": {
+        "rounds_mean": 1.8,
+        "executions_per_txn": 1.1666666666666667
+      },
+      "exact": {
+        "rounds_mean": 1.8,
+        "executions_per_txn": 1.1666666666666667
+      }
+    },
+    "qubo": {
+      "linear": {
+        "n_vars": 36,
+        "valid_frac": 1.0,
+        "abort_rate_mean": 0.13333333333333333,
+        "excess_mean": 0.0,
+        "optimal_frac": 1.0,
+        "time_mean_s": 0.04257623319863342
+      },
+      "fvs": {
+        "n_vars": 36,
+        "valid_frac": 1.0,
+        "abort_rate_mean": 0.13333333333333333,
+        "excess_mean": 0.0,
+        "optimal_frac": 1.0,
+        "time_mean_s": 0.056447458401089536,
+        "energy_optimal_frac": 1.0
+      }
+    },
+    "audit": {
+      "n": 5,
+      "spearman_mean": 0.8024161477331949,
+      "spearman_min": 0.6935583167205192,
+      "proxy_argmin_optimal_frac": 1.0,
+      "proxy_argmin_excess_mean": 0.0,
+      "frac_orders_optimal_mean": 0.10555555555555554
+    }
+  },
+  "warm_n8": {
+    "n_batches": 5,
+    "edges_mean": 12.0,
+    "density_mean": 0.21428571428571427,
+    "exact": {
+      "abort_rate_mean": 0.175,
+      "time_mean_s": 0.00028983300435356794,
+      "time_max_s": 0.000469292004709132
+    },
+    "fifo": {
+      "abort_rate_mean": 0.35,
+      "ci_lo": 0.2,
+      "ci_hi": 0.5,
+      "time_mean_s": 7.500028004869819e-07,
+      "excess_mean": 1.4,
+      "optimal_frac": 0.2
+    },
+    "writers_last": {
+      "abort_rate_mean": 0.2,
+      "ci_lo": 0.15,
+      "ci_hi": 0.25,
+      "time_mean_s": 3.583199577406049e-06,
+      "excess_mean": 0.2,
+      "optimal_frac": 0.8
+    },
+    "greedy_fvs": {
+      "abort_rate_mean": 0.2,
+      "ci_lo": 0.125,
+      "ci_hi": 0.3,
+      "time_mean_s": 0.00010910000128205866,
+      "excess_mean": 0.2,
+      "optimal_frac": 0.8
+    },
+    "two_pl": {
+      "aborts": 6.0,
+      "waits": 9.4,
+      "makespan": 23.0,
+      "abort_rate_mean": 0.75
+    },
+    "rounds": {
+      "fifo": {
+        "rounds_mean": 2.6,
+        "executions_per_txn": 1.475
+      },
+      "greedy_fvs": {
+        "rounds_mean": 2.4,
+        "executions_per_txn": 1.25
+      },
+      "exact": {
+        "rounds_mean": 2.2,
+        "executions_per_txn": 1.2
+      }
+    },
+    "qubo": {
+      "linear": {
+        "n_vars": 64,
+        "valid_frac": 1.0,
+        "abort_rate_mean": 0.225,
+        "excess_mean": 0.4,
+        "optimal_frac": 0.6,
+        "time_mean_s": 0.07917634180630558
+      },
+      "fvs": {
+        "n_vars": 64,
+        "valid_frac": 1.0,
+        "abort_rate_mean": 0.175,
+        "excess_mean": 0.0,
+        "optimal_frac": 1.0,
+        "time_mean_s": 0.11011342500278261,
+        "energy_optimal_frac": 1.0
+      }
+    },
+    "audit": {
+      "n": 5,
+      "spearman_mean": 0.6289713439599681,
+      "spearman_min": 0.4969695335711033,
+      "proxy_argmin_optimal_frac": 1.0,
+      "proxy_argmin_excess_mean": 0.0,
+      "frac_orders_optimal_mean": 0.05930555555555554
+    }
+  },
+  "warm_n12": {
+    "n_batches": 5,
+    "edges_mean": 46.2,
+    "density_mean": 0.35,
+    "exact": {
+      "abort_rate_mean": 0.33333333333333337,
+      "time_mean_s": 0.023759824997978286,
+      "time_max_s": 0.06026358398958109
+    },
+    "fifo": {
+      "abort_rate_mean": 0.7333333333333334,
+      "ci_lo": 0.65,
+      "ci_hi": 0.8166666666666668,
+      "time_mean_s": 4.9166061216965314e-06,
+      "excess_mean": 4.8,
+      "optimal_frac": 0.0
+    },
+    "writers_last": {
+      "abort_rate_mean": 0.5666666666666667,
+      "ci_lo": 0.36666666666666664,
+      "ci_hi": 0.7666666666666667,
+      "time_mean_s": 4.4918007915839555e-06,
+      "excess_mean": 2.8,
+      "optimal_frac": 0.2
+    },
+    "greedy_fvs": {
+      "abort_rate_mean": 0.35,
+      "ci_lo": 0.2333333333333333,
+      "ci_hi": 0.4833333333333333,
+      "time_mean_s": 0.00021253300074022263,
+      "excess_mean": 0.2,
+      "optimal_frac": 0.8
+    },
+    "two_pl": {
+      "aborts": 21.0,
+      "waits": 35.6,
+      "makespan": 38.2,
+      "abort_rate_mean": 1.75
+    },
+    "rounds": {
+      "fifo": {
+        "rounds_mean": 4.8,
+        "executions_per_txn": 2.666666666666667
+      },
+      "greedy_fvs": {
+        "rounds_mean": 4.2,
+        "executions_per_txn": 1.7666666666666668
+      },
+      "exact": {
+        "rounds_mean": 4.0,
+        "executions_per_txn": 1.6666666666666667
+      }
+    },
+    "qubo": {
+      "linear": {
+        "n_vars": 144,
+        "valid_frac": 1.0,
+        "abort_rate_mean": 0.4,
+        "excess_mean": 0.8,
+        "optimal_frac": 0.2,
+        "time_mean_s": 0.256695958194905
+      },
+      "fvs": {
+        "n_vars": 144,
+        "valid_frac": 1.0,
+        "abort_rate_mean": 0.33333333333333337,
+        "excess_mean": 0.0,
+        "optimal_frac": 1.0,
+        "time_mean_s": 0.379597899998771,
+        "energy_optimal_frac": 1.0
+      }
+    }
+  },
+  "warm_n16": {
+    "n_batches": 5,
+    "edges_mean": 62.6,
+    "density_mean": 0.26083333333333336,
+    "exact": {
+      "abort_rate_mean": 0.2625,
+      "time_mean_s": 0.21172529200266582,
+      "time_max_s": 0.8515005840017693
+    },
+    "fifo": {
+      "abort_rate_mean": 0.6,
+      "ci_lo": 0.5125,
+      "ci_hi": 0.7375,
+      "time_mean_s": 1.0414019925519825e-06,
+      "excess_mean": 5.4,
+      "optimal_frac": 0.0
+    },
+    "writers_last": {
+      "abort_rate_mean": 0.5,
+      "ci_lo": 0.35,
+      "ci_hi": 0.7,
+      "time_mean_s": 5.6748045608401295e-06,
+      "excess_mean": 3.8,
+      "optimal_frac": 0.0
+    },
+    "greedy_fvs": {
+      "abort_rate_mean": 0.2875,
+      "ci_lo": 0.2125,
+      "ci_hi": 0.3625,
+      "time_mean_s": 0.00028386699850670995,
+      "excess_mean": 0.4,
+      "optimal_frac": 0.6
+    },
+    "two_pl": {
+      "aborts": 28.6,
+      "waits": 26.0,
+      "makespan": 37.2,
+      "abort_rate_mean": 1.7875
+    },
+    "rounds": {
+      "fifo": {
+        "rounds_mean": 5.2,
+        "executions_per_txn": 2.5375
+      },
+      "greedy_fvs": {
+        "rounds_mean": 4.4,
+        "executions_per_txn": 1.65
+      },
+      "exact": {
+        "rounds_mean": 4.2,
+        "executions_per_txn": 1.6
+      }
+    }
+  },
+  "warm_n24": {
+    "n_batches": 5,
+    "edges_mean": 153.4,
+    "density_mean": 0.2778985507246377,
+    "fifo": {
+      "abort_rate_mean": 0.6666666666666667,
+      "ci_lo": 0.5666666666666667,
+      "ci_hi": 0.75,
+      "time_mean_s": 7.500057108700275e-07
+    },
+    "writers_last": {
+      "abort_rate_mean": 0.5833333333333333,
+      "ci_lo": 0.5333333333333333,
+      "ci_hi": 0.6333333333333333,
+      "time_mean_s": 5.708402022719384e-06
+    },
+    "greedy_fvs": {
+      "abort_rate_mean": 0.4,
+      "ci_lo": 0.35,
+      "ci_hi": 0.45,
+      "time_mean_s": 0.0005653083993820473
+    },
+    "two_pl": {
+      "aborts": 80.6,
+      "waits": 76.8,
+      "makespan": 61.4,
+      "abort_rate_mean": 3.358333333333333
+    },
+    "rounds": {
+      "fifo": {
+        "rounds_mean": 7.6,
+        "executions_per_txn": 3.3333333333333335
+      },
+      "greedy_fvs": {
+        "rounds_mean": 7.2,
+        "executions_per_txn": 2.175
+      }
+    }
+  },
+  "warm_n32": {
+    "n_batches": 5,
+    "edges_mean": 275.8,
+    "density_mean": 0.2780241935483871,
+    "fifo": {
+      "abort_rate_mean": 0.775,
+      "ci_lo": 0.725,
+      "ci_hi": 0.81875,
+      "time_mean_s": 8.582021109759807e-07
+    },
+    "writers_last": {
+      "abort_rate_mean": 0.525,
+      "ci_lo": 0.4875,
+      "ci_hi": 0.575,
+      "time_mean_s": 6.966607179492712e-06
+    },
+    "greedy_fvs": {
+      "abort_rate_mean": 0.45,
+      "ci_lo": 0.3875,
+      "ci_hi": 0.5125,
+      "time_mean_s": 0.0010575246007647366
+    },
+    "two_pl": {
+      "aborts": 136.4,
+      "waits": 159.0,
+      "makespan": 79.6,
+      "abort_rate_mean": 4.2625
+    },
+    "rounds": {
+      "fifo": {
+        "rounds_mean": 8.6,
+        "executions_per_txn": 3.75625
+      },
+      "greedy_fvs": {
+        "rounds_mean": 8.0,
+        "executions_per_txn": 2.3625
+      }
+    }
+  },
+  "cool_n6": {
+    "n_batches": 5,
+    "edges_mean": 1.0,
+    "density_mean": 0.03333333333333333,
+    "exact": {
+      "abort_rate_mean": 0.0,
+      "time_mean_s": 5.8183196233585474e-05,
+      "time_max_s": 7.145799463614821e-05
+    },
+    "fifo": {
+      "abort_rate_mean": 0.03333333333333333,
+      "ci_lo": 0.0,
+      "ci_hi": 0.1,
+      "time_mean_s": 6.665970431640744e-07,
+      "excess_mean": 0.2,
+      "optimal_frac": 0.8
+    },
+    "writers_last": {
+      "abort_rate_mean": 0.06666666666666667,
+      "ci_lo": 0.0,
+      "ci_hi": 0.13333333333333333,
+      "time_mean_s": 2.450196188874543e-06,
+      "excess_mean": 0.4,
+      "optimal_frac": 0.6
+    },
+    "greedy_fvs": {
+      "abort_rate_mean": 0.0,
+      "ci_lo": 0.0,
+      "ci_hi": 0.0,
+      "time_mean_s": 5.512500356417149e-05,
+      "excess_mean": 0.0,
+      "optimal_frac": 1.0
+    },
+    "two_pl": {
+      "aborts": 0.4,
+      "waits": 1.2,
+      "makespan": 10.8,
+      "abort_rate_mean": 0.06666666666666667
+    },
+    "rounds": {
+      "fifo": {
+        "rounds_mean": 1.2,
+        "executions_per_txn": 1.0333333333333334
+      },
+      "greedy_fvs": {
+        "rounds_mean": 1.0,
+        "executions_per_txn": 1.0
+      },
+      "exact": {
+        "rounds_mean": 1.0,
+        "executions_per_txn": 1.0
+      }
+    },
+    "qubo": {
+      "linear": {
+        "n_vars": 36,
+        "valid_frac": 1.0,
+        "abort_rate_mean": 0.0,
+        "excess_mean": 0.0,
+        "optimal_frac": 1.0,
+        "time_mean_s": 0.046909958400647156
+      },
+      "fvs": {
+        "n_vars": 36,
+        "valid_frac": 1.0,
+        "abort_rate_mean": 0.0,
+        "excess_mean": 0.0,
+        "optimal_frac": 1.0,
+        "time_mean_s": 0.05239848319906741,
+        "energy_optimal_frac": 1.0
+      }
+    },
+    "audit": {
+      "n": 5,
+      "spearman_mean": 0.9549193338482966,
+      "spearman_min": 0.7745966692414834,
+      "proxy_argmin_optimal_frac": 1.0,
+      "proxy_argmin_excess_mean": 0.0,
+      "frac_orders_optimal_mean": 0.5833333333333334
+    }
+  },
+  "cool_n8": {
+    "n_batches": 5,
+    "edges_mean": 1.0,
+    "density_mean": 0.017857142857142856,
+    "exact": {
+      "abort_rate_mean": 0.0,
+      "time_mean_s": 7.784980116412043e-05,
+      "time_max_s": 9.23750048968941e-05
+    },
+    "fifo": {
+      "abort_rate_mean": 0.025,
+      "ci_lo": 0.0,
+      "ci_hi": 0.075,
+      "time_mean_s": 6.834015948697925e-07,
+      "excess_mean": 0.2,
+      "optimal_frac": 0.8
+    },
+    "writers_last": {
+      "abort_rate_mean": 0.025,
+      "ci_lo": 0.0,
+      "ci_hi": 0.075,
+      "time_mean_s": 3.6665936931967734e-06,
+      "excess_mean": 0.2,
+      "optimal_frac": 0.8
+    },
+    "greedy_fvs": {
+      "abort_rate_mean": 0.0,
+      "ci_lo": 0.0,
+      "ci_hi": 0.0,
+      "time_mean_s": 6.96751958457753e-05,
+      "excess_mean": 0.0,
+      "optimal_frac": 1.0
+    },
+    "two_pl": {
+      "aborts": 0.6,
+      "waits": 2.6,
+      "makespan": 11.2,
+      "abort_rate_mean": 0.075
+    },
+    "rounds": {
+      "fifo": {
+        "rounds_mean": 1.2,
+        "executions_per_txn": 1.025
+      },
+      "greedy_fvs": {
+        "rounds_mean": 1.0,
+        "executions_per_txn": 1.0
+      },
+      "exact": {
+        "rounds_mean": 1.0,
+        "executions_per_txn": 1.0
+      }
+    },
+    "qubo": {
+      "linear": {
+        "n_vars": 64,
+        "valid_frac": 1.0,
+        "abort_rate_mean": 0.0,
+        "excess_mean": 0.0,
+        "optimal_frac": 1.0,
+        "time_mean_s": 0.08716221700015012
+      },
+      "fvs": {
+        "n_vars": 64,
+        "valid_frac": 1.0,
+        "abort_rate_mean": 0.0,
+        "excess_mean": 0.0,
+        "optimal_frac": 1.0,
+        "time_mean_s": 0.09623723340046127,
+        "energy_optimal_frac": 1.0
+      }
+    },
+    "audit": {
+      "n": 5,
+      "spearman_mean": 1.0,
+      "spearman_min": 1.0,
+      "proxy_argmin_optimal_frac": 1.0,
+      "proxy_argmin_excess_mean": 0.0,
+      "frac_orders_optimal_mean": 0.6
+    }
+  },
+  "cool_n12": {
+    "n_batches": 5,
+    "edges_mean": 3.2,
+    "density_mean": 0.024242424242424242,
+    "exact": {
+      "abort_rate_mean": 0.03333333333333333,
+      "time_mean_s": 0.00014790840214118361,
+      "time_max_s": 0.0002741670032264665
+    },
+    "fifo": {
+      "abort_rate_mean": 0.09999999999999999,
+      "ci_lo": 0.03333333333333333,
+      "ci_hi": 0.18333333333333332,
+      "time_mean_s": 6.332003977149725e-07,
+      "excess_mean": 0.8,
+      "optimal_frac": 0.6
+    },
+    "writers_last": {
+      "abort_rate_mean": 0.06666666666666667,
+      "ci_lo": 0.016666666666666666,
+      "ci_hi": 0.11666666666666667,
+      "time_mean_s": 4.14140522480011e-06,
+      "excess_mean": 0.4,
+      "optimal_frac": 0.8
+    },
+    "greedy_fvs": {
+      "abort_rate_mean": 0.03333333333333333,
+      "ci_lo": 0.0,
+      "ci_hi": 0.06666666666666667,
+      "time_mean_s": 0.0001095997984521091,
+      "excess_mean": 0.0,
+      "optimal_frac": 1.0
+    },
+    "two_pl": {
+      "aborts": 0.8,
+      "waits": 1.8,
+      "makespan": 14.6,
+      "abort_rate_mean": 0.06666666666666667
+    },
+    "rounds": {
+      "fifo": {
+        "rounds_mean": 1.8,
+        "executions_per_txn": 1.0999999999999999
+      },
+      "greedy_fvs": {
+        "rounds_mean": 1.4,
+        "executions_per_txn": 1.0333333333333332
+      },
+      "exact": {
+        "rounds_mean": 1.4,
+        "executions_per_txn": 1.0333333333333332
+      }
+    },
+    "qubo": {
+      "linear": {
+        "n_vars": 144,
+        "valid_frac": 1.0,
+        "abort_rate_mean": 0.03333333333333333,
+        "excess_mean": 0.0,
+        "optimal_frac": 1.0,
+        "time_mean_s": 0.1972798831993714
+      },
+      "fvs": {
+        "n_vars": 144,
+        "valid_frac": 1.0,
+        "abort_rate_mean": 0.03333333333333333,
+        "excess_mean": 0.0,
+        "optimal_frac": 1.0,
+        "time_mean_s": 0.24229134139895905,
+        "energy_optimal_frac": 1.0
+      }
+    }
+  },
+  "cool_n16": {
+    "n_batches": 5,
+    "edges_mean": 9.0,
+    "density_mean": 0.0375,
+    "exact": {
+      "abort_rate_mean": 0.0625,
+      "time_mean_s": 0.0012641830049687996,
+      "time_max_s": 0.004093833005754277
+    },
+    "fifo": {
+      "abort_rate_mean": 0.2,
+      "ci_lo": 0.15,
+      "ci_hi": 0.25,
+      "time_mean_s": 6.752001354470849e-07,
+      "excess_mean": 2.2,
+      "optimal_frac": 0.0
+    },
+    "writers_last": {
+      "abort_rate_mean": 0.1375,
+      "ci_lo": 0.1,
+      "ci_hi": 0.175,
+      "time_mean_s": 4.6502042096108195e-06,
+      "excess_mean": 1.2,
+      "optimal_frac": 0.2
+    },
+    "greedy_fvs": {
+      "abort_rate_mean": 0.0625,
+      "ci_lo": 0.0125,
+      "ci_hi": 0.1125,
+      "time_mean_s": 0.00017270859971176832,
+      "excess_mean": 0.0,
+      "optimal_frac": 1.0
+    },
+    "two_pl": {
+      "aborts": 4.6,
+      "waits": 4.4,
+      "makespan": 18.0,
+      "abort_rate_mean": 0.2875
+    },
+    "rounds": {
+      "fifo": {
+        "rounds_mean": 2.6,
+        "executions_per_txn": 1.2625
+      },
+      "greedy_fvs": {
+        "rounds_mean": 1.8,
+        "executions_per_txn": 1.075
+      },
+      "exact": {
+        "rounds_mean": 1.8,
+        "executions_per_txn": 1.075
+      }
+    }
+  },
+  "cool_n24": {
+    "n_batches": 5,
+    "edges_mean": 24.0,
+    "density_mean": 0.04347826086956522,
+    "fifo": {
+      "abort_rate_mean": 0.30833333333333335,
+      "ci_lo": 0.25,
+      "ci_hi": 0.4083333333333334,
+      "time_mean_s": 1.0417948942631484e-06
+    },
+    "writers_last": {
+      "abort_rate_mean": 0.20833333333333331,
+      "ci_lo": 0.13333333333333333,
+      "ci_hi": 0.3,
+      "time_mean_s": 7.308402564376592e-06
+    },
+    "greedy_fvs": {
+      "abort_rate_mean": 0.13333333333333336,
+      "ci_lo": 0.06666666666666668,
+      "ci_hi": 0.2166666666666667,
+      "time_mean_s": 0.0003485831985017285
+    },
+    "two_pl": {
+      "aborts": 9.6,
+      "waits": 12.2,
+      "makespan": 23.2,
+      "abort_rate_mean": 0.39999999999999997
+    },
+    "rounds": {
+      "fifo": {
+        "rounds_mean": 3.2,
+        "executions_per_txn": 1.45
+      },
+      "greedy_fvs": {
+        "rounds_mean": 2.4,
+        "executions_per_txn": 1.1583333333333334
+      }
+    }
+  },
+  "cool_n32": {
+    "n_batches": 5,
+    "edges_mean": 28.0,
+    "density_mean": 0.028225806451612906,
+    "fifo": {
+      "abort_rate_mean": 0.33125,
+      "ci_lo": 0.2375,
+      "ci_hi": 0.425,
+      "time_mean_s": 8.998031262308359e-07
+    },
+    "writers_last": {
+      "abort_rate_mean": 0.21875,
+      "ci_lo": 0.16859375000000001,
+      "ci_hi": 0.26875,
+      "time_mean_s": 6.808800389990211e-06
+    },
+    "greedy_fvs": {
+      "abort_rate_mean": 0.1,
+      "ci_lo": 0.08125,
+      "ci_hi": 0.11875,
+      "time_mean_s": 0.0004734083981020376
+    },
+    "two_pl": {
+      "aborts": 11.0,
+      "waits": 24.2,
+      "makespan": 24.0,
+      "abort_rate_mean": 0.34375
+    },
+    "rounds": {
+      "fifo": {
+        "rounds_mean": 3.2,
+        "executions_per_txn": 1.43125
+      },
+      "greedy_fvs": {
+        "rounds_mean": 2.2,
+        "executions_per_txn": 1.10625
+      }
+    }
+  },
+  "write-heavy_n6": {
+    "n_batches": 5,
+    "edges_mean": 18.2,
+    "density_mean": 0.6066666666666667,
+    "exact": {
+      "abort_rate_mean": 0.4666666666666666,
+      "time_mean_s": 0.0005097752000438049,
+      "time_max_s": 0.0007521250081481412
+    },
+    "fifo": {
+      "abort_rate_mean": 0.6,
+      "ci_lo": 0.36666666666666664,
+      "ci_hi": 0.7666666666666666,
+      "time_mean_s": 6.665999535471201e-07,
+      "excess_mean": 0.8,
+      "optimal_frac": 0.2
+    },
+    "writers_last": {
+      "abort_rate_mean": 0.5666666666666667,
+      "ci_lo": 0.36666666666666664,
+      "ci_hi": 0.7333333333333333,
+      "time_mean_s": 2.3333996068686247e-06,
+      "excess_mean": 0.6,
+      "optimal_frac": 0.4
+    },
+    "greedy_fvs": {
+      "abort_rate_mean": 0.4666666666666666,
+      "ci_lo": 0.3,
+      "ci_hi": 0.5999999999999999,
+      "time_mean_s": 9.430819773115218e-05,
+      "excess_mean": 0.0,
+      "optimal_frac": 1.0
+    },
+    "two_pl": {
+      "aborts": 6.8,
+      "waits": 7.4,
+      "makespan": 24.0,
+      "abort_rate_mean": 1.1333333333333333
+    },
+    "rounds": {
+      "fifo": {
+        "rounds_mean": 4.0,
+        "executions_per_txn": 2.333333333333333
+      },
+      "greedy_fvs": {
+        "rounds_mean": 3.8,
+        "executions_per_txn": 1.9666666666666663
+      },
+      "exact": {
+        "rounds_mean": 3.8,
+        "executions_per_txn": 1.9666666666666663
+      }
+    },
+    "qubo": {
+      "linear": {
+        "n_vars": 36,
+        "valid_frac": 1.0,
+        "abort_rate_mean": 0.4999999999999999,
+        "excess_mean": 0.2,
+        "optimal_frac": 0.8,
+        "time_mean_s": 0.04409196640190203
+      },
+      "fvs": {
+        "n_vars": 36,
+        "valid_frac": 1.0,
+        "abort_rate_mean": 0.4666666666666666,
+        "excess_mean": 0.0,
+        "optimal_frac": 1.0,
+        "time_mean_s": 0.061904441795195456,
+        "energy_optimal_frac": 1.0
+      }
+    },
+    "audit": {
+      "n": 5,
+      "spearman_mean": 0.6705461917107037,
+      "spearman_min": 0.37354163673826823,
+      "proxy_argmin_optimal_frac": 1.0,
+      "proxy_argmin_excess_mean": 0.0,
+      "frac_orders_optimal_mean": 0.21888888888888886
+    }
+  },
+  "write-heavy_n8": {
+    "n_batches": 5,
+    "edges_mean": 28.2,
+    "density_mean": 0.5035714285714286,
+    "exact": {
+      "abort_rate_mean": 0.45,
+      "time_mean_s": 0.0019403166021220385,
+      "time_max_s": 0.0030370840104296803
+    },
+    "fifo": {
+      "abort_rate_mean": 0.6,
+      "ci_lo": 0.45,
+      "ci_hi": 0.725,
+      "time_mean_s": 8.498027455061674e-07,
+      "excess_mean": 1.2,
+      "optimal_frac": 0.2
+    },
+    "writers_last": {
+      "abort_rate_mean": 0.55,
+      "ci_lo": 0.425,
+      "ci_hi": 0.675,
+      "time_mean_s": 3.925003693439067e-06,
+      "excess_mean": 0.8,
+      "optimal_frac": 0.4
+    },
+    "greedy_fvs": {
+      "abort_rate_mean": 0.45,
+      "ci_lo": 0.4,
+      "ci_hi": 0.5,
+      "time_mean_s": 0.00013619999517686666,
+      "excess_mean": 0.0,
+      "optimal_frac": 1.0
+    },
+    "two_pl": {
+      "aborts": 11.6,
+      "waits": 11.6,
+      "makespan": 29.6,
+      "abort_rate_mean": 1.45
+    },
+    "rounds": {
+      "fifo": {
+        "rounds_mean": 4.0,
+        "executions_per_txn": 2.175
+      },
+      "greedy_fvs": {
+        "rounds_mean": 3.8,
+        "executions_per_txn": 1.85
+      },
+      "exact": {
+        "rounds_mean": 3.6,
+        "executions_per_txn": 1.775
+      }
+    },
+    "qubo": {
+      "linear": {
+        "n_vars": 64,
+        "valid_frac": 1.0,
+        "abort_rate_mean": 0.5,
+        "excess_mean": 0.4,
+        "optimal_frac": 0.8,
+        "time_mean_s": 0.08855197520169895
+      },
+      "fvs": {
+        "n_vars": 64,
+        "valid_frac": 1.0,
+        "abort_rate_mean": 0.45,
+        "excess_mean": 0.0,
+        "optimal_frac": 1.0,
+        "time_mean_s": 0.12353944979840889,
+        "energy_optimal_frac": 1.0
+      }
+    },
+    "audit": {
+      "n": 5,
+      "spearman_mean": 0.501963082126869,
+      "spearman_min": 0.47087182266467326,
+      "proxy_argmin_optimal_frac": 1.0,
+      "proxy_argmin_excess_mean": 0.0,
+      "frac_orders_optimal_mean": 0.07490079365079365
+    }
+  },
+  "write-heavy_n12": {
+    "n_batches": 5,
+    "edges_mean": 77.8,
+    "density_mean": 0.5893939393939395,
+    "exact": {
+      "abort_rate_mean": 0.6,
+      "time_mean_s": 0.07988457499886863,
+      "time_max_s": 0.09057249999023043
+    },
+    "fifo": {
+      "abort_rate_mean": 0.7666666666666667,
+      "ci_lo": 0.75,
+      "ci_hi": 0.8,
+      "time_mean_s": 8.998002158477903e-07,
+      "excess_mean": 2.0,
+      "optimal_frac": 0.0
+    },
+    "writers_last": {
+      "abort_rate_mean": 0.7333333333333333,
+      "ci_lo": 0.6833333333333332,
+      "ci_hi": 0.7833333333333334,
+      "time_mean_s": 5.191596574150026e-06,
+      "excess_mean": 1.6,
+      "optimal_frac": 0.2
+    },
+    "greedy_fvs": {
+      "abort_rate_mean": 0.6166666666666666,
+      "ci_lo": 0.5666666666666667,
+      "ci_hi": 0.6666666666666666,
+      "time_mean_s": 0.00031254999921657143,
+      "excess_mean": 0.2,
+      "optimal_frac": 0.8
+    },
+    "two_pl": {
+      "aborts": 42.4,
+      "waits": 54.8,
+      "makespan": 55.4,
+      "abort_rate_mean": 3.533333333333333
+    },
+    "rounds": {
+      "fifo": {
+        "rounds_mean": 6.8,
+        "executions_per_txn": 3.4166666666666665
+      },
+      "greedy_fvs": {
+        "rounds_mean": 6.4,
+        "executions_per_txn": 2.7333333333333334
+      },
+      "exact": {
+        "rounds_mean": 6.4,
+        "executions_per_txn": 2.7500000000000004
+      }
+    },
+    "qubo": {
+      "linear": {
+        "n_vars": 144,
+        "valid_frac": 1.0,
+        "abort_rate_mean": 0.6333333333333333,
+        "excess_mean": 0.4,
+        "optimal_frac": 0.8,
+        "time_mean_s": 0.31776374179753475
+      },
+      "fvs": {
+        "n_vars": 144,
+        "valid_frac": 1.0,
+        "abort_rate_mean": 0.6,
+        "excess_mean": 0.0,
+        "optimal_frac": 1.0,
+        "time_mean_s": 0.4572404081991408,
+        "energy_optimal_frac": 1.0
+      }
+    }
+  },
+  "write-heavy_n16": {
+    "n_batches": 5,
+    "edges_mean": 130.4,
+    "density_mean": 0.5433333333333332,
+    "exact": {
+      "abort_rate_mean": 0.5875,
+      "time_mean_s": 1.67700429999677,
+      "time_max_s": 2.172423665993847
+    },
+    "fifo": {
+      "abort_rate_mean": 0.8,
+      "ci_lo": 0.7625,
+      "ci_hi": 0.8375,
+      "time_mean_s": 8.416012860834599e-07,
+      "excess_mean": 3.4,
+      "optimal_frac": 0.0
+    },
+    "writers_last": {
+      "abort_rate_mean": 0.6875,
+      "ci_lo": 0.65,
+      "ci_hi": 0.725,
+      "time_mean_s": 6.3999992562457916e-06,
+      "excess_mean": 1.6,
+      "optimal_frac": 0.4
+    },
+    "greedy_fvs": {
+      "abort_rate_mean": 0.6125,
+      "ci_lo": 0.5625,
+      "ci_hi": 0.6625,
+      "time_mean_s": 0.0004566000017803162,
+      "excess_mean": 0.4,
+      "optimal_frac": 0.6
+    },
+    "two_pl": {
+      "aborts": 65.0,
+      "waits": 52.8,
+      "makespan": 61.6,
+      "abort_rate_mean": 4.0625
+    },
+    "rounds": {
+      "fifo": {
+        "rounds_mean": 8.8,
+        "executions_per_txn": 4.0375
+      },
+      "greedy_fvs": {
+        "rounds_mean": 8.4,
+        "executions_per_txn": 3.2125
+      },
+      "exact": {
+        "rounds_mean": 8.2,
+        "executions_per_txn": 3.1125
+      }
+    }
+  },
+  "write-heavy_n24": {
+    "n_batches": 5,
+    "edges_mean": 296.4,
+    "density_mean": 0.5369565217391304,
+    "fifo": {
+      "abort_rate_mean": 0.7916666666666666,
+      "ci_lo": 0.7583333333333333,
+      "ci_hi": 0.8333333333333333,
+      "time_mean_s": 9.501964086666703e-07
+    },
+    "writers_last": {
+      "abort_rate_mean": 0.7833333333333333,
+      "ci_lo": 0.7583333333333333,
+      "ci_hi": 0.8083333333333333,
+      "time_mean_s": 6.7752029281109575e-06
+    },
+    "greedy_fvs": {
+      "abort_rate_mean": 0.7083333333333334,
+      "ci_lo": 0.6833333333333333,
+      "ci_hi": 0.7333333333333334,
+      "time_mean_s": 0.000888208401738666
+    },
+    "two_pl": {
+      "aborts": 190.2,
+      "waits": 211.2,
+      "makespan": 114.2,
+      "abort_rate_mean": 7.925
+    },
+    "rounds": {
+      "fifo": {
+        "rounds_mean": 11.2,
+        "executions_per_txn": 4.750000000000001
+      },
+      "greedy_fvs": {
+        "rounds_mean": 10.4,
+        "executions_per_txn": 3.775
+      }
+    }
+  },
+  "write-heavy_n32": {
+    "n_batches": 5,
+    "edges_mean": 415.6,
+    "density_mean": 0.4189516129032258,
+    "fifo": {
+      "abort_rate_mean": 0.83125,
+      "ci_lo": 0.81875,
+      "ci_hi": 0.84375,
+      "time_mean_s": 8.500035619363189e-07
+    },
+    "writers_last": {
+      "abort_rate_mean": 0.7625,
+      "ci_lo": 0.7125,
+      "ci_hi": 0.8125,
+      "time_mean_s": 8.83360335137695e-06
+    },
+    "greedy_fvs": {
+      "abort_rate_mean": 0.65625,
+      "ci_lo": 0.61875,
+      "ci_hi": 0.69375,
+      "time_mean_s": 0.001252066795132123
+    },
+    "two_pl": {
+      "aborts": 253.0,
+      "waits": 244.6,
+      "makespan": 113.2,
+      "abort_rate_mean": 7.90625
+    },
+    "rounds": {
+      "fifo": {
+        "rounds_mean": 12.4,
+        "executions_per_txn": 5.2
+      },
+      "greedy_fvs": {
+        "rounds_mean": 11.6,
+        "executions_per_txn": 3.65625
+      }
+    }
+  },
+  "qaoa_n4": {
+    "n": 6,
+    "opt_mean": 0.6666666666666666,
+    "linear_p1_uniform": {
+      "p_valid_mean": 0.0017499999999999998,
+      "p_optimal_mean": 0.0007500000000000001,
+      "excess_mean": 0.5,
+      "optimal_frac": 0.6666666666666666
+    },
+    "linear_p1_warm": {
+      "p_valid_mean": 0.40775000000000006,
+      "p_optimal_mean": 0.4075833333333334,
+      "excess_mean": 0.0,
+      "optimal_frac": 1.0
+    },
+    "linear_p2_uniform": {
+      "p_valid_mean": 0.025500000000000005,
+      "p_optimal_mean": 0.016416666666666666,
+      "excess_mean": 0.0,
+      "optimal_frac": 1.0
+    },
+    "linear_p2_warm": {
+      "p_valid_mean": 0.6533333333333333,
+      "p_optimal_mean": 0.6531666666666667,
+      "excess_mean": 0.16666666666666666,
+      "optimal_frac": 0.8333333333333334
+    },
+    "fvs_p1_uniform": {
+      "p_valid_mean": 0.09708333333333331,
+      "p_optimal_mean": 0.07016666666666667,
+      "excess_mean": 0.0,
+      "optimal_frac": 1.0
+    },
+    "fvs_p1_warm": {
+      "p_valid_mean": 0.7731666666666667,
+      "p_optimal_mean": 0.7005,
+      "excess_mean": 0.0,
+      "optimal_frac": 1.0
+    },
+    "fvs_p2_uniform": {
+      "p_valid_mean": 0.7758333333333333,
+      "p_optimal_mean": 0.41883333333333334,
+      "excess_mean": 0.0,
+      "optimal_frac": 1.0
+    },
+    "fvs_p2_warm": {
+      "p_valid_mean": 0.90925,
+      "p_optimal_mean": 0.8347500000000001,
+      "excess_mean": 0.0,
+      "optimal_frac": 1.0
+    }
+  }
+}

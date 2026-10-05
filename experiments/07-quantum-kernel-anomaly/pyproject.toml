@@ -1,0 +1,27 @@
+[project]
+name = "quantum-kernel-anomaly"
+version = "0.1.0"
+description = "Projected quantum kernels for one-class anomaly detection on syscall n-gram features: spectrum diagnostics vs RBF / Isolation Forest"
+requires-python = ">=3.12,<3.15"
+dependencies = [
+    "qcore[aer]",
+    "matplotlib>=3.9",
+    "scikit-learn>=1.5",
+    "pandas>=2.2",
+]
+
+[tool.uv.sources]
+qcore = { path = "../../qcore", editable = true }
+
+[dependency-groups]
+dev = ["pytest>=8"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/qkernel_anomaly"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

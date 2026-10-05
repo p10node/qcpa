@@ -1,0 +1,28 @@
+[project]
+name = "30-wifi-channel-assignment-qubo"
+version = "0.1.0"
+description = "5 GHz Wi-Fi channel/bandwidth assignment on AP interference graphs as a spectrum-assignment QUBO (contiguous bonded channels): SA, QAOA vs DSATUR-style greedy, local search and exact ILP"
+requires-python = ">=3.12,<3.15"
+dependencies = [
+    "qcore[aer,anneal]",
+    "numpy>=2.0",
+    "scipy>=1.14",
+    "networkx>=3.3",
+    "matplotlib>=3.9",
+]
+
+[tool.uv.sources]
+qcore = { path = "../../qcore", editable = true }
+
+[dependency-groups]
+dev = ["pytest>=8"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/wifiq"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

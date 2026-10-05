@@ -1,0 +1,4981 @@
+{
+  "timestamp": "2026-09-24T01:24:51.523600+00:00",
+  "seed": 0,
+  "backend": "aer",
+  "qcore_version": "0.1.0",
+  "platform": "macOS-27.0-arm64-arm-64bit-Mach-O",
+  "python": "3.13.5",
+  "wall_clock_s": 6.95,
+  "config": {
+    "configs": [
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        3
+      ],
+      [
+        6,
+        2
+      ],
+      [
+        6,
+        3
+      ],
+      [
+        8,
+        2
+      ],
+      [
+        8,
+        3
+      ],
+      [
+        8,
+        4
+      ],
+      [
+        12,
+        3
+      ],
+      [
+        16,
+        3
+      ]
+    ],
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "max_mismatch": [
+      0,
+      1
+    ],
+    "shots": 4096,
+    "aer_max_qubits": 24,
+    "dd_max_qubits": 80,
+    "T_per_ccx_or_cswap": 7
+  },
+  "metrics": {
+    "n_rows": 108,
+    "aer_max_abs_dev": 1.3322676295501878e-15,
+    "ddsim_max_abs_dev": 0.013671875000000222,
+    "ddsim_max_qubits": 79,
+    "ddsim_max_time_s": 0.03189008300250862,
+    "dd_budget_left_s": 119.44808416794694,
+    "classical": {
+      "n_r7_n_q4": {
+        "n_reads": 20000,
+        "str_find_s_per_read": 3.718540028785355e-08,
+        "numpy_scan_le1_s_per_read": 1.1967289974563754e-07,
+        "illumina_1e8_reads_find_s": 3.7185400287853554,
+        "illumina_1e8_reads_scan_s": 11.967289974563753
+      },
+      "n_r9_n_q6": {
+        "n_reads": 20000,
+        "str_find_s_per_read": 4.940419967169873e-08,
+        "numpy_scan_le1_s_per_read": 1.0422919949633069e-07,
+        "illumina_1e8_reads_find_s": 4.940419967169873,
+        "illumina_1e8_reads_scan_s": 10.42291994963307
+      },
+      "n_r11_n_q8": {
+        "n_reads": 20000,
+        "str_find_s_per_read": 4.4814599823439496e-08,
+        "numpy_scan_le1_s_per_read": 7.485210007871502e-08,
+        "illumina_1e8_reads_find_s": 4.481459982343949,
+        "illumina_1e8_reads_scan_s": 7.485210007871502
+      },
+      "n_r23_n_q8": {
+        "n_reads": 20000,
+        "str_find_s_per_read": 6.65749998006504e-08,
+        "numpy_scan_le1_s_per_read": 2.5805209952523e-07,
+        "illumina_1e8_reads_find_s": 6.657499980065039,
+        "illumina_1e8_reads_scan_s": 25.805209952523
+      },
+      "n_r23_n_q16": {
+        "n_reads": 20000,
+        "str_find_s_per_read": 6.873335005366243e-08,
+        "numpy_scan_le1_s_per_read": 1.5968749939929695e-07,
+        "illumina_1e8_reads_find_s": 6.873335005366243,
+        "illumina_1e8_reads_scan_s": 15.968749939929694
+      }
+    }
+  },
+  "rows": [
+    {
+      "n_q": 4,
+      "n_o": 2,
+      "n_r": 7,
+      "seed": 0,
+      "max_mismatch": 0,
+      "style": "A",
+      "planted_offset": 3,
+      "M": 1,
+      "N": 4,
+      "k_opt": 1,
+      "counts": {
+        "qubits": 2,
+        "gates": 10,
+        "cswap": 0,
+        "ccx": 0,
+        "cz": 2,
+        "x": 4,
+        "depth": 6,
+        "t_count": 0
+      },
+      "theory_k_opt": 1.0,
+      "aer": {
+        "k": [
+          0,
+          1,
+          2
+        ],
+        "P": [
+          0.2499999999999999,
+          1.0,
+          0.25000000000000033
+        ],
+        "theory": [
+          0.24999999999999994,
+          1.0,
+          0.25000000000000033
+        ],
+        "time_s": 0.002059624996036291,
+        "max_abs_dev": 5.551115123125783e-17
+      },
+      "ddsim": {
+        "success": 1.0,
+        "shots": 4096,
+        "time_s": 0.008359333005500957,
+        "qubits": 2,
+        "meta": {},
+        "k": 1,
+        "abs_dev_from_theory": 0.0
+      },
+      "quantum_per_read_s_at_1e6_T": 0.0
+    },
+    {
+      "n_q": 4,
+      "n_o": 2,
+      "n_r": 7,
+      "seed": 0,
+      "max_mismatch": 0,
+      "style": "B",
+      "planted_offset": 3,
+      "M": 1,
+      "N": 4,
+      "k_opt": 1,
+      "counts": {
+        "qubits": 22,
+        "gates": 90,
+        "cswap": 48,
+        "ccx": 12,
+        "cz": 2,
+        "x": 24,
+        "depth": 48,
+        "t_count": 420
+      },
+      "theory_k_opt": 1.0,
+      "aer": {
+        "k": [
+          0,
+          1,
+          2
+        ],
+        "P": [
+          0.2499999999999999,
+          1.0,
+          0.25000000000000056
+        ],
+        "theory": [
+          0.24999999999999994,
+          1.0,
+          0.25000000000000033
+        ],
+        "time_s": 0.7456326669926057,
+        "max_abs_dev": 2.220446049250313e-16
+      },
+      "ddsim": {
+        "success": 1.0,
+        "shots": 4096,
+        "time_s": 0.004388790999655612,
+        "qubits": 22,
+        "meta": {},
+        "k": 1,
+        "abs_dev_from_theory": 0.0
+      },
+      "quantum_per_read_s_at_1e6_T": 0.00042
+    },
+    {
+      "n_q": 4,
+      "n_o": 2,
+      "n_r": 7,
+      "seed": 0,
+      "max_mismatch": 1,
+      "style": "A",
+      "planted_offset": 3,
+      "M": 1,
+      "N": 4,
+      "k_opt": 1,
+      "counts": {
+        "qubits": 2,
+        "gates": 10,
+        "cswap": 0,
+        "ccx": 0,
+        "cz": 2,
+        "x": 4,
+        "depth": 6,
+        "t_count": 0
+      },
+      "theory_k_opt": 1.0,
+      "aer": {
+        "k": [
+          0,
+          1,
+          2
+        ],
+        "P": [
+          0.2499999999999999,
+          1.0,
+          0.25000000000000033
+        ],
+        "theory": [
+          0.24999999999999994,
+          1.0,
+          0.25000000000000033
+        ],
+        "time_s": 0.0016910839913180098,
+        "max_abs_dev": 5.551115123125783e-17
+      },
+      "ddsim": {
+        "success": 1.0,
+        "shots": 4096,
+        "time_s": 0.001451874995836988,
+        "qubits": 2,
+        "meta": {},
+        "k": 1,
+        "abs_dev_from_theory": 0.0
+      },
+      "quantum_per_read_s_at_1e6_T": 0.0
+    },
+    {
+      "n_q": 4,
+      "n_o": 2,
+      "n_r": 7,
+      "seed": 0,
+      "max_mismatch": 1,
+      "style": "B",
+      "planted_offset": 3,
+      "M": 1,
+      "N": 4,
+      "k_opt": 1,
+      "counts": {
+        "qubits": 22,
+        "gates": 118,
+        "cswap": 48,
+        "ccx": 28,
+        "cz": 6,
+        "x": 32,
+        "depth": 71,
+        "t_count": 532
+      },
+      "theory_k_opt": 1.0,
+      "aer": {
+        "k": [
+          0,
+          1,
+          2
+        ],
+        "P": [
+          0.2499999999999999,
+          1.0,
+          0.25000000000000056
+        ],
+        "theory": [
+          0.24999999999999994,
+          1.0,
+          0.25000000000000033
+        ],
+        "time_s": 0.7831408749916591,
+        "max_abs_dev": 2.220446049250313e-16
+      },
+      "ddsim": {
+        "success": 1.0,
+        "shots": 4096,
+        "time_s": 0.002402582991635427,
+        "qubits": 22,
+        "meta": {},
+        "k": 1,
+        "abs_dev_from_theory": 0.0
+      },
+      "quantum_per_read_s_at_1e6_T": 0.000532
+    },
+    {
+      "n_q": 4,
+      "n_o": 2,
+      "n_r": 7,
+      "seed": 1,
+      "max_mismatch": 0,
+      "style": "A",
+      "planted_offset": 1,
+      "M": 1,
+      "N": 4,
+      "k_opt": 1,
+      "counts": {
+        "qubits": 2,
+        "gates": 12,
+        "cswap": 0,
+        "ccx": 0,
+        "cz": 2,
+        "x": 6,
+        "depth": 8,
+        "t_count": 0
+      },
+      "theory_k_opt": 1.0,
+      "aer": {
+        "k": [
+          0,
+          1,
+          2
+        ],
+        "P": [
+          0.25,
+          0.9999999999999998,
+          0.24999999999999983
+        ],
+        "theory": [
+          0.24999999999999994,
+          1.0,
+          0.25000000000000033
+        ],
+        "time_s": 0.001833374990383163,
+        "max_abs_dev": 4.996003610813204e-16
+      },
+      "ddsim": {
+        "success": 1.0,
+        "shots": 4096,
+        "time_s": 0.0007672500069020316,
+        "qubits": 2,
+        "meta": {},
+        "k": 1,
+        "abs_dev_from_theory": 0.0
+      },
+      "quantum_per_read_s_at_1e6_T": 0.0
+    },
+    {
+      "n_q": 4,
+      "n_o": 2,
+      "n_r": 7,
+      "seed": 1,
+      "max_mismatch": 0,
+      "style": "B",
+      "planted_offset": 1,
+      "M": 1,
+      "N": 4,
+      "k_opt": 1,
+      "counts": {
+        "qubits": 22,
+        "gates": 82,
+        "cswap": 48,
+        "ccx": 12,
+        "cz": 2,
+        "x": 16,
+        "depth": 48,
+        "t_count": 420
+      },
+      "theory_k_opt": 1.0,
+      "aer": {
+        "k": [
+          0,
+          1,
+          2
+        ],
+        "P": [
+          0.25,
+          1.0,
+          0.24999999999999994
+        ],
+        "theory": [
+          0.24999999999999994,
+          1.0,
+          0.25000000000000033
+        ],
+        "time_s": 0.6485037909878884,
+        "max_abs_dev": 3.885780586188048e-16
+      },
+      "ddsim": {
+        "success": 1.0,
+        "shots": 4096,
+        "time_s": 0.0020525830041151494,
+        "qubits": 22,
+        "meta": {},
+        "k": 1,
+        "abs_dev_from_theory": 0.0
+      },
+      "quantum_per_read_s_at_1e6_T": 0.00042
+    },
+    {
+      "n_q": 4,
+      "n_o": 2,
+      "n_r": 7,
+      "seed": 1,
+      "max_mismatch": 1,
+      "style": "A",
+      "planted_offset": 1,
+      "M": 1,
+      "N": 4,
+      "k_opt": 1,
+      "counts": {
+        "qubits": 2,
+        "gates": 12,
+        "cswap": 0,
+        "ccx": 0,
+        "cz": 2,
+        "x": 6,
+        "depth": 8,
+        "t_count": 0
+      },
+      "theory_k_opt": 1.0,
+      "aer": {
+        "k": [
+          0,
+          1,
+          2
+        ],
+        "P": [
+          0.25,
+          0.9999999999999998,
+          0.24999999999999983
+        ],
+        "theory": [
+          0.24999999999999994,
+          1.0,
+          0.25000000000000033
+        ],
+        "time_s": 0.001899042006698437,
+        "max_abs_dev": 4.996003610813204e-16
+      },
+      "ddsim": {
+        "success": 1.0,
+        "shots": 4096,
+        "time_s": 0.0008363329980056733,
+        "qubits": 2,
+        "meta": {},
+        "k": 1,
+        "abs_dev_from_theory": 0.0
+      },
+      "quantum_per_read_s_at_1e6_T": 0.0
+    },
+    {
+      "n_q": 4,
+      "n_o": 2,
+      "n_r": 7,
+      "seed": 1,
+      "max_mismatch": 1,
+      "style": "B",
+      "planted_offset": 1,
+      "M": 1,
+      "N": 4,
+      "k_opt": 1,
+      "counts": {
+        "qubits": 22,
+        "gates": 110,
+        "cswap": 48,
+        "ccx": 28,
+        "cz": 6,
+        "x": 24,
+        "depth": 71,
+        "t_count": 532
+      },
+      "theory_k_opt": 1.0,
+      "aer": {
+        "k": [
+          0,
+          1,
+          2
+        ],
+        "P": [
+          0.25,
+          1.0,
+          0.24999999999999994
+        ],
+        "theory": [
+          0.24999999999999994,
+          1.0,
+          0.25000000000000033
+        ],
+        "time_s": 0.8144212909974158,
+        "max_abs_dev": 3.885780586188048e-16
+      },
+      "ddsim": {
+        "success": 1.0,
+        "shots": 4096,
+        "time_s": 0.0019846249924739823,
+        "qubits": 22,
+        "meta": {},
+        "k": 1,
+        "abs_dev_from_theory": 0.0
+      },
+      "quantum_per_read_s_at_1e6_T": 0.000532
+    },
+    {
+      "n_q": 4,
+      "n_o": 2,
+      "n_r": 7,
+      "seed": 2,
+      "max_mismatch": 0,
+      "style": "A",
+      "planted_offset": 2,
+      "M": 1,
+      "N": 4,
+      "k_opt": 1,
+      "counts": {
+        "qubits": 2,
+        "gates": 12,
+        "cswap": 0,
+        "ccx": 0,
+        "cz": 2,
+        "x": 6,
+        "depth": 8,
+        "t_count": 0
+      },
+      "theory_k_opt": 1.0,
+      "aer": {
+        "k": [
+          0,
+          1,
+          2
+        ],
+        "P": [
+          0.25,
+          1.0,
+          0.25
+        ],
+        "theory": [
+          0.24999999999999994,
+          1.0,
+          0.25000000000000033
+        ],
+        "time_s": 0.0019166670099366456,
+        "max_abs_dev": 3.3306690738754696e-16
+      },
+      "ddsim": {
+        "success": 1.0,
+        "shots": 4096,
+        "time_s": 0.0007793749973643571,
+        "qubits": 2,
+        "meta": {},
+        "k": 1,
+        "abs_dev_from_theory": 0.0
+      },
+      "quantum_per_read_s_at_1e6_T": 0.0
+    },
+    {
+      "n_q": 4,
+      "n_o": 2,
+      "n_r": 7,
+      "seed": 2,
+      "max_mismatch": 0,
+      "style": "B",
+      "planted_offset": 2,
+      "M": 1,
+      "N": 4,
+      "k_opt": 1,
+      "counts": {
+        "qubits": 22,
+        "gates": 86,
+        "cswap": 48,
+        "ccx": 12,
+        "cz": 2,
+        "x": 20,
+        "depth": 48,
+        "t_count": 420
+      },
+      "theory_k_opt": 1.0,
+      "aer": {
+        "k": [
+          0,
+          1,
+          2
+        ],
+        "P": [
+          0.25,
+          1.0,
+          0.25
+        ],
+        "theory": [
+          0.24999999999999994,
+          1.0,
+          0.25000000000000033
+        ],
+        "time_s": 0.7077105409989599,
+        "max_abs_dev": 3.3306690738754696e-16
+      },
+      "ddsim": {
+        "success": 1.0,
+        "shots": 4096,
+        "time_s": 0.0019640829996205866,
+        "qubits": 22,
+        "meta": {},
+        "k": 1,
+        "abs_dev_from_theory": 0.0
+      },
+      "quantum_per_read_s_at_1e6_T": 0.00042
+    },
+    {
+      "n_q": 4,
+      "n_o": 2,
+      "n_r": 7,
+      "seed": 2,
+      "max_mismatch": 1,
+      "style": "A",
+      "planted_offset": 2,
+      "M": 1,
+      "N": 4,
+      "k_opt": 1,
+      "counts": {
+        "qubits": 2,
+        "gates": 12,
+        "cswap": 0,
+        "ccx": 0,
+        "cz": 2,
+        "x": 6,
+        "depth": 8,
+        "t_count": 0
+      },
+      "theory_k_opt": 1.0,
+      "aer": {
+        "k": [
+          0,
+          1,
+          2
+        ],
+        "P": [
+          0.25,
+          1.0,
+          0.25
+        ],
+        "theory": [
+          0.24999999999999994,
+          1.0,
+          0.25000000000000033
+        ],
+        "time_s": 0.001844915997935459,
+        "max_abs_dev": 3.3306690738754696e-16
+      },
+      "ddsim": {
+        "success": 1.0,
+        "shots": 4096,
+        "time_s": 0.000855666003189981,
+        "qubits": 2,
+        "meta": {},
+        "k": 1,
+        "abs_dev_from_theory": 0.0
+      },
+      "quantum_per_read_s_at_1e6_T": 0.0
+    },
+    {
+      "n_q": 4,
+      "n_o": 2,
+      "n_r": 7,
+      "seed": 2,
+      "max_mismatch": 1,
+      "style": "B",
+      "planted_offset": 2,
+      "M": 1,
+      "N": 4,
+      "k_opt": 1,
+      "counts": {
+        "qubits": 22,
+        "gates": 114,
+        "cswap": 48,
+        "ccx": 28,
+        "cz": 6,
+        "x": 28,
+        "depth": 71,
+        "t_count": 532
+      },
+      "theory_k_opt": 1.0,
+      "aer": {
+        "k": [
+          0,
+          1,
+          2
+        ],
+        "P": [
+          0.25,
+          1.0,
+          0.25
+        ],
+        "theory": [
+          0.24999999999999994,
+          1.0,
+          0.25000000000000033
+        ],
+        "time_s": 0.7117480419983622,
+        "max_abs_dev": 3.3306690738754696e-16
+      },
+      "ddsim": {
+        "success": 1.0,
+        "shots": 4096,
+        "time_s": 0.002118582997354679,
+        "qubits": 22,
+        "meta": {},
+        "k": 1,
+        "abs_dev_from_theory": 0.0
+      },
+      "quantum_per_read_s_at_1e6_T": 0.000532
+    },
+    {
+      "n_q": 4,
+      "n_o": 3,
+      "n_r": 11,
+      "seed": 0,
+      "max_mismatch": 0,
+      "style": "A",
+      "planted_offset": 5,
+      "M": 1,
+      "N": 8,
+      "k_opt": 2,
+      "counts": {
+        "qubits": 4,
+        "gates": 20,
+        "cswap": 0,
+        "ccx": 4,
+        "cz": 2,
+        "x": 8,
+        "depth": 12,
+        "t_count": 28
+      },
+      "theory_k_opt": 0.9453124999999999,
+      "aer": {
+        "k": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "P": [
+          0.12499999999999997,
+          0.7812499999999999,
+          0.9453124999999998,
+          0.3300781250000001
+        ],
+        "theory": [
+          0.12500000000000003,
+          0.7812500000000001,
+          0.9453124999999999,
+          0.330078125
+        ],
+        "time_s": 0.0032086660066852346,
+        "max_abs_dev": 2.220446049250313e-16
+      },
+      "ddsim": {
+        "success": 0.941162109375,
+        "shots": 4096,
+        "time_s": 0.0009952090040314943,
+        "qubits": 4,
+        "meta": {},
+        "k": 2,
+        "abs_dev_from_theory": 0.004150390624999889
+      },
+      "quantum_per_read_s_at_1e6_T": 5.6e-05
+    },
+    {
+      "n_q": 4,
+      "n_o": 3,
+      "n_r": 11,
+      "seed": 0,
+      "max_mismatch": 0,
+      "style": "B",
+      "planted_offset": 5,
+      "M": 1,
+      "N": 8,
+      "k_opt": 2,
+      "counts": {
+        "qubits": 31,
+        "gates": 156,
+        "cswap": 120,
+        "ccx": 14,
+        "cz": 2,
+        "x": 14,
+        "depth": 94,
+        "t_count": 938
+      },
+      "theory_k_opt": 0.9453124999999999,
+      "aer": null,
+      "ddsim": {
+        "success": 0.941162109375,
+        "shots": 4096,
+        "time_s": 0.004168790997937322,
+        "qubits": 31,
+        "meta": {},
+        "k": 2,
+        "abs_dev_from_theory": 0.004150390624999889
+      },
+      "quantum_per_read_s_at_1e6_T": 0.001876
+    },
+    {
+      "n_q": 4,
+      "n_o": 3,
+      "n_r": 11,
+      "seed": 0,
+      "max_mismatch": 1,
+      "style": "A",
+      "planted_offset": 5,
+      "M": 2,
+      "N": 8,
+      "k_opt": 1,
+      "counts": {
+        "qubits": 4,
+        "gates": 29,
+        "cswap": 0,
+        "ccx": 6,
+        "cz": 3,
+        "x": 14,
+        "depth": 17,
+        "t_count": 42
+      },
+      "theory_k_opt": 1.0,
+      "aer": {
+        "k": [
+          0,
+          1,
+          2
+        ],
+        "P": [
+          0.25,
+          1.0,
+          0.24999999999999983
+        ],
+        "theory": [
+          0.24999999999999994,
+          1.0,
+          0.25000000000000033
+        ],
+        "time_s": 0.0032313749979948625,
+        "max_abs_dev": 4.996003610813204e-16
+      },
+      "ddsim": {
+        "success": 1.0,
+        "shots": 4096,
+        "time_s": 0.0010017500026151538,
+        "qubits": 4,
+        "meta": {},
+        "k": 1,
+        "abs_dev_from_theory": 0.0
+      },
+      "quantum_per_read_s_at_1e6_T": 4.2e-05
+    },
+    {
+      "n_q": 4,
+      "n_o": 3,
+      "n_r": 11,
+      "seed": 0,
+      "max_mismatch": 1,
+      "style": "B",
+      "planted_offset": 5,
+      "M": 2,
+      "N": 8,
+      "k_opt": 1,
+      "counts": {
+        "qubits": 31,
+        "gates": 184,
+        "cswap": 120,
+        "ccx": 30,
+        "cz": 6,
+        "x": 22,
+        "depth": 118,
+        "t_count": 1050
+      },
+      "theory_k_opt": 1.0,
+      "aer": null,
+      "ddsim": {
+        "success": 1.0,
+        "shots": 4096,
+        "time_s": 0.0035362920025363564,
+        "qubits": 31,
+        "meta": {},
+        "k": 1,
+        "abs_dev_from_theory": 0.0
+      },
+      "quantum_per_read_s_at_1e6_T": 0.00105
+    },
+    {
+      "n_q": 4,
+      "n_o": 3,
+      "n_r": 11,
+      "seed": 1,
+      "max_mismatch": 0,
+      "style": "A",
+      "planted_offset": 3,
+      "M": 1,
+      "N": 8,
+      "k_opt": 2,
+      "counts": {
+        "qubits": 4,
+        "gates": 20,
+        "cswap": 0,
+        "ccx": 4,
+        "cz": 2,
+        "x": 8,
+        "depth": 10,
+        "t_count": 28
+      },
+      "theory_k_opt": 0.9453124999999999,
+      "aer": {
+        "k": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "P": [
+          0.12499999999999997,
+          0.7812499999999997,
+          0.9453124999999996,
+          0.3300781250000001
+        ],
+        "theory": [
+          0.12500000000000003,
+          0.7812500000000001,
+          0.9453124999999999,
+          0.330078125
+        ],
+        "time_s": 0.0028794590034522116,
+        "max_abs_dev": 4.440892098500626e-16
+      },
+      "ddsim": {
+        "success": 0.950439453125,
+        "shots": 4096,
+        "time_s": 0.0009440420108148828,
+        "qubits": 4,
+        "meta": {},
+        "k": 2,
+        "abs_dev_from_theory": 0.005126953125000111
+      },
+      "quantum_per_read_s_at_1e6_T": 5.6e-05
+    },
+    {
+      "n_q": 4,
+      "n_o": 3,
+      "n_r": 11,
+      "seed": 1,
+      "max_mismatch": 0,
+      "style": "B",
+      "planted_offset": 3,
+      "M": 1,
+      "N": 8,
+      "k_opt": 2,
+      "counts": {
+        "qubits": 31,
+        "gates": 160,
+        "cswap": 120,
+        "ccx": 14,
+        "cz": 2,
+        "x": 18,
+        "depth": 97,
+        "t_count": 938
+      },
+      "theory_k_opt": 0.9453124999999999,
+      "aer": null,
+      "ddsim": {
+        "success": 0.942138671875,
+        "shots": 4096,
+        "time_s": 0.004080083992448635,
+        "qubits": 31,
+        "meta": {},
+        "k": 2,
+        "abs_dev_from_theory": 0.003173828124999889
+      },
+      "quantum_per_read_s_at_1e6_T": 0.001876
+    },
+    {
+      "n_q": 4,
+      "n_o": 3,
+      "n_r": 11,
+      "seed": 1,
+      "max_mismatch": 1,
+      "style": "A",
+      "planted_offset": 3,
+      "M": 3,
+      "N": 8,
+      "k_opt": 1,
+      "counts": {
+        "qubits": 4,
+        "gates": 34,
+        "cswap": 0,
+        "ccx": 8,
+        "cz": 4,
+        "x": 16,
+        "depth": 20,
+        "t_count": 56
+      },
+      "theory_k_opt": 0.8437500000000002,
+      "aer": {
+        "k": [
+          0,
+          1,
+          2
+        ],
+        "P": [
+          0.375,
+          0.8437499999999998,
+          0.023437500000000035
+        ],
+        "theory": [
+          0.37499999999999994,
+          0.8437500000000002,
+          0.023437499999999833
+        ],
+        "time_s": 0.00211666600080207,
+        "max_abs_dev": 4.440892098500626e-16
+      },
+      "ddsim": {
+        "success": 0.84423828125,
+        "shots": 4096,
+        "time_s": 0.0009551250113872811,
+        "qubits": 4,
+        "meta": {},
+        "k": 1,
+        "abs_dev_from_theory": 0.00048828124999977796
+      },
+      "quantum_per_read_s_at_1e6_T": 5.6e-05
+    },
+    {
+      "n_q": 4,
+      "n_o": 3,
+      "n_r": 11,
+      "seed": 1,
+      "max_mismatch": 1,
+      "style": "B",
+      "planted_offset": 3,
+      "M": 3,
+      "N": 8,
+      "k_opt": 1,
+      "counts": {
+        "qubits": 31,
+        "gates": 188,
+        "cswap": 120,
+        "ccx": 30,
+        "cz": 6,
+        "x": 26,
+        "depth": 120,
+        "t_count": 1050
+      },
+      "theory_k_opt": 0.8437500000000002,
+      "aer": null,
+      "ddsim": {
+        "success": 0.830078125,
+        "shots": 4096,
+        "time_s": 0.003770667011849582,
+        "qubits": 31,
+        "meta": {},
+        "k": 1,
+        "abs_dev_from_theory": 0.013671875000000222
+      },
+      "quantum_per_read_s_at_1e6_T": 0.00105
+    },
+    {
+      "n_q": 4,
+      "n_o": 3,
+      "n_r": 11,
+      "seed": 2,
+      "max_mismatch": 0,
+      "style": "A",
+      "planted_offset": 0,
+      "M": 1,
+      "N": 8,
+      "k_opt": 2,
+      "counts": {
+        "qubits": 4,
+        "gates": 24,
+        "cswap": 0,
+        "ccx": 4,
+        "cz": 2,
+        "x": 12,
+        "depth": 12,
+        "t_count": 28
+      },
+      "theory_k_opt": 0.9453124999999999,
+      "aer": {
+        "k": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "P": [
+          0.12500000000000006,
+          0.7812500000000001,
+          0.9453124999999998,
+          0.33007812499999933
+        ],
+        "theory": [
+          0.12500000000000003,
+          0.7812500000000001,
+          0.9453124999999999,
+          0.330078125
+        ],
+        "time_s": 0.0027830420003738254,
+        "max_abs_dev": 6.661338147750939e-16
+      },
+      "ddsim": {
+        "success": 0.945556640625,
+        "shots": 4096,
+        "time_s": 0.0009210419957526028,
+        "qubits": 4,
+        "meta": {},
+        "k": 2,
+        "abs_dev_from_theory": 0.000244140625000111
+      },
+      "quantum_per_read_s_at_1e6_T": 5.6e-05
+    },
+    {
+      "n_q": 4,
+      "n_o": 3,
+      "n_r": 11,
+      "seed": 2,
+      "max_mismatch": 0,
+      "style": "B",
+      "planted_offset": 0,
+      "M": 1,
+      "N": 8,
+      "k_opt": 2,
+      "counts": {
+        "qubits": 31,
+        "gates": 160,
+        "cswap": 120,
+        "ccx": 14,
+        "cz": 2,
+        "x": 18,
+        "depth": 94,
+        "t_count": 938
+      },
+      "theory_k_opt": 0.9453124999999999,
+      "aer": null,
+      "ddsim": {
+        "success": 0.942138671875,
+        "shots": 4096,
+        "time_s": 0.0042863340058829635,
+        "qubits": 31,
+        "meta": {},
+        "k": 2,
+        "abs_dev_from_theory": 0.003173828124999889
+      },
+      "quantum_per_read_s_at_1e6_T": 0.001876
+    },
+    {
+      "n_q": 4,
+      "n_o": 3,
+      "n_r": 11,
+      "seed": 2,
+      "max_mismatch": 1,
+      "style": "A",
+      "planted_offset": 0,
+      "M": 1,
+      "N": 8,
+      "k_opt": 2,
+      "counts": {
+        "qubits": 4,
+        "gates": 24,
+        "cswap": 0,
+        "ccx": 4,
+        "cz": 2,
+        "x": 12,
+        "depth": 12,
+        "t_count": 28
+      },
+      "theory_k_opt": 0.9453124999999999,
+      "aer": {
+        "k": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "P": [
+          0.12500000000000006,
+          0.7812500000000001,
+          0.9453124999999998,
+          0.33007812499999933
+        ],
+        "theory": [
+          0.12500000000000003,
+          0.7812500000000001,
+          0.9453124999999999,
+          0.330078125
+        ],
+        "time_s": 0.0026324170030420646,
+        "max_abs_dev": 6.661338147750939e-16
+      },
+      "ddsim": {
+        "success": 0.945556640625,
+        "shots": 4096,
+        "time_s": 0.0009537500009173527,
+        "qubits": 4,
+        "meta": {},
+        "k": 2,
+        "abs_dev_from_theory": 0.000244140625000111
+      },
+      "quantum_per_read_s_at_1e6_T": 5.6e-05
+    },
+    {
+      "n_q": 4,
+      "n_o": 3,
+      "n_r": 11,
+      "seed": 2,
+      "max_mismatch": 1,
+      "style": "B",
+      "planted_offset": 0,
+      "M": 1,
+      "N": 8,
+      "k_opt": 2,
+      "counts": {
+        "qubits": 31,
+        "gates": 188,
+        "cswap": 120,
+        "ccx": 30,
+        "cz": 6,
+        "x": 26,
+        "depth": 118,
+        "t_count": 1050
+      },
+      "theory_k_opt": 0.9453124999999999,
+      "aer": null,
+      "ddsim": {
+        "success": 0.942138671875,
+        "shots": 4096,
+        "time_s": 0.006711207999614999,
+        "qubits": 31,
+        "meta": {},
+        "k": 2,
+        "abs_dev_from_theory": 0.003173828124999889
+      },
+      "quantum_per_read_s_at_1e6_T": 0.0021
+    },
+    {
+      "n_q": 6,
+      "n_o": 2,
+      "n_r": 9,
+      "seed": 0,
+      "max_mismatch": 0,
+      "style": "A",
+      "planted_offset": 2,
+      "M": 1,
+      "N": 4,
+      "k_opt": 1,
+      "counts": {
+        "qubits": 2,
+        "gates": 12,
+        "cswap": 0,
+        "ccx": 0,
+        "cz": 2,
+        "x": 6,
+        "depth": 8,
+        "t_count": 0
+      },
+      "theory_k_opt": 1.0,
+      "aer": {
+        "k": [
+          0,
+          1,
+          2
+        ],
+        "P": [
+          0.25,
+          1.0,
+          0.25
+        ],
+        "theory": [
+          0.24999999999999994,
+          1.0,
+          0.25000000000000033
+        ],
+        "time_s": 0.0014484589919447899,
+        "max_abs_dev": 3.3306690738754696e-16
+      },
+      "ddsim": {
+        "success": 1.0,
+        "shots": 4096,
+        "time_s": 0.0007777079881634563,
+        "qubits": 2,
+        "meta": {},
+        "k": 1,
+        "abs_dev_from_theory": 0.0
+      },
+      "quantum_per_read_s_at_1e6_T": 0.0
+    },
+    {
+      "n_q": 6,
+      "n_o": 2,
+      "n_r": 9,
+      "seed": 0,
+      "max_mismatch": 0,
+      "style": "B",
+      "planted_offset": 2,
+      "M": 1,
+      "N": 4,
+      "k_opt": 1,
+      "counts": {
+        "qubits": 30,
+        "gates": 106,
+        "cswap": 64,
+        "ccx": 20,
+        "cz": 2,
+        "x": 16,
+        "depth": 58,
+        "t_count": 588
+      },
+      "theory_k_opt": 1.0,
+      "aer": null,
+      "ddsim": {
+        "success": 1.0,
+        "shots": 4096,
+        "time_s": 0.0025756250106496736,
+        "qubits": 30,
+        "meta": {},
+        "k": 1,
+        "abs_dev_from_theory": 0.0
+      },
+      "quantum_per_read_s_at_1e6_T": 0.000588
+    },
+    {
+      "n_q": 6,
+      "n_o": 2,
+      "n_r": 9,
+      "seed": 0,
+      "max_mismatch": 1,
+      "style": "A",
+      "planted_offset": 2,
+      "M": 1,
+      "N": 4,
+      "k_opt": 1,
+      "counts": {
+        "qubits": 2,
+        "gates": 12,
+        "cswap": 0,
+        "ccx": 0,
+        "cz": 2,
+        "x": 6,
+        "depth": 8,
+        "t_count": 0
+      },
+      "theory_k_opt": 1.0,
+      "aer": {
+        "k": [
+          0,
+          1,
+          2
+        ],
+        "P": [
+          0.25,
+          1.0,
+          0.25
+        ],
+        "theory": [
+          0.24999999999999994,
+          1.0,
+          0.25000000000000033
+        ],
+        "time_s": 0.0014464170089922845,
+        "max_abs_dev": 3.3306690738754696e-16
+      },
+      "ddsim": {
+        "success": 1.0,
+        "shots": 4096,
+        "time_s": 0.0007424170034937561,
+        "qubits": 2,
+        "meta": {},
+        "k": 1,
+        "abs_dev_from_theory": 0.0
+      },
+      "quantum_per_read_s_at_1e6_T": 0.0
+    },
+    {
+      "n_q": 6,
+      "n_o": 2,
+      "n_r": 9,
+      "seed": 0,
+      "max_mismatch": 1,
+      "style": "B",
+      "planted_offset": 2,
+      "M": 1,
+      "N": 4,
+      "k_opt": 1,
+      "counts": {
+        "qubits": 30,
+        "gates": 172,
+        "cswap": 64,
+        "ccx": 68,
+        "cz": 8,
+        "x": 28,
+        "depth": 116,
+        "t_count": 924
+      },
+      "theory_k_opt": 1.0,
+      "aer": null,
+      "ddsim": {
+        "success": 1.0,
+        "shots": 4096,
+        "time_s": 0.0037632919993484393,
+        "qubits": 30,
+        "meta": {},
+        "k": 1,
+        "abs_dev_from_theory": 0.0
+      },
+      "quantum_per_read_s_at_1e6_T": 0.000924
+    },
+    {
+      "n_q": 6,
+      "n_o": 2,
+      "n_r": 9,
+      "seed": 1,
+      "max_mismatch": 0,
+      "style": "A",
+      "planted_offset": 1,
+      "M": 1,
+      "N": 4,
+      "k_opt": 1,
+      "counts": {
+        "qubits": 2,
+        "gates": 12,
+        "cswap": 0,
+        "ccx": 0,
+        "cz": 2,
+        "x": 6,
+        "depth": 8,
+        "t_count": 0
+      },
+      "theory_k_opt": 1.0,
+      "aer": {
+        "k": [
+          0,
+          1,
+          2
+        ],
+        "P": [
+          0.25,
+          0.9999999999999998,
+          0.24999999999999983
+        ],
+        "theory": [
+          0.24999999999999994,
+          1.0,
+          0.25000000000000033
+        ],
+        "time_s": 0.0013616670039482415,
+        "max_abs_dev": 4.996003610813204e-16
+      },
+      "ddsim": {
+        "success": 1.0,
+        "shots": 4096,
+        "time_s": 0.0007791249954607338,
+        "qubits": 2,
+        "meta": {},
+        "k": 1,
+        "abs_dev_from_theory": 0.0
+      },
+      "quantum_per_read_s_at_1e6_T": 0.0
+    },
+    {
+      "n_q": 6,
+      "n_o": 2,
+      "n_r": 9,
+      "seed": 1,
+      "max_mismatch": 0,
+      "style": "B",
+      "planted_offset": 1,
+      "M": 1,
+      "N": 4,
+      "k_opt": 1,
+      "counts": {
+        "qubits": 30,
+        "gates": 110,
+        "cswap": 64,
+        "ccx": 20,
+        "cz": 2,
+        "x": 20,
+        "depth": 61,
+        "t_count": 588
+      },
+      "theory_k_opt": 1.0,
+      "aer": null,
+      "ddsim": {
+        "success": 1.0,
+        "shots": 4096,
+        "time_s": 0.0027542500029085204,
+        "qubits": 30,
+        "meta": {},
+        "k": 1,
+        "abs_dev_from_theory": 0.0
+      },
+      "quantum_per_read_s_at_1e6_T": 0.000588
+    },
+    {
+      "n_q": 6,
+      "n_o": 2,
+      "n_r": 9,
+      "seed": 1,
+      "max_mismatch": 1,
+      "style": "A",
+      "planted_offset": 1,
+      "M": 1,
+      "N": 4,
+      "k_opt": 1,
+      "counts": {
+        "qubits": 2,
+        "gates": 12,
+        "cswap": 0,
+        "ccx": 0,
+        "cz": 2,
+        "x": 6,
+        "depth": 8,
+        "t_count": 0
+      },
+      "theory_k_opt": 1.0,
+      "aer": {
+        "k": [
+          0,
+          1,
+          2
+        ],
+        "P": [
+          0.25,
+          0.9999999999999998,
+          0.24999999999999983
+        ],
+        "theory": [
+          0.24999999999999994,
+          1.0,
+          0.25000000000000033
+        ],
+        "time_s": 0.001344208008958958,
+        "max_abs_dev": 4.996003610813204e-16
+      },
+      "ddsim": {
+        "success": 1.0,
+        "shots": 4096,
+        "time_s": 0.0007391249964712188,
+        "qubits": 2,
+        "meta": {},
+        "k": 1,
+        "abs_dev_from_theory": 0.0
+      },
+      "quantum_per_read_s_at_1e6_T": 0.0
+    },
+    {
+      "n_q": 6,
+      "n_o": 2,
+      "n_r": 9,
+      "seed": 1,
+      "max_mismatch": 1,
+      "style": "B",
+      "planted_offset": 1,
+      "M": 1,
+      "N": 4,
+      "k_opt": 1,
+      "counts": {
+        "qubits": 30,
+        "gates": 176,
+        "cswap": 64,
+        "ccx": 68,
+        "cz": 8,
+        "x": 32,
+        "depth": 118,
+        "t_count": 924
+      },
+      "theory_k_opt": 1.0,
+      "aer": null,
+      "ddsim": {
+        "success": 1.0,
+        "shots": 4096,
+        "time_s": 0.002816457999870181,
+        "qubits": 30,
+        "meta": {},
+        "k": 1,
+        "abs_dev_from_theory": 0.0
+      },
+      "quantum_per_read_s_at_1e6_T": 0.000924
+    },
+    {
+      "n_q": 6,
+      "n_o": 2,
+      "n_r": 9,
+      "seed": 2,
+      "max_mismatch": 0,
+      "style": "A",
+      "planted_offset": 0,
+      "M": 1,
+      "N": 4,
+      "k_opt": 1,
+      "counts": {
+        "qubits": 2,
+        "gates": 14,
+        "cswap": 0,
+        "ccx": 0,
+        "cz": 2,
+        "x": 8,
+        "depth": 8,
+        "t_count": 0
+      },
+      "theory_k_opt": 1.0,
+      "aer": {
+        "k": [
+          0,
+          1,
+          2
+        ],
+        "P": [
+          0.2500000000000001,
+          1.0,
+          0.24999999999999956
+        ],
+        "theory": [
+          0.24999999999999994,
+          1.0,
+          0.25000000000000033
+        ],
+        "time_s": 0.001414500002283603,
+        "max_abs_dev": 7.771561172376096e-16
+      },
+      "ddsim": {
+        "success": 1.0,
+        "shots": 4096,
+        "time_s": 0.0007844170031603426,
+        "qubits": 2,
+        "meta": {},
+        "k": 1,
+        "abs_dev_from_theory": 0.0
+      },
+      "quantum_per_read_s_at_1e6_T": 0.0
+    },
+    {
+      "n_q": 6,
+      "n_o": 2,
+      "n_r": 9,
+      "seed": 2,
+      "max_mismatch": 0,
+      "style": "B",
+      "planted_offset": 0,
+      "M": 1,
+      "N": 4,
+      "k_opt": 1,
+      "counts": {
+        "qubits": 30,
+        "gates": 110,
+        "cswap": 64,
+        "ccx": 20,
+        "cz": 2,
+        "x": 20,
+        "depth": 58,
+        "t_count": 588
+      },
+      "theory_k_opt": 1.0,
+      "aer": null,
+      "ddsim": {
+        "success": 1.0,
+        "shots": 4096,
+        "time_s": 0.0026095000066561624,
+        "qubits": 30,
+        "meta": {},
+        "k": 1,
+        "abs_dev_from_theory": 0.0
+      },
+      "quantum_per_read_s_at_1e6_T": 0.000588
+    },
+    {
+      "n_q": 6,
+      "n_o": 2,
+      "n_r": 9,
+      "seed": 2,
+      "max_mismatch": 1,
+      "style": "A",
+      "planted_offset": 0,
+      "M": 1,
+      "N": 4,
+      "k_opt": 1,
+      "counts": {
+        "qubits": 2,
+        "gates": 14,
+        "cswap": 0,
+        "ccx": 0,
+        "cz": 2,
+        "x": 8,
+        "depth": 8,
+        "t_count": 0
+      },
+      "theory_k_opt": 1.0,
+      "aer": {
+        "k": [
+          0,
+          1,
+          2
+        ],
+        "P": [
+          0.2500000000000001,
+          1.0,
+          0.24999999999999956
+        ],
+        "theory": [
+          0.24999999999999994,
+          1.0,
+          0.25000000000000033
+        ],
+        "time_s": 0.0013639590033562854,
+        "max_abs_dev": 7.771561172376096e-16
+      },
+      "ddsim": {
+        "success": 1.0,
+        "shots": 4096,
+        "time_s": 0.0007290409994311631,
+        "qubits": 2,
+        "meta": {},
+        "k": 1,
+        "abs_dev_from_theory": 0.0
+      },
+      "quantum_per_read_s_at_1e6_T": 0.0
+    },
+    {
+      "n_q": 6,
+      "n_o": 2,
+      "n_r": 9,
+      "seed": 2,
+      "max_mismatch": 1,
+      "style": "B",
+      "planted_offset": 0,
+      "M": 1,
+      "N": 4,
+      "k_opt": 1,
+      "counts": {
+        "qubits": 30,
+        "gates": 176,
+        "cswap": 64,
+        "ccx": 68,
+        "cz": 8,
+        "x": 32,
+        "depth": 116,
+        "t_count": 924
+      },
+      "theory_k_opt": 1.0,
+      "aer": null,
+      "ddsim": {
+        "success": 1.0,
+        "shots": 4096,
+        "time_s": 0.0028790840005967766,
+        "qubits": 30,
+        "meta": {},
+        "k": 1,
+        "abs_dev_from_theory": 0.0
+      },
+      "quantum_per_read_s_at_1e6_T": 0.000924
+    },
+    {
+      "n_q": 6,
+      "n_o": 3,
+      "n_r": 13,
+      "seed": 0,
+      "max_mismatch": 0,
+      "style": "A",
+      "planted_offset": 7,
+      "M": 1,
+      "N": 8,
+      "k_opt": 2,
+      "counts": {
+        "qubits": 4,
+        "gates": 18,
+        "cswap": 0,
+        "ccx": 4,
+        "cz": 2,
+        "x": 6,
+        "depth": 10,
+        "t_count": 28
+      },
+      "theory_k_opt": 0.9453124999999999,
+      "aer": {
+        "k": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "P": [
+          0.12499999999999994,
+          0.7812499999999997,
+          0.9453124999999998,
+          0.3300781250000002
+        ],
+        "theory": [
+          0.12500000000000003,
+          0.7812500000000001,
+          0.9453124999999999,
+          0.330078125
+        ],
+        "time_s": 0.002383708007982932,
+        "max_abs_dev": 4.440892098500626e-16
+      },
+      "ddsim": {
+        "success": 0.942626953125,
+        "shots": 4096,
+        "time_s": 0.0009589999972376972,
+        "qubits": 4,
+        "meta": {},
+        "k": 2,
+        "abs_dev_from_theory": 0.002685546874999889
+      },
+      "quantum_per_read_s_at_1e6_T": 5.6e-05
+    },
+    {
+      "n_q": 6,
+      "n_o": 3,
+      "n_r": 13,
+      "seed": 0,
+      "max_mismatch": 0,
+      "style": "B",
+      "planted_offset": 7,
+      "M": 1,
+      "N": 8,
+      "k_opt": 2,
+      "counts": {
+        "qubits": 39,
+        "gates": 200,
+        "cswap": 144,
+        "ccx": 22,
+        "cz": 2,
+        "x": 26,
+        "depth": 114,
+        "t_count": 1162
+      },
+      "theory_k_opt": 0.9453124999999999,
+      "aer": null,
+      "ddsim": {
+        "success": 0.94482421875,
+        "shots": 4096,
+        "time_s": 0.005821333994390443,
+        "qubits": 39,
+        "meta": {},
+        "k": 2,
+        "abs_dev_from_theory": 0.000488281249999889
+      },
+      "quantum_per_read_s_at_1e6_T": 0.002324
+    },
+    {
+      "n_q": 6,
+      "n_o": 3,
+      "n_r": 13,
+      "seed": 0,
+      "max_mismatch": 1,
+      "style": "A",
+      "planted_offset": 7,
+      "M": 1,
+      "N": 8,
+      "k_opt": 2,
+      "counts": {
+        "qubits": 4,
+        "gates": 18,
+        "cswap": 0,
+        "ccx": 4,
+        "cz": 2,
+        "x": 6,
+        "depth": 10,
+        "t_count": 28
+      },
+      "theory_k_opt": 0.9453124999999999,
+      "aer": {
+        "k": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "P": [
+          0.12499999999999994,
+          0.7812499999999997,
+          0.9453124999999998,
+          0.3300781250000002
+        ],
+        "theory": [
+          0.12500000000000003,
+          0.7812500000000001,
+          0.9453124999999999,
+          0.330078125
+        ],
+        "time_s": 0.0027872500068042427,
+        "max_abs_dev": 4.440892098500626e-16
+      },
+      "ddsim": {
+        "success": 0.942626953125,
+        "shots": 4096,
+        "time_s": 0.0011332919966662303,
+        "qubits": 4,
+        "meta": {},
+        "k": 2,
+        "abs_dev_from_theory": 0.002685546874999889
+      },
+      "quantum_per_read_s_at_1e6_T": 5.6e-05
+    },
+    {
+      "n_q": 6,
+      "n_o": 3,
+      "n_r": 13,
+      "seed": 0,
+      "max_mismatch": 1,
+      "style": "B",
+      "planted_offset": 7,
+      "M": 1,
+      "N": 8,
+      "k_opt": 2,
+      "counts": {
+        "qubits": 39,
+        "gates": 266,
+        "cswap": 144,
+        "ccx": 70,
+        "cz": 8,
+        "x": 38,
+        "depth": 171,
+        "t_count": 1498
+      },
+      "theory_k_opt": 0.9453124999999999,
+      "aer": null,
+      "ddsim": {
+        "success": 0.94482421875,
+        "shots": 4096,
+        "time_s": 0.005749749994720332,
+        "qubits": 39,
+        "meta": {},
+        "k": 2,
+        "abs_dev_from_theory": 0.000488281249999889
+      },
+      "quantum_per_read_s_at_1e6_T": 0.002996
+    },
+    {
+      "n_q": 6,
+      "n_o": 3,
+      "n_r": 13,
+      "seed": 1,
+      "max_mismatch": 0,
+      "style": "A",
+      "planted_offset": 0,
+      "M": 1,
+      "N": 8,
+      "k_opt": 2,
+      "counts": {
+        "qubits": 4,
+        "gates": 24,
+        "cswap": 0,
+        "ccx": 4,
+        "cz": 2,
+        "x": 12,
+        "depth": 12,
+        "t_count": 28
+      },
+      "theory_k_opt": 0.9453124999999999,
+      "aer": {
+        "k": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "P": [
+          0.12500000000000006,
+          0.7812500000000001,
+          0.9453124999999998,
+          0.33007812499999933
+        ],
+        "theory": [
+          0.12500000000000003,
+          0.7812500000000001,
+          0.9453124999999999,
+          0.330078125
+        ],
+        "time_s": 0.0027898749976884574,
+        "max_abs_dev": 6.661338147750939e-16
+      },
+      "ddsim": {
+        "success": 0.945556640625,
+        "shots": 4096,
+        "time_s": 0.0009567910019541159,
+        "qubits": 4,
+        "meta": {},
+        "k": 2,
+        "abs_dev_from_theory": 0.000244140625000111
+      },
+      "quantum_per_read_s_at_1e6_T": 5.6e-05
+    },
+    {
+      "n_q": 6,
+      "n_o": 3,
+      "n_r": 13,
+      "seed": 1,
+      "max_mismatch": 0,
+      "style": "B",
+      "planted_offset": 0,
+      "M": 1,
+      "N": 8,
+      "k_opt": 2,
+      "counts": {
+        "qubits": 39,
+        "gates": 204,
+        "cswap": 144,
+        "ccx": 22,
+        "cz": 2,
+        "x": 30,
+        "depth": 116,
+        "t_count": 1162
+      },
+      "theory_k_opt": 0.9453124999999999,
+      "aer": null,
+      "ddsim": {
+        "success": 0.946533203125,
+        "shots": 4096,
+        "time_s": 0.005132582999067381,
+        "qubits": 39,
+        "meta": {},
+        "k": 2,
+        "abs_dev_from_theory": 0.001220703125000111
+      },
+      "quantum_per_read_s_at_1e6_T": 0.002324
+    },
+    {
+      "n_q": 6,
+      "n_o": 3,
+      "n_r": 13,
+      "seed": 1,
+      "max_mismatch": 1,
+      "style": "A",
+      "planted_offset": 0,
+      "M": 1,
+      "N": 8,
+      "k_opt": 2,
+      "counts": {
+        "qubits": 4,
+        "gates": 24,
+        "cswap": 0,
+        "ccx": 4,
+        "cz": 2,
+        "x": 12,
+        "depth": 12,
+        "t_count": 28
+      },
+      "theory_k_opt": 0.9453124999999999,
+      "aer": {
+        "k": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "P": [
+          0.12500000000000006,
+          0.7812500000000001,
+          0.9453124999999998,
+          0.33007812499999933
+        ],
+        "theory": [
+          0.12500000000000003,
+          0.7812500000000001,
+          0.9453124999999999,
+          0.330078125
+        ],
+        "time_s": 0.0030359160009538755,
+        "max_abs_dev": 6.661338147750939e-16
+      },
+      "ddsim": {
+        "success": 0.945556640625,
+        "shots": 4096,
+        "time_s": 0.0009406669996678829,
+        "qubits": 4,
+        "meta": {},
+        "k": 2,
+        "abs_dev_from_theory": 0.000244140625000111
+      },
+      "quantum_per_read_s_at_1e6_T": 5.6e-05
+    },
+    {
+      "n_q": 6,
+      "n_o": 3,
+      "n_r": 13,
+      "seed": 1,
+      "max_mismatch": 1,
+      "style": "B",
+      "planted_offset": 0,
+      "M": 1,
+      "N": 8,
+      "k_opt": 2,
+      "counts": {
+        "qubits": 39,
+        "gates": 270,
+        "cswap": 144,
+        "ccx": 70,
+        "cz": 8,
+        "x": 42,
+        "depth": 173,
+        "t_count": 1498
+      },
+      "theory_k_opt": 0.9453124999999999,
+      "aer": null,
+      "ddsim": {
+        "success": 0.946533203125,
+        "shots": 4096,
+        "time_s": 0.0056288329942617565,
+        "qubits": 39,
+        "meta": {},
+        "k": 2,
+        "abs_dev_from_theory": 0.001220703125000111
+      },
+      "quantum_per_read_s_at_1e6_T": 0.002996
+    },
+    {
+      "n_q": 6,
+      "n_o": 3,
+      "n_r": 13,
+      "seed": 2,
+      "max_mismatch": 0,
+      "style": "A",
+      "planted_offset": 5,
+      "M": 1,
+      "N": 8,
+      "k_opt": 2,
+      "counts": {
+        "qubits": 4,
+        "gates": 20,
+        "cswap": 0,
+        "ccx": 4,
+        "cz": 2,
+        "x": 8,
+        "depth": 12,
+        "t_count": 28
+      },
+      "theory_k_opt": 0.9453124999999999,
+      "aer": {
+        "k": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "P": [
+          0.12499999999999997,
+          0.7812499999999999,
+          0.9453124999999998,
+          0.3300781250000001
+        ],
+        "theory": [
+          0.12500000000000003,
+          0.7812500000000001,
+          0.9453124999999999,
+          0.330078125
+        ],
+        "time_s": 0.002578416999313049,
+        "max_abs_dev": 2.220446049250313e-16
+      },
+      "ddsim": {
+        "success": 0.941162109375,
+        "shots": 4096,
+        "time_s": 0.0008886669966159388,
+        "qubits": 4,
+        "meta": {},
+        "k": 2,
+        "abs_dev_from_theory": 0.004150390624999889
+      },
+      "quantum_per_read_s_at_1e6_T": 5.6e-05
+    },
+    {
+      "n_q": 6,
+      "n_o": 3,
+      "n_r": 13,
+      "seed": 2,
+      "max_mismatch": 0,
+      "style": "B",
+      "planted_offset": 5,
+      "M": 1,
+      "N": 8,
+      "k_opt": 2,
+      "counts": {
+        "qubits": 39,
+        "gates": 212,
+        "cswap": 144,
+        "ccx": 22,
+        "cz": 2,
+        "x": 38,
+        "depth": 114,
+        "t_count": 1162
+      },
+      "theory_k_opt": 0.9453124999999999,
+      "aer": null,
+      "ddsim": {
+        "success": 0.943359375,
+        "shots": 4096,
+        "time_s": 0.005587291991105303,
+        "qubits": 39,
+        "meta": {},
+        "k": 2,
+        "abs_dev_from_theory": 0.001953124999999889
+      },
+      "quantum_per_read_s_at_1e6_T": 0.002324
+    },
+    {
+      "n_q": 6,
+      "n_o": 3,
+      "n_r": 13,
+      "seed": 2,
+      "max_mismatch": 1,
+      "style": "A",
+      "planted_offset": 5,
+      "M": 1,
+      "N": 8,
+      "k_opt": 2,
+      "counts": {
+        "qubits": 4,
+        "gates": 20,
+        "cswap": 0,
+        "ccx": 4,
+        "cz": 2,
+        "x": 8,
+        "depth": 12,
+        "t_count": 28
+      },
+      "theory_k_opt": 0.9453124999999999,
+      "aer": {
+        "k": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "P": [
+          0.12499999999999997,
+          0.7812499999999999,
+          0.9453124999999998,
+          0.3300781250000001
+        ],
+        "theory": [
+          0.12500000000000003,
+          0.7812500000000001,
+          0.9453124999999999,
+          0.330078125
+        ],
+        "time_s": 0.0022861250035930425,
+        "max_abs_dev": 2.220446049250313e-16
+      },
+      "ddsim": {
+        "success": 0.941162109375,
+        "shots": 4096,
+        "time_s": 0.0008859579975251108,
+        "qubits": 4,
+        "meta": {},
+        "k": 2,
+        "abs_dev_from_theory": 0.004150390624999889
+      },
+      "quantum_per_read_s_at_1e6_T": 5.6e-05
+    },
+    {
+      "n_q": 6,
+      "n_o": 3,
+      "n_r": 13,
+      "seed": 2,
+      "max_mismatch": 1,
+      "style": "B",
+      "planted_offset": 5,
+      "M": 1,
+      "N": 8,
+      "k_opt": 2,
+      "counts": {
+        "qubits": 39,
+        "gates": 278,
+        "cswap": 144,
+        "ccx": 70,
+        "cz": 8,
+        "x": 50,
+        "depth": 171,
+        "t_count": 1498
+      },
+      "theory_k_opt": 0.9453124999999999,
+      "aer": null,
+      "ddsim": {
+        "success": 0.943359375,
+        "shots": 4096,
+        "time_s": 0.005734958001994528,
+        "qubits": 39,
+        "meta": {},
+        "k": 2,
+        "abs_dev_from_theory": 0.001953124999999889
+      },
+      "quantum_per_read_s_at_1e6_T": 0.002996
+    },
+    {
+      "n_q": 8,
+      "n_o": 2,
+      "n_r": 11,
+      "seed": 0,
+      "max_mismatch": 0,
+      "style": "A",
+      "planted_offset": 3,
+      "M": 1,
+      "N": 4,
+      "k_opt": 1,
+      "counts": {
+        "qubits": 2,
+        "gates": 10,
+        "cswap": 0,
+        "ccx": 0,
+        "cz": 2,
+        "x": 4,
+        "depth": 6,
+        "t_count": 0
+      },
+      "theory_k_opt": 1.0,
+      "aer": {
+        "k": [
+          0,
+          1,
+          2
+        ],
+        "P": [
+          0.2499999999999999,
+          1.0,
+          0.25000000000000033
+        ],
+        "theory": [
+          0.24999999999999994,
+          1.0,
+          0.25000000000000033
+        ],
+        "time_s": 0.0011402920063119382,
+        "max_abs_dev": 5.551115123125783e-17
+      },
+      "ddsim": {
+        "success": 1.0,
+        "shots": 4096,
+        "time_s": 0.0006813329964643344,
+        "qubits": 2,
+        "meta": {},
+        "k": 1,
+        "abs_dev_from_theory": 0.0
+      },
+      "quantum_per_read_s_at_1e6_T": 0.0
+    },
+    {
+      "n_q": 8,
+      "n_o": 2,
+      "n_r": 11,
+      "seed": 0,
+      "max_mismatch": 0,
+      "style": "B",
+      "planted_offset": 3,
+      "M": 1,
+      "N": 4,
+      "k_opt": 1,
+      "counts": {
+        "qubits": 38,
+        "gates": 142,
+        "cswap": 80,
+        "ccx": 28,
+        "cz": 2,
+        "x": 28,
+        "depth": 71,
+        "t_count": 756
+      },
+      "theory_k_opt": 1.0,
+      "aer": null,
+      "ddsim": {
+        "success": 1.0,
+        "shots": 4096,
+        "time_s": 0.003371625003637746,
+        "qubits": 38,
+        "meta": {},
+        "k": 1,
+        "abs_dev_from_theory": 0.0
+      },
+      "quantum_per_read_s_at_1e6_T": 0.000756
+    },
+    {
+      "n_q": 8,
+      "n_o": 2,
+      "n_r": 11,
+      "seed": 0,
+      "max_mismatch": 1,
+      "style": "A",
+      "planted_offset": 3,
+      "M": 1,
+      "N": 4,
+      "k_opt": 1,
+      "counts": {
+        "qubits": 2,
+        "gates": 10,
+        "cswap": 0,
+        "ccx": 0,
+        "cz": 2,
+        "x": 4,
+        "depth": 6,
+        "t_count": 0
+      },
+      "theory_k_opt": 1.0,
+      "aer": {
+        "k": [
+          0,
+          1,
+          2
+        ],
+        "P": [
+          0.2499999999999999,
+          1.0,
+          0.25000000000000033
+        ],
+        "theory": [
+          0.24999999999999994,
+          1.0,
+          0.25000000000000033
+        ],
+        "time_s": 0.0011582080041989684,
+        "max_abs_dev": 5.551115123125783e-17
+      },
+      "ddsim": {
+        "success": 1.0,
+        "shots": 4096,
+        "time_s": 0.0007123749965103343,
+        "qubits": 2,
+        "meta": {},
+        "k": 1,
+        "abs_dev_from_theory": 0.0
+      },
+      "quantum_per_read_s_at_1e6_T": 0.0
+    },
+    {
+      "n_q": 8,
+      "n_o": 2,
+      "n_r": 11,
+      "seed": 0,
+      "max_mismatch": 1,
+      "style": "B",
+      "planted_offset": 3,
+      "M": 1,
+      "N": 4,
+      "k_opt": 1,
+      "counts": {
+        "qubits": 38,
+        "gates": 262,
+        "cswap": 80,
+        "ccx": 124,
+        "cz": 10,
+        "x": 44,
+        "depth": 178,
+        "t_count": 1428
+      },
+      "theory_k_opt": 1.0,
+      "aer": null,
+      "ddsim": {
+        "success": 1.0,
+        "shots": 4096,
+        "time_s": 0.0034623750107130036,
+        "qubits": 38,
+        "meta": {},
+        "k": 1,
+        "abs_dev_from_theory": 0.0
+      },
+      "quantum_per_read_s_at_1e6_T": 0.001428
+    },
+    {
+      "n_q": 8,
+      "n_o": 2,
+      "n_r": 11,
+      "seed": 1,
+      "max_mismatch": 0,
+      "style": "A",
+      "planted_offset": 0,
+      "M": 1,
+      "N": 4,
+      "k_opt": 1,
+      "counts": {
+        "qubits": 2,
+        "gates": 14,
+        "cswap": 0,
+        "ccx": 0,
+        "cz": 2,
+        "x": 8,
+        "depth": 8,
+        "t_count": 0
+      },
+      "theory_k_opt": 1.0,
+      "aer": {
+        "k": [
+          0,
+          1,
+          2
+        ],
+        "P": [
+          0.2500000000000001,
+          1.0,
+          0.24999999999999956
+        ],
+        "theory": [
+          0.24999999999999994,
+          1.0,
+          0.25000000000000033
+        ],
+        "time_s": 0.001163082997663878,
+        "max_abs_dev": 7.771561172376096e-16
+      },
+      "ddsim": {
+        "success": 1.0,
+        "shots": 4096,
+        "time_s": 0.000681416000588797,
+        "qubits": 2,
+        "meta": {},
+        "k": 1,
+        "abs_dev_from_theory": 0.0
+      },
+      "quantum_per_read_s_at_1e6_T": 0.0
+    },
+    {
+      "n_q": 8,
+      "n_o": 2,
+      "n_r": 11,
+      "seed": 1,
+      "max_mismatch": 0,
+      "style": "B",
+      "planted_offset": 0,
+      "M": 1,
+      "N": 4,
+      "k_opt": 1,
+      "counts": {
+        "qubits": 38,
+        "gates": 150,
+        "cswap": 80,
+        "ccx": 28,
+        "cz": 2,
+        "x": 36,
+        "depth": 73,
+        "t_count": 756
+      },
+      "theory_k_opt": 1.0,
+      "aer": null,
+      "ddsim": {
+        "success": 1.0,
+        "shots": 4096,
+        "time_s": 0.0030704170058015734,
+        "qubits": 38,
+        "meta": {},
+        "k": 1,
+        "abs_dev_from_theory": 0.0
+      },
+      "quantum_per_read_s_at_1e6_T": 0.000756
+    },
+    {
+      "n_q": 8,
+      "n_o": 2,
+      "n_r": 11,
+      "seed": 1,
+      "max_mismatch": 1,
+      "style": "A",
+      "planted_offset": 0,
+      "M": 1,
+      "N": 4,
+      "k_opt": 1,
+      "counts": {
+        "qubits": 2,
+        "gates": 14,
+        "cswap": 0,
+        "ccx": 0,
+        "cz": 2,
+        "x": 8,
+        "depth": 8,
+        "t_count": 0
+      },
+      "theory_k_opt": 1.0,
+      "aer": {
+        "k": [
+          0,
+          1,
+          2
+        ],
+        "P": [
+          0.2500000000000001,
+          1.0,
+          0.24999999999999956
+        ],
+        "theory": [
+          0.24999999999999994,
+          1.0,
+          0.25000000000000033
+        ],
+        "time_s": 0.0012290830054553226,
+        "max_abs_dev": 7.771561172376096e-16
+      },
+      "ddsim": {
+        "success": 1.0,
+        "shots": 4096,
+        "time_s": 0.0007006250089034438,
+        "qubits": 2,
+        "meta": {},
+        "k": 1,
+        "abs_dev_from_theory": 0.0
+      },
+      "quantum_per_read_s_at_1e6_T": 0.0
+    },
+    {
+      "n_q": 8,
+      "n_o": 2,
+      "n_r": 11,
+      "seed": 1,
+      "max_mismatch": 1,
+      "style": "B",
+      "planted_offset": 0,
+      "M": 1,
+      "N": 4,
+      "k_opt": 1,
+      "counts": {
+        "qubits": 38,
+        "gates": 270,
+        "cswap": 80,
+        "ccx": 124,
+        "cz": 10,
+        "x": 52,
+        "depth": 180,
+        "t_count": 1428
+      },
+      "theory_k_opt": 1.0,
+      "aer": null,
+      "ddsim": {
+        "success": 1.0,
+        "shots": 4096,
+        "time_s": 0.003337000001920387,
+        "qubits": 38,
+        "meta": {},
+        "k": 1,
+        "abs_dev_from_theory": 0.0
+      },
+      "quantum_per_read_s_at_1e6_T": 0.001428
+    },
+    {
+      "n_q": 8,
+      "n_o": 2,
+      "n_r": 11,
+      "seed": 2,
+      "max_mismatch": 0,
+      "style": "A",
+      "planted_offset": 2,
+      "M": 1,
+      "N": 4,
+      "k_opt": 1,
+      "counts": {
+        "qubits": 2,
+        "gates": 12,
+        "cswap": 0,
+        "ccx": 0,
+        "cz": 2,
+        "x": 6,
+        "depth": 8,
+        "t_count": 0
+      },
+      "theory_k_opt": 1.0,
+      "aer": {
+        "k": [
+          0,
+          1,
+          2
+        ],
+        "P": [
+          0.25,
+          1.0,
+          0.25
+        ],
+        "theory": [
+          0.24999999999999994,
+          1.0,
+          0.25000000000000033
+        ],
+        "time_s": 0.0013086670078337193,
+        "max_abs_dev": 3.3306690738754696e-16
+      },
+      "ddsim": {
+        "success": 1.0,
+        "shots": 4096,
+        "time_s": 0.0009389170008944348,
+        "qubits": 2,
+        "meta": {},
+        "k": 1,
+        "abs_dev_from_theory": 0.0
+      },
+      "quantum_per_read_s_at_1e6_T": 0.0
+    },
+    {
+      "n_q": 8,
+      "n_o": 2,
+      "n_r": 11,
+      "seed": 2,
+      "max_mismatch": 0,
+      "style": "B",
+      "planted_offset": 2,
+      "M": 1,
+      "N": 4,
+      "k_opt": 1,
+      "counts": {
+        "qubits": 38,
+        "gates": 154,
+        "cswap": 80,
+        "ccx": 28,
+        "cz": 2,
+        "x": 40,
+        "depth": 73,
+        "t_count": 756
+      },
+      "theory_k_opt": 1.0,
+      "aer": null,
+      "ddsim": {
+        "success": 1.0,
+        "shots": 4096,
+        "time_s": 0.003400540997972712,
+        "qubits": 38,
+        "meta": {},
+        "k": 1,
+        "abs_dev_from_theory": 0.0
+      },
+      "quantum_per_read_s_at_1e6_T": 0.000756
+    },
+    {
+      "n_q": 8,
+      "n_o": 2,
+      "n_r": 11,
+      "seed": 2,
+      "max_mismatch": 1,
+      "style": "A",
+      "planted_offset": 2,
+      "M": 1,
+      "N": 4,
+      "k_opt": 1,
+      "counts": {
+        "qubits": 2,
+        "gates": 12,
+        "cswap": 0,
+        "ccx": 0,
+        "cz": 2,
+        "x": 6,
+        "depth": 8,
+        "t_count": 0
+      },
+      "theory_k_opt": 1.0,
+      "aer": {
+        "k": [
+          0,
+          1,
+          2
+        ],
+        "P": [
+          0.25,
+          1.0,
+          0.25
+        ],
+        "theory": [
+          0.24999999999999994,
+          1.0,
+          0.25000000000000033
+        ],
+        "time_s": 0.0012116669968236238,
+        "max_abs_dev": 3.3306690738754696e-16
+      },
+      "ddsim": {
+        "success": 1.0,
+        "shots": 4096,
+        "time_s": 0.0007376659923465922,
+        "qubits": 2,
+        "meta": {},
+        "k": 1,
+        "abs_dev_from_theory": 0.0
+      },
+      "quantum_per_read_s_at_1e6_T": 0.0
+    },
+    {
+      "n_q": 8,
+      "n_o": 2,
+      "n_r": 11,
+      "seed": 2,
+      "max_mismatch": 1,
+      "style": "B",
+      "planted_offset": 2,
+      "M": 1,
+      "N": 4,
+      "k_opt": 1,
+      "counts": {
+        "qubits": 38,
+        "gates": 274,
+        "cswap": 80,
+        "ccx": 124,
+        "cz": 10,
+        "x": 56,
+        "depth": 180,
+        "t_count": 1428
+      },
+      "theory_k_opt": 1.0,
+      "aer": null,
+      "ddsim": {
+        "success": 1.0,
+        "shots": 4096,
+        "time_s": 0.0034832910023396835,
+        "qubits": 38,
+        "meta": {},
+        "k": 1,
+        "abs_dev_from_theory": 0.0
+      },
+      "quantum_per_read_s_at_1e6_T": 0.001428
+    },
+    {
+      "n_q": 8,
+      "n_o": 3,
+      "n_r": 15,
+      "seed": 0,
+      "max_mismatch": 0,
+      "style": "A",
+      "planted_offset": 0,
+      "M": 1,
+      "N": 8,
+      "k_opt": 2,
+      "counts": {
+        "qubits": 4,
+        "gates": 24,
+        "cswap": 0,
+        "ccx": 4,
+        "cz": 2,
+        "x": 12,
+        "depth": 12,
+        "t_count": 28
+      },
+      "theory_k_opt": 0.9453124999999999,
+      "aer": {
+        "k": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "P": [
+          0.12500000000000006,
+          0.7812500000000001,
+          0.9453124999999998,
+          0.33007812499999933
+        ],
+        "theory": [
+          0.12500000000000003,
+          0.7812500000000001,
+          0.9453124999999999,
+          0.330078125
+        ],
+        "time_s": 0.0029377079918049276,
+        "max_abs_dev": 6.661338147750939e-16
+      },
+      "ddsim": {
+        "success": 0.945556640625,
+        "shots": 4096,
+        "time_s": 0.0009185000089928508,
+        "qubits": 4,
+        "meta": {},
+        "k": 2,
+        "abs_dev_from_theory": 0.000244140625000111
+      },
+      "quantum_per_read_s_at_1e6_T": 5.6e-05
+    },
+    {
+      "n_q": 8,
+      "n_o": 3,
+      "n_r": 15,
+      "seed": 0,
+      "max_mismatch": 0,
+      "style": "B",
+      "planted_offset": 0,
+      "M": 1,
+      "N": 8,
+      "k_opt": 2,
+      "counts": {
+        "qubits": 47,
+        "gates": 236,
+        "cswap": 168,
+        "ccx": 30,
+        "cz": 2,
+        "x": 30,
+        "depth": 130,
+        "t_count": 1386
+      },
+      "theory_k_opt": 0.9453124999999999,
+      "aer": null,
+      "ddsim": {
+        "success": 0.947265625,
+        "shots": 4096,
+        "time_s": 0.0066950000036740676,
+        "qubits": 47,
+        "meta": {},
+        "k": 2,
+        "abs_dev_from_theory": 0.001953125000000111
+      },
+      "quantum_per_read_s_at_1e6_T": 0.002772
+    },
+    {
+      "n_q": 8,
+      "n_o": 3,
+      "n_r": 15,
+      "seed": 0,
+      "max_mismatch": 1,
+      "style": "A",
+      "planted_offset": 0,
+      "M": 1,
+      "N": 8,
+      "k_opt": 2,
+      "counts": {
+        "qubits": 4,
+        "gates": 24,
+        "cswap": 0,
+        "ccx": 4,
+        "cz": 2,
+        "x": 12,
+        "depth": 12,
+        "t_count": 28
+      },
+      "theory_k_opt": 0.9453124999999999,
+      "aer": {
+        "k": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "P": [
+          0.12500000000000006,
+          0.7812500000000001,
+          0.9453124999999998,
+          0.33007812499999933
+        ],
+        "theory": [
+          0.12500000000000003,
+          0.7812500000000001,
+          0.9453124999999999,
+          0.330078125
+        ],
+        "time_s": 0.002536292013246566,
+        "max_abs_dev": 6.661338147750939e-16
+      },
+      "ddsim": {
+        "success": 0.945556640625,
+        "shots": 4096,
+        "time_s": 0.001155874997493811,
+        "qubits": 4,
+        "meta": {},
+        "k": 2,
+        "abs_dev_from_theory": 0.000244140625000111
+      },
+      "quantum_per_read_s_at_1e6_T": 5.6e-05
+    },
+    {
+      "n_q": 8,
+      "n_o": 3,
+      "n_r": 15,
+      "seed": 0,
+      "max_mismatch": 1,
+      "style": "B",
+      "planted_offset": 0,
+      "M": 1,
+      "N": 8,
+      "k_opt": 2,
+      "counts": {
+        "qubits": 47,
+        "gates": 356,
+        "cswap": 168,
+        "ccx": 126,
+        "cz": 10,
+        "x": 46,
+        "depth": 237,
+        "t_count": 2058
+      },
+      "theory_k_opt": 0.9453124999999999,
+      "aer": null,
+      "ddsim": {
+        "success": 0.947265625,
+        "shots": 4096,
+        "time_s": 0.007881792000262067,
+        "qubits": 47,
+        "meta": {},
+        "k": 2,
+        "abs_dev_from_theory": 0.001953125000000111
+      },
+      "quantum_per_read_s_at_1e6_T": 0.004116
+    },
+    {
+      "n_q": 8,
+      "n_o": 3,
+      "n_r": 15,
+      "seed": 1,
+      "max_mismatch": 0,
+      "style": "A",
+      "planted_offset": 4,
+      "M": 1,
+      "N": 8,
+      "k_opt": 2,
+      "counts": {
+        "qubits": 4,
+        "gates": 22,
+        "cswap": 0,
+        "ccx": 4,
+        "cz": 2,
+        "x": 10,
+        "depth": 12,
+        "t_count": 28
+      },
+      "theory_k_opt": 0.9453124999999999,
+      "aer": {
+        "k": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "P": [
+          0.12500000000000003,
+          0.7812499999999999,
+          0.9453124999999993,
+          0.3300781249999996
+        ],
+        "theory": [
+          0.12500000000000003,
+          0.7812500000000001,
+          0.9453124999999999,
+          0.330078125
+        ],
+        "time_s": 0.0024969160003820434,
+        "max_abs_dev": 5.551115123125783e-16
+      },
+      "ddsim": {
+        "success": 0.937744140625,
+        "shots": 4096,
+        "time_s": 0.0009554999996908009,
+        "qubits": 4,
+        "meta": {},
+        "k": 2,
+        "abs_dev_from_theory": 0.007568359374999889
+      },
+      "quantum_per_read_s_at_1e6_T": 5.6e-05
+    },
+    {
+      "n_q": 8,
+      "n_o": 3,
+      "n_r": 15,
+      "seed": 1,
+      "max_mismatch": 0,
+      "style": "B",
+      "planted_offset": 4,
+      "M": 1,
+      "N": 8,
+      "k_opt": 2,
+      "counts": {
+        "qubits": 47,
+        "gates": 240,
+        "cswap": 168,
+        "ccx": 30,
+        "cz": 2,
+        "x": 34,
+        "depth": 132,
+        "t_count": 1386
+      },
+      "theory_k_opt": 0.9453124999999999,
+      "aer": null,
+      "ddsim": {
+        "success": 0.943603515625,
+        "shots": 4096,
+        "time_s": 0.006699332996504381,
+        "qubits": 47,
+        "meta": {},
+        "k": 2,
+        "abs_dev_from_theory": 0.001708984374999889
+      },
+      "quantum_per_read_s_at_1e6_T": 0.002772
+    },
+    {
+      "n_q": 8,
+      "n_o": 3,
+      "n_r": 15,
+      "seed": 1,
+      "max_mismatch": 1,
+      "style": "A",
+      "planted_offset": 4,
+      "M": 1,
+      "N": 8,
+      "k_opt": 2,
+      "counts": {
+        "qubits": 4,
+        "gates": 22,
+        "cswap": 0,
+        "ccx": 4,
+        "cz": 2,
+        "x": 10,
+        "depth": 12,
+        "t_count": 28
+      },
+      "theory_k_opt": 0.9453124999999999,
+      "aer": {
+        "k": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "P": [
+          0.12500000000000003,
+          0.7812499999999999,
+          0.9453124999999993,
+          0.3300781249999996
+        ],
+        "theory": [
+          0.12500000000000003,
+          0.7812500000000001,
+          0.9453124999999999,
+          0.330078125
+        ],
+        "time_s": 0.0024338750081369653,
+        "max_abs_dev": 5.551115123125783e-16
+      },
+      "ddsim": {
+        "success": 0.937744140625,
+        "shots": 4096,
+        "time_s": 0.0008825410041026771,
+        "qubits": 4,
+        "meta": {},
+        "k": 2,
+        "abs_dev_from_theory": 0.007568359374999889
+      },
+      "quantum_per_read_s_at_1e6_T": 5.6e-05
+    },
+    {
+      "n_q": 8,
+      "n_o": 3,
+      "n_r": 15,
+      "seed": 1,
+      "max_mismatch": 1,
+      "style": "B",
+      "planted_offset": 4,
+      "M": 1,
+      "N": 8,
+      "k_opt": 2,
+      "counts": {
+        "qubits": 47,
+        "gates": 360,
+        "cswap": 168,
+        "ccx": 126,
+        "cz": 10,
+        "x": 50,
+        "depth": 239,
+        "t_count": 2058
+      },
+      "theory_k_opt": 0.9453124999999999,
+      "aer": null,
+      "ddsim": {
+        "success": 0.943603515625,
+        "shots": 4096,
+        "time_s": 0.007831709008314647,
+        "qubits": 47,
+        "meta": {},
+        "k": 2,
+        "abs_dev_from_theory": 0.001708984374999889
+      },
+      "quantum_per_read_s_at_1e6_T": 0.004116
+    },
+    {
+      "n_q": 8,
+      "n_o": 3,
+      "n_r": 15,
+      "seed": 2,
+      "max_mismatch": 0,
+      "style": "A",
+      "planted_offset": 1,
+      "M": 1,
+      "N": 8,
+      "k_opt": 2,
+      "counts": {
+        "qubits": 4,
+        "gates": 22,
+        "cswap": 0,
+        "ccx": 4,
+        "cz": 2,
+        "x": 10,
+        "depth": 12,
+        "t_count": 28
+      },
+      "theory_k_opt": 0.9453124999999999,
+      "aer": {
+        "k": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "P": [
+          0.12500000000000003,
+          0.7812500000000001,
+          0.9453124999999998,
+          0.3300781249999997
+        ],
+        "theory": [
+          0.12500000000000003,
+          0.7812500000000001,
+          0.9453124999999999,
+          0.330078125
+        ],
+        "time_s": 0.0025660410028649494,
+        "max_abs_dev": 2.7755575615628914e-16
+      },
+      "ddsim": {
+        "success": 0.94921875,
+        "shots": 4096,
+        "time_s": 0.0008887500007404014,
+        "qubits": 4,
+        "meta": {},
+        "k": 2,
+        "abs_dev_from_theory": 0.003906250000000111
+      },
+      "quantum_per_read_s_at_1e6_T": 5.6e-05
+    },
+    {
+      "n_q": 8,
+      "n_o": 3,
+      "n_r": 15,
+      "seed": 2,
+      "max_mismatch": 0,
+      "style": "B",
+      "planted_offset": 1,
+      "M": 1,
+      "N": 8,
+      "k_opt": 2,
+      "counts": {
+        "qubits": 47,
+        "gates": 252,
+        "cswap": 168,
+        "ccx": 30,
+        "cz": 2,
+        "x": 46,
+        "depth": 132,
+        "t_count": 1386
+      },
+      "theory_k_opt": 0.9453124999999999,
+      "aer": null,
+      "ddsim": {
+        "success": 0.94873046875,
+        "shots": 4096,
+        "time_s": 0.006845709009212442,
+        "qubits": 47,
+        "meta": {},
+        "k": 2,
+        "abs_dev_from_theory": 0.003417968750000111
+      },
+      "quantum_per_read_s_at_1e6_T": 0.002772
+    },
+    {
+      "n_q": 8,
+      "n_o": 3,
+      "n_r": 15,
+      "seed": 2,
+      "max_mismatch": 1,
+      "style": "A",
+      "planted_offset": 1,
+      "M": 1,
+      "N": 8,
+      "k_opt": 2,
+      "counts": {
+        "qubits": 4,
+        "gates": 22,
+        "cswap": 0,
+        "ccx": 4,
+        "cz": 2,
+        "x": 10,
+        "depth": 12,
+        "t_count": 28
+      },
+      "theory_k_opt": 0.9453124999999999,
+      "aer": {
+        "k": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "P": [
+          0.12500000000000003,
+          0.7812500000000001,
+          0.9453124999999998,
+          0.3300781249999997
+        ],
+        "theory": [
+          0.12500000000000003,
+          0.7812500000000001,
+          0.9453124999999999,
+          0.330078125
+        ],
+        "time_s": 0.0024145000061253086,
+        "max_abs_dev": 2.7755575615628914e-16
+      },
+      "ddsim": {
+        "success": 0.94921875,
+        "shots": 4096,
+        "time_s": 0.0008508750033797696,
+        "qubits": 4,
+        "meta": {},
+        "k": 2,
+        "abs_dev_from_theory": 0.003906250000000111
+      },
+      "quantum_per_read_s_at_1e6_T": 5.6e-05
+    },
+    {
+      "n_q": 8,
+      "n_o": 3,
+      "n_r": 15,
+      "seed": 2,
+      "max_mismatch": 1,
+      "style": "B",
+      "planted_offset": 1,
+      "M": 1,
+      "N": 8,
+      "k_opt": 2,
+      "counts": {
+        "qubits": 47,
+        "gates": 372,
+        "cswap": 168,
+        "ccx": 126,
+        "cz": 10,
+        "x": 62,
+        "depth": 239,
+        "t_count": 2058
+      },
+      "theory_k_opt": 0.9453124999999999,
+      "aer": null,
+      "ddsim": {
+        "success": 0.94873046875,
+        "shots": 4096,
+        "time_s": 0.007485542009817436,
+        "qubits": 47,
+        "meta": {},
+        "k": 2,
+        "abs_dev_from_theory": 0.003417968750000111
+      },
+      "quantum_per_read_s_at_1e6_T": 0.004116
+    },
+    {
+      "n_q": 8,
+      "n_o": 4,
+      "n_r": 23,
+      "seed": 0,
+      "max_mismatch": 0,
+      "style": "A",
+      "planted_offset": 2,
+      "M": 1,
+      "N": 16,
+      "k_opt": 3,
+      "counts": {
+        "qubits": 6,
+        "gates": 32,
+        "cswap": 0,
+        "ccx": 8,
+        "cz": 2,
+        "x": 14,
+        "depth": 16,
+        "t_count": 56
+      },
+      "theory_k_opt": 0.9613189697265625,
+      "aer": {
+        "k": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "P": [
+          0.06250000000000003,
+          0.47265625,
+          0.9084472656249996,
+          0.9613189697265616,
+          0.5817041397094717
+        ],
+        "theory": [
+          0.0625,
+          0.47265625,
+          0.908447265625,
+          0.9613189697265625,
+          0.5817041397094724
+        ],
+        "time_s": 0.004551541991531849,
+        "max_abs_dev": 8.881784197001252e-16
+      },
+      "ddsim": {
+        "success": 0.96435546875,
+        "shots": 4096,
+        "time_s": 0.001375292005832307,
+        "qubits": 6,
+        "meta": {},
+        "k": 3,
+        "abs_dev_from_theory": 0.0030364990234375
+      },
+      "quantum_per_read_s_at_1e6_T": 0.000168
+    },
+    {
+      "n_q": 8,
+      "n_o": 4,
+      "n_r": 23,
+      "seed": 0,
+      "max_mismatch": 0,
+      "style": "B",
+      "planted_offset": 2,
+      "M": 1,
+      "N": 16,
+      "k_opt": 3,
+      "counts": {
+        "qubits": 64,
+        "gates": 430,
+        "cswap": 352,
+        "ccx": 32,
+        "cz": 2,
+        "x": 36,
+        "depth": 238,
+        "t_count": 2688
+      },
+      "theory_k_opt": 0.9613189697265625,
+      "aer": null,
+      "ddsim": {
+        "success": 0.960693359375,
+        "shots": 4096,
+        "time_s": 0.027169667009729892,
+        "qubits": 64,
+        "meta": {},
+        "k": 3,
+        "abs_dev_from_theory": 0.0006256103515625
+      },
+      "quantum_per_read_s_at_1e6_T": 0.008064
+    },
+    {
+      "n_q": 8,
+      "n_o": 4,
+      "n_r": 23,
+      "seed": 0,
+      "max_mismatch": 1,
+      "style": "A",
+      "planted_offset": 2,
+      "M": 1,
+      "N": 16,
+      "k_opt": 3,
+      "counts": {
+        "qubits": 6,
+        "gates": 32,
+        "cswap": 0,
+        "ccx": 8,
+        "cz": 2,
+        "x": 14,
+        "depth": 16,
+        "t_count": 56
+      },
+      "theory_k_opt": 0.9613189697265625,
+      "aer": {
+        "k": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "P": [
+          0.06250000000000003,
+          0.47265625,
+          0.9084472656249996,
+          0.9613189697265616,
+          0.5817041397094717
+        ],
+        "theory": [
+          0.0625,
+          0.47265625,
+          0.908447265625,
+          0.9613189697265625,
+          0.5817041397094724
+        ],
+        "time_s": 0.004634541997802444,
+        "max_abs_dev": 8.881784197001252e-16
+      },
+      "ddsim": {
+        "success": 0.96435546875,
+        "shots": 4096,
+        "time_s": 0.0012226669932715595,
+        "qubits": 6,
+        "meta": {},
+        "k": 3,
+        "abs_dev_from_theory": 0.0030364990234375
+      },
+      "quantum_per_read_s_at_1e6_T": 0.000168
+    },
+    {
+      "n_q": 8,
+      "n_o": 4,
+      "n_r": 23,
+      "seed": 0,
+      "max_mismatch": 1,
+      "style": "B",
+      "planted_offset": 2,
+      "M": 1,
+      "N": 16,
+      "k_opt": 3,
+      "counts": {
+        "qubits": 64,
+        "gates": 550,
+        "cswap": 352,
+        "ccx": 128,
+        "cz": 10,
+        "x": 52,
+        "depth": 346,
+        "t_count": 3360
+      },
+      "theory_k_opt": 0.9613189697265625,
+      "aer": null,
+      "ddsim": {
+        "success": 0.960693359375,
+        "shots": 4096,
+        "time_s": 0.02784429199527949,
+        "qubits": 64,
+        "meta": {},
+        "k": 3,
+        "abs_dev_from_theory": 0.0006256103515625
+      },
+      "quantum_per_read_s_at_1e6_T": 0.01008
+    },
+    {
+      "n_q": 8,
+      "n_o": 4,
+      "n_r": 23,
+      "seed": 1,
+      "max_mismatch": 0,
+      "style": "A",
+      "planted_offset": 7,
+      "M": 1,
+      "N": 16,
+      "k_opt": 3,
+      "counts": {
+        "qubits": 6,
+        "gates": 28,
+        "cswap": 0,
+        "ccx": 8,
+        "cz": 2,
+        "x": 10,
+        "depth": 14,
+        "t_count": 56
+      },
+      "theory_k_opt": 0.9613189697265625,
+      "aer": {
+        "k": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "P": [
+          0.06249999999999997,
+          0.4726562499999997,
+          0.9084472656249991,
+          0.9613189697265616,
+          0.581704139709472
+        ],
+        "theory": [
+          0.0625,
+          0.47265625,
+          0.908447265625,
+          0.9613189697265625,
+          0.5817041397094724
+        ],
+        "time_s": 0.004317915998399258,
+        "max_abs_dev": 8.881784197001252e-16
+      },
+      "ddsim": {
+        "success": 0.96142578125,
+        "shots": 4096,
+        "time_s": 0.001222666003741324,
+        "qubits": 6,
+        "meta": {},
+        "k": 3,
+        "abs_dev_from_theory": 0.0001068115234375
+      },
+      "quantum_per_read_s_at_1e6_T": 0.000168
+    },
+    {
+      "n_q": 8,
+      "n_o": 4,
+      "n_r": 23,
+      "seed": 1,
+      "max_mismatch": 0,
+      "style": "B",
+      "planted_offset": 7,
+      "M": 1,
+      "N": 16,
+      "k_opt": 3,
+      "counts": {
+        "qubits": 64,
+        "gates": 434,
+        "cswap": 352,
+        "ccx": 32,
+        "cz": 2,
+        "x": 40,
+        "depth": 241,
+        "t_count": 2688
+      },
+      "theory_k_opt": 0.9613189697265625,
+      "aer": null,
+      "ddsim": {
+        "success": 0.961669921875,
+        "shots": 4096,
+        "time_s": 0.027115250006318092,
+        "qubits": 64,
+        "meta": {},
+        "k": 3,
+        "abs_dev_from_theory": 0.0003509521484375
+      },
+      "quantum_per_read_s_at_1e6_T": 0.008064
+    },
+    {
+      "n_q": 8,
+      "n_o": 4,
+      "n_r": 23,
+      "seed": 1,
+      "max_mismatch": 1,
+      "style": "A",
+      "planted_offset": 7,
+      "M": 1,
+      "N": 16,
+      "k_opt": 3,
+      "counts": {
+        "qubits": 6,
+        "gates": 28,
+        "cswap": 0,
+        "ccx": 8,
+        "cz": 2,
+        "x": 10,
+        "depth": 14,
+        "t_count": 56
+      },
+      "theory_k_opt": 0.9613189697265625,
+      "aer": {
+        "k": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "P": [
+          0.06249999999999997,
+          0.4726562499999997,
+          0.9084472656249991,
+          0.9613189697265616,
+          0.581704139709472
+        ],
+        "theory": [
+          0.0625,
+          0.47265625,
+          0.908447265625,
+          0.9613189697265625,
+          0.5817041397094724
+        ],
+        "time_s": 0.004351291005150415,
+        "max_abs_dev": 8.881784197001252e-16
+      },
+      "ddsim": {
+        "success": 0.96142578125,
+        "shots": 4096,
+        "time_s": 0.0011032080074073747,
+        "qubits": 6,
+        "meta": {},
+        "k": 3,
+        "abs_dev_from_theory": 0.0001068115234375
+      },
+      "quantum_per_read_s_at_1e6_T": 0.000168
+    },
+    {
+      "n_q": 8,
+      "n_o": 4,
+      "n_r": 23,
+      "seed": 1,
+      "max_mismatch": 1,
+      "style": "B",
+      "planted_offset": 7,
+      "M": 1,
+      "N": 16,
+      "k_opt": 3,
+      "counts": {
+        "qubits": 64,
+        "gates": 554,
+        "cswap": 352,
+        "ccx": 128,
+        "cz": 10,
+        "x": 56,
+        "depth": 348,
+        "t_count": 3360
+      },
+      "theory_k_opt": 0.9613189697265625,
+      "aer": null,
+      "ddsim": {
+        "success": 0.961669921875,
+        "shots": 4096,
+        "time_s": 0.03189008300250862,
+        "qubits": 64,
+        "meta": {},
+        "k": 3,
+        "abs_dev_from_theory": 0.0003509521484375
+      },
+      "quantum_per_read_s_at_1e6_T": 0.01008
+    },
+    {
+      "n_q": 8,
+      "n_o": 4,
+      "n_r": 23,
+      "seed": 2,
+      "max_mismatch": 0,
+      "style": "A",
+      "planted_offset": 10,
+      "M": 1,
+      "N": 16,
+      "k_opt": 3,
+      "counts": {
+        "qubits": 6,
+        "gates": 30,
+        "cswap": 0,
+        "ccx": 8,
+        "cz": 2,
+        "x": 12,
+        "depth": 16,
+        "t_count": 56
+      },
+      "theory_k_opt": 0.9613189697265625,
+      "aer": {
+        "k": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "P": [
+          0.0625,
+          0.47265624999999983,
+          0.9084472656249991,
+          0.9613189697265612,
+          0.5817041397094718
+        ],
+        "theory": [
+          0.0625,
+          0.47265625,
+          0.908447265625,
+          0.9613189697265625,
+          0.5817041397094724
+        ],
+        "time_s": 0.004425124992849305,
+        "max_abs_dev": 1.3322676295501878e-15
+      },
+      "ddsim": {
+        "success": 0.968017578125,
+        "shots": 4096,
+        "time_s": 0.0011627500061877072,
+        "qubits": 6,
+        "meta": {},
+        "k": 3,
+        "abs_dev_from_theory": 0.0066986083984375
+      },
+      "quantum_per_read_s_at_1e6_T": 0.000168
+    },
+    {
+      "n_q": 8,
+      "n_o": 4,
+      "n_r": 23,
+      "seed": 2,
+      "max_mismatch": 0,
+      "style": "B",
+      "planted_offset": 10,
+      "M": 1,
+      "N": 16,
+      "k_opt": 3,
+      "counts": {
+        "qubits": 64,
+        "gates": 438,
+        "cswap": 352,
+        "ccx": 32,
+        "cz": 2,
+        "x": 44,
+        "depth": 241,
+        "t_count": 2688
+      },
+      "theory_k_opt": 0.9613189697265625,
+      "aer": null,
+      "ddsim": {
+        "success": 0.962646484375,
+        "shots": 4096,
+        "time_s": 0.026916833987343125,
+        "qubits": 64,
+        "meta": {},
+        "k": 3,
+        "abs_dev_from_theory": 0.0013275146484375
+      },
+      "quantum_per_read_s_at_1e6_T": 0.008064
+    },
+    {
+      "n_q": 8,
+      "n_o": 4,
+      "n_r": 23,
+      "seed": 2,
+      "max_mismatch": 1,
+      "style": "A",
+      "planted_offset": 10,
+      "M": 1,
+      "N": 16,
+      "k_opt": 3,
+      "counts": {
+        "qubits": 6,
+        "gates": 30,
+        "cswap": 0,
+        "ccx": 8,
+        "cz": 2,
+        "x": 12,
+        "depth": 16,
+        "t_count": 56
+      },
+      "theory_k_opt": 0.9613189697265625,
+      "aer": {
+        "k": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "P": [
+          0.0625,
+          0.47265624999999983,
+          0.9084472656249991,
+          0.9613189697265612,
+          0.5817041397094718
+        ],
+        "theory": [
+          0.0625,
+          0.47265625,
+          0.908447265625,
+          0.9613189697265625,
+          0.5817041397094724
+        ],
+        "time_s": 0.004735833004815504,
+        "max_abs_dev": 1.3322676295501878e-15
+      },
+      "ddsim": {
+        "success": 0.968017578125,
+        "shots": 4096,
+        "time_s": 0.0010996250057360157,
+        "qubits": 6,
+        "meta": {},
+        "k": 3,
+        "abs_dev_from_theory": 0.0066986083984375
+      },
+      "quantum_per_read_s_at_1e6_T": 0.000168
+    },
+    {
+      "n_q": 8,
+      "n_o": 4,
+      "n_r": 23,
+      "seed": 2,
+      "max_mismatch": 1,
+      "style": "B",
+      "planted_offset": 10,
+      "M": 1,
+      "N": 16,
+      "k_opt": 3,
+      "counts": {
+        "qubits": 64,
+        "gates": 558,
+        "cswap": 352,
+        "ccx": 128,
+        "cz": 10,
+        "x": 60,
+        "depth": 348,
+        "t_count": 3360
+      },
+      "theory_k_opt": 0.9613189697265625,
+      "aer": null,
+      "ddsim": {
+        "success": 0.962646484375,
+        "shots": 4096,
+        "time_s": 0.02762799999618437,
+        "qubits": 64,
+        "meta": {},
+        "k": 3,
+        "abs_dev_from_theory": 0.0013275146484375
+      },
+      "quantum_per_read_s_at_1e6_T": 0.01008
+    },
+    {
+      "n_q": 12,
+      "n_o": 3,
+      "n_r": 19,
+      "seed": 0,
+      "max_mismatch": 0,
+      "style": "A",
+      "planted_offset": 1,
+      "M": 1,
+      "N": 8,
+      "k_opt": 2,
+      "counts": {
+        "qubits": 4,
+        "gates": 22,
+        "cswap": 0,
+        "ccx": 4,
+        "cz": 2,
+        "x": 10,
+        "depth": 12,
+        "t_count": 28
+      },
+      "theory_k_opt": 0.9453124999999999,
+      "aer": {
+        "k": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "P": [
+          0.12500000000000003,
+          0.7812500000000001,
+          0.9453124999999998,
+          0.3300781249999997
+        ],
+        "theory": [
+          0.12500000000000003,
+          0.7812500000000001,
+          0.9453124999999999,
+          0.330078125
+        ],
+        "time_s": 0.002560458000516519,
+        "max_abs_dev": 2.7755575615628914e-16
+      },
+      "ddsim": {
+        "success": 0.94921875,
+        "shots": 4096,
+        "time_s": 0.0008613339887233451,
+        "qubits": 4,
+        "meta": {},
+        "k": 2,
+        "abs_dev_from_theory": 0.003906250000000111
+      },
+      "quantum_per_read_s_at_1e6_T": 5.6e-05
+    },
+    {
+      "n_q": 12,
+      "n_o": 3,
+      "n_r": 19,
+      "seed": 0,
+      "max_mismatch": 0,
+      "style": "B",
+      "planted_offset": 1,
+      "M": 1,
+      "N": 8,
+      "k_opt": 2,
+      "counts": {
+        "qubits": 63,
+        "gates": 312,
+        "cswap": 216,
+        "ccx": 46,
+        "cz": 2,
+        "x": 42,
+        "depth": 166,
+        "t_count": 1834
+      },
+      "theory_k_opt": 0.9453124999999999,
+      "aer": null,
+      "ddsim": {
+        "success": 0.9453125,
+        "shots": 4096,
+        "time_s": 0.009341583005152643,
+        "qubits": 63,
+        "meta": {},
+        "k": 2,
+        "abs_dev_from_theory": 1.1102230246251565e-16
+      },
+      "quantum_per_read_s_at_1e6_T": 0.003668
+    },
+    {
+      "n_q": 12,
+      "n_o": 3,
+      "n_r": 19,
+      "seed": 0,
+      "max_mismatch": 1,
+      "style": "A",
+      "planted_offset": 1,
+      "M": 1,
+      "N": 8,
+      "k_opt": 2,
+      "counts": {
+        "qubits": 4,
+        "gates": 22,
+        "cswap": 0,
+        "ccx": 4,
+        "cz": 2,
+        "x": 10,
+        "depth": 12,
+        "t_count": 28
+      },
+      "theory_k_opt": 0.9453124999999999,
+      "aer": {
+        "k": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "P": [
+          0.12500000000000003,
+          0.7812500000000001,
+          0.9453124999999998,
+          0.3300781249999997
+        ],
+        "theory": [
+          0.12500000000000003,
+          0.7812500000000001,
+          0.9453124999999999,
+          0.330078125
+        ],
+        "time_s": 0.0024448329932056367,
+        "max_abs_dev": 2.7755575615628914e-16
+      },
+      "ddsim": {
+        "success": 0.94921875,
+        "shots": 4096,
+        "time_s": 0.0008760000055190176,
+        "qubits": 4,
+        "meta": {},
+        "k": 2,
+        "abs_dev_from_theory": 0.003906250000000111
+      },
+      "quantum_per_read_s_at_1e6_T": 5.6e-05
+    },
+    {
+      "n_q": 12,
+      "n_o": 3,
+      "n_r": 19,
+      "seed": 0,
+      "max_mismatch": 1,
+      "style": "B",
+      "planted_offset": 1,
+      "M": 1,
+      "N": 8,
+      "k_opt": 2,
+      "counts": {
+        "qubits": 63,
+        "gates": 588,
+        "cswap": 216,
+        "ccx": 286,
+        "cz": 14,
+        "x": 66,
+        "depth": 421,
+        "t_count": 3514
+      },
+      "theory_k_opt": 0.9453124999999999,
+      "aer": null,
+      "ddsim": {
+        "success": 0.9453125,
+        "shots": 4096,
+        "time_s": 0.010660208004992455,
+        "qubits": 63,
+        "meta": {},
+        "k": 2,
+        "abs_dev_from_theory": 1.1102230246251565e-16
+      },
+      "quantum_per_read_s_at_1e6_T": 0.007028
+    },
+    {
+      "n_q": 12,
+      "n_o": 3,
+      "n_r": 19,
+      "seed": 1,
+      "max_mismatch": 0,
+      "style": "A",
+      "planted_offset": 3,
+      "M": 1,
+      "N": 8,
+      "k_opt": 2,
+      "counts": {
+        "qubits": 4,
+        "gates": 20,
+        "cswap": 0,
+        "ccx": 4,
+        "cz": 2,
+        "x": 8,
+        "depth": 10,
+        "t_count": 28
+      },
+      "theory_k_opt": 0.9453124999999999,
+      "aer": {
+        "k": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "P": [
+          0.12499999999999997,
+          0.7812499999999997,
+          0.9453124999999996,
+          0.3300781250000001
+        ],
+        "theory": [
+          0.12500000000000003,
+          0.7812500000000001,
+          0.9453124999999999,
+          0.330078125
+        ],
+        "time_s": 0.0023927080037537962,
+        "max_abs_dev": 4.440892098500626e-16
+      },
+      "ddsim": {
+        "success": 0.950439453125,
+        "shots": 4096,
+        "time_s": 0.001196459008497186,
+        "qubits": 4,
+        "meta": {},
+        "k": 2,
+        "abs_dev_from_theory": 0.005126953125000111
+      },
+      "quantum_per_read_s_at_1e6_T": 5.6e-05
+    },
+    {
+      "n_q": 12,
+      "n_o": 3,
+      "n_r": 19,
+      "seed": 1,
+      "max_mismatch": 0,
+      "style": "B",
+      "planted_offset": 3,
+      "M": 1,
+      "N": 8,
+      "k_opt": 2,
+      "counts": {
+        "qubits": 63,
+        "gates": 316,
+        "cswap": 216,
+        "ccx": 46,
+        "cz": 2,
+        "x": 46,
+        "depth": 166,
+        "t_count": 1834
+      },
+      "theory_k_opt": 0.9453124999999999,
+      "aer": null,
+      "ddsim": {
+        "success": 0.94482421875,
+        "shots": 4096,
+        "time_s": 0.00940749999426771,
+        "qubits": 63,
+        "meta": {},
+        "k": 2,
+        "abs_dev_from_theory": 0.000488281249999889
+      },
+      "quantum_per_read_s_at_1e6_T": 0.003668
+    },
+    {
+      "n_q": 12,
+      "n_o": 3,
+      "n_r": 19,
+      "seed": 1,
+      "max_mismatch": 1,
+      "style": "A",
+      "planted_offset": 3,
+      "M": 1,
+      "N": 8,
+      "k_opt": 2,
+      "counts": {
+        "qubits": 4,
+        "gates": 20,
+        "cswap": 0,
+        "ccx": 4,
+        "cz": 2,
+        "x": 8,
+        "depth": 10,
+        "t_count": 28
+      },
+      "theory_k_opt": 0.9453124999999999,
+      "aer": {
+        "k": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "P": [
+          0.12499999999999997,
+          0.7812499999999997,
+          0.9453124999999996,
+          0.3300781250000001
+        ],
+        "theory": [
+          0.12500000000000003,
+          0.7812500000000001,
+          0.9453124999999999,
+          0.330078125
+        ],
+        "time_s": 0.0025642910040915012,
+        "max_abs_dev": 4.440892098500626e-16
+      },
+      "ddsim": {
+        "success": 0.950439453125,
+        "shots": 4096,
+        "time_s": 0.0008705829968675971,
+        "qubits": 4,
+        "meta": {},
+        "k": 2,
+        "abs_dev_from_theory": 0.005126953125000111
+      },
+      "quantum_per_read_s_at_1e6_T": 5.6e-05
+    },
+    {
+      "n_q": 12,
+      "n_o": 3,
+      "n_r": 19,
+      "seed": 1,
+      "max_mismatch": 1,
+      "style": "B",
+      "planted_offset": 3,
+      "M": 1,
+      "N": 8,
+      "k_opt": 2,
+      "counts": {
+        "qubits": 63,
+        "gates": 592,
+        "cswap": 216,
+        "ccx": 286,
+        "cz": 14,
+        "x": 70,
+        "depth": 421,
+        "t_count": 3514
+      },
+      "theory_k_opt": 0.9453124999999999,
+      "aer": null,
+      "ddsim": {
+        "success": 0.94482421875,
+        "shots": 4096,
+        "time_s": 0.011489832992083393,
+        "qubits": 63,
+        "meta": {},
+        "k": 2,
+        "abs_dev_from_theory": 0.000488281249999889
+      },
+      "quantum_per_read_s_at_1e6_T": 0.007028
+    },
+    {
+      "n_q": 12,
+      "n_o": 3,
+      "n_r": 19,
+      "seed": 2,
+      "max_mismatch": 0,
+      "style": "A",
+      "planted_offset": 5,
+      "M": 1,
+      "N": 8,
+      "k_opt": 2,
+      "counts": {
+        "qubits": 4,
+        "gates": 20,
+        "cswap": 0,
+        "ccx": 4,
+        "cz": 2,
+        "x": 8,
+        "depth": 12,
+        "t_count": 28
+      },
+      "theory_k_opt": 0.9453124999999999,
+      "aer": {
+        "k": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "P": [
+          0.12499999999999997,
+          0.7812499999999999,
+          0.9453124999999998,
+          0.3300781250000001
+        ],
+        "theory": [
+          0.12500000000000003,
+          0.7812500000000001,
+          0.9453124999999999,
+          0.330078125
+        ],
+        "time_s": 0.0022676660009892657,
+        "max_abs_dev": 2.220446049250313e-16
+      },
+      "ddsim": {
+        "success": 0.941162109375,
+        "shots": 4096,
+        "time_s": 0.0008430829911958426,
+        "qubits": 4,
+        "meta": {},
+        "k": 2,
+        "abs_dev_from_theory": 0.004150390624999889
+      },
+      "quantum_per_read_s_at_1e6_T": 5.6e-05
+    },
+    {
+      "n_q": 12,
+      "n_o": 3,
+      "n_r": 19,
+      "seed": 2,
+      "max_mismatch": 0,
+      "style": "B",
+      "planted_offset": 5,
+      "M": 1,
+      "N": 8,
+      "k_opt": 2,
+      "counts": {
+        "qubits": 63,
+        "gates": 328,
+        "cswap": 216,
+        "ccx": 46,
+        "cz": 2,
+        "x": 58,
+        "depth": 168,
+        "t_count": 1834
+      },
+      "theory_k_opt": 0.9453124999999999,
+      "aer": null,
+      "ddsim": {
+        "success": 0.939208984375,
+        "shots": 4096,
+        "time_s": 0.009853833995293826,
+        "qubits": 63,
+        "meta": {},
+        "k": 2,
+        "abs_dev_from_theory": 0.006103515624999889
+      },
+      "quantum_per_read_s_at_1e6_T": 0.003668
+    },
+    {
+      "n_q": 12,
+      "n_o": 3,
+      "n_r": 19,
+      "seed": 2,
+      "max_mismatch": 1,
+      "style": "A",
+      "planted_offset": 5,
+      "M": 1,
+      "N": 8,
+      "k_opt": 2,
+      "counts": {
+        "qubits": 4,
+        "gates": 20,
+        "cswap": 0,
+        "ccx": 4,
+        "cz": 2,
+        "x": 8,
+        "depth": 12,
+        "t_count": 28
+      },
+      "theory_k_opt": 0.9453124999999999,
+      "aer": {
+        "k": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "P": [
+          0.12499999999999997,
+          0.7812499999999999,
+          0.9453124999999998,
+          0.3300781250000001
+        ],
+        "theory": [
+          0.12500000000000003,
+          0.7812500000000001,
+          0.9453124999999999,
+          0.330078125
+        ],
+        "time_s": 0.0024158750020433217,
+        "max_abs_dev": 2.220446049250313e-16
+      },
+      "ddsim": {
+        "success": 0.941162109375,
+        "shots": 4096,
+        "time_s": 0.0008622919995104894,
+        "qubits": 4,
+        "meta": {},
+        "k": 2,
+        "abs_dev_from_theory": 0.004150390624999889
+      },
+      "quantum_per_read_s_at_1e6_T": 5.6e-05
+    },
+    {
+      "n_q": 12,
+      "n_o": 3,
+      "n_r": 19,
+      "seed": 2,
+      "max_mismatch": 1,
+      "style": "B",
+      "planted_offset": 5,
+      "M": 1,
+      "N": 8,
+      "k_opt": 2,
+      "counts": {
+        "qubits": 63,
+        "gates": 604,
+        "cswap": 216,
+        "ccx": 286,
+        "cz": 14,
+        "x": 82,
+        "depth": 423,
+        "t_count": 3514
+      },
+      "theory_k_opt": 0.9453124999999999,
+      "aer": null,
+      "ddsim": {
+        "success": 0.939208984375,
+        "shots": 4096,
+        "time_s": 0.012323791001108475,
+        "qubits": 63,
+        "meta": {},
+        "k": 2,
+        "abs_dev_from_theory": 0.006103515624999889
+      },
+      "quantum_per_read_s_at_1e6_T": 0.007028
+    },
+    {
+      "n_q": 16,
+      "n_o": 3,
+      "n_r": 23,
+      "seed": 0,
+      "max_mismatch": 0,
+      "style": "A",
+      "planted_offset": 3,
+      "M": 1,
+      "N": 8,
+      "k_opt": 2,
+      "counts": {
+        "qubits": 4,
+        "gates": 20,
+        "cswap": 0,
+        "ccx": 4,
+        "cz": 2,
+        "x": 8,
+        "depth": 10,
+        "t_count": 28
+      },
+      "theory_k_opt": 0.9453124999999999,
+      "aer": {
+        "k": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "P": [
+          0.12499999999999997,
+          0.7812499999999997,
+          0.9453124999999996,
+          0.3300781250000001
+        ],
+        "theory": [
+          0.12500000000000003,
+          0.7812500000000001,
+          0.9453124999999999,
+          0.330078125
+        ],
+        "time_s": 0.0029917499923612922,
+        "max_abs_dev": 4.440892098500626e-16
+      },
+      "ddsim": {
+        "success": 0.950439453125,
+        "shots": 4096,
+        "time_s": 0.001021957999910228,
+        "qubits": 4,
+        "meta": {},
+        "k": 2,
+        "abs_dev_from_theory": 0.005126953125000111
+      },
+      "quantum_per_read_s_at_1e6_T": 5.6e-05
+    },
+    {
+      "n_q": 16,
+      "n_o": 3,
+      "n_r": 23,
+      "seed": 0,
+      "max_mismatch": 0,
+      "style": "B",
+      "planted_offset": 3,
+      "M": 1,
+      "N": 8,
+      "k_opt": 2,
+      "counts": {
+        "qubits": 79,
+        "gates": 412,
+        "cswap": 264,
+        "ccx": 62,
+        "cz": 2,
+        "x": 78,
+        "depth": 202,
+        "t_count": 2282
+      },
+      "theory_k_opt": 0.9453124999999999,
+      "aer": null,
+      "ddsim": {
+        "success": 0.94189453125,
+        "shots": 4096,
+        "time_s": 0.01660687499679625,
+        "qubits": 79,
+        "meta": {},
+        "k": 2,
+        "abs_dev_from_theory": 0.003417968749999889
+      },
+      "quantum_per_read_s_at_1e6_T": 0.004564
+    },
+    {
+      "n_q": 16,
+      "n_o": 3,
+      "n_r": 23,
+      "seed": 0,
+      "max_mismatch": 1,
+      "style": "A",
+      "planted_offset": 3,
+      "M": 1,
+      "N": 8,
+      "k_opt": 2,
+      "counts": {
+        "qubits": 4,
+        "gates": 20,
+        "cswap": 0,
+        "ccx": 4,
+        "cz": 2,
+        "x": 8,
+        "depth": 10,
+        "t_count": 28
+      },
+      "theory_k_opt": 0.9453124999999999,
+      "aer": {
+        "k": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "P": [
+          0.12499999999999997,
+          0.7812499999999997,
+          0.9453124999999996,
+          0.3300781250000001
+        ],
+        "theory": [
+          0.12500000000000003,
+          0.7812500000000001,
+          0.9453124999999999,
+          0.330078125
+        ],
+        "time_s": 0.002627374997246079,
+        "max_abs_dev": 4.440892098500626e-16
+      },
+      "ddsim": {
+        "success": 0.950439453125,
+        "shots": 4096,
+        "time_s": 0.001081958005670458,
+        "qubits": 4,
+        "meta": {},
+        "k": 2,
+        "abs_dev_from_theory": 0.005126953125000111
+      },
+      "quantum_per_read_s_at_1e6_T": 5.6e-05
+    },
+    {
+      "n_q": 16,
+      "n_o": 3,
+      "n_r": 23,
+      "seed": 0,
+      "max_mismatch": 1,
+      "style": "B",
+      "planted_offset": 3,
+      "M": 1,
+      "N": 8,
+      "k_opt": 2,
+      "counts": {
+        "qubits": 79,
+        "gates": 908,
+        "cswap": 264,
+        "ccx": 510,
+        "cz": 18,
+        "x": 110,
+        "depth": 669,
+        "t_count": 5418
+      },
+      "theory_k_opt": 0.9453124999999999,
+      "aer": null,
+      "ddsim": {
+        "success": 0.94189453125,
+        "shots": 4096,
+        "time_s": 0.01992999999492895,
+        "qubits": 79,
+        "meta": {},
+        "k": 2,
+        "abs_dev_from_theory": 0.003417968749999889
+      },
+      "quantum_per_read_s_at_1e6_T": 0.010836
+    },
+    {
+      "n_q": 16,
+      "n_o": 3,
+      "n_r": 23,
+      "seed": 1,
+      "max_mismatch": 0,
+      "style": "A",
+      "planted_offset": 2,
+      "M": 1,
+      "N": 8,
+      "k_opt": 2,
+      "counts": {
+        "qubits": 4,
+        "gates": 22,
+        "cswap": 0,
+        "ccx": 4,
+        "cz": 2,
+        "x": 10,
+        "depth": 12,
+        "t_count": 28
+      },
+      "theory_k_opt": 0.9453124999999999,
+      "aer": {
+        "k": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "P": [
+          0.12500000000000003,
+          0.7812500000000001,
+          0.9453124999999999,
+          0.3300781249999997
+        ],
+        "theory": [
+          0.12500000000000003,
+          0.7812500000000001,
+          0.9453124999999999,
+          0.330078125
+        ],
+        "time_s": 0.0030080830038059503,
+        "max_abs_dev": 2.7755575615628914e-16
+      },
+      "ddsim": {
+        "success": 0.94677734375,
+        "shots": 4096,
+        "time_s": 0.000981958000920713,
+        "qubits": 4,
+        "meta": {},
+        "k": 2,
+        "abs_dev_from_theory": 0.001464843750000111
+      },
+      "quantum_per_read_s_at_1e6_T": 5.6e-05
+    },
+    {
+      "n_q": 16,
+      "n_o": 3,
+      "n_r": 23,
+      "seed": 1,
+      "max_mismatch": 0,
+      "style": "B",
+      "planted_offset": 2,
+      "M": 1,
+      "N": 8,
+      "k_opt": 2,
+      "counts": {
+        "qubits": 79,
+        "gates": 404,
+        "cswap": 264,
+        "ccx": 62,
+        "cz": 2,
+        "x": 70,
+        "depth": 204,
+        "t_count": 2282
+      },
+      "theory_k_opt": 0.9453124999999999,
+      "aer": null,
+      "ddsim": {
+        "success": 0.94384765625,
+        "shots": 4096,
+        "time_s": 0.014581707990146242,
+        "qubits": 79,
+        "meta": {},
+        "k": 2,
+        "abs_dev_from_theory": 0.001464843749999889
+      },
+      "quantum_per_read_s_at_1e6_T": 0.004564
+    },
+    {
+      "n_q": 16,
+      "n_o": 3,
+      "n_r": 23,
+      "seed": 1,
+      "max_mismatch": 1,
+      "style": "A",
+      "planted_offset": 2,
+      "M": 1,
+      "N": 8,
+      "k_opt": 2,
+      "counts": {
+        "qubits": 4,
+        "gates": 22,
+        "cswap": 0,
+        "ccx": 4,
+        "cz": 2,
+        "x": 10,
+        "depth": 12,
+        "t_count": 28
+      },
+      "theory_k_opt": 0.9453124999999999,
+      "aer": {
+        "k": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "P": [
+          0.12500000000000003,
+          0.7812500000000001,
+          0.9453124999999999,
+          0.3300781249999997
+        ],
+        "theory": [
+          0.12500000000000003,
+          0.7812500000000001,
+          0.9453124999999999,
+          0.330078125
+        ],
+        "time_s": 0.003410667006392032,
+        "max_abs_dev": 2.7755575615628914e-16
+      },
+      "ddsim": {
+        "success": 0.94677734375,
+        "shots": 4096,
+        "time_s": 0.001005208003334701,
+        "qubits": 4,
+        "meta": {},
+        "k": 2,
+        "abs_dev_from_theory": 0.001464843750000111
+      },
+      "quantum_per_read_s_at_1e6_T": 5.6e-05
+    },
+    {
+      "n_q": 16,
+      "n_o": 3,
+      "n_r": 23,
+      "seed": 1,
+      "max_mismatch": 1,
+      "style": "B",
+      "planted_offset": 2,
+      "M": 1,
+      "N": 8,
+      "k_opt": 2,
+      "counts": {
+        "qubits": 79,
+        "gates": 900,
+        "cswap": 264,
+        "ccx": 510,
+        "cz": 18,
+        "x": 102,
+        "depth": 671,
+        "t_count": 5418
+      },
+      "theory_k_opt": 0.9453124999999999,
+      "aer": null,
+      "ddsim": {
+        "success": 0.94384765625,
+        "shots": 4096,
+        "time_s": 0.018711874989094213,
+        "qubits": 79,
+        "meta": {},
+        "k": 2,
+        "abs_dev_from_theory": 0.001464843749999889
+      },
+      "quantum_per_read_s_at_1e6_T": 0.010836
+    },
+    {
+      "n_q": 16,
+      "n_o": 3,
+      "n_r": 23,
+      "seed": 2,
+      "max_mismatch": 0,
+      "style": "A",
+      "planted_offset": 1,
+      "M": 1,
+      "N": 8,
+      "k_opt": 2,
+      "counts": {
+        "qubits": 4,
+        "gates": 22,
+        "cswap": 0,
+        "ccx": 4,
+        "cz": 2,
+        "x": 10,
+        "depth": 12,
+        "t_count": 28
+      },
+      "theory_k_opt": 0.9453124999999999,
+      "aer": {
+        "k": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "P": [
+          0.12500000000000003,
+          0.7812500000000001,
+          0.9453124999999998,
+          0.3300781249999997
+        ],
+        "theory": [
+          0.12500000000000003,
+          0.7812500000000001,
+          0.9453124999999999,
+          0.330078125
+        ],
+        "time_s": 0.002540166999096982,
+        "max_abs_dev": 2.7755575615628914e-16
+      },
+      "ddsim": {
+        "success": 0.94921875,
+        "shots": 4096,
+        "time_s": 0.0008728340035304427,
+        "qubits": 4,
+        "meta": {},
+        "k": 2,
+        "abs_dev_from_theory": 0.003906250000000111
+      },
+      "quantum_per_read_s_at_1e6_T": 5.6e-05
+    },
+    {
+      "n_q": 16,
+      "n_o": 3,
+      "n_r": 23,
+      "seed": 2,
+      "max_mismatch": 0,
+      "style": "B",
+      "planted_offset": 1,
+      "M": 1,
+      "N": 8,
+      "k_opt": 2,
+      "counts": {
+        "qubits": 79,
+        "gates": 400,
+        "cswap": 264,
+        "ccx": 62,
+        "cz": 2,
+        "x": 66,
+        "depth": 202,
+        "t_count": 2282
+      },
+      "theory_k_opt": 0.9453124999999999,
+      "aer": null,
+      "ddsim": {
+        "success": 0.939697265625,
+        "shots": 4096,
+        "time_s": 0.015261417007423006,
+        "qubits": 79,
+        "meta": {},
+        "k": 2,
+        "abs_dev_from_theory": 0.005615234374999889
+      },
+      "quantum_per_read_s_at_1e6_T": 0.004564
+    },
+    {
+      "n_q": 16,
+      "n_o": 3,
+      "n_r": 23,
+      "seed": 2,
+      "max_mismatch": 1,
+      "style": "A",
+      "planted_offset": 1,
+      "M": 1,
+      "N": 8,
+      "k_opt": 2,
+      "counts": {
+        "qubits": 4,
+        "gates": 22,
+        "cswap": 0,
+        "ccx": 4,
+        "cz": 2,
+        "x": 10,
+        "depth": 12,
+        "t_count": 28
+      },
+      "theory_k_opt": 0.9453124999999999,
+      "aer": {
+        "k": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "P": [
+          0.12500000000000003,
+          0.7812500000000001,
+          0.9453124999999998,
+          0.3300781249999997
+        ],
+        "theory": [
+          0.12500000000000003,
+          0.7812500000000001,
+          0.9453124999999999,
+          0.330078125
+        ],
+        "time_s": 0.0028302499995334074,
+        "max_abs_dev": 2.7755575615628914e-16
+      },
+      "ddsim": {
+        "success": 0.94921875,
+        "shots": 4096,
+        "time_s": 0.0008770840067882091,
+        "qubits": 4,
+        "meta": {},
+        "k": 2,
+        "abs_dev_from_theory": 0.003906250000000111
+      },
+      "quantum_per_read_s_at_1e6_T": 5.6e-05
+    },
+    {
+      "n_q": 16,
+      "n_o": 3,
+      "n_r": 23,
+      "seed": 2,
+      "max_mismatch": 1,
+      "style": "B",
+      "planted_offset": 1,
+      "M": 1,
+      "N": 8,
+      "k_opt": 2,
+      "counts": {
+        "qubits": 79,
+        "gates": 896,
+        "cswap": 264,
+        "ccx": 510,
+        "cz": 18,
+        "x": 98,
+        "depth": 669,
+        "t_count": 5418
+      },
+      "theory_k_opt": 0.9453124999999999,
+      "aer": null,
+      "ddsim": {
+        "success": 0.939697265625,
+        "shots": 4096,
+        "time_s": 0.0213228749926202,
+        "qubits": 79,
+        "meta": {},
+        "k": 2,
+        "abs_dev_from_theory": 0.005615234374999889
+      },
+      "quantum_per_read_s_at_1e6_T": 0.010836
+    }
+  ]
+}

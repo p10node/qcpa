@@ -1,0 +1,1 @@
+"""Optimistic-concurrency commit ordering as a QUBO: linear-ordering and feedback-vertex-set encodings (SA, QAOA) vs FIFO, timestamp, greedy, exact, and a 2PL simulation on YCSB-style transaction batches"""

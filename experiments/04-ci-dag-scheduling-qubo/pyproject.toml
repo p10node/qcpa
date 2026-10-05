@@ -1,0 +1,28 @@
+[project]
+name = "ci-dag-scheduling-qubo"
+version = "0.1.0"
+description = "CI/CD job-DAG scheduling on heterogeneous runners (R|prec|Cmax) as a time-indexed QUBO: QAOA, SA and a makespan-variable encoding vs FIFO list scheduling, HEFT, a permutation local search and exact MILP"
+requires-python = ">=3.12,<3.15"
+dependencies = [
+    "qcore[aer,anneal]",
+    "numpy>=2.0",
+    "scipy>=1.14",
+    "networkx>=3.3",
+    "matplotlib>=3.9",
+]
+
+[tool.uv.sources]
+qcore = { path = "../../qcore", editable = true }
+
+[dependency-groups]
+dev = ["pytest>=8"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/cisched"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

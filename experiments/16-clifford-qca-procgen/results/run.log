@@ -1,0 +1,873 @@
+[1/7] 1D QCA grid
+  1D cz_h N=64 T=8                   H1=0.889 det=0.109 xi=0.63 C1=-0.002 MImax=0.0167 MItot=0.050 slope=+0.03 struct=0.750 s=0.0s
+  1D cx_s N=64 T=8                   H1=0.905 det=0.094 xi=0.67 C1=+0.053 MImax=0.0791 MItot=0.396 slope=-0.17 struct=0.760 s=0.0s
+  1D swap N=64 T=8                   H1=0.265 det=0.734 xi=0.70 C1=-0.099 MImax=0.0003 MItot=0.003 slope=-0.17 struct=0.744 s=0.0s
+  1D rand_clifford N=64 T=8          H1=0.905 det=0.094 xi=0.66 C1=+0.046 MImax=0.0946 MItot=0.426 slope=+0.02 struct=0.783 s=0.0s
+  1D cz_h N=64 T=32                  H1=0.889 det=0.109 xi=0.64 C1=-0.007 MImax=0.0165 MItot=0.051 slope=+0.01 struct=0.749 s=0.1s
+  1D cx_s N=64 T=32                  H1=0.952 det=0.047 xi=0.64 C1=+0.008 MImax=0.0638 MItot=0.337 slope=+0.01 struct=0.757 s=0.0s
+  1D swap N=64 T=32                  H1=0.265 det=0.734 xi=0.67 C1=-0.054 MImax=0.0003 MItot=0.003 slope=+0.04 struct=0.763 s=0.0s
+  1D rand_clifford N=64 T=32         H1=0.936 det=0.062 xi=0.64 C1=-0.006 MImax=0.0481 MItot=0.320 slope=-0.07 struct=0.733 s=0.0s
+  1D cz_h N=64 T=128                 H1=0.889 det=0.109 xi=0.64 C1=-0.007 MImax=0.0165 MItot=0.051 slope=+0.01 struct=0.749 s=0.1s
+  1D cx_s N=64 T=128                 H1=0.952 det=0.047 xi=0.64 C1=+0.008 MImax=0.0638 MItot=0.337 slope=+0.01 struct=0.757 s=0.1s
+  1D swap N=64 T=128                 H1=0.265 det=0.734 xi=0.67 C1=-0.054 MImax=0.0003 MItot=0.003 slope=+0.04 struct=0.763 s=0.0s
+  1D rand_clifford N=64 T=128        H1=0.936 det=0.062 xi=0.64 C1=-0.006 MImax=0.0481 MItot=0.320 slope=-0.07 struct=0.733 s=0.1s
+  1D cz_h N=256 T=8                  H1=0.932 det=0.066 xi=0.63 C1=+0.003 MImax=0.0052 MItot=0.047 slope=+0.02 struct=0.754 s=0.0s
+  1D cx_s N=256 T=8                  H1=0.850 det=0.148 xi=0.64 C1=+0.009 MImax=0.0476 MItot=0.243 slope=-0.03 struct=0.751 s=0.0s
+  1D swap N=256 T=8                  H1=0.285 det=0.715 xi=0.66 C1=+0.044 MImax=0.0002 MItot=0.003 slope=-0.04 struct=0.795 s=0.0s
+  1D rand_clifford N=256 T=8         H1=0.847 det=0.152 xi=0.64 C1=+0.009 MImax=0.0437 MItot=0.235 slope=-0.03 struct=0.752 s=0.0s
+  1D cz_h N=256 T=32                 H1=0.975 det=0.023 xi=0.63 C1=-0.002 MImax=0.0016 MItot=0.044 slope=+0.00 struct=0.749 s=0.1s
+  1D cx_s N=256 T=32                 H1=0.913 det=0.086 xi=0.63 C1=+0.000 MImax=0.0207 MItot=0.108 slope=-0.01 struct=0.749 s=0.1s
+  1D swap N=256 T=32                 H1=0.285 det=0.715 xi=0.66 C1=-0.039 MImax=0.0002 MItot=0.003 slope=-0.01 struct=0.760 s=0.0s
+  1D rand_clifford N=256 T=32        H1=0.925 det=0.074 xi=0.63 C1=-0.004 MImax=0.0131 MItot=0.140 slope=+0.01 struct=0.752 s=0.1s
+  1D cz_h N=256 T=128                H1=0.975 det=0.023 xi=0.63 C1=+0.001 MImax=0.0017 MItot=0.044 slope=+0.00 struct=0.750 s=0.2s
+  1D cx_s N=256 T=128                H1=0.944 det=0.055 xi=0.63 C1=+0.000 MImax=0.0128 MItot=0.091 slope=+0.01 struct=0.750 s=0.2s
+  1D swap N=256 T=128                H1=0.285 det=0.715 xi=0.67 C1=-0.057 MImax=0.0002 MItot=0.003 slope=-0.08 struct=0.753 s=0.1s
+  1D rand_clifford N=256 T=128       H1=0.948 det=0.051 xi=0.64 C1=+0.010 MImax=0.0092 MItot=0.091 slope=+0.03 struct=0.759 s=0.3s
+  1D cz_h N=1024 T=8                 H1=0.935 det=0.063 xi=0.63 C1=-0.001 MImax=0.0081 MItot=0.059 slope=-0.00 struct=0.749 s=0.1s
+  1D cx_s N=1024 T=8                 H1=0.800 det=0.199 xi=0.63 C1=-0.001 MImax=0.0458 MItot=0.286 slope=-0.02 struct=0.745 s=0.1s
+  1D swap N=1024 T=8                 H1=0.253 det=0.747 xi=0.64 C1=+0.008 MImax=0.0001 MItot=0.003 slope=+0.02 struct=0.794 s=0.1s
+  1D rand_clifford N=1024 T=8        H1=0.794 det=0.205 xi=0.63 C1=+0.001 MImax=0.0409 MItot=0.276 slope=+0.02 struct=0.754 s=0.1s
+  1D cz_h N=1024 T=32                H1=0.967 det=0.031 xi=0.64 C1=-0.005 MImax=0.0043 MItot=0.051 slope=+0.00 struct=0.748 s=0.3s
+  1D cx_s N=1024 T=32                H1=0.891 det=0.107 xi=0.64 C1=-0.006 MImax=0.0178 MItot=0.159 slope=-0.00 struct=0.748 s=0.3s
+  1D swap N=1024 T=32                H1=0.253 det=0.747 xi=0.64 C1=-0.011 MImax=0.0001 MItot=0.003 slope=+0.01 struct=0.786 s=0.1s
+  1D rand_clifford N=1024 T=32       H1=0.879 det=0.120 xi=0.63 C1=-0.003 MImax=0.0130 MItot=0.151 slope=+0.01 struct=0.751 s=0.4s
+  1D cz_h N=4096 T=8                 H1=0.941 det=0.057 xi=0.63 C1=+0.001 MImax=0.0074 MItot=0.061 slope=-0.01 struct=0.750 s=0.6s
+  1D cx_s N=4096 T=8                 H1=0.789 det=0.210 xi=0.63 C1=-0.004 MImax=0.0396 MItot=0.293 slope=-0.00 struct=0.746 s=0.5s
+  1D swap N=4096 T=8                 H1=0.248 det=0.751 xi=0.63 C1=-0.004 MImax=0.0001 MItot=0.003 slope=-0.01 struct=0.784 s=0.3s
+  1D rand_clifford N=4096 T=8        H1=0.789 det=0.209 xi=0.63 C1=+0.000 MImax=0.0386 MItot=0.288 slope=+0.00 struct=0.751 s=0.7s
+[2/7] 1D classical baselines
+  1D rule30 N=64 T=8                 H1=0.998 det=0.000 xi=0.63 C1=+0.000 MImax=0.0021 MItot=0.045 slope=-0.02 struct=0.750 
+  1D rule110 N=64 T=8                H1=0.995 det=0.000 xi=0.81 C1=+0.216 MImax=0.0352 MItot=0.083 slope=+0.01 struct=0.869 
+  1D rule90 N=64 T=8                 H1=0.999 det=0.000 xi=0.64 C1=-0.008 MImax=0.0022 MItot=0.046 slope=+0.01 struct=0.746 
+  1D perlin N=64 T=8                 H1=0.855 det=0.000 xi=1.37 C1=+0.484 MImax=0.3217 MItot=0.970 slope=-0.28 struct=0.951 
+  1D uniform N=64 T=8                H1=0.999 det=0.000 xi=0.64 C1=-0.009 MImax=0.0022 MItot=0.045 slope=-0.01 struct=0.744 
+  1D rule30 N=64 T=32                H1=0.999 det=0.000 xi=0.63 C1=+0.002 MImax=0.0023 MItot=0.045 slope=-0.01 struct=0.751 
+  1D rule110 N=64 T=32               H1=0.988 det=0.000 xi=0.76 C1=+0.169 MImax=0.0222 MItot=0.080 slope=+0.08 struct=0.859 
+  1D rule90 N=64 T=32                H1=0.000 det=1.000 xi=32.00 C1=+1.000 MImax=0.0000 MItot=0.000 slope=+0.00 struct=1.000 
+  1D perlin N=64 T=32                H1=0.855 det=0.000 xi=1.37 C1=+0.484 MImax=0.3217 MItot=0.970 slope=-0.28 struct=0.951 
+  1D uniform N=64 T=32               H1=0.999 det=0.000 xi=0.64 C1=-0.009 MImax=0.0022 MItot=0.045 slope=-0.01 struct=0.744 
+  1D rule30 N=64 T=128               H1=0.999 det=0.000 xi=0.64 C1=-0.011 MImax=0.0019 MItot=0.044 slope=+0.01 struct=0.746 
+  1D rule110 N=64 T=128              H1=0.984 det=0.000 xi=0.74 C1=+0.149 MImax=0.0362 MItot=0.179 slope=+0.12 struct=0.858 
+  1D rule90 N=64 T=128               H1=0.000 det=1.000 xi=32.00 C1=+1.000 MImax=0.0000 MItot=0.000 slope=+0.00 struct=1.000 
+  1D perlin N=64 T=128               H1=0.855 det=0.000 xi=1.37 C1=+0.484 MImax=0.3217 MItot=0.970 slope=-0.28 struct=0.951 
+  1D uniform N=64 T=128              H1=0.999 det=0.000 xi=0.64 C1=-0.009 MImax=0.0022 MItot=0.045 slope=-0.01 struct=0.744 
+  1D rule30 N=256 T=8                H1=0.998 det=0.000 xi=0.63 C1=-0.002 MImax=0.0017 MItot=0.045 slope=+0.01 struct=0.750 
+  1D rule110 N=256 T=8               H1=0.994 det=0.000 xi=0.80 C1=+0.211 MImax=0.0338 MItot=0.082 slope=+0.02 struct=0.867 
+  1D rule90 N=256 T=8                H1=0.999 det=0.000 xi=0.63 C1=-0.004 MImax=0.0018 MItot=0.045 slope=+0.01 struct=0.748 
+  1D perlin N=256 T=8                H1=0.990 det=0.000 xi=5.01 C1=+0.824 MImax=0.6540 MItot=4.388 slope=-1.24 struct=0.992 
+  1D uniform N=256 T=8               H1=0.999 det=0.000 xi=0.63 C1=-0.001 MImax=0.0017 MItot=0.045 slope=-0.00 struct=0.750 
+  1D rule30 N=256 T=32               H1=0.999 det=0.000 xi=0.63 C1=-0.000 MImax=0.0017 MItot=0.045 slope=-0.01 struct=0.749 
+  1D rule110 N=256 T=32              H1=0.988 det=0.000 xi=0.76 C1=+0.166 MImax=0.0215 MItot=0.082 slope=+0.10 struct=0.857 
+  1D rule90 N=256 T=32               H1=0.999 det=0.000 xi=0.63 C1=-0.004 MImax=0.0017 MItot=0.046 slope=-0.01 struct=0.747 
+  1D perlin N=256 T=32               H1=0.990 det=0.000 xi=5.01 C1=+0.824 MImax=0.6540 MItot=4.388 slope=-1.24 struct=0.992 
+  1D uniform N=256 T=32              H1=0.999 det=0.000 xi=0.63 C1=-0.001 MImax=0.0017 MItot=0.045 slope=-0.00 struct=0.750 
+  1D rule30 N=256 T=128              H1=0.999 det=0.000 xi=0.63 C1=+0.002 MImax=0.0016 MItot=0.045 slope=-0.00 struct=0.750 
+  1D rule110 N=256 T=128             H1=0.985 det=0.000 xi=0.74 C1=+0.146 MImax=0.0349 MItot=0.165 slope=+0.16 struct=0.856 
+  1D rule90 N=256 T=128              H1=0.000 det=1.000 xi=32.00 C1=+1.000 MImax=0.0000 MItot=0.000 slope=+0.00 struct=1.000 
+  1D perlin N=256 T=128              H1=0.990 det=0.000 xi=5.01 C1=+0.824 MImax=0.6540 MItot=4.388 slope=-1.24 struct=0.992 
+  1D uniform N=256 T=128             H1=0.999 det=0.000 xi=0.63 C1=-0.001 MImax=0.0017 MItot=0.045 slope=-0.00 struct=0.750 
+  1D rule30 N=1024 T=8               H1=0.999 det=0.000 xi=0.63 C1=+0.000 MImax=0.0016 MItot=0.045 slope=+0.01 struct=0.751 
+  1D rule110 N=1024 T=8              H1=0.994 det=0.000 xi=0.80 C1=+0.214 MImax=0.0344 MItot=0.084 slope=+0.03 struct=0.869 
+  1D rule90 N=1024 T=8               H1=0.999 det=0.000 xi=0.63 C1=-0.000 MImax=0.0016 MItot=0.045 slope=-0.00 struct=0.749 
+  1D perlin N=1024 T=8               H1=0.998 det=0.000 xi=19.97 C1=+0.955 MImax=0.8726 MItot=11.995 slope=-1.70 struct=1.000 
+  1D uniform N=1024 T=8              H1=0.999 det=0.000 xi=0.63 C1=-0.001 MImax=0.0015 MItot=0.045 slope=+0.00 struct=0.750 
+  1D rule30 N=1024 T=32              H1=0.999 det=0.000 xi=0.63 C1=+0.001 MImax=0.0015 MItot=0.045 slope=-0.00 struct=0.750 
+  1D rule110 N=1024 T=32             H1=0.988 det=0.000 xi=0.76 C1=+0.166 MImax=0.0214 MItot=0.081 slope=+0.09 struct=0.857 
+  1D rule90 N=1024 T=32              H1=0.999 det=0.000 xi=0.63 C1=-0.002 MImax=0.0015 MItot=0.045 slope=-0.00 struct=0.749 
+  1D perlin N=1024 T=32              H1=0.998 det=0.000 xi=19.97 C1=+0.955 MImax=0.8726 MItot=11.995 slope=-1.70 struct=1.000 
+  1D uniform N=1024 T=32             H1=0.999 det=0.000 xi=0.63 C1=-0.001 MImax=0.0015 MItot=0.045 slope=+0.00 struct=0.750 
+  1D rule30 N=4096 T=8               H1=0.999 det=0.000 xi=0.63 C1=-0.000 MImax=0.0015 MItot=0.045 slope=+0.00 struct=0.750 
+  1D rule110 N=4096 T=8              H1=0.994 det=0.000 xi=0.80 C1=+0.214 MImax=0.0345 MItot=0.084 slope=+0.03 struct=0.869 
+  1D rule90 N=4096 T=8               H1=0.999 det=0.000 xi=0.63 C1=-0.000 MImax=0.0015 MItot=0.045 slope=+0.00 struct=0.750 
+  1D perlin N=4096 T=8               H1=0.998 det=0.000 xi=32.00 C1=+0.989 MImax=0.9583 MItot=21.808 slope=-1.88 struct=1.000 
+  1D uniform N=4096 T=8              H1=0.999 det=0.000 xi=0.63 C1=-0.001 MImax=0.0015 MItot=0.045 slope=+0.00 struct=0.749 
+[3/7] initial-state / basis regimes
+  rg cz_h h=0.0 z-basis              H1=0.999 det=0.000 xi=0.64 C1=+0.007 MImax=0.0017 MItot=0.046 slope=+0.01 struct=0.754 
+  rg cx_s h=0.0 z-basis              H1=0.000 det=1.000 xi=0.65 C1=+0.027 MImax=0.0000 MItot=0.000 slope=-0.05 struct=0.773 
+  rg swap h=0.0 z-basis              H1=0.000 det=1.000 xi=0.73 C1=-0.132 MImax=0.0000 MItot=0.000 slope=-0.02 struct=0.758 
+  rg rand_clifford h=0.0 z-basis     H1=0.000 det=1.000 xi=0.65 C1=-0.025 MImax=0.0000 MItot=0.000 slope=+0.03 struct=0.758 
+  rg cz_h h=0.125 z-basis            H1=0.951 det=0.047 xi=0.64 C1=-0.007 MImax=0.0091 MItot=0.049 slope=-0.02 struct=0.746 
+  rg cx_s h=0.125 z-basis            H1=0.788 det=0.211 xi=0.65 C1=+0.029 MImax=0.0865 MItot=0.559 slope=-0.07 struct=0.763 
+  rg swap h=0.125 z-basis            H1=0.164 det=0.836 xi=0.68 C1=-0.064 MImax=0.0001 MItot=0.001 slope=-0.06 struct=0.768 
+  rg rand_clifford h=0.125 z-basis   H1=0.780 det=0.219 xi=0.64 C1=-0.018 MImax=0.0557 MItot=0.566 slope=+0.02 struct=0.744 
+  rg cz_h h=0.25 z-basis             H1=0.967 det=0.031 xi=0.64 C1=+0.007 MImax=0.0090 MItot=0.050 slope=-0.00 struct=0.753 
+  rg cz_h h=0.25 x-basis             H1=0.999 det=0.000 xi=0.63 C1=+0.004 MImax=0.0017 MItot=0.047 slope=-0.00 struct=0.752 
+  rg cx_s h=0.25 z-basis             H1=0.944 det=0.055 xi=0.63 C1=-0.000 MImax=0.0248 MItot=0.143 slope=-0.05 struct=0.747 
+  rg cx_s h=0.25 x-basis             H1=0.999 det=0.000 xi=0.64 C1=+0.005 MImax=0.0019 MItot=0.045 slope=+0.00 struct=0.753 
+  rg swap h=0.25 z-basis             H1=0.281 det=0.719 xi=0.68 C1=-0.073 MImax=0.0002 MItot=0.003 slope=-0.06 struct=0.761 
+  rg swap h=0.25 x-basis             H1=0.718 det=0.281 xi=0.64 C1=-0.018 MImax=0.0013 MItot=0.024 slope=+0.00 struct=0.749 
+  rg rand_clifford h=0.25 z-basis    H1=0.921 det=0.078 xi=0.65 C1=-0.022 MImax=0.0169 MItot=0.126 slope=+0.01 struct=0.740 
+  rg rand_clifford h=0.25 x-basis    H1=0.998 det=0.000 xi=0.64 C1=-0.005 MImax=0.0019 MItot=0.045 slope=+0.00 struct=0.747 
+  rg cz_h h=0.5 z-basis              H1=0.999 det=0.000 xi=0.64 C1=-0.007 MImax=0.0019 MItot=0.045 slope=+0.01 struct=0.747 
+  rg cx_s h=0.5 z-basis              H1=0.991 det=0.008 xi=0.63 C1=-0.004 MImax=0.0019 MItot=0.045 slope=+0.01 struct=0.749 
+  rg swap h=0.5 z-basis              H1=0.507 det=0.492 xi=0.64 C1=-0.013 MImax=0.0005 MItot=0.012 slope=+0.02 struct=0.761 
+  rg rand_clifford h=0.5 z-basis     H1=0.999 det=0.000 xi=0.64 C1=-0.006 MImax=0.0090 MItot=0.052 slope=+0.02 struct=0.748 
+  rg cz_h h=1.0 z-basis              H1=0.999 det=0.000 xi=0.64 C1=-0.005 MImax=0.0019 MItot=0.045 slope=+0.01 struct=0.747 
+  rg cx_s h=1.0 z-basis              H1=0.999 det=0.000 xi=0.63 C1=-0.003 MImax=0.0019 MItot=0.045 slope=+0.00 struct=0.747 
+  rg swap h=1.0 z-basis              H1=0.999 det=0.000 xi=0.63 C1=-0.002 MImax=0.0020 MItot=0.046 slope=-0.01 struct=0.749 
+  rg rand_clifford h=1.0 z-basis     H1=0.999 det=0.000 xi=0.63 C1=-0.004 MImax=0.0019 MItot=0.045 slope=+0.00 struct=0.747 
+[4/7] 2D heightmaps
+  2D          cz_h L= 16 levels=   37 qdev=0.0240 grad=0.148 walk=0.328 | smoothed: grad=0.120 walk=0.430 lcc=0.102
+  2D          cx_s L= 16 levels=    2 qdev=0.0000 grad=0.410 walk=0.273 | smoothed: grad=0.116 walk=0.492 lcc=0.168
+  2D          swap L= 16 levels=    2 qdev=0.0000 grad=0.314 walk=0.414 | smoothed: grad=0.132 walk=0.395 lcc=0.125
+  2D rand_clifford L= 16 levels=    2 qdev=0.0000 grad=0.416 walk=0.266 | smoothed: grad=0.109 walk=0.527 lcc=0.285
+  2D        perlin L= 16 levels=  241 qdev=0.1147 grad=0.157 walk=0.281 | smoothed: grad=0.137 walk=0.320 lcc=0.125
+  2D       uniform L= 16 levels=    2 qdev=0.0000 grad=0.457 walk=0.219 | smoothed: grad=0.137 walk=0.293 lcc=0.086
+  2D          cz_h L= 32 levels=   49 qdev=0.0258 grad=0.141 walk=0.327 | smoothed: grad=0.081 walk=0.679 lcc=0.613
+  2D          cx_s L= 32 levels=    2 qdev=0.0000 grad=0.430 walk=0.246 | smoothed: grad=0.118 walk=0.483 lcc=0.142
+  2D          swap L= 32 levels=    2 qdev=0.0000 grad=0.320 walk=0.406 | smoothed: grad=0.090 walk=0.619 lcc=0.560
+  2D rand_clifford L= 32 levels=    2 qdev=0.0000 grad=0.430 walk=0.246 | smoothed: grad=0.104 walk=0.441 lcc=0.076
+  2D        perlin L= 32 levels= 1009 qdev=0.1146 grad=0.101 walk=0.521 | smoothed: grad=0.085 walk=0.663 lcc=0.643
+  2D       uniform L= 32 levels=    2 qdev=0.0000 grad=0.437 walk=0.227 | smoothed: grad=0.108 walk=0.524 lcc=0.163
+  2D          cz_h L= 64 levels=   53 qdev=0.0251 grad=0.130 walk=0.365 | smoothed: grad=0.084 walk=0.671 lcc=0.637
+  2D          cx_s L= 64 levels=    2 qdev=0.0000 grad=0.424 walk=0.255 | smoothed: grad=0.085 walk=0.673 lcc=0.586
+  2D          swap L= 64 levels=    2 qdev=0.0000 grad=0.338 walk=0.385 | smoothed: grad=0.094 walk=0.583 lcc=0.262
+  2D rand_clifford L= 64 levels=    2 qdev=0.0000 grad=0.428 walk=0.248 | smoothed: grad=0.091 walk=0.593 lcc=0.465
+  2D        perlin L= 64 levels= 4066 qdev=0.1147 grad=0.059 walk=0.904 | smoothed: grad=0.048 walk=0.979 lcc=0.979
+  2D       uniform L= 64 levels=    2 qdev=0.0000 grad=0.425 walk=0.257 | smoothed: grad=0.084 walk=0.718 lcc=0.705
+[5/7] timing vs N
+  timing N=   64 gates=     866 build= 0.001s convert= 0.000s run= 0.001s total= 0.002s (2.8 us/gate)
+  timing N=  128 gates=    1730 build= 0.003s convert= 0.001s run= 0.001s total= 0.005s (2.8 us/gate)
+  timing N=  256 gates=    3459 build= 0.005s convert= 0.001s run= 0.003s total= 0.009s (2.6 us/gate)
+  timing N=  512 gates=    6897 build= 0.010s convert= 0.003s run= 0.005s total= 0.018s (2.7 us/gate)
+  timing N= 1024 gates=   13811 build= 0.020s convert= 0.005s run= 0.011s total= 0.037s (2.7 us/gate)
+  timing N= 2048 gates=   27662 build= 0.041s convert= 0.011s run= 0.027s total= 0.079s (2.9 us/gate)
+  timing N= 4096 gates=   55304 build= 0.094s convert= 0.022s run= 0.073s total= 0.189s (3.4 us/gate)
+[6/7] non-Clifford control
+  nonclifford n=12  cz_h T-layer=False clifford=True  qdev=7.22e-16 max=1.33e-15 levels=  2 MIqdev_max=0.000 maxMI=1.000 frac(MI>0)=0.014
+  nonclifford n=12  cz_h T-layer=True  clifford=False qdev=2.08e-02 max=2.50e-01 levels=  2 MIqdev_max=0.130 maxMI=0.130 frac(MI>0)=0.042
+  nonclifford n=12  cx_s T-layer=False clifford=True  qdev=5.55e-17 max=1.11e-16 levels=  3 MIqdev_max=0.000 maxMI=1.000 frac(MI>0)=0.111
+  nonclifford n=12  cx_s T-layer=True  clifford=False qdev=1.76e-15 max=3.00e-15 levels=  3 MIqdev_max=0.000 maxMI=1.000 frac(MI>0)=0.111
+  nonclifford n=16  cz_h T-layer=False clifford=True  qdev=1.11e-16 max=2.22e-16 levels=  2 MIqdev_max=0.000 maxMI=0.000 frac(MI>0)=0.000
+  nonclifford n=16  cz_h T-layer=True  clifford=False qdev=3.77e-02 max=2.50e-01 levels=  3 MIqdev_max=0.130 maxMI=0.130 frac(MI>0)=0.023
+  nonclifford n=16  cx_s T-layer=False clifford=True  qdev=4.86e-17 max=1.11e-16 levels=  3 MIqdev_max=0.000 maxMI=1.000 frac(MI>0)=0.062
+  nonclifford n=16  cx_s T-layer=True  clifford=False qdev=2.49e-15 max=4.66e-15 levels=  3 MIqdev_max=0.000 maxMI=1.000 frac(MI>0)=0.062
+[7/7] figures
+{
+  "reference_point": {
+    "n": 256,
+    "steps": 32,
+    "shots": 512,
+    "h_density": 0.25,
+    "basis": "z"
+  },
+  "summary_at_reference": {
+    "cz_h": {
+      "mean_marginal_entropy": 0.9750343362141913,
+      "deterministic_fraction": 0.0234375,
+      "quantization_deviation": 0.0181427001953125,
+      "corr_length": 0.6334959520369995,
+      "C1": -0.0021711160174257456,
+      "mi_max_r_gt0": 0.001608006180648475,
+      "mi_total": 0.04373733157497396,
+      "spectrum_slope": 3.7753313989816294e-05,
+      "mean_run_length": 2.003811567796191,
+      "structure_fraction": 0.749053955078125
+    },
+    "cx_s": {
+      "mean_marginal_entropy": 0.9129906140401426,
+      "deterministic_fraction": 0.0859375,
+      "quantization_deviation": 0.01467132568359375,
+      "corr_length": 0.63219312096802,
+      "C1": 0.0001147784388278312,
+      "mi_max_r_gt0": 0.02070247884866206,
+      "mi_total": 0.1084555694066051,
+      "spectrum_slope": -0.008188576042114148,
+      "mean_run_length": 2.007718608897265,
+      "structure_fraction": 0.748809814453125
+    },
+    "swap": {
+      "mean_marginal_entropy": 0.28477062817145476,
+      "deterministic_fraction": 0.71484375,
+      "quantization_deviation": 0.00487518310546875,
+      "corr_length": 0.6575485356632788,
+      "C1": -0.03867087440027749,
+      "mi_max_r_gt0": 0.00019773174278989216,
+      "mi_total": 0.0034984282700521938,
+      "spectrum_slope": -0.007468584804488061,
+      "mean_run_length": 2.270546577513442,
+      "structure_fraction": 0.7604446411132812
+    },
+    "rand_clifford": {
+      "mean_marginal_entropy": 0.9245085003963225,
+      "deterministic_fraction": 0.07421875,
+      "quantization_deviation": 0.016204833984375,
+      "corr_length": 0.6343871394658933,
+      "C1": -0.0035728666240679983,
+      "mi_max_r_gt0": 0.013073186435675222,
+      "mi_total": 0.14003914799302092,
+      "spectrum_slope": 0.013016364205535506,
+      "mean_run_length": 2.0015298422351218,
+      "structure_fraction": 0.752349853515625
+    },
+    "rule30": {
+      "mean_marginal_entropy": 0.9988042567697988,
+      "deterministic_fraction": 0.0,
+      "quantization_deviation": 0.01629638671875,
+      "corr_length": 0.632198871563745,
+      "C1": -0.00012387357635353116,
+      "mi_max_r_gt0": 0.0016573072363035603,
+      "mi_total": 0.04548068625540144,
+      "spectrum_slope": -0.011625903525913752,
+      "mean_run_length": 2.0070522297532403,
+      "structure_fraction": 0.74932861328125
+    },
+    "rule110": {
+      "mean_marginal_entropy": 0.9881043357522035,
+      "deterministic_fraction": 0.0,
+      "quantization_deviation": 0.0608978271484375,
+      "corr_length": 0.758178709227587,
+      "C1": 0.1662644293024979,
+      "mi_max_r_gt0": 0.021498591274957422,
+      "mi_total": 0.08188103241474184,
+      "spectrum_slope": 0.09618785035882703,
+      "mean_run_length": 2.44197751505744,
+      "structure_fraction": 0.85687255859375
+    },
+    "rule90": {
+      "mean_marginal_entropy": 0.9987293923882812,
+      "deterministic_fraction": 0.0,
+      "quantization_deviation": 0.016693115234375,
+      "corr_length": 0.6343858026777125,
+      "C1": -0.0035707669364498564,
+      "mi_max_r_gt0": 0.0017154823249942094,
+      "mi_total": 0.04606293952044918,
+      "spectrum_slope": -0.00656463930975805,
+      "mean_run_length": 2.0017622313442134,
+      "structure_fraction": 0.7468338012695312
+    },
+    "perlin": {
+      "mean_marginal_entropy": 0.9896235805135629,
+      "deterministic_fraction": 0.0,
+      "quantization_deviation": 0.030242919921875,
+      "corr_length": 5.010158774385633,
+      "C1": 0.8235515414623628,
+      "mi_max_r_gt0": 0.6540486495444795,
+      "mi_total": 4.38756008887285,
+      "spectrum_slope": -1.242702258985402,
+      "mean_run_length": 11.816919314345784,
+      "structure_fraction": 0.9919357299804688
+    },
+    "uniform": {
+      "mean_marginal_entropy": 0.9986014364875354,
+      "deterministic_fraction": 0.0,
+      "quantization_deviation": 0.0176239013671875,
+      "corr_length": 0.6328971065036599,
+      "C1": -0.0012269730215581105,
+      "mi_max_r_gt0": 0.0017485692406507872,
+      "mi_total": 0.04510853494891061,
+      "spectrum_slope": -0.0008077501713304986,
+      "mean_run_length": 2.005327536090966,
+      "structure_fraction": 0.7498092651367188
+    }
+  },
+  "timing": [
+    {
+      "n": 64,
+      "steps": 4,
+      "gates": 866,
+      "t_build": 0.0012432500079739839,
+      "t_to_stim": 0.00044095798511989415,
+      "t_run": 0.0007066670223139226,
+      "t_run_minus_convert": 0.0002657090371940285,
+      "t_total": 0.0023908750154078007,
+      "us_per_gate": 2.7608256528958437
+    },
+    {
+      "n": 128,
+      "steps": 4,
+      "gates": 1730,
+      "t_build": 0.0026972920168191195,
+      "t_to_stim": 0.0008472499903291464,
+      "t_run": 0.0013738750130869448,
+      "t_run_minus_convert": 0.0005266250227577984,
+      "t_total": 0.004918417020235211,
+      "us_per_gate": 2.8430156186330695
+    },
+    {
+      "n": 256,
+      "steps": 4,
+      "gates": 3459,
+      "t_build": 0.005048584018368274,
+      "t_to_stim": 0.0014250410022214055,
+      "t_run": 0.002642042003571987,
+      "t_run_minus_convert": 0.0012170010013505816,
+      "t_total": 0.009115667024161667,
+      "us_per_gate": 2.635347506262407
+    },
+    {
+      "n": 512,
+      "steps": 4,
+      "gates": 6897,
+      "t_build": 0.010263332980684936,
+      "t_to_stim": 0.00280512502649799,
+      "t_run": 0.00535970798227936,
+      "t_run_minus_convert": 0.0025545829557813704,
+      "t_total": 0.018428165989462286,
+      "us_per_gate": 2.671910394296402
+    },
+    {
+      "n": 1024,
+      "steps": 4,
+      "gates": 13811,
+      "t_build": 0.02031620900379494,
+      "t_to_stim": 0.0054587080085184425,
+      "t_run": 0.011321792000671849,
+      "t_run_minus_convert": 0.005863083992153406,
+      "t_total": 0.03709670901298523,
+      "us_per_gate": 2.6860262843375016
+    },
+    {
+      "n": 2048,
+      "steps": 4,
+      "gates": 27662,
+      "t_build": 0.04064037502394058,
+      "t_to_stim": 0.010955249977996573,
+      "t_run": 0.02724725002190098,
+      "t_run_minus_convert": 0.01629200004390441,
+      "t_total": 0.07884287502383813,
+      "us_per_gate": 2.8502232312861735
+    },
+    {
+      "n": 4096,
+      "steps": 4,
+      "gates": 55304,
+      "t_build": 0.09400304200244136,
+      "t_to_stim": 0.02238924999255687,
+      "t_run": 0.07293658299022354,
+      "t_run_minus_convert": 0.05054733299766667,
+      "t_total": 0.18932887498522177,
+      "us_per_gate": 3.423421000022092
+    }
+  ],
+  "nonclifford_summary": [
+    {
+      "n": 12,
+      "rule": "cz_h",
+      "t_layer": false,
+      "clifford": true,
+      "quantization_deviation": 7.216449660063518e-16,
+      "max_quantization_deviation": 1.3322676295501878e-15,
+      "n_distinct_marginals": 2,
+      "mi_pair_quantization_deviation": 1.9257462564805886e-15,
+      "max_mi_pair_quantization_deviation": 2.00214156488432e-15,
+      "max_pair_mi": 1.0000000000000007,
+      "frac_pairs_mi_gt0": 0.013888888888888888,
+      "mean_marginal_entropy": 0.9166666666666723
+    },
+    {
+      "n": 12,
+      "rule": "cz_h",
+      "t_layer": true,
+      "clifford": false,
+      "quantization_deviation": 0.020833333333335063,
+      "max_quantization_deviation": 0.2499999999999969,
+      "n_distinct_marginals": 2,
+      "mi_pair_quantization_deviation": 0.0021757485820642283,
+      "max_mi_pair_quantization_deviation": 0.13012181023177566,
+      "max_pair_mi": 0.13012181023177566,
+      "frac_pairs_mi_gt0": 0.041666666666666664,
+      "mean_marginal_entropy": 0.9842731770382614
+    },
+    {
+      "n": 12,
+      "rule": "cx_s",
+      "t_layer": false,
+      "clifford": true,
+      "quantization_deviation": 5.551115123125783e-17,
+      "max_quantization_deviation": 1.1102230246251565e-16,
+      "n_distinct_marginals": 3,
+      "mi_pair_quantization_deviation": 4.451038093694945e-33,
+      "max_mi_pair_quantization_deviation": 2.465190328815662e-32,
+      "max_pair_mi": 1.0,
+      "frac_pairs_mi_gt0": 0.1111111111111111,
+      "mean_marginal_entropy": 0.6666666666666666
+    },
+    {
+      "n": 12,
+      "rule": "cx_s",
+      "t_layer": true,
+      "clifford": false,
+      "quantization_deviation": 1.762479051592436e-15,
+      "max_quantization_deviation": 2.9976021664879227e-15,
+      "n_distinct_marginals": 3,
+      "mi_pair_quantization_deviation": 4.118943840303911e-15,
+      "max_mi_pair_quantization_deviation": 4.484797105340864e-15,
+      "max_pair_mi": 1.0000000000000013,
+      "frac_pairs_mi_gt0": 0.1111111111111111,
+      "mean_marginal_entropy": 0.6666666666667039
+    },
+    {
+      "n": 16,
+      "rule": "cz_h",
+      "t_layer": false,
+      "clifford": true,
+      "quantization_deviation": 1.1102230246251565e-16,
+      "max_quantization_deviation": 2.220446049250313e-16,
+      "n_distinct_marginals": 2,
+      "mi_pair_quantization_deviation": 3.256608389132157e-16,
+      "max_mi_pair_quantization_deviation": 4.805139755722375e-16,
+      "max_pair_mi": 4.805139755722375e-16,
+      "frac_pairs_mi_gt0": 0.0,
+      "mean_marginal_entropy": 0.9375000000000007
+    },
+    {
+      "n": 16,
+      "rule": "cz_h",
+      "t_layer": true,
+      "clifford": false,
+      "quantization_deviation": 0.03772208691208154,
+      "max_quantization_deviation": 0.24999999999999656,
+      "n_distinct_marginals": 3,
+      "mi_pair_quantization_deviation": 0.0014853063036900478,
+      "max_mi_pair_quantization_deviation": 0.13012181023177613,
+      "max_pair_mi": 0.13012181023177613,
+      "frac_pairs_mi_gt0": 0.0234375,
+      "mean_marginal_entropy": 0.9766864203539369
+    },
+    {
+      "n": 16,
+      "rule": "cx_s",
+      "t_layer": false,
+      "clifford": true,
+      "quantization_deviation": 4.85722573273506e-17,
+      "max_quantization_deviation": 1.1102230246251565e-16,
+      "n_distinct_marginals": 3,
+      "mi_pair_quantization_deviation": 3.3160469668396606e-17,
+      "max_mi_pair_quantization_deviation": 1.6017132519074586e-16,
+      "max_pair_mi": 1.0,
+      "frac_pairs_mi_gt0": 0.0625,
+      "mean_marginal_entropy": 0.6875
+    },
+    {
+      "n": 16,
+      "rule": "cx_s",
+      "t_layer": true,
+      "clifford": false,
+      "quantization_deviation": 2.491062911502695e-15,
+      "max_quantization_deviation": 4.6629367034256575e-15,
+      "n_distinct_marginals": 3,
+      "mi_pair_quantization_deviation": 6.458464044967554e-15,
+      "max_mi_pair_quantization_deviation": 6.887366983202025e-15,
+      "max_pair_mi": 1.0000000000000022,
+      "frac_pairs_mi_gt0": 0.0625,
+      "mean_marginal_entropy": 0.6875000000000429
+    }
+  ],
+  "heightmap_summary": [
+    {
+      "gen": "cz_h",
+      "L": 64,
+      "steps": 3,
+      "kind": "zmean",
+      "grad_mean": 0.12970731983048814,
+      "grad_std": 0.06756500647719466,
+      "grad_max": 0.40185520191455176,
+      "walkable_fraction": 0.364990234375,
+      "largest_walkable_component": 0.01318359375,
+      "n_distinct_levels": 53,
+      "grad_hist": [
+        475,
+        1020,
+        1176,
+        788,
+        424,
+        150,
+        51,
+        11,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "quantization_deviation": 0.025112152099609375
+    },
+    {
+      "gen": "cz_h",
+      "L": 64,
+      "steps": 3,
+      "kind": "smoothed_shot",
+      "grad_mean": 0.08421032668715324,
+      "grad_std": 0.04400858258053894,
+      "grad_max": 0.27116307227332015,
+      "walkable_fraction": 0.671142578125,
+      "largest_walkable_component": 0.63671875,
+      "n_distinct_levels": 17,
+      "grad_hist": [
+        988,
+        1761,
+        1097,
+        209,
+        40,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "gen": "cx_s",
+      "L": 64,
+      "steps": 3,
+      "kind": "zmean",
+      "grad_mean": 0.4238888957056344,
+      "grad_std": 0.2621665311113488,
+      "grad_max": 0.7071067811865476,
+      "walkable_fraction": 0.25537109375,
+      "largest_walkable_component": 0.002685546875,
+      "n_distinct_levels": 2,
+      "grad_hist": [
+        1046,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2030,
+        0,
+        0,
+        0,
+        1020,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "quantization_deviation": 0.0
+    },
+    {
+      "gen": "cx_s",
+      "L": 64,
+      "steps": 3,
+      "kind": "smoothed_shot",
+      "grad_mean": 0.08492156980590757,
+      "grad_std": 0.0438653683726726,
+      "grad_max": 0.2630668208823282,
+      "walkable_fraction": 0.67333984375,
+      "largest_walkable_component": 0.5859375,
+      "n_distinct_levels": 18,
+      "grad_hist": [
+        953,
+        1805,
+        1064,
+        233,
+        38,
+        3,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "gen": "swap",
+      "L": 64,
+      "steps": 3,
+      "kind": "zmean",
+      "grad_mean": 0.3383177124233807,
+      "grad_std": 0.2767330202977424,
+      "grad_max": 0.7071067811865476,
+      "walkable_fraction": 0.38525390625,
+      "largest_walkable_component": 0.015380859375,
+      "n_distinct_levels": 2,
+      "grad_hist": [
+        1578,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1906,
+        0,
+        0,
+        0,
+        612,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "quantization_deviation": 0.0
+    },
+    {
+      "gen": "swap",
+      "L": 64,
+      "steps": 3,
+      "kind": "smoothed_shot",
+      "grad_mean": 0.09374618022863543,
+      "grad_std": 0.048755662069265314,
+      "grad_max": 0.2800042265107892,
+      "walkable_fraction": 0.58251953125,
+      "largest_walkable_component": 0.261962890625,
+      "n_distinct_levels": 14,
+      "grad_hist": [
+        741,
+        1645,
+        1116,
+        503,
+        85,
+        6,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "gen": "rand_clifford",
+      "L": 64,
+      "steps": 3,
+      "kind": "zmean",
+      "grad_mean": 0.4277951457056344,
+      "grad_std": 0.2595332815809854,
+      "grad_max": 0.7071067811865476,
+      "walkable_fraction": 0.24755859375,
+      "largest_walkable_component": 0.0029296875,
+      "n_distinct_levels": 2,
+      "grad_hist": [
+        1014,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2062,
+        0,
+        0,
+        0,
+        1020,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "quantization_deviation": 0.0
+    },
+    {
+      "gen": "rand_clifford",
+      "L": 64,
+      "steps": 3,
+      "kind": "smoothed_shot",
+      "grad_mean": 0.09079754215518089,
+      "grad_std": 0.04636471230269287,
+      "grad_max": 0.26874192494328497,
+      "walkable_fraction": 0.59326171875,
+      "largest_walkable_component": 0.46484375,
+      "n_distinct_levels": 16,
+      "grad_hist": [
+        1019,
+        1411,
+        1296,
+        293,
+        73,
+        4,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "gen": "perlin",
+      "L": 64,
+      "steps": 0,
+      "kind": "zmean",
+      "grad_mean": 0.05855567997291766,
+      "grad_std": 0.029312019879585604,
+      "grad_max": 0.16652673904162862,
+      "walkable_fraction": 0.903564453125,
+      "largest_walkable_component": 0.9033203125,
+      "n_distinct_levels": 4066,
+      "grad_hist": [
+        1756,
+        1945,
+        387,
+        8,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "quantization_deviation": 0.11466735221457475
+    },
+    {
+      "gen": "perlin",
+      "L": 64,
+      "steps": 0,
+      "kind": "smoothed_shot",
+      "grad_mean": 0.04833384581204455,
+      "grad_std": 0.02378828826114624,
+      "grad_max": 0.11903527820235549,
+      "walkable_fraction": 0.9794921875,
+      "largest_walkable_component": 0.9794921875,
+      "n_distinct_levels": 4083,
+      "grad_hist": [
+        2298,
+        1714,
+        84,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "gen": "uniform",
+      "L": 64,
+      "steps": 0,
+      "kind": "zmean",
+      "grad_mean": 0.4247744955586543,
+      "grad_std": 0.26375486331609277,
+      "grad_max": 0.7071067811865476,
+      "walkable_fraction": 0.2568359375,
+      "largest_walkable_component": 0.003662109375,
+      "n_distinct_levels": 2,
+      "grad_hist": [
+        1052,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1992,
+        0,
+        0,
+        0,
+        1052,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "quantization_deviation": 0.0
+    },
+    {
+      "gen": "uniform",
+      "L": 64,
+      "steps": 0,
+      "kind": "smoothed_shot",
+      "grad_mean": 0.08439451102887577,
+      "grad_std": 0.04320212700185116,
+      "grad_max": 0.2576941016011039,
+      "walkable_fraction": 0.7177734375,
+      "largest_walkable_component": 0.705322265625,
+      "n_distinct_levels": 17,
+      "grad_hist": [
+        1039,
+        1901,
+        808,
+        312,
+        32,
+        4,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ]
+}

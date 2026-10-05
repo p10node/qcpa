@@ -1,0 +1,1985 @@
+{
+  "timestamp": "2026-09-24T04:56:57.736987+00:00",
+  "seed": 0,
+  "backend": "aer",
+  "qcore_version": "0.1.0",
+  "platform": "macOS-27.0-arm64-arm-64bit-Mach-O",
+  "python": "3.13.5",
+  "wall_clock_s": 401.34,
+  "config": {
+    "sizes": [
+      6,
+      10,
+      20,
+      40,
+      80
+    ],
+    "seeds": 5,
+    "S_by_n": {
+      "6": 8,
+      "10": 8,
+      "20": 8,
+      "40": 12,
+      "80": 12
+    },
+    "floor_m": [
+      60,
+      40
+    ],
+    "range_m": 25,
+    "pathloss": {
+      "d0": 10,
+      "alpha": 3
+    },
+    "width_probs": [
+      0.3,
+      0.4,
+      0.3
+    ],
+    "ls_iters": 3000,
+    "sa_reads": 100,
+    "milp_time_limit_s": 60.0,
+    "qaoa": {
+      "pmax": 2,
+      "maxiter": 60,
+      "shots": 2000
+    },
+    "n_24ghz": 5
+  },
+  "metrics": {
+    "n6": {
+      "n_instances": 5,
+      "S": 8,
+      "edges_mean": 7.4,
+      "mean_degree": 2.4666666666666663,
+      "n_vars_mean": 28.8,
+      "reference": "ilp",
+      "exact": {
+        "time_mean_s": 0.00956601660582237,
+        "time_max_s": 0.020638458008761518,
+        "optimal_frac": 1.0,
+        "objective_mean": 0.07639854938547305
+      },
+      "random": {
+        "ratio_mean": 0.03766650092886193,
+        "ci_lo": 0.0,
+        "ci_hi": 0.08571444234993864,
+        "optimal_frac": 0.0,
+        "time_mean_s": 0.0
+      },
+      "first_fit": {
+        "ratio_mean": 0.016406414476263488,
+        "ci_lo": 0.0,
+        "ci_hi": 0.03562579068252832,
+        "optimal_frac": 0.0,
+        "time_mean_s": 2.6417983463034034e-06
+      },
+      "dsatur": {
+        "ratio_mean": 0.8282887312378918,
+        "ci_lo": 0.5299192757317723,
+        "ci_hi": 1.0,
+        "optimal_frac": 0.6,
+        "time_mean_s": 0.0001147003989899531
+      },
+      "local_search": {
+        "ratio_mean": 1.0,
+        "ci_lo": 1.0,
+        "ci_hi": 1.0,
+        "optimal_frac": 1.0,
+        "time_mean_s": 0.030154042202048002
+      },
+      "sa_qubo": {
+        "ratio_mean": 1.0,
+        "ci_lo": 1.0,
+        "ci_hi": 1.0,
+        "optimal_frac": 1.0,
+        "time_mean_s": 0.06223858319572173,
+        "raw_valid_frac": 1.0
+      }
+    },
+    "n10": {
+      "n_instances": 5,
+      "S": 8,
+      "edges_mean": 21.4,
+      "mean_degree": 4.279999999999999,
+      "n_vars_mean": 46.4,
+      "reference": "ilp",
+      "exact": {
+        "time_mean_s": 0.03848793320648838,
+        "time_max_s": 0.11961925000650808,
+        "optimal_frac": 1.0,
+        "objective_mean": 1.145004623400426
+      },
+      "random": {
+        "ratio_mean": 0.26469181174753553,
+        "ci_lo": 0.06891139584327065,
+        "ci_hi": 0.4604722276518004,
+        "optimal_frac": 0.0,
+        "time_mean_s": 0.0
+      },
+      "first_fit": {
+        "ratio_mean": 0.06943914535467184,
+        "ci_lo": 0.019039002535236153,
+        "ci_hi": 0.11983928817410752,
+        "optimal_frac": 0.0,
+        "time_mean_s": 3.3667951356619596e-06
+      },
+      "dsatur": {
+        "ratio_mean": 0.7053633537894095,
+        "ci_lo": 0.3423208911487123,
+        "ci_hi": 0.953454517667722,
+        "optimal_frac": 0.2,
+        "time_mean_s": 0.00026989159814547745
+      },
+      "local_search": {
+        "ratio_mean": 0.9995518056968062,
+        "ci_lo": 0.9986554170904188,
+        "ci_hi": 1.0,
+        "optimal_frac": 0.8,
+        "time_mean_s": 0.037113941594725475
+      },
+      "sa_qubo": {
+        "ratio_mean": 0.5209725883465325,
+        "ci_lo": 0.16558906213713237,
+        "ci_hi": 0.8763561145559325,
+        "optimal_frac": 0.0,
+        "time_mean_s": 0.038433908397564664,
+        "raw_valid_frac": 1.0
+      }
+    },
+    "n20": {
+      "n_instances": 5,
+      "S": 8,
+      "edges_mean": 93.8,
+      "mean_degree": 9.38,
+      "n_vars_mean": 93.6,
+      "reference": "ilp",
+      "exact": {
+        "time_mean_s": 3.0496594667987664,
+        "time_max_s": 6.1984549589979,
+        "optimal_frac": 1.0,
+        "objective_mean": 11.995227137895139
+      },
+      "random": {
+        "ratio_mean": 0.42640334480329367,
+        "ci_lo": 0.30988930339866827,
+        "ci_hi": 0.5589415446022963,
+        "optimal_frac": 0.0,
+        "time_mean_s": 0.0
+      },
+      "first_fit": {
+        "ratio_mean": 0.159406833794625,
+        "ci_lo": 0.0943477780947064,
+        "ci_hi": 0.23468967913830663,
+        "optimal_frac": 0.0,
+        "time_mean_s": 5.558202974498272e-06
+      },
+      "dsatur": {
+        "ratio_mean": 0.8597339185373416,
+        "ci_lo": 0.8031384764974032,
+        "ci_hi": 0.9177546956079154,
+        "optimal_frac": 0.0,
+        "time_mean_s": 0.0011164334020577372
+      },
+      "local_search": {
+        "ratio_mean": 0.9702193410927841,
+        "ci_lo": 0.9482866483853366,
+        "ci_hi": 0.9900498326906757,
+        "optimal_frac": 0.0,
+        "time_mean_s": 0.05784975860733539
+      },
+      "sa_qubo": {
+        "ratio_mean": 0.6706402215208056,
+        "ci_lo": 0.5234652316306709,
+        "ci_hi": 0.8178152114109404,
+        "optimal_frac": 0.0,
+        "time_mean_s": 0.07612294179853052,
+        "raw_valid_frac": 1.0
+      }
+    },
+    "n40": {
+      "n_instances": 5,
+      "S": 12,
+      "edges_mean": 371.8,
+      "mean_degree": 18.590000000000003,
+      "n_vars_mean": 284.4,
+      "reference": "ilp",
+      "exact": {
+        "time_mean_s": 60.02962265840033,
+        "time_max_s": 60.03141583300021,
+        "optimal_frac": 0.0,
+        "objective_mean": 28.52830766855248
+      },
+      "random": {
+        "ratio_mean": 0.4729889019237345,
+        "ci_lo": 0.402102196065376,
+        "ci_hi": 0.5440328523599935,
+        "optimal_frac": 0.0,
+        "time_mean_s": 0.0
+      },
+      "first_fit": {
+        "ratio_mean": 0.11281088126122012,
+        "ci_lo": 0.0996350105942705,
+        "ci_hi": 0.13131157066422097,
+        "optimal_frac": 0.0,
+        "time_mean_s": 1.0800000745803118e-05
+      },
+      "dsatur": {
+        "ratio_mean": 0.9628496415370474,
+        "ci_lo": 0.923503499680986,
+        "ci_hi": 0.9974975771117125,
+        "optimal_frac": 0.2,
+        "time_mean_s": 0.007109791599214077
+      },
+      "local_search": {
+        "ratio_mean": 1.0160367455798185,
+        "ci_lo": 0.9973104842482048,
+        "ci_hi": 1.0347630069114324,
+        "optimal_frac": 0.6,
+        "time_mean_s": 0.10200448319956194
+      },
+      "sa_qubo": {
+        "ratio_mean": 0.6046802925406909,
+        "ci_lo": 0.5669506763952818,
+        "ci_hi": 0.6516179224015113,
+        "optimal_frac": 0.0,
+        "time_mean_s": 0.3060630416002823,
+        "raw_valid_frac": 1.0
+      }
+    },
+    "n80": {
+      "n_instances": 5,
+      "S": 12,
+      "edges_mean": 1550.4,
+      "mean_degree": 38.760000000000005,
+      "n_vars_mean": 548.4,
+      "reference": "best_method",
+      "random": {
+        "ratio_mean": 0.717838840055822,
+        "ci_lo": 0.6832197189063222,
+        "ci_hi": 0.7524579612053216,
+        "optimal_frac": 0.0,
+        "time_mean_s": 0.0
+      },
+      "first_fit": {
+        "ratio_mean": 0.18325290702038355,
+        "ci_lo": 0.17712518754695092,
+        "ci_hi": 0.18931466065079422,
+        "optimal_frac": 0.0,
+        "time_mean_s": 2.067500026896596e-05
+      },
+      "dsatur": {
+        "ratio_mean": 0.9670746261683817,
+        "ci_lo": 0.9573513601638324,
+        "ci_hi": 0.9757762823474339,
+        "optimal_frac": 0.0,
+        "time_mean_s": 0.04359124160255305
+      },
+      "local_search": {
+        "ratio_mean": 1.0,
+        "ci_lo": 1.0,
+        "ci_hi": 1.0,
+        "optimal_frac": 1.0,
+        "time_mean_s": 0.21212064180290327
+      },
+      "sa_qubo": {
+        "ratio_mean": 0.800876343243379,
+        "ci_lo": 0.7905877817322552,
+        "ci_hi": 0.8111649047545029,
+        "optimal_frac": 0.0,
+        "time_mean_s": 0.7907697501970687,
+        "raw_valid_frac": 1.0
+      }
+    },
+    "ghz24": {
+      "n": 5,
+      "opt_mean": 0.43767124256964285,
+      "dsatur_ratio_mean": 0.9712566794151851,
+      "sa_ratio_mean": 1.0,
+      "audit_optimal_frac": 1.0,
+      "p1_uniform": {
+        "ratio_mean": 1.0,
+        "p_valid_mean": 0.1093,
+        "p_optimal_mean": 0.0024,
+        "optimal_frac": 1.0
+      },
+      "p1_warm": {
+        "ratio_mean": 0.9712566794151851,
+        "p_valid_mean": 0.607,
+        "p_optimal_mean": 0.3417,
+        "optimal_frac": 0.6
+      },
+      "p2_uniform": {
+        "ratio_mean": 0.8615691233866543,
+        "p_valid_mean": 0.1599,
+        "p_optimal_mean": 0.0048000000000000004,
+        "optimal_frac": 0.8
+      },
+      "p2_warm": {
+        "ratio_mean": 0.9738223944454653,
+        "p_valid_mean": 0.807,
+        "p_optimal_mean": 0.4457,
+        "optimal_frac": 0.8
+      }
+    }
+  },
+  "instances": [
+    {
+      "name": "5ghz-n6-s0",
+      "n": 6,
+      "seed": 0,
+      "stats": {
+        "n": 6,
+        "S": 8,
+        "band": "5ghz",
+        "n_edges": 5,
+        "mean_degree": 1.6666666666666667,
+        "max_degree": 3,
+        "mean_width": 2.6666666666666665,
+        "n_options_total": 26,
+        "n_assignments": 2048
+      },
+      "methods": {
+        "random": {
+          "objective": 2.2367428700642007,
+          "time_s": 0.0,
+          "ratio": 0.0
+        },
+        "first_fit": {
+          "objective": 2.430623122436993,
+          "time_s": 3.707988071255386e-06,
+          "ratio": 0.0
+        },
+        "dsatur": {
+          "objective": 0.0,
+          "time_s": 0.00014008399739395827,
+          "ratio": 1.0
+        },
+        "local_search": {
+          "objective": 0.0,
+          "time_s": 0.028097251008148305,
+          "ratio": 1.0
+        },
+        "sa_qubo": {
+          "objective": 0.0,
+          "time_s": 0.20835954199719708,
+          "raw_valid": true,
+          "energy": 2.842170943040401e-14,
+          "n_vars": 26,
+          "n_quadratic": 34,
+          "ratio": 1.0
+        }
+      },
+      "exact": {
+        "objective": 0.0,
+        "time_s": 0.01644729101099074,
+        "optimal": true,
+        "n_binary": 26,
+        "n_y": 34
+      },
+      "enumeration": {
+        "objective": 0.0,
+        "matches_ilp": true
+      },
+      "reference": "ilp",
+      "audit": null
+    },
+    {
+      "name": "5ghz-n6-s1",
+      "n": 6,
+      "seed": 1,
+      "stats": {
+        "n": 6,
+        "S": 8,
+        "band": "5ghz",
+        "n_edges": 5,
+        "mean_degree": 1.6666666666666667,
+        "max_degree": 3,
+        "mean_width": 2.6666666666666665,
+        "n_options_total": 26,
+        "n_assignments": 2048
+      },
+      "methods": {
+        "random": {
+          "objective": 1.0689954895356906,
+          "time_s": 0.0,
+          "ratio": 0.06821265109161787
+        },
+        "first_fit": {
+          "objective": 2.1457099298413995,
+          "time_s": 2.291999408043921e-06,
+          "ratio": 0.03398363186565535
+        },
+        "dsatur": {
+          "objective": 0.2869964604021266,
+          "time_s": 8.570800127927214e-05,
+          "ratio": 0.25407636123470106
+        },
+        "local_search": {
+          "objective": 0.0729190163462113,
+          "time_s": 0.0273033330013277,
+          "ratio": 1.0
+        },
+        "sa_qubo": {
+          "objective": 0.0729190163462113,
+          "time_s": 0.023184332996606827,
+          "raw_valid": true,
+          "energy": 0.0729190163460629,
+          "n_vars": 26,
+          "n_quadratic": 30,
+          "ratio": 1.0
+        }
+      },
+      "exact": {
+        "objective": 0.0729190163462113,
+        "time_s": 0.0040093749994412065,
+        "optimal": true,
+        "n_binary": 26,
+        "n_y": 30
+      },
+      "enumeration": {
+        "objective": 0.0729190163462113,
+        "matches_ilp": true
+      },
+      "reference": "ilp",
+      "audit": null
+    },
+    {
+      "name": "5ghz-n6-s2",
+      "n": 6,
+      "seed": 2,
+      "stats": {
+        "n": 6,
+        "S": 8,
+        "band": "5ghz",
+        "n_edges": 13,
+        "mean_degree": 4.333333333333333,
+        "max_degree": 5,
+        "mean_width": 2.0,
+        "n_options_total": 30,
+        "n_assignments": 8192
+      },
+      "methods": {
+        "random": {
+          "objective": 2.573044517121191,
+          "time_s": 0.0,
+          "ratio": 0.12011985355269178
+        },
+        "first_fit": {
+          "objective": 6.432544475203247,
+          "time_s": 2.4170003598555923e-06,
+          "ratio": 0.04804844051566209
+        },
+        "dsatur": {
+          "objective": 0.3483041716078931,
+          "time_s": 0.0001329589867964387,
+          "ratio": 0.8873672949547582
+        },
+        "local_search": {
+          "objective": 0.309073730581154,
+          "time_s": 0.03663341798528563,
+          "ratio": 1.0
+        },
+        "sa_qubo": {
+          "objective": 0.309073730581154,
+          "time_s": 0.025488207989837974,
+          "raw_valid": true,
+          "energy": 0.30907373058164467,
+          "n_vars": 30,
+          "n_quadratic": 80,
+          "ratio": 1.0
+        }
+      },
+      "exact": {
+        "objective": 0.309073730581154,
+        "time_s": 0.020638458008761518,
+        "optimal": true,
+        "n_binary": 30,
+        "n_y": 80
+      },
+      "enumeration": {
+        "objective": 0.309073730581154,
+        "matches_ilp": true
+      },
+      "reference": "ilp",
+      "audit": null
+    },
+    {
+      "name": "5ghz-n6-s3",
+      "n": 6,
+      "seed": 3,
+      "stats": {
+        "n": 6,
+        "S": 8,
+        "band": "5ghz",
+        "n_edges": 6,
+        "mean_degree": 2.0,
+        "max_degree": 3,
+        "mean_width": 2.0,
+        "n_options_total": 36,
+        "n_assignments": 16384
+      },
+      "methods": {
+        "random": {
+          "objective": 0.10081313212277589,
+          "time_s": 0.0,
+          "ratio": 0.0
+        },
+        "first_fit": {
+          "objective": 2.99056655356636,
+          "time_s": 2.3330067051574588e-06,
+          "ratio": 0.0
+        },
+        "dsatur": {
+          "objective": 0.0,
+          "time_s": 0.00011504199937917292,
+          "ratio": 1.0
+        },
+        "local_search": {
+          "objective": 0.0,
+          "time_s": 0.028481291999923997,
+          "ratio": 1.0
+        },
+        "sa_qubo": {
+          "objective": 0.0,
+          "time_s": 0.031098167004529387,
+          "raw_valid": true,
+          "energy": 5.684341886080802e-14,
+          "n_vars": 36,
+          "n_quadratic": 42,
+          "ratio": 1.0
+        }
+      },
+      "exact": {
+        "objective": 0.0,
+        "time_s": 0.00328270900354255,
+        "optimal": true,
+        "n_binary": 36,
+        "n_y": 42
+      },
+      "enumeration": {
+        "objective": 0.0,
+        "matches_ilp": true
+      },
+      "reference": "ilp",
+      "audit": null
+    },
+    {
+      "name": "5ghz-n6-s4",
+      "n": 6,
+      "seed": 4,
+      "stats": {
+        "n": 6,
+        "S": 8,
+        "band": "5ghz",
+        "n_edges": 8,
+        "mean_degree": 2.6666666666666665,
+        "max_degree": 4,
+        "mean_width": 2.1666666666666665,
+        "n_options_total": 26,
+        "n_assignments": 4096
+      },
+      "methods": {
+        "random": {
+          "objective": 2.9614322329002327,
+          "time_s": 0.0,
+          "ratio": 0.0
+        },
+        "first_fit": {
+          "objective": 5.398585693896008,
+          "time_s": 2.458997187204659e-06,
+          "ratio": 0.0
+        },
+        "dsatur": {
+          "objective": 0.0,
+          "time_s": 9.970901010092348e-05,
+          "ratio": 1.0
+        },
+        "local_search": {
+          "objective": 0.0,
+          "time_s": 0.030254917015554383,
+          "ratio": 1.0
+        },
+        "sa_qubo": {
+          "objective": 0.0,
+          "time_s": 0.02306266599043738,
+          "raw_valid": true,
+          "energy": -3.410605131648481e-13,
+          "n_vars": 26,
+          "n_quadratic": 40,
+          "ratio": 1.0
+        }
+      },
+      "exact": {
+        "objective": 0.0,
+        "time_s": 0.0034522500063758343,
+        "optimal": true,
+        "n_binary": 26,
+        "n_y": 40
+      },
+      "enumeration": {
+        "objective": 0.0,
+        "matches_ilp": true
+      },
+      "reference": "ilp",
+      "audit": null
+    },
+    {
+      "name": "5ghz-n10-s0",
+      "n": 10,
+      "seed": 0,
+      "stats": {
+        "n": 10,
+        "S": 8,
+        "band": "5ghz",
+        "n_edges": 17,
+        "mean_degree": 3.4,
+        "max_degree": 5,
+        "mean_width": 1.6,
+        "n_options_total": 56,
+        "n_assignments": 16777216
+      },
+      "methods": {
+        "random": {
+          "objective": 1.6719172509643958,
+          "time_s": 0.0,
+          "ratio": 0.0
+        },
+        "first_fit": {
+          "objective": 8.982983434986853,
+          "time_s": 3.416993422433734e-06,
+          "ratio": 0.0
+        },
+        "dsatur": {
+          "objective": 0.0,
+          "time_s": 0.0003124579961877316,
+          "ratio": 1.0
+        },
+        "local_search": {
+          "objective": 0.0,
+          "time_s": 0.03418316699389834,
+          "ratio": 1.0
+        },
+        "sa_qubo": {
+          "objective": 0.06567024743855578,
+          "time_s": 0.045418124995194376,
+          "raw_valid": true,
+          "energy": 0.06567024743810634,
+          "n_vars": 56,
+          "n_quadratic": 108,
+          "ratio": 0.0
+        }
+      },
+      "exact": {
+        "objective": 0.0,
+        "time_s": 0.005894958012504503,
+        "optimal": true,
+        "n_binary": 56,
+        "n_y": 108
+      },
+      "reference": "ilp"
+    },
+    {
+      "name": "5ghz-n10-s1",
+      "n": 10,
+      "seed": 1,
+      "stats": {
+        "n": 10,
+        "S": 8,
+        "band": "5ghz",
+        "n_edges": 20,
+        "mean_degree": 4.0,
+        "max_degree": 7,
+        "mean_width": 2.7,
+        "n_options_total": 42,
+        "n_assignments": 262144
+      },
+      "methods": {
+        "random": {
+          "objective": 3.379577804241258,
+          "time_s": 0.0,
+          "ratio": 0.42222918563617917
+        },
+        "first_fit": {
+          "objective": 14.989822932561454,
+          "time_s": 3.3329997677356005e-06,
+          "ratio": 0.09519501267618077
+        },
+        "dsatur": {
+          "objective": 2.0052662298015744,
+          "time_s": 0.0002389579894952476,
+          "ratio": 0.7116044557435615
+        },
+        "local_search": {
+          "objective": 1.4269563840788928,
+          "time_s": 0.036174790977383964,
+          "ratio": 1.0
+        },
+        "sa_qubo": {
+          "objective": 1.541257475156498,
+          "time_s": 0.03422804099682253,
+          "raw_valid": true,
+          "energy": 1.5412574751585453,
+          "n_vars": 42,
+          "n_quadratic": 122,
+          "ratio": 0.9258390678260949
+        }
+      },
+      "exact": {
+        "objective": 1.4269563840788928,
+        "time_s": 0.020914332999382168,
+        "optimal": true,
+        "n_binary": 42,
+        "n_y": 122
+      },
+      "reference": "ilp"
+    },
+    {
+      "name": "5ghz-n10-s2",
+      "n": 10,
+      "seed": 2,
+      "stats": {
+        "n": 10,
+        "S": 8,
+        "band": "5ghz",
+        "n_edges": 14,
+        "mean_degree": 2.8,
+        "max_degree": 5,
+        "mean_width": 2.3,
+        "n_options_total": 40,
+        "n_assignments": 524288
+      },
+      "methods": {
+        "random": {
+          "objective": 1.1926494145416715,
+          "time_s": 0.0,
+          "ratio": 0.0
+        },
+        "first_fit": {
+          "objective": 12.217446122744548,
+          "time_s": 3.416993422433734e-06,
+          "ratio": 0.0
+        },
+        "dsatur": {
+          "objective": 0.2811139177411241,
+          "time_s": 0.00020283300545997918,
+          "ratio": 0.0
+        },
+        "local_search": {
+          "objective": 0.0,
+          "time_s": 0.03178212500642985,
+          "ratio": 1.0
+        },
+        "sa_qubo": {
+          "objective": 0.18646772542278428,
+          "time_s": 0.03398441700846888,
+          "raw_valid": true,
+          "energy": 0.18646772542399503,
+          "n_vars": 40,
+          "n_quadratic": 60,
+          "ratio": 0.0
+        }
+      },
+      "exact": {
+        "objective": 0.0,
+        "time_s": 0.0050863750075222924,
+        "optimal": true,
+        "n_binary": 40,
+        "n_y": 60
+      },
+      "reference": "ilp"
+    },
+    {
+      "name": "5ghz-n10-s3",
+      "n": 10,
+      "seed": 3,
+      "stats": {
+        "n": 10,
+        "S": 8,
+        "band": "5ghz",
+        "n_edges": 22,
+        "mean_degree": 4.4,
+        "max_degree": 7,
+        "mean_width": 2.7,
+        "n_options_total": 42,
+        "n_assignments": 262144
+      },
+      "methods": {
+        "random": {
+          "objective": 3.9344752316308806,
+          "time_s": 0.0,
+          "ratio": 0.5566728938851452
+        },
+        "first_fit": {
+          "objective": 17.145158182082373,
+          "time_s": 3.2919924706220627e-06,
+          "ratio": 0.1277454363413389
+        },
+        "dsatur": {
+          "objective": 2.478639376362853,
+          "time_s": 0.00024645900703035295,
+          "ratio": 0.8836362941693052
+        },
+        "local_search": {
+          "objective": 2.1902157131113893,
+          "time_s": 0.03710783401038498,
+          "ratio": 1.0
+        },
+        "sa_qubo": {
+          "objective": 2.6453627852515584,
+          "time_s": 0.03411437499744352,
+          "raw_valid": true,
+          "energy": 2.6453627852559976,
+          "n_vars": 42,
+          "n_quadratic": 142,
+          "ratio": 0.8279453106856618
+        }
+      },
+      "exact": {
+        "objective": 2.1902157131113893,
+        "time_s": 0.040924750006524846,
+        "optimal": true,
+        "n_binary": 42,
+        "n_y": 142
+      },
+      "reference": "ilp"
+    },
+    {
+      "name": "5ghz-n10-s4",
+      "n": 10,
+      "seed": 4,
+      "stats": {
+        "n": 10,
+        "S": 8,
+        "band": "5ghz",
+        "n_edges": 34,
+        "mean_degree": 6.8,
+        "max_degree": 8,
+        "mean_width": 2.0,
+        "n_options_total": 52,
+        "n_assignments": 4194304
+      },
+      "methods": {
+        "random": {
+          "objective": 6.117568782399538,
+          "time_s": 0.0,
+          "ratio": 0.34455697921635325
+        },
+        "first_fit": {
+          "objective": 16.963875159924854,
+          "time_s": 3.374996595084667e-06,
+          "ratio": 0.12425527775583951
+        },
+        "dsatur": {
+          "objective": 2.2626720490263166,
+          "time_s": 0.000348749992554076,
+          "ratio": 0.931576019034181
+        },
+        "local_search": {
+          "objective": 2.112585263211762,
+          "time_s": 0.04632179098553024,
+          "ratio": 0.9977590284840313
+        },
+        "sa_qubo": {
+          "objective": 2.4766820724924505,
+          "time_s": 0.04442458398989402,
+          "raw_valid": true,
+          "energy": 2.476682072496601,
+          "n_vars": 52,
+          "n_quadratic": 228,
+          "ratio": 0.8510785632209055
+        }
+      },
+      "exact": {
+        "objective": 2.107851019811849,
+        "time_s": 0.11961925000650808,
+        "optimal": true,
+        "n_binary": 52,
+        "n_y": 228
+      },
+      "reference": "ilp"
+    },
+    {
+      "name": "5ghz-n20-s0",
+      "n": 20,
+      "seed": 0,
+      "stats": {
+        "n": 20,
+        "S": 8,
+        "band": "5ghz",
+        "n_edges": 98,
+        "mean_degree": 9.8,
+        "max_degree": 16,
+        "mean_width": 2.55,
+        "n_options_total": 78,
+        "n_assignments": 68719476736
+      },
+      "methods": {
+        "random": {
+          "objective": 31.92608490110877,
+          "time_s": 0.0,
+          "ratio": 0.5315021002251661
+        },
+        "first_fit": {
+          "objective": 74.43429411317042,
+          "time_s": 5.665991920977831e-06,
+          "ratio": 0.22796993481400954
+        },
+        "dsatur": {
+          "objective": 18.35937894657256,
+          "time_s": 0.001083208990166895,
+          "ratio": 0.9242568186149953
+        },
+        "local_search": {
+          "objective": 17.35129627912576,
+          "time_s": 0.05876700099906884,
+          "ratio": 0.9779546671288379
+        },
+        "sa_qubo": {
+          "objective": 20.57137823586393,
+          "time_s": 0.06110108399298042,
+          "raw_valid": true,
+          "energy": 20.571378235883458,
+          "n_vars": 78,
+          "n_quadratic": 438,
+          "ratio": 0.8248733255666398
+        }
+      },
+      "exact": {
+        "objective": 16.968781176906276,
+        "time_s": 1.859348375000991,
+        "optimal": true,
+        "n_binary": 78,
+        "n_y": 438
+      },
+      "reference": "ilp"
+    },
+    {
+      "name": "5ghz-n20-s1",
+      "n": 20,
+      "seed": 1,
+      "stats": {
+        "n": 20,
+        "S": 8,
+        "band": "5ghz",
+        "n_edges": 84,
+        "mean_degree": 8.4,
+        "max_degree": 14,
+        "mean_width": 1.85,
+        "n_options_total": 110,
+        "n_assignments": 70368744177664
+      },
+      "methods": {
+        "random": {
+          "objective": 8.857191366166662,
+          "time_s": 0.0,
+          "ratio": 0.3706850699747181
+        },
+        "first_fit": {
+          "objective": 41.574026801625656,
+          "time_s": 5.5000127758830786e-06,
+          "ratio": 0.07897307174532767
+        },
+        "dsatur": {
+          "objective": 4.280193479738379,
+          "time_s": 0.0011260000028414652,
+          "ratio": 0.7670748102601289
+        },
+        "local_search": {
+          "objective": 3.5360263026007654,
+          "time_s": 0.05496937500720378,
+          "ratio": 0.9285079692230024
+        },
+        "sa_qubo": {
+          "objective": 7.764858983260795,
+          "time_s": 0.09039712499361485,
+          "raw_valid": true,
+          "energy": 7.764858983204249,
+          "n_vars": 110,
+          "n_quadratic": 578,
+          "ratio": 0.4228317099415231
+        }
+      },
+      "exact": {
+        "objective": 3.2832286013469583,
+        "time_s": 1.3224104580003768,
+        "optimal": true,
+        "n_binary": 110,
+        "n_y": 578
+      },
+      "reference": "ilp"
+    },
+    {
+      "name": "5ghz-n20-s2",
+      "n": 20,
+      "seed": 2,
+      "stats": {
+        "n": 20,
+        "S": 8,
+        "band": "5ghz",
+        "n_edges": 124,
+        "mean_degree": 12.4,
+        "max_degree": 16,
+        "mean_width": 2.4,
+        "n_options_total": 90,
+        "n_assignments": 549755813888
+      },
+      "methods": {
+        "random": {
+          "objective": 44.451237476300456,
+          "time_s": 0.0,
+          "ratio": 0.6404488303072723
+        },
+        "first_fit": {
+          "objective": 101.51303222114154,
+          "time_s": 6.000002031214535e-06,
+          "ratio": 0.2804442190771087
+        },
+        "dsatur": {
+          "objective": 31.8845326435501,
+          "time_s": 0.0012505000049714,
+          "ratio": 0.8928700121049551
+        },
+        "local_search": {
+          "objective": 28.85276861722603,
+          "time_s": 0.06729070900473744,
+          "ratio": 0.9866901656851973
+        },
+        "sa_qubo": {
+          "objective": 32.28456205761505,
+          "time_s": 0.07496450000326149,
+          "raw_valid": true,
+          "energy": 32.28456205756811,
+          "n_vars": 90,
+          "n_quadratic": 742,
+          "ratio": 0.8818066974736122
+        }
+      },
+      "exact": {
+        "objective": 28.46874304740741,
+        "time_s": 4.228571708998061,
+        "optimal": true,
+        "n_binary": 90,
+        "n_y": 742
+      },
+      "reference": "ilp"
+    },
+    {
+      "name": "5ghz-n20-s3",
+      "n": 20,
+      "seed": 3,
+      "stats": {
+        "n": 20,
+        "S": 8,
+        "band": "5ghz",
+        "n_edges": 81,
+        "mean_degree": 8.1,
+        "max_degree": 13,
+        "mean_width": 2.05,
+        "n_options_total": 100,
+        "n_assignments": 8796093022208
+      },
+      "methods": {
+        "random": {
+          "objective": 22.48041764174377,
+          "time_s": 0.0,
+          "ratio": 0.24752159164481344
+        },
+        "first_fit": {
+          "objective": 52.74245161568223,
+          "time_s": 5.417008651420474e-06,
+          "ratio": 0.10550113969048167
+        },
+        "dsatur": {
+          "objective": 7.0316479949115385,
+          "time_s": 0.001107458010665141,
+          "ratio": 0.791334941616992
+        },
+        "local_search": {
+          "objective": 5.567411400731362,
+          "time_s": 0.053620208011125214,
+          "ratio": 0.999457082477073
+        },
+        "sa_qubo": {
+          "objective": 8.23480377133914,
+          "time_s": 0.08066820800013375,
+          "raw_valid": true,
+          "energy": 8.234803771384577,
+          "n_vars": 100,
+          "n_quadratic": 538,
+          "ratio": 0.6757160109741975
+        }
+      },
+      "exact": {
+        "objective": 5.564388755524561,
+        "time_s": 1.6395118329965044,
+        "optimal": true,
+        "n_binary": 100,
+        "n_y": 538
+      },
+      "reference": "ilp"
+    },
+    {
+      "name": "5ghz-n20-s4",
+      "n": 20,
+      "seed": 4,
+      "stats": {
+        "n": 20,
+        "S": 8,
+        "band": "5ghz",
+        "n_edges": 82,
+        "mean_degree": 8.2,
+        "max_degree": 13,
+        "mean_width": 2.1,
+        "n_options_total": 90,
+        "n_assignments": 2199023255552
+      },
+      "methods": {
+        "random": {
+          "objective": 16.6471905467373,
+          "time_s": 0.0,
+          "ratio": 0.3418591318644981
+        },
+        "first_fit": {
+          "objective": 54.64448791065886,
+          "time_s": 5.207999492995441e-06,
+          "ratio": 0.10414580364619754
+        },
+        "dsatur": {
+          "objective": 6.164869034136147,
+          "time_s": 0.0010150000016437843,
+          "ratio": 0.9231330100896368
+        },
+        "local_search": {
+          "objective": 5.937477682427623,
+          "time_s": 0.05460150001454167,
+          "ratio": 0.9584868209498091
+        },
+        "sa_qubo": {
+          "objective": 10.38553054915571,
+          "time_s": 0.07348379200266208,
+          "raw_valid": true,
+          "energy": 10.385530549115629,
+          "n_vars": 90,
+          "n_quadratic": 480,
+          "ratio": 0.5479733636480556
+        }
+      },
+      "exact": {
+        "objective": 5.690994108290493,
+        "time_s": 6.1984549589979,
+        "optimal": true,
+        "n_binary": 90,
+        "n_y": 480
+      },
+      "reference": "ilp"
+    },
+    {
+      "name": "5ghz-n40-s0",
+      "n": 40,
+      "seed": 0,
+      "stats": {
+        "n": 40,
+        "S": 12,
+        "band": "5ghz",
+        "n_edges": 368,
+        "mean_degree": 18.4,
+        "max_degree": 30,
+        "mean_width": 2.225,
+        "n_options_total": 267,
+        "n_assignments": 2299123893656354816
+      },
+      "methods": {
+        "random": {
+          "objective": 64.2692280952051,
+          "time_s": 0.0,
+          "ratio": 0.4319294242389681
+        },
+        "first_fit": {
+          "objective": 248.87039725402445,
+          "time_s": 1.0375006240792572e-05,
+          "ratio": 0.11154308022866286
+        },
+        "dsatur": {
+          "objective": 27.70947108554333,
+          "time_s": 0.006921541003976017,
+          "ratio": 1.001815249441111
+        },
+        "local_search": {
+          "objective": 27.008535731739265,
+          "time_s": 0.10168254100426566,
+          "ratio": 1.0278147235809885
+        },
+        "sa_qubo": {
+          "objective": 46.866577308714305,
+          "time_s": 0.2851930830074707,
+          "raw_valid": true,
+          "energy": 46.86657731096784,
+          "n_vars": 267,
+          "n_quadratic": 2976,
+          "ratio": 0.592314870885253
+        }
+      },
+      "exact": {
+        "objective": 27.759770687444846,
+        "time_s": 60.025964000000386,
+        "optimal": false,
+        "n_binary": 267,
+        "n_y": 2976
+      },
+      "reference": "ilp"
+    },
+    {
+      "name": "5ghz-n40-s1",
+      "n": 40,
+      "seed": 1,
+      "stats": {
+        "n": 40,
+        "S": 12,
+        "band": "5ghz",
+        "n_edges": 396,
+        "mean_degree": 19.8,
+        "max_degree": 30,
+        "mean_width": 2.35,
+        "n_options_total": 273,
+        "n_assignments": -8073810090026598400
+      },
+      "methods": {
+        "random": {
+          "objective": 73.5908074555991,
+          "time_s": 0.0,
+          "ratio": 0.5950659312323191
+        },
+        "first_fit": {
+          "objective": 294.1130084566256,
+          "time_s": 1.029198756441474e-05,
+          "ratio": 0.14889304828270633
+        },
+        "dsatur": {
+          "objective": 46.88383113830411,
+          "time_s": 0.007196416991064325,
+          "ratio": 0.93404018625361
+        },
+        "local_search": {
+          "objective": 44.04617185446662,
+          "time_s": 0.10687945899553597,
+          "ratio": 0.9942153999987989
+        },
+        "sa_qubo": {
+          "objective": 62.77624063489961,
+          "time_s": 0.3159728750033537,
+          "raw_valid": true,
+          "energy": 62.77624064865813,
+          "n_vars": 273,
+          "n_quadratic": 3390,
+          "ratio": 0.6975789235833778
+        }
+      },
+      "exact": {
+        "objective": 43.79138236870437,
+        "time_s": 60.03141583300021,
+        "optimal": false,
+        "n_binary": 273,
+        "n_y": 3390
+      },
+      "reference": "ilp"
+    },
+    {
+      "name": "5ghz-n40-s2",
+      "n": 40,
+      "seed": 2,
+      "stats": {
+        "n": 40,
+        "S": 12,
+        "band": "5ghz",
+        "n_edges": 379,
+        "mean_degree": 18.95,
+        "max_degree": 32,
+        "mean_width": 2.075,
+        "n_options_total": 294,
+        "n_assignments": -215011697834852352
+      },
+      "methods": {
+        "random": {
+          "objective": 45.107135870967795,
+          "time_s": 0.0,
+          "ratio": 0.5486583761034294
+        },
+        "first_fit": {
+          "objective": 238.964274485369,
+          "time_s": 9.625000529922545e-06,
+          "ratio": 0.10356530477595387
+        },
+        "dsatur": {
+          "objective": 27.686271430446467,
+          "time_s": 0.007484041998395696,
+          "ratio": 0.8938873542367365
+        },
+        "local_search": {
+          "objective": 24.044187990868704,
+          "time_s": 0.10652029199991375,
+          "ratio": 1.0292885718178828
+        },
+        "sa_qubo": {
+          "objective": 40.41952681897722,
+          "time_s": 0.3074813749990426,
+          "raw_valid": true,
+          "energy": 40.41952681529801,
+          "n_vars": 294,
+          "n_quadratic": 3528,
+          "ratio": 0.6122884126892452
+        }
+      },
+      "exact": {
+        "objective": 24.748407917641938,
+        "time_s": 60.03004641699954,
+        "optimal": false,
+        "n_binary": 294,
+        "n_y": 3528
+      },
+      "reference": "ilp"
+    },
+    {
+      "name": "5ghz-n40-s3",
+      "n": 40,
+      "seed": 3,
+      "stats": {
+        "n": 40,
+        "S": 12,
+        "band": "5ghz",
+        "n_edges": 379,
+        "mean_degree": 18.95,
+        "max_degree": 32,
+        "mean_width": 2.2,
+        "n_options_total": 282,
+        "n_assignments": 9196495574625419264
+      },
+      "methods": {
+        "random": {
+          "objective": 71.26916683772828,
+          "time_s": 0.0,
+          "ratio": 0.3863080919995811
+        },
+        "first_fit": {
+          "objective": 258.96881204125384,
+          "time_s": 1.2791002518497407e-05,
+          "ratio": 0.10631340369703203
+        },
+        "dsatur": {
+          "objective": 27.94676899537457,
+          "time_s": 0.006910249998327345,
+          "ratio": 0.9851534488312187
+        },
+        "local_search": {
+          "objective": 27.94676899537457,
+          "time_s": 0.09869816599530168,
+          "ratio": 0.9851534488312187
+        },
+        "sa_qubo": {
+          "objective": 48.45836830420482,
+          "time_s": 0.2979127080034232,
+          "raw_valid": true,
+          "energy": 48.45836831264023,
+          "n_vars": 282,
+          "n_quadratic": 3381,
+          "ratio": 0.5681548269774004
+        }
+      },
+      "exact": {
+        "objective": 27.53185585948263,
+        "time_s": 60.03044308300014,
+        "optimal": false,
+        "n_binary": 282,
+        "n_y": 3381
+      },
+      "reference": "ilp"
+    },
+    {
+      "name": "5ghz-n40-s4",
+      "n": 40,
+      "seed": 4,
+      "stats": {
+        "n": 40,
+        "S": 12,
+        "band": "5ghz",
+        "n_edges": 337,
+        "mean_degree": 16.85,
+        "max_degree": 24,
+        "mean_width": 2.025,
+        "n_options_total": 306,
+        "n_assignments": -860046791339409408
+      },
+      "methods": {
+        "random": {
+          "objective": 46.677244856661915,
+          "time_s": 0.0,
+          "ratio": 0.4029826860443749
+        },
+        "first_fit": {
+          "objective": 200.66362204978768,
+          "time_s": 1.0917006875388324e-05,
+          "ratio": 0.09373956932174546
+        },
+        "dsatur": {
+          "objective": 18.822318957122295,
+          "time_s": 0.007036708004307002,
+          "ratio": 0.9993519689225606
+        },
+        "local_search": {
+          "objective": 18.02233663378819,
+          "time_s": 0.09624195800279267,
+          "ratio": 1.043711583670204
+        },
+        "sa_qubo": {
+          "objective": 34.010723774417954,
+          "time_s": 0.32375516698812135,
+          "raw_valid": true,
+          "energy": 34.01072377609671,
+          "n_vars": 306,
+          "n_quadratic": 3222,
+          "ratio": 0.5530644285681777
+        }
+      },
+      "exact": {
+        "objective": 18.810121509488603,
+        "time_s": 60.03024395900138,
+        "optimal": false,
+        "n_binary": 306,
+        "n_y": 3222
+      },
+      "reference": "ilp"
+    },
+    {
+      "name": "5ghz-n80-s0",
+      "n": 80,
+      "seed": 0,
+      "stats": {
+        "n": 80,
+        "S": 12,
+        "band": "5ghz",
+        "n_edges": 1510,
+        "mean_degree": 37.75,
+        "max_degree": 59,
+        "mean_width": 2.275,
+        "n_options_total": 546,
+        "n_assignments": 0
+      },
+      "methods": {
+        "random": {
+          "objective": 255.00689338667019,
+          "time_s": 0.0,
+          "ratio": 0.7360111444062097
+        },
+        "first_fit": {
+          "objective": 1049.8232155802632,
+          "time_s": 1.8624996300786734e-05,
+          "ratio": 0.178780496227887
+        },
+        "dsatur": {
+          "objective": 194.757726583344,
+          "time_s": 0.042046082991873845,
+          "ratio": 0.9636994574008692
+        },
+        "local_search": {
+          "objective": 187.68791543299545,
+          "time_s": 0.2068919999874197,
+          "ratio": 1.0
+        },
+        "sa_qubo": {
+          "objective": 237.19250246190606,
+          "time_s": 0.7826301250024699,
+          "raw_valid": true,
+          "energy": 237.1925023694057,
+          "n_vars": 546,
+          "n_quadratic": 12999,
+          "ratio": 0.7912894104363134
+        }
+      },
+      "exact": null,
+      "reference": "best_method"
+    },
+    {
+      "name": "5ghz-n80-s1",
+      "n": 80,
+      "seed": 1,
+      "stats": {
+        "n": 80,
+        "S": 12,
+        "band": "5ghz",
+        "n_edges": 1548,
+        "mean_degree": 38.7,
+        "max_degree": 57,
+        "mean_width": 2.2125,
+        "n_options_total": 567,
+        "n_assignments": 0
+      },
+      "methods": {
+        "random": {
+          "objective": 284.1444559276016,
+          "time_s": 0.0,
+          "ratio": 0.7248503679407455
+        },
+        "first_fit": {
+          "objective": 1115.0098788304117,
+          "time_s": 2.3540997062809765e-05,
+          "ratio": 0.18471783733744923
+        },
+        "dsatur": {
+          "objective": 212.10666242216865,
+          "time_s": 0.047997417001170106,
+          "ratio": 0.9710313248789233
+        },
+        "local_search": {
+          "objective": 205.96221342744496,
+          "time_s": 0.2157471669925144,
+          "ratio": 1.0
+        },
+        "sa_qubo": {
+          "objective": 252.01849047405503,
+          "time_s": 0.8107652089965995,
+          "raw_valid": true,
+          "energy": 252.0184905944625,
+          "n_vars": 567,
+          "n_quadratic": 13743,
+          "ratio": 0.8172504050794975
+        }
+      },
+      "exact": null,
+      "reference": "best_method"
+    },
+    {
+      "name": "5ghz-n80-s2",
+      "n": 80,
+      "seed": 2,
+      "stats": {
+        "n": 80,
+        "S": 12,
+        "band": "5ghz",
+        "n_edges": 1545,
+        "mean_degree": 38.625,
+        "max_degree": 63,
+        "mean_width": 2.325,
+        "n_options_total": 549,
+        "n_assignments": 0
+      },
+      "methods": {
+        "random": {
+          "objective": 278.9155051090917,
+          "time_s": 0.0,
+          "ratio": 0.6737373876969893
+        },
+        "first_fit": {
+          "objective": 1020.2330494035194,
+          "time_s": 1.908400736283511e-05,
+          "ratio": 0.18418909670712094
+        },
+        "dsatur": {
+          "objective": 191.45079605009747,
+          "time_s": 0.04300537500239443,
+          "ratio": 0.9815357662509446
+        },
+        "local_search": {
+          "objective": 187.91580380038573,
+          "time_s": 0.20929258401156403,
+          "ratio": 1.0
+        },
+        "sa_qubo": {
+          "objective": 236.23923229636446,
+          "time_s": 0.7984422089939471,
+          "raw_valid": true,
+          "energy": 236.23923214047682,
+          "n_vars": 549,
+          "n_quadratic": 13809,
+          "ratio": 0.7954470642905048
+        }
+      },
+      "exact": null,
+      "reference": "best_method"
+    },
+    {
+      "name": "5ghz-n80-s3",
+      "n": 80,
+      "seed": 3,
+      "stats": {
+        "n": 80,
+        "S": 12,
+        "band": "5ghz",
+        "n_edges": 1612,
+        "mean_degree": 40.3,
+        "max_degree": 61,
+        "mean_width": 2.425,
+        "n_options_total": 510,
+        "n_assignments": 0
+      },
+      "methods": {
+        "random": {
+          "objective": 295.0553013972088,
+          "time_s": 0.0,
+          "ratio": 0.7827085746367215
+        },
+        "first_fit": {
+          "objective": 1187.153081683107,
+          "time_s": 1.8749997252598405e-05,
+          "ratio": 0.1945345701063211
+        },
+        "dsatur": {
+          "objective": 237.94676617337905,
+          "time_s": 0.04229620800470002,
+          "ratio": 0.9705629461143518
+        },
+        "local_search": {
+          "objective": 230.94231439561756,
+          "time_s": 0.21793045800586697,
+          "ratio": 1.0
+        },
+        "sa_qubo": {
+          "objective": 284.0834382999199,
+          "time_s": 0.7442055419960525,
+          "raw_valid": true,
+          "energy": 284.0834382571047,
+          "n_vars": 510,
+          "n_quadratic": 12984,
+          "ratio": 0.8129383246615073
+        }
+      },
+      "exact": null,
+      "reference": "best_method"
+    },
+    {
+      "name": "5ghz-n80-s4",
+      "n": 80,
+      "seed": 4,
+      "stats": {
+        "n": 80,
+        "S": 12,
+        "band": "5ghz",
+        "n_edges": 1537,
+        "mean_degree": 38.425,
+        "max_degree": 61,
+        "mean_width": 2.225,
+        "n_options_total": 570,
+        "n_assignments": 0
+      },
+      "methods": {
+        "random": {
+          "objective": 267.4072168328536,
+          "time_s": 0.0,
+          "ratio": 0.6718867255984434
+        },
+        "first_fit": {
+          "objective": 1032.3186777590158,
+          "time_s": 2.3375003365799785e-05,
+          "ratio": 0.1740425347231395
+        },
+        "dsatur": {
+          "objective": 189.4139104022607,
+          "time_s": 0.04261112501262687,
+          "ratio": 0.9485436361968195
+        },
+        "local_search": {
+          "objective": 179.66735931921895,
+          "time_s": 0.21074100001715124,
+          "ratio": 1.0
+        },
+        "sa_qubo": {
+          "objective": 228.16162751660755,
+          "time_s": 0.8178056659962749,
+          "raw_valid": true,
+          "energy": 228.1616273127729,
+          "n_vars": 570,
+          "n_quadratic": 13866,
+          "ratio": 0.7874565117490724
+        }
+      },
+      "exact": null,
+      "reference": "best_method"
+    }
+  ],
+  "ghz24": [
+    {
+      "name": "2.4ghz-n6-s0",
+      "opt": 0.0,
+      "dsatur": 0.0,
+      "n_edges": 5,
+      "audit": {
+        "n_qubits": 18,
+        "global_min_energy": 0.0,
+        "global_argmin_one_hot": true,
+        "global_argmin_objective": 0.0,
+        "global_argmin_is_optimal": true,
+        "n_minimisers": 72
+      },
+      "configs": {
+        "p1_uniform": {
+          "p_valid": 0.11,
+          "p_optimal": 0.005,
+          "best_valid": true,
+          "objective": 0.0,
+          "ratio": 1.0,
+          "nfev": 54,
+          "time_s": 2.5277066669950727
+        },
+        "p1_warm": {
+          "p_valid": 0.7755,
+          "p_optimal": 0.6415,
+          "best_valid": true,
+          "objective": 0.0,
+          "ratio": 1.0,
+          "nfev": 35,
+          "time_s": 1.5161943749990314
+        },
+        "p2_uniform": {
+          "p_valid": 0.2405,
+          "p_optimal": 0.021,
+          "best_valid": true,
+          "objective": 0.0,
+          "ratio": 1.0,
+          "nfev": 60,
+          "time_s": 3.30714445799822
+        },
+        "p2_warm": {
+          "p_valid": 0.911,
+          "p_optimal": 0.8845,
+          "best_valid": true,
+          "objective": 0.0,
+          "ratio": 1.0,
+          "nfev": 60,
+          "time_s": 3.056686666997848
+        }
+      },
+      "sa": {
+        "objective": 0.0,
+        "valid": true,
+        "ratio": 1.0
+      }
+    },
+    {
+      "name": "2.4ghz-n6-s1",
+      "opt": 0.6651527345235423,
+      "dsatur": 0.6651527345235423,
+      "n_edges": 14,
+      "audit": {
+        "n_qubits": 18,
+        "global_min_energy": 0.6651527345234287,
+        "global_argmin_one_hot": true,
+        "global_argmin_objective": 0.6651527345235423,
+        "global_argmin_is_optimal": true,
+        "n_minimisers": 6
+      },
+      "configs": {
+        "p1_uniform": {
+          "p_valid": 0.1375,
+          "p_optimal": 0.0005,
+          "best_valid": true,
+          "objective": 0.6651527345235423,
+          "ratio": 1.0,
+          "nfev": 60,
+          "time_s": 3.8751425000082236
+        },
+        "p1_warm": {
+          "p_valid": 0.7685,
+          "p_optimal": 0.613,
+          "best_valid": true,
+          "objective": 0.6651527345235423,
+          "ratio": 1.0,
+          "nfev": 59,
+          "time_s": 3.6296512910048477
+        },
+        "p2_uniform": {
+          "p_valid": 0.211,
+          "p_optimal": 0.0005,
+          "best_valid": true,
+          "objective": 0.6651527345235423,
+          "ratio": 1.0,
+          "nfev": 60,
+          "time_s": 4.497110875003273
+        },
+        "p2_warm": {
+          "p_valid": 0.82,
+          "p_optimal": 0.668,
+          "best_valid": true,
+          "objective": 0.6651527345235423,
+          "ratio": 1.0,
+          "nfev": 60,
+          "time_s": 4.44446462499036
+        }
+      },
+      "sa": {
+        "objective": 0.6651527345235423,
+        "valid": true,
+        "ratio": 1.0
+      }
+    },
+    {
+      "name": "2.4ghz-n6-s2",
+      "opt": 0.3703279920097071,
+      "dsatur": 0.3703279920097071,
+      "n_edges": 14,
+      "audit": {
+        "n_qubits": 18,
+        "global_min_energy": 0.3703279920096634,
+        "global_argmin_one_hot": true,
+        "global_argmin_objective": 0.3703279920097071,
+        "global_argmin_is_optimal": true,
+        "n_minimisers": 6
+      },
+      "configs": {
+        "p1_uniform": {
+          "p_valid": 0.0255,
+          "p_optimal": 0.004,
+          "best_valid": true,
+          "objective": 0.3703279920097071,
+          "ratio": 1.0,
+          "nfev": 60,
+          "time_s": 3.7977761249931064
+        },
+        "p1_warm": {
+          "p_valid": 0.4635,
+          "p_optimal": 0.454,
+          "best_valid": true,
+          "objective": 0.3703279920097071,
+          "ratio": 1.0,
+          "nfev": 60,
+          "time_s": 3.5170941249962198
+        },
+        "p2_uniform": {
+          "p_valid": 0.0,
+          "p_optimal": 0.0,
+          "best_valid": false,
+          "objective": 0.3703279920097071,
+          "ratio": 1.0,
+          "nfev": 60,
+          "time_s": 4.440197834002902
+        },
+        "p2_warm": {
+          "p_valid": 0.754,
+          "p_optimal": 0.6755,
+          "best_valid": true,
+          "objective": 0.3703279920097071,
+          "ratio": 1.0,
+          "nfev": 60,
+          "time_s": 4.212968416992226
+        }
+      },
+      "sa": {
+        "objective": 0.3703279920097071,
+        "valid": true,
+        "ratio": 1.0
+      }
+    },
+    {
+      "name": "2.4ghz-n6-s3",
+      "opt": 0.6661035807660651,
+      "dsatur": 0.6747597874079714,
+      "n_edges": 13,
+      "audit": {
+        "n_qubits": 18,
+        "global_min_energy": 0.6661035807659537,
+        "global_argmin_one_hot": true,
+        "global_argmin_objective": 0.6661035807660651,
+        "global_argmin_is_optimal": true,
+        "n_minimisers": 6
+      },
+      "configs": {
+        "p1_uniform": {
+          "p_valid": 0.132,
+          "p_optimal": 0.001,
+          "best_valid": true,
+          "objective": 0.6661035807660651,
+          "ratio": 1.0,
+          "nfev": 60,
+          "time_s": 3.7557796249893727
+        },
+        "p1_warm": {
+          "p_valid": 0.776,
+          "p_optimal": 0.0,
+          "best_valid": true,
+          "objective": 0.6747597874079714,
+          "ratio": 0.9871714248485994,
+          "nfev": 60,
+          "time_s": 3.3048782920086524
+        },
+        "p2_uniform": {
+          "p_valid": 0.3465,
+          "p_optimal": 0.0025,
+          "best_valid": true,
+          "objective": 0.6661035807660651,
+          "ratio": 1.0,
+          "nfev": 60,
+          "time_s": 4.291982750000898
+        },
+        "p2_warm": {
+          "p_valid": 0.816,
+          "p_optimal": 0.0005,
+          "best_valid": true,
+          "objective": 0.6661035807660651,
+          "ratio": 1.0,
+          "nfev": 60,
+          "time_s": 4.218049290997442
+        }
+      },
+      "sa": {
+        "objective": 0.6661035807660651,
+        "valid": true,
+        "ratio": 1.0
+      }
+    },
+    {
+      "name": "2.4ghz-n6-s4",
+      "opt": 0.4867719055488998,
+      "dsatur": 0.560079622768767,
+      "n_edges": 15,
+      "audit": {
+        "n_qubits": 18,
+        "global_min_energy": 0.4867719055489008,
+        "global_argmin_one_hot": true,
+        "global_argmin_objective": 0.4867719055488998,
+        "global_argmin_is_optimal": true,
+        "n_minimisers": 6
+      },
+      "configs": {
+        "p1_uniform": {
+          "p_valid": 0.1415,
+          "p_optimal": 0.0015,
+          "best_valid": true,
+          "objective": 0.4867719055488998,
+          "ratio": 1.0,
+          "nfev": 60,
+          "time_s": 3.9076700000005076
+        },
+        "p1_warm": {
+          "p_valid": 0.2515,
+          "p_optimal": 0.0,
+          "best_valid": true,
+          "objective": 0.560079622768767,
+          "ratio": 0.869111972227326,
+          "nfev": 60,
+          "time_s": 3.6509322080091806
+        },
+        "p2_uniform": {
+          "p_valid": 0.0015,
+          "p_optimal": 0.0,
+          "best_valid": true,
+          "objective": 1.5812208417910107,
+          "ratio": 0.307845616933271,
+          "nfev": 60,
+          "time_s": 4.738098500005435
+        },
+        "p2_warm": {
+          "p_valid": 0.734,
+          "p_optimal": 0.0,
+          "best_valid": true,
+          "objective": 0.560079622768767,
+          "ratio": 0.869111972227326,
+          "nfev": 60,
+          "time_s": 4.30512533300498
+        }
+      },
+      "sa": {
+        "objective": 0.4867719055488998,
+        "valid": true,
+        "ratio": 1.0
+      }
+    }
+  ]
+}

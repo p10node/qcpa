@@ -1,0 +1,13 @@
+qcpa — Quantum Computing: Practical Applications
+Copyright 2026 p10node
+
+Code (qcore/, experiments/*/src, run.py, tests, scripts/) is licensed under the
+Apache License, Version 2.0 (see LICENSE).
+
+Documentation, experiment write-ups and figures (README.md files, docs/,
+experiments/*/results/*.png, *.csv, *.json) are licensed under the Creative
+Commons Attribution 4.0 International License (CC BY 4.0,
+https://creativecommons.org/licenses/by/4.0/). Attribution: "qcpa by p10node,
+https://github.com/p10node/qcpa" (see CITATION.cff).
+
+Third-party libraries used by the experiments remain under their own licenses.

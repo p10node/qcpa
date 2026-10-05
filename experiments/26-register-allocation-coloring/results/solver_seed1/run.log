@@ -1,0 +1,1000 @@
+bytecode run_length_encode        n= 6 k=2 opt=   23(4) exact=True CB=1.00 DS=0.77 MF=1.00 SA=1.00(raw True) qaoa:p1_uniform=0.92/0.01,p1_warm=0.77/0.26,p2_uniform=0.77/0.02,p2_warm=1.00/0.63,random_bits=0.64/0.00
+bytecode run_length_encode        n= 6 k=3 opt=   13(2) exact=True CB=0.87 DS=0.52 MF=1.00 SA=1.00(raw True)
+bytecode run_length_encode        n= 6 k=4 opt=    5(1) exact=True CB=1.00 DS=0.50 MF=1.00 SA=1.00(raw True)
+bytecode checksum_ip              n= 7 k=2 opt=   22(4) exact=True CB=1.00 DS=0.55 MF=1.00 SA=1.00(raw True)
+bytecode checksum_ip              n= 7 k=3 opt=   15(3) exact=True CB=1.00 DS=0.58 MF=1.00 SA=1.00(raw True)
+bytecode checksum_ip              n= 7 k=4 opt=    9(2) exact=True CB=1.00 DS=0.43 MF=1.00 SA=1.00(raw True)
+bytecode word_frequencies         n= 7 k=2 opt=   26(4) exact=True CB=1.00 DS=0.81 MF=1.00 SA=1.00(raw True)
+bytecode word_frequencies         n= 7 k=3 opt=   18(3) exact=True CB=1.00 DS=0.64 MF=1.00 SA=1.00(raw True)
+bytecode word_frequencies         n= 7 k=4 opt=   10(2) exact=True CB=1.00 DS=0.45 MF=1.00 SA=1.00(raw True)
+bytecode binary_search            n= 8 k=2 opt=   37(6) exact=True CB=1.00 DS=0.88 MF=1.00 SA=1.00(raw True)
+bytecode binary_search            n= 8 k=3 opt=   29(5) exact=True CB=1.00 DS=0.81 MF=1.00 SA=1.00(raw True)
+bytecode binary_search            n= 8 k=4 opt=   21(4) exact=True CB=1.00 DS=0.81 MF=1.00 SA=1.00(raw True)
+bytecode gcd_lcm                  n= 8 k=2 opt=   10(3) exact=True CB=1.00 DS=0.42 MF=1.00 SA=1.00(raw True)
+bytecode gcd_lcm                  n= 8 k=3 opt=    6(2) exact=True CB=1.00 DS=0.60 MF=1.00 SA=1.00(raw True)
+bytecode gcd_lcm                  n= 8 k=4 opt=    3(1) exact=True CB=1.00 DS=0.75 MF=1.00 SA=1.00(raw True)
+bytecode json_escape              n= 8 k=2 opt=   54(4) exact=True CB=1.00 DS=0.57 MF=1.00 SA=0.96(raw True)
+bytecode json_escape              n= 8 k=3 opt=   28(3) exact=True CB=1.00 DS=0.41 MF=1.00 SA=0.93(raw True)
+bytecode json_escape              n= 8 k=4 opt=    7(1) exact=True CB=1.00 DS=0.16 MF=1.00 SA=1.00(raw True)
+bytecode lru_touch                n= 8 k=2 opt=   15(5) exact=True CB=0.94 DS=0.79 MF=1.00 SA=1.00(raw True)
+bytecode lru_touch                n= 8 k=3 opt=    9(3) exact=True CB=0.75 DS=0.64 MF=1.00 SA=0.90(raw True)
+bytecode lru_touch                n= 8 k=4 opt=    5(2) exact=True CB=1.00 DS=0.50 MF=1.00 SA=0.83(raw True)
+bytecode poly_eval_horner         n= 8 k=2 opt=   29(6) exact=True CB=1.00 DS=0.74 MF=1.00 SA=1.00(raw True)
+bytecode poly_eval_horner         n= 8 k=3 opt=   21(4) exact=True CB=0.91 DS=0.91 MF=0.91 SA=1.00(raw True)
+bytecode poly_eval_horner         n= 8 k=4 opt=   15(3) exact=True CB=1.00 DS=0.88 MF=1.00 SA=1.00(raw True)
+bytecode tokenize_expr            n= 8 k=2 opt=   98(5) exact=True CB=1.00 DS=0.56 MF=1.00 SA=1.00(raw True)
+bytecode tokenize_expr            n= 8 k=3 opt=   65(4) exact=True CB=1.00 DS=0.48 MF=1.00 SA=1.00(raw True)
+bytecode tokenize_expr            n= 8 k=4 opt=   35(3) exact=True CB=1.00 DS=0.34 MF=1.00 SA=1.00(raw True)
+bytecode bubble_sort              n= 9 k=2 opt=   42(5) exact=True CB=1.00 DS=0.61 MF=1.00 SA=0.95(raw True)
+bytecode bubble_sort              n= 9 k=3 opt=   31(4) exact=True CB=1.00 DS=0.50 MF=1.00 SA=1.00(raw True)
+bytecode bubble_sort              n= 9 k=4 opt=   20(3) exact=True CB=1.00 DS=0.45 MF=1.00 SA=1.00(raw True)
+bytecode crc32_update             n= 9 k=2 opt=   10(2) exact=True CB=0.83 DS=0.24 MF=1.00 SA=0.83(raw True)
+bytecode crc32_update             n= 9 k=3 opt=    4(1) exact=True CB=1.00 DS=0.22 MF=1.00 SA=0.67(raw True)
+bytecode crc32_update             n= 9 k=4 opt=    0(0) exact=True CB=1.00 DS=1.00 MF=1.00 SA=0.00(raw True)
+bytecode eval_rpn                 n= 9 k=2 opt=   42(4) exact=True CB=1.00 DS=0.51 MF=1.00 SA=1.00(raw True)
+bytecode eval_rpn                 n= 9 k=3 opt=   30(3) exact=True CB=1.00 DS=0.48 MF=1.00 SA=1.00(raw True)
+bytecode eval_rpn                 n= 9 k=4 opt=   18(2) exact=True CB=1.00 DS=0.75 MF=1.00 SA=1.00(raw True)
+bytecode moving_average           n= 9 k=2 opt=   25(4) exact=True CB=1.00 DS=0.53 MF=1.00 SA=0.93(raw True)
+bytecode moving_average           n= 9 k=3 opt=   16(3) exact=True CB=1.00 DS=0.39 MF=1.00 SA=1.00(raw True)
+bytecode moving_average           n= 9 k=4 opt=   10(2) exact=True CB=1.00 DS=0.27 MF=1.00 SA=0.83(raw True)
+bytecode newton_sqrt              n= 9 k=2 opt=   30(4) exact=True CB=1.00 DS=0.79 MF=0.94 SA=1.00(raw True)
+bytecode newton_sqrt              n= 9 k=3 opt=   21(3) exact=True CB=1.00 DS=0.72 MF=1.00 SA=1.00(raw True)
+bytecode newton_sqrt              n= 9 k=4 opt=   13(2) exact=True CB=1.00 DS=0.57 MF=1.00 SA=1.00(raw True)
+bytecode quickselect              n= 9 k=2 opt=   58(6) exact=True CB=1.00 DS=0.59 MF=1.00 SA=1.00(raw True)
+bytecode quickselect              n= 9 k=3 opt=   44(5) exact=True CB=1.00 DS=0.60 MF=1.00 SA=1.00(raw True)
+bytecode quickselect              n= 9 k=4 opt=   32(4) exact=True CB=1.00 DS=0.49 MF=1.00 SA=1.00(raw True)
+bytecode rgb_to_hsv               n= 9 k=2 opt=   27(5) exact=True CB=0.93 DS=0.63 MF=0.93 SA=1.00(raw True)
+bytecode rgb_to_hsv               n= 9 k=3 opt=   19(4) exact=True CB=0.90 DS=0.63 MF=0.90 SA=0.95(raw True)
+bytecode rgb_to_hsv               n= 9 k=4 opt=   11(3) exact=True CB=0.79 DS=0.52 MF=0.79 SA=0.92(raw True)
+bytecode sliding_window_max       n= 9 k=2 opt=   62(7) exact=True CB=1.00 DS=0.69 MF=1.00 SA=1.00(raw True)
+bytecode sliding_window_max       n= 9 k=3 opt=   45(5) exact=True CB=1.00 DS=0.54 MF=1.00 SA=1.00(raw True)
+bytecode sliding_window_max       n= 9 k=4 opt=   31(4) exact=True CB=1.00 DS=0.48 MF=1.00 SA=1.00(raw True)
+bytecode stable_partition         n= 9 k=2 opt=   24(5) exact=True CB=1.00 DS=0.65 MF=1.00 SA=1.00(raw True)
+bytecode stable_partition         n= 9 k=3 opt=   16(3) exact=True CB=0.89 DS=0.52 MF=0.89 SA=1.00(raw True)
+bytecode stable_partition         n= 9 k=4 opt=   10(2) exact=True CB=0.83 DS=0.40 MF=0.83 SA=0.83(raw True)
+bytecode topological_sort         n= 9 k=2 opt=   36(5) exact=True CB=1.00 DS=0.49 MF=1.00 SA=1.00(raw True)
+bytecode topological_sort         n= 9 k=3 opt=   25(4) exact=True CB=1.00 DS=0.36 MF=1.00 SA=1.00(raw True)
+bytecode topological_sort         n= 9 k=4 opt=   15(3) exact=True CB=1.00 DS=0.28 MF=1.00 SA=0.88(raw True)
+bytecode base64_encode_chunk      n=10 k=2 opt=   57(8) exact=True CB=1.00 DS=0.70 MF=1.00 SA=1.00(raw True)
+bytecode base64_encode_chunk      n=10 k=3 opt=   43(6) exact=True CB=0.96 DS=0.67 MF=0.96 SA=1.00(raw True)
+bytecode base64_encode_chunk      n=10 k=4 opt=   31(5) exact=True CB=1.00 DS=0.60 MF=1.00 SA=0.91(raw True)
+bytecode csv_split                n=10 k=2 opt=   40(8) exact=True CB=1.00 DS=0.78 MF=1.00 SA=1.00(raw True)
+bytecode csv_split                n=10 k=3 opt=   32(7) exact=True CB=1.00 DS=0.67 MF=1.00 SA=1.00(raw True)
+bytecode csv_split                n=10 k=4 opt=   25(6) exact=True CB=1.00 DS=0.57 MF=1.00 SA=0.96(raw True)
+bytecode histogram_equalize       n=10 k=2 opt=   28(6) exact=True CB=1.00 DS=0.62 MF=1.00 SA=0.97(raw True)
+bytecode histogram_equalize       n=10 k=3 opt=   19(4) exact=True CB=1.00 DS=0.47 MF=0.86 SA=1.00(raw True)
+bytecode histogram_equalize       n=10 k=4 opt=   13(3) exact=True CB=1.00 DS=0.43 MF=1.00 SA=0.93(raw True)
+bytecode huffman_code_lengths     n=10 k=2 opt=   74(5) exact=True CB=0.99 DS=0.94 MF=0.99 SA=1.00(raw True)
+bytecode huffman_code_lengths     n=10 k=3 opt=   44(4) exact=True CB=0.96 DS=0.65 MF=0.96 SA=0.81(raw True)
+bytecode huffman_code_lengths     n=10 k=4 opt=   20(3) exact=True CB=1.00 DS=0.30 MF=1.00 SA=1.00(raw True)
+bytecode interval_merge           n=10 k=2 opt=   54(5) exact=True CB=1.00 DS=0.59 MF=1.00 SA=1.00(raw True)
+bytecode interval_merge           n=10 k=3 opt=   38(4) exact=True CB=1.00 DS=0.44 MF=1.00 SA=0.95(raw True)
+bytecode interval_merge           n=10 k=4 opt=   26(3) exact=True CB=1.00 DS=0.34 MF=1.00 SA=1.00(raw True)
+bytecode kmp_search               n=10 k=2 opt=   71(7) exact=True CB=1.00 DS=0.55 MF=1.00 SA=1.00(raw True)
+bytecode kmp_search               n=10 k=3 opt=   52(6) exact=True CB=1.00 DS=0.43 MF=1.00 SA=0.83(raw True)
+bytecode kmp_search               n=10 k=4 opt=   39(5) exact=True CB=1.00 DS=0.38 MF=1.00 SA=1.00(raw True)
+bytecode merge_sorted             n=10 k=2 opt=   58(8) exact=True CB=1.00 DS=0.72 MF=1.00 SA=1.00(raw True)
+bytecode merge_sorted             n=10 k=3 opt=   48(7) exact=True CB=1.00 DS=0.65 MF=1.00 SA=0.96(raw True)
+bytecode merge_sorted             n=10 k=4 opt=   40(6) exact=True CB=1.00 DS=0.62 MF=1.00 SA=1.00(raw True)
+bytecode shunting_yard            n=10 k=2 opt=  104(6) exact=True CB=1.00 DS=0.58 MF=1.00 SA=1.00(raw True)
+bytecode shunting_yard            n=10 k=3 opt=   61(4) exact=True CB=1.00 DS=0.50 MF=1.00 SA=1.00(raw True)
+bytecode shunting_yard            n=10 k=4 opt=   41(3) exact=True CB=1.00 DS=0.37 MF=1.00 SA=1.00(raw True)
+bytecode union_find_components    n=10 k=2 opt=   73(5) exact=True CB=0.95 DS=0.59 MF=0.95 SA=0.97(raw True)
+bytecode union_find_components    n=10 k=3 opt=   21(3) exact=True CB=0.78 DS=0.18 MF=1.00 SA=0.78(raw True)
+bytecode union_find_components    n=10 k=4 opt=   10(2) exact=True CB=1.00 DS=0.09 MF=0.62 SA=0.62(raw True)
+bytecode bfs_shortest             n=11 k=2 opt=   42(7) exact=True CB=1.00 DS=0.66 MF=1.00 SA=1.00(raw True)
+bytecode bfs_shortest             n=11 k=3 opt=   32(6) exact=True CB=1.00 DS=0.52 MF=1.00 SA=0.97(raw True)
+bytecode bfs_shortest             n=11 k=4 opt=   23(5) exact=True CB=1.00 DS=0.44 MF=1.00 SA=0.88(raw True)
+bytecode bitset_popcount_range    n=11 k=2 opt=   44(8) exact=True CB=0.94 DS=0.65 MF=0.94 SA=1.00(raw True)
+bytecode bitset_popcount_range    n=11 k=3 opt=   35(7) exact=True CB=1.00 DS=0.80 MF=1.00 SA=0.97(raw True)
+bytecode bitset_popcount_range    n=11 k=4 opt=   27(6) exact=True CB=1.00 DS=0.71 MF=1.00 SA=0.93(raw True)
+bytecode dot_product_normalized   n=11 k=2 opt=   26(5) exact=True CB=1.00 DS=0.62 MF=1.00 SA=1.00(raw True)
+bytecode dot_product_normalized   n=11 k=3 opt=   19(4) exact=True CB=1.00 DS=0.53 MF=1.00 SA=0.86(raw True)
+bytecode dot_product_normalized   n=11 k=4 opt=   13(3) exact=True CB=1.00 DS=0.43 MF=1.00 SA=1.00(raw True)
+bytecode http_parse_request       n=11 k=2 opt=   41(6) exact=True CB=1.00 DS=0.44 MF=1.00 SA=0.87(raw True)
+bytecode http_parse_request       n=11 k=3 opt=   31(5) exact=True CB=1.00 DS=0.36 MF=1.00 SA=1.00(raw True)
+bytecode http_parse_request       n=11 k=4 opt=   22(4) exact=True CB=1.00 DS=0.27 MF=1.00 SA=1.00(raw True)
+bytecode median_of_medians        n=11 k=2 opt=   35(6) exact=True CB=1.00 DS=0.80 MF=1.00 SA=1.00(raw True)
+bytecode median_of_medians        n=11 k=3 opt=   20(4) exact=True CB=1.00 DS=0.67 MF=1.00 SA=0.95(raw True)
+bytecode median_of_medians        n=11 k=4 opt=    9(2) exact=True CB=1.00 DS=0.50 MF=1.00 SA=1.00(raw True)
+bytecode parse_ini                n=11 k=2 opt=   37(5) exact=True CB=0.93 DS=0.46 MF=0.93 SA=0.90(raw True)
+bytecode parse_ini                n=11 k=3 opt=   26(4) exact=True CB=1.00 DS=0.37 MF=1.00 SA=1.00(raw True)
+bytecode parse_ini                n=11 k=4 opt=   18(3) exact=True CB=1.00 DS=0.28 MF=1.00 SA=0.90(raw True)
+bytecode bisect_root              n=12 k=2 opt=   37(6) exact=True CB=0.97 DS=0.77 MF=0.97 SA=0.97(raw True)
+bytecode bisect_root              n=12 k=3 opt=   27(5) exact=True CB=1.00 DS=0.73 MF=1.00 SA=0.93(raw True)
+bytecode bisect_root              n=12 k=4 opt=   17(3) exact=True CB=1.00 DS=0.81 MF=1.00 SA=0.81(raw True)
+bytecode matrix_multiply          n=12 k=2 opt=   42(8) exact=True CB=1.00 DS=0.64 MF=1.00 SA=1.00(raw True)
+bytecode matrix_multiply          n=12 k=3 opt=   35(7) exact=True CB=1.00 DS=0.56 MF=1.00 SA=1.00(raw True)
+bytecode matrix_multiply          n=12 k=4 opt=   28(6) exact=True CB=1.00 DS=0.50 MF=1.00 SA=1.00(raw True)
+bytecode page_table_walk          n=12 k=2 opt=   37(6) exact=True CB=0.97 DS=0.97 MF=0.97 SA=1.00(raw True)
+bytecode page_table_walk          n=12 k=3 opt=   25(4) exact=True CB=0.86 DS=0.78 MF=0.86 SA=0.89(raw True)
+bytecode page_table_walk          n=12 k=4 opt=   18(3) exact=True CB=0.82 DS=0.72 MF=0.82 SA=0.90(raw True)
+bytecode ring_buffer_push         n=12 k=2 opt=   36(8) exact=True CB=1.00 DS=0.78 MF=1.00 SA=0.97(raw True)
+bytecode ring_buffer_push         n=12 k=3 opt=   26(5) exact=True CB=0.87 DS=0.62 MF=0.87 SA=0.93(raw True)
+bytecode ring_buffer_push         n=12 k=4 opt=   20(4) exact=True CB=0.91 DS=0.65 MF=0.83 SA=0.91(raw True)
+bytecode trapezoid_integrate      n=12 k=2 opt=   47(7) exact=True CB=0.94 DS=0.69 MF=1.00 SA=1.00(raw True)
+bytecode trapezoid_integrate      n=12 k=3 opt=   38(6) exact=True CB=0.93 DS=0.63 MF=1.00 SA=1.00(raw True)
+bytecode trapezoid_integrate      n=12 k=4 opt=   29(5) exact=True CB=1.00 DS=0.57 MF=1.00 SA=0.88(raw True)
+bytecode dijkstra_dense           n=13 k=2 opt=   75(7) exact=True CB=1.00 DS=0.57 MF=0.95 SA=1.00(raw True)
+bytecode dijkstra_dense           n=13 k=3 opt=   56(6) exact=True CB=1.00 DS=0.45 MF=0.86 SA=1.00(raw True)
+bytecode dijkstra_dense           n=13 k=4 opt=   42(5) exact=True CB=1.00 DS=0.40 MF=1.00 SA=0.95(raw True)
+bytecode lz77_compress            n=13 k=2 opt=  101(10) exact=True CB=1.00 DS=0.68 MF=1.00 SA=1.00(raw True)
+bytecode lz77_compress            n=13 k=3 opt=   79(9) exact=True CB=1.00 DS=0.56 MF=1.00 SA=1.00(raw True)
+bytecode lz77_compress            n=13 k=4 opt=   63(8) exact=True CB=1.00 DS=0.47 MF=1.00 SA=0.90(raw True)
+bytecode simplex_pivot            n=13 k=2 opt=   48(8) exact=True CB=1.00 DS=0.60 MF=1.00 SA=0.98(raw True)
+bytecode simplex_pivot            n=13 k=3 opt=   37(6) exact=True CB=1.00 DS=0.49 MF=1.00 SA=0.88(raw True)
+bytecode simplex_pivot            n=13 k=4 opt=   29(5) exact=True CB=1.00 DS=0.41 MF=1.00 SA=0.97(raw True)
+bytecode wavefront_relax          n=13 k=2 opt=   60(7) exact=True CB=1.00 DS=0.59 MF=1.00 SA=0.95(raw True)
+bytecode wavefront_relax          n=13 k=3 opt=   46(6) exact=True CB=1.00 DS=0.48 MF=1.00 SA=0.96(raw True)
+bytecode wavefront_relax          n=13 k=4 opt=   32(5) exact=True CB=1.00 DS=0.36 MF=1.00 SA=0.94(raw True)
+bytecode levenshtein              n=14 k=2 opt=   65(9) exact=True CB=1.00 DS=0.70 MF=0.90 SA=1.00(raw True)
+bytecode levenshtein              n=14 k=3 opt=   50(7) exact=True CB=0.93 DS=0.61 MF=0.81 SA=1.00(raw True)
+bytecode levenshtein              n=14 k=4 opt=   39(6) exact=True CB=0.89 DS=0.51 MF=0.89 SA=0.89(raw True)
+bytecode gauss_elim               n=16 k=2 opt=  144(11) exact=True CB=0.97 DS=0.64 MF=0.97 SA=0.98(raw True)
+bytecode gauss_elim               n=16 k=3 opt=  111(10) exact=True CB=0.97 DS=0.52 MF=0.97 SA=0.97(raw True)
+bytecode gauss_elim               n=16 k=4 opt=   78(8) exact=True CB=1.00 DS=0.40 MF=0.80 SA=0.75(raw True)
+chordal  interval-6               n= 6 k=2 opt=    0(0) exact=True CB=1.00 DS=1.00 MF=1.00 SA=1.00(raw True) qaoa:p1_uniform=0.00/0.02,p1_warm=1.00/0.26,p2_uniform=0.00/0.01,p2_warm=1.00/0.18,random_bits=0.00/0.00
+chordal  interval-6               n= 6 k=3 opt=    0(0) exact=True CB=1.00 DS=1.00 MF=1.00 SA=1.00(raw True)
+chordal  interval-6               n= 6 k=4 opt=    0(0) exact=True CB=1.00 DS=1.00 MF=1.00 SA=1.00(raw True)
+random   random-6-2               n= 6 k=2 opt=    0(0) exact=True CB=1.00 DS=1.00 MF=1.00 SA=1.00(raw True) qaoa:p1_uniform=1.00/0.00,p1_warm=1.00/0.29,p2_uniform=0.00/0.11,p2_warm=1.00/0.36,random_bits=0.00/0.00
+random   random-6-2               n= 6 k=3 opt=    0(0) exact=True CB=1.00 DS=1.00 MF=1.00 SA=1.00(raw True)
+random   random-6-2               n= 6 k=4 opt=    0(0) exact=True CB=1.00 DS=1.00 MF=1.00 SA=1.00(raw True)
+chordal  interval-7               n= 7 k=2 opt=    9(2) exact=True CB=1.00 DS=0.56 MF=1.00 SA=1.00(raw True)
+chordal  interval-7               n= 7 k=3 opt=    4(1) exact=True CB=1.00 DS=0.40 MF=1.00 SA=1.00(raw True)
+chordal  interval-7               n= 7 k=4 opt=    0(0) exact=True CB=1.00 DS=1.00 MF=1.00 SA=1.00(raw True)
+random   random-7-8               n= 7 k=2 opt=   11(1) exact=True CB=0.92 DS=0.61 MF=0.92 SA=1.00(raw True)
+random   random-7-8               n= 7 k=3 opt=    0(0) exact=True CB=1.00 DS=1.00 MF=1.00 SA=1.00(raw True)
+random   random-7-8               n= 7 k=4 opt=    0(0) exact=True CB=1.00 DS=1.00 MF=1.00 SA=1.00(raw True)
+chordal  interval-8               n= 8 k=2 opt=    8(1) exact=True CB=1.00 DS=0.42 MF=1.00 SA=1.00(raw True)
+chordal  interval-8               n= 8 k=3 opt=    0(0) exact=True CB=1.00 DS=1.00 MF=1.00 SA=1.00(raw True)
+chordal  interval-8               n= 8 k=4 opt=    0(0) exact=True CB=1.00 DS=1.00 MF=1.00 SA=1.00(raw True)
+random   random-8-8               n= 8 k=2 opt=    3(1) exact=True CB=1.00 DS=1.00 MF=1.00 SA=0.43(raw True)
+random   random-8-8               n= 8 k=3 opt=    0(0) exact=True CB=1.00 DS=1.00 MF=1.00 SA=1.00(raw True)
+random   random-8-8               n= 8 k=4 opt=    0(0) exact=True CB=1.00 DS=1.00 MF=1.00 SA=1.00(raw True)
+chordal  interval-9               n= 9 k=2 opt=    8(1) exact=True CB=1.00 DS=0.89 MF=1.00 SA=1.00(raw True)
+chordal  interval-9               n= 9 k=3 opt=    0(0) exact=True CB=1.00 DS=1.00 MF=1.00 SA=1.00(raw True)
+chordal  interval-9               n= 9 k=4 opt=    0(0) exact=True CB=1.00 DS=1.00 MF=1.00 SA=1.00(raw True)
+random   random-9-6               n= 9 k=2 opt=    2(1) exact=True CB=1.00 DS=0.18 MF=1.00 SA=0.50(raw True)
+random   random-9-6               n= 9 k=3 opt=    0(0) exact=True CB=1.00 DS=1.00 MF=1.00 SA=1.00(raw True)
+random   random-9-6               n= 9 k=4 opt=    0(0) exact=True CB=1.00 DS=1.00 MF=1.00 SA=1.00(raw True)
+chordal  interval-10              n=10 k=2 opt=   11(3) exact=True CB=1.00 DS=0.69 MF=1.00 SA=0.85(raw True)
+chordal  interval-10              n=10 k=3 opt=    5(2) exact=True CB=1.00 DS=1.00 MF=1.00 SA=0.71(raw True)
+chordal  interval-10              n=10 k=4 opt=    1(1) exact=True CB=1.00 DS=0.25 MF=1.00 SA=0.33(raw True)
+random   random-10-14             n=10 k=2 opt=    5(2) exact=True CB=1.00 DS=0.29 MF=1.00 SA=0.83(raw True)
+random   random-10-14             n=10 k=3 opt=    0(0) exact=True CB=1.00 DS=1.00 MF=1.00 SA=0.00(raw True)
+random   random-10-14             n=10 k=4 opt=    0(0) exact=True CB=1.00 DS=1.00 MF=1.00 SA=1.00(raw True)
+chordal  interval-11              n=11 k=2 opt=   16(4) exact=True CB=1.00 DS=0.48 MF=1.00 SA=0.76(raw True)
+chordal  interval-11              n=11 k=3 opt=    6(2) exact=True CB=1.00 DS=0.50 MF=1.00 SA=1.00(raw True)
+chordal  interval-11              n=11 k=4 opt=    0(0) exact=True CB=1.00 DS=1.00 MF=1.00 SA=1.00(raw True)
+random   random-11-13             n=11 k=2 opt=    2(1) exact=True CB=1.00 DS=0.22 MF=1.00 SA=0.40(raw True)
+random   random-11-13             n=11 k=3 opt=    0(0) exact=True CB=1.00 DS=1.00 MF=1.00 SA=1.00(raw True)
+random   random-11-13             n=11 k=4 opt=    0(0) exact=True CB=1.00 DS=1.00 MF=1.00 SA=1.00(raw True)
+chordal  interval-12              n=12 k=2 opt=   13(4) exact=True CB=0.93 DS=0.42 MF=0.93 SA=0.76(raw True)
+chordal  interval-12              n=12 k=3 opt=    3(2) exact=True CB=1.00 DS=0.15 MF=1.00 SA=0.60(raw True)
+chordal  interval-12              n=12 k=4 opt=    0(0) exact=True CB=1.00 DS=1.00 MF=1.00 SA=1.00(raw True)
+random   random-12-19             n=12 k=2 opt=   16(3) exact=True CB=1.00 DS=0.50 MF=1.00 SA=0.67(raw True)
+random   random-12-19             n=12 k=3 opt=    0(0) exact=True CB=1.00 DS=1.00 MF=0.00 SA=0.00(raw True)
+random   random-12-19             n=12 k=4 opt=    0(0) exact=True CB=1.00 DS=1.00 MF=1.00 SA=0.00(raw True)
+chordal  interval-13              n=13 k=2 opt=    9(5) exact=True CB=1.00 DS=0.21 MF=1.00 SA=0.53(raw True)
+chordal  interval-13              n=13 k=3 opt=    4(2) exact=True CB=0.80 DS=0.29 MF=0.80 SA=0.40(raw True)
+chordal  interval-13              n=13 k=4 opt=    0(0) exact=True CB=1.00 DS=1.00 MF=1.00 SA=0.00(raw True)
+random   random-13-20             n=13 k=2 opt=    4(1) exact=True CB=1.00 DS=1.00 MF=0.44 SA=0.50(raw True)
+random   random-13-20             n=13 k=3 opt=    0(0) exact=True CB=0.00 DS=1.00 MF=1.00 SA=0.00(raw True)
+random   random-13-20             n=13 k=4 opt=    0(0) exact=True CB=1.00 DS=1.00 MF=1.00 SA=1.00(raw True)
+chordal  interval-14              n=14 k=2 opt=   28(5) exact=True CB=0.90 DS=0.74 MF=0.90 SA=0.74(raw True)
+chordal  interval-14              n=14 k=3 opt=   12(3) exact=True CB=1.00 DS=0.44 MF=0.86 SA=0.55(raw True)
+chordal  interval-14              n=14 k=4 opt=    3(1) exact=True CB=1.00 DS=1.00 MF=1.00 SA=0.25(raw True)
+random   random-14-25             n=14 k=2 opt=    5(3) exact=True CB=1.00 DS=0.23 MF=1.00 SA=0.36(raw True)
+random   random-14-25             n=14 k=3 opt=    0(0) exact=True CB=0.00 DS=1.00 MF=0.00 SA=0.00(raw True)
+random   random-14-25             n=14 k=4 opt=    0(0) exact=True CB=1.00 DS=1.00 MF=1.00 SA=0.00(raw True)
+chordal  interval-16              n=16 k=2 opt=   32(7) exact=True CB=1.00 DS=0.50 MF=1.00 SA=0.84(raw True)
+chordal  interval-16              n=16 k=3 opt=   16(4) exact=True CB=1.00 DS=0.35 MF=0.84 SA=0.67(raw True)
+chordal  interval-16              n=16 k=4 opt=    8(2) exact=True CB=1.00 DS=0.42 MF=1.00 SA=0.50(raw True)
+random   random-16-34             n=16 k=2 opt=   16(4) exact=True CB=1.00 DS=0.44 MF=1.00 SA=0.53(raw True)
+random   random-16-34             n=16 k=3 opt=    0(0) exact=True CB=0.00 DS=1.00 MF=1.00 SA=0.00(raw True)
+random   random-16-34             n=16 k=4 opt=    0(0) exact=True CB=1.00 DS=1.00 MF=1.00 SA=0.00(raw True)
+BIG chordal  n= 30 k=3 chaitin_briggs=28(0.00s) dsatur=81(0.00s) meanfield=43(0.02s) sa_qubo=77(0.08s) exact=28
+BIG random   n= 30 k=3 chaitin_briggs=27(0.00s) dsatur=49(0.00s) meanfield=33(0.02s) sa_qubo=78(0.08s) exact=21
+BIG chordal  n= 60 k=3 chaitin_briggs=208(0.00s) dsatur=248(0.00s) meanfield=203(0.03s) sa_qubo=231(0.19s)
+BIG random   n= 60 k=3 chaitin_briggs=145(0.00s) dsatur=234(0.00s) meanfield=140(0.03s) sa_qubo=219(0.19s)
+BIG chordal  n=120 k=3 chaitin_briggs=524(0.01s) dsatur=654(0.01s) meanfield=554(0.05s) sa_qubo=612(0.73s)
+BIG random   n=120 k=3 chaitin_briggs=442(0.02s) dsatur=517(0.01s) meanfield=438(0.08s) sa_qubo=550(0.61s)
+BIG chordal  n=240 k=3 chaitin_briggs=1128(0.02s) dsatur=1340(0.06s) meanfield=1194(0.10s)
+BIG random   n=240 k=3 chaitin_briggs=1024(0.02s) dsatur=1236(0.06s) meanfield=1046(0.09s)
+{
+  "per_kind_k": {
+    "bytecode_k2": {
+      "n_instances": 45,
+      "exact_frac": 1.0,
+      "mean_opt_cost": 47.68888888888889,
+      "mean_opt_spilled": 6.0,
+      "frac_needs_spill": 1.0,
+      "chaitin_briggs": {
+        "ratio_mean": 0.985735511946714,
+        "ci_lo": 0.9757022635334983,
+        "ci_hi": 0.994034836870727,
+        "optimal_frac": 0.7555555555555555,
+        "raw_valid_frac": 1.0,
+        "time_mean_s": 8.402500017028716e-05
+      },
+      "dsatur": {
+        "ratio_mean": 0.6475016143587554,
+        "ci_lo": 0.6068202491806853,
+        "ci_hi": 0.6891649441611457,
+        "optimal_frac": 0.0,
+        "raw_valid_frac": 1.0,
+        "time_mean_s": 5.079993344325986e-05
+      },
+      "meanfield": {
+        "ratio_mean": 0.9874868793478705,
+        "ci_lo": 0.979587313033475,
+        "ci_hi": 0.994080143778956,
+        "optimal_frac": 0.7555555555555555,
+        "raw_valid_frac": 0.0,
+        "time_mean_s": 0.016041290774915576
+      },
+      "sa_qubo": {
+        "ratio_mean": 0.98333205026833,
+        "ci_lo": 0.9722278009083042,
+        "ci_hi": 0.9930552605689354,
+        "optimal_frac": 0.7111111111111111,
+        "raw_valid_frac": 1.0,
+        "time_mean_s": 0.04264025373526642
+      },
+      "exact_time_mean_s": 7.501584348372288e-05,
+      "audit": {
+        "n": 9,
+        "onehot_argmin_optimal_frac": 1.0,
+        "global_argmin_feasible_frac": 1.0
+      },
+      "qaoa": {
+        "n": 1,
+        "p1_uniform": {
+          "ratio_mean": 0.92,
+          "p_feasible_mean": 0.0115,
+          "best_sample_valid_frac": 1.0
+        },
+        "p1_warm": {
+          "ratio_mean": 0.7666666666666667,
+          "p_feasible_mean": 0.257,
+          "best_sample_valid_frac": 1.0
+        },
+        "p2_uniform": {
+          "ratio_mean": 0.7666666666666667,
+          "p_feasible_mean": 0.022,
+          "best_sample_valid_frac": 1.0
+        },
+        "p2_warm": {
+          "ratio_mean": 1.0,
+          "p_feasible_mean": 0.6295,
+          "best_sample_valid_frac": 1.0
+        },
+        "random_bits": {
+          "ratio_mean": 0.6388888888888888,
+          "p_feasible_mean": 0.0005,
+          "best_sample_valid_frac": 1.0
+        }
+      }
+    },
+    "bytecode_k3": {
+      "n_instances": 45,
+      "exact_frac": 1.0,
+      "mean_opt_cost": 33.46666666666667,
+      "mean_opt_spilled": 4.666666666666667,
+      "frac_needs_spill": 1.0,
+      "chaitin_briggs": {
+        "ratio_mean": 0.9681864677326875,
+        "ci_lo": 0.9492044682506343,
+        "ci_hi": 0.984876625763298,
+        "optimal_frac": 0.7111111111111111,
+        "raw_valid_frac": 1.0,
+        "time_mean_s": 9.23869775659922e-05
+      },
+      "dsatur": {
+        "ratio_mean": 0.5533000763599063,
+        "ci_lo": 0.5107470797614795,
+        "ci_hi": 0.5950801989781458,
+        "optimal_frac": 0.0,
+        "raw_valid_frac": 1.0,
+        "time_mean_s": 5.341764319584602e-05
+      },
+      "meanfield": {
+        "ratio_mean": 0.9745070632752428,
+        "ci_lo": 0.9588744367753634,
+        "ci_hi": 0.9889961426703039,
+        "optimal_frac": 0.7555555555555555,
+        "raw_valid_frac": 0.0,
+        "time_mean_s": 0.015922175908538824
+      },
+      "sa_qubo": {
+        "ratio_mean": 0.9576198241267374,
+        "ci_lo": 0.9367076681756926,
+        "ci_hi": 0.9765128841904204,
+        "optimal_frac": 0.5777777777777777,
+        "raw_valid_frac": 1.0,
+        "time_mean_s": 0.0526855019115222
+      },
+      "exact_time_mean_s": 0.00021226862186772956,
+      "audit": {
+        "n": 9,
+        "onehot_argmin_optimal_frac": 1.0,
+        "global_argmin_feasible_frac": null
+      }
+    },
+    "bytecode_k4": {
+      "n_instances": 45,
+      "exact_frac": 1.0,
+      "mean_opt_cost": 22.711111111111112,
+      "mean_opt_spilled": 3.577777777777778,
+      "frac_needs_spill": 0.9777777777777777,
+      "chaitin_briggs": {
+        "ratio_mean": 0.9829485329485329,
+        "ci_lo": 0.966017316017316,
+        "ci_hi": 0.995959595959596,
+        "optimal_frac": 0.8888888888888888,
+        "raw_valid_frac": 1.0,
+        "time_mean_s": 9.26360442665302e-05
+      },
+      "dsatur": {
+        "ratio_mean": 0.4923452276632488,
+        "ci_lo": 0.4381578317092547,
+        "ci_hi": 0.5488375438351588,
+        "optimal_frac": 0.022222222222222223,
+        "raw_valid_frac": 1.0,
+        "time_mean_s": 5.278146903341015e-05
+      },
+      "meanfield": {
+        "ratio_mean": 0.9685788915170358,
+        "ci_lo": 0.9428257662536013,
+        "ci_hi": 0.989009139009139,
+        "optimal_frac": 0.8444444444444444,
+        "raw_valid_frac": 0.0,
+        "time_mean_s": 0.015773448200585943
+      },
+      "sa_qubo": {
+        "ratio_mean": 0.9186155310394659,
+        "ci_lo": 0.8651686949798004,
+        "ci_hi": 0.9567821637550339,
+        "optimal_frac": 0.4888888888888889,
+        "raw_valid_frac": 1.0,
+        "time_mean_s": 0.06567265831335034
+      },
+      "exact_time_mean_s": 0.0005199769123767813,
+      "audit": {
+        "n": 3,
+        "onehot_argmin_optimal_frac": 1.0,
+        "global_argmin_feasible_frac": null
+      }
+    },
+    "chordal_k2": {
+      "n_instances": 10,
+      "exact_frac": 1.0,
+      "mean_opt_cost": 13.4,
+      "mean_opt_spilled": 3.2,
+      "frac_needs_spill": 0.9,
+      "chaitin_briggs": {
+        "ratio_mean": 0.9831797235023041,
+        "ci_lo": 0.9592165898617513,
+        "ci_hi": 1.0,
+        "optimal_frac": 0.8,
+        "raw_valid_frac": 1.0,
+        "time_mean_s": 9.822090505622328e-05
+      },
+      "dsatur": {
+        "ratio_mean": 0.5915272663574871,
+        "ci_lo": 0.461728504499886,
+        "ci_hi": 0.7382879972260807,
+        "optimal_frac": 0.1,
+        "raw_valid_frac": 1.0,
+        "time_mean_s": 4.967500281054527e-05
+      },
+      "meanfield": {
+        "ratio_mean": 0.9831797235023041,
+        "ci_lo": 0.9592165898617513,
+        "ci_hi": 1.0,
+        "optimal_frac": 0.8,
+        "raw_valid_frac": 0.0,
+        "time_mean_s": 0.01533008350234013
+      },
+      "sa_qubo": {
+        "ratio_mean": 0.8481123623538483,
+        "ci_lo": 0.7614521598112929,
+        "ci_hi": 0.9348219814241483,
+        "optimal_frac": 0.4,
+        "raw_valid_frac": 1.0,
+        "time_mean_s": 0.03759321660036221
+      },
+      "exact_time_mean_s": 5.0262501463294027e-05,
+      "audit": {
+        "n": 3,
+        "onehot_argmin_optimal_frac": 1.0,
+        "global_argmin_feasible_frac": 1.0
+      },
+      "qaoa": {
+        "n": 1,
+        "p1_uniform": {
+          "ratio_mean": 0.0,
+          "p_feasible_mean": 0.023,
+          "best_sample_valid_frac": 1.0
+        },
+        "p1_warm": {
+          "ratio_mean": 1.0,
+          "p_feasible_mean": 0.258,
+          "best_sample_valid_frac": 1.0
+        },
+        "p2_uniform": {
+          "ratio_mean": 0.0,
+          "p_feasible_mean": 0.0065,
+          "best_sample_valid_frac": 1.0
+        },
+        "p2_warm": {
+          "ratio_mean": 1.0,
+          "p_feasible_mean": 0.1765,
+          "best_sample_valid_frac": 1.0
+        },
+        "random_bits": {
+          "ratio_mean": 0.0,
+          "p_feasible_mean": 0.0015,
+          "best_sample_valid_frac": 1.0
+        }
+      }
+    },
+    "chordal_k3": {
+      "n_instances": 10,
+      "exact_frac": 1.0,
+      "mean_opt_cost": 5.0,
+      "mean_opt_spilled": 1.6,
+      "frac_needs_spill": 0.7,
+      "chaitin_briggs": {
+        "ratio_mean": 0.9800000000000001,
+        "ci_lo": 0.9400000000000001,
+        "ci_hi": 1.0,
+        "optimal_frac": 0.9,
+        "raw_valid_frac": 1.0,
+        "time_mean_s": 0.00011910410248674452
+      },
+      "dsatur": {
+        "ratio_mean": 0.6127984817115252,
+        "ci_lo": 0.4195937715665976,
+        "ci_hi": 0.8247826086956522,
+        "optimal_frac": 0.4,
+        "raw_valid_frac": 1.0,
+        "time_mean_s": 5.558320262935013e-05
+      },
+      "meanfield": {
+        "ratio_mean": 0.9499248120300752,
+        "ci_lo": 0.8998496240601505,
+        "ci_hi": 1.0,
+        "optimal_frac": 0.7,
+        "raw_valid_frac": 0.0,
+        "time_mean_s": 0.015853208396583794
+      },
+      "sa_qubo": {
+        "ratio_mean": 0.7926406926406927,
+        "ci_lo": 0.6574025974025974,
+        "ci_hi": 0.9266666666666665,
+        "optimal_frac": 0.5,
+        "raw_valid_frac": 1.0,
+        "time_mean_s": 0.05598601659876294
+      },
+      "exact_time_mean_s": 8.327490359079092e-05,
+      "audit": {
+        "n": 3,
+        "onehot_argmin_optimal_frac": 1.0,
+        "global_argmin_feasible_frac": null
+      }
+    },
+    "chordal_k4": {
+      "n_instances": 10,
+      "exact_frac": 1.0,
+      "mean_opt_cost": 1.2,
+      "mean_opt_spilled": 0.4,
+      "frac_needs_spill": 0.3,
+      "chaitin_briggs": {
+        "ratio_mean": 1.0,
+        "ci_lo": 1.0,
+        "ci_hi": 1.0,
+        "optimal_frac": 1.0,
+        "raw_valid_frac": 1.0,
+        "time_mean_s": 6.9029102451168e-05
+      },
+      "dsatur": {
+        "ratio_mean": 0.8671052631578947,
+        "ci_lo": 0.6934210526315789,
+        "ci_hi": 1.0,
+        "optimal_frac": 0.8,
+        "raw_valid_frac": 1.0,
+        "time_mean_s": 5.234589916653931e-05
+      },
+      "meanfield": {
+        "ratio_mean": 1.0,
+        "ci_lo": 1.0,
+        "ci_hi": 1.0,
+        "optimal_frac": 1.0,
+        "raw_valid_frac": 0.0,
+        "time_mean_s": 0.01625675420218613
+      },
+      "sa_qubo": {
+        "ratio_mean": 0.7083333333333333,
+        "ci_lo": 0.4833333333333333,
+        "ci_hi": 0.9333333333333332,
+        "optimal_frac": 0.6,
+        "raw_valid_frac": 1.0,
+        "time_mean_s": 0.06637957479688339
+      },
+      "exact_time_mean_s": 2.8791796648874878e-05,
+      "audit": {
+        "n": 2,
+        "onehot_argmin_optimal_frac": 1.0,
+        "global_argmin_feasible_frac": null
+      }
+    },
+    "random_k2": {
+      "n_instances": 10,
+      "exact_frac": 1.0,
+      "mean_opt_cost": 6.4,
+      "mean_opt_spilled": 1.7,
+      "frac_needs_spill": 0.9,
+      "chaitin_briggs": {
+        "ratio_mean": 0.9916666666666666,
+        "ci_lo": 0.9749999999999999,
+        "ci_hi": 1.0,
+        "optimal_frac": 0.9,
+        "raw_valid_frac": 1.0,
+        "time_mean_s": 6.338330567814409e-05
+      },
+      "dsatur": {
+        "ratio_mean": 0.5480986333927511,
+        "ci_lo": 0.35829025549613785,
+        "ci_hi": 0.752020202020202,
+        "optimal_frac": 0.3,
+        "raw_valid_frac": 1.0,
+        "time_mean_s": 4.9429197679273786e-05
+      },
+      "meanfield": {
+        "ratio_mean": 0.9361111111111111,
+        "ci_lo": 0.825,
+        "ci_hi": 1.0,
+        "optimal_frac": 0.8,
+        "raw_valid_frac": 0.2,
+        "time_mean_s": 0.015461066699936054
+      },
+      "sa_qubo": {
+        "ratio_mean": 0.621904761904762,
+        "ci_lo": 0.49329761904761904,
+        "ci_hi": 0.7695714285714282,
+        "optimal_frac": 0.2,
+        "raw_valid_frac": 1.0,
+        "time_mean_s": 0.03631875819992274
+      },
+      "exact_time_mean_s": 2.5208198348991572e-05,
+      "audit": {
+        "n": 3,
+        "onehot_argmin_optimal_frac": 1.0,
+        "global_argmin_feasible_frac": 1.0
+      },
+      "qaoa": {
+        "n": 1,
+        "p1_uniform": {
+          "ratio_mean": 1.0,
+          "p_feasible_mean": 0.0,
+          "best_sample_valid_frac": 0.0
+        },
+        "p1_warm": {
+          "ratio_mean": 1.0,
+          "p_feasible_mean": 0.2925,
+          "best_sample_valid_frac": 1.0
+        },
+        "p2_uniform": {
+          "ratio_mean": 0.0,
+          "p_feasible_mean": 0.111,
+          "best_sample_valid_frac": 1.0
+        },
+        "p2_warm": {
+          "ratio_mean": 1.0,
+          "p_feasible_mean": 0.362,
+          "best_sample_valid_frac": 1.0
+        },
+        "random_bits": {
+          "ratio_mean": 0.0,
+          "p_feasible_mean": 0.0025,
+          "best_sample_valid_frac": 1.0
+        }
+      }
+    },
+    "random_k3": {
+      "n_instances": 10,
+      "exact_frac": 1.0,
+      "mean_opt_cost": 0.0,
+      "mean_opt_spilled": 0.0,
+      "frac_needs_spill": 0.0,
+      "chaitin_briggs": {
+        "ratio_mean": 0.7,
+        "ci_lo": 0.4,
+        "ci_hi": 1.0,
+        "optimal_frac": 0.7,
+        "raw_valid_frac": 1.0,
+        "time_mean_s": 6.163750076666474e-05
+      },
+      "dsatur": {
+        "ratio_mean": 1.0,
+        "ci_lo": 1.0,
+        "ci_hi": 1.0,
+        "optimal_frac": 1.0,
+        "raw_valid_frac": 1.0,
+        "time_mean_s": 5.278339667711407e-05
+      },
+      "meanfield": {
+        "ratio_mean": 0.8,
+        "ci_lo": 0.5,
+        "ci_hi": 1.0,
+        "optimal_frac": 0.8,
+        "raw_valid_frac": 0.1,
+        "time_mean_s": 0.020569658299791627
+      },
+      "sa_qubo": {
+        "ratio_mean": 0.5,
+        "ci_lo": 0.2,
+        "ci_hi": 0.8,
+        "optimal_frac": 0.5,
+        "raw_valid_frac": 1.0,
+        "time_mean_s": 0.05072320420003962
+      },
+      "exact_time_mean_s": 5.3665018640458586e-06,
+      "audit": {
+        "n": 3,
+        "onehot_argmin_optimal_frac": 1.0,
+        "global_argmin_feasible_frac": null
+      }
+    },
+    "random_k4": {
+      "n_instances": 10,
+      "exact_frac": 1.0,
+      "mean_opt_cost": 0.0,
+      "mean_opt_spilled": 0.0,
+      "frac_needs_spill": 0.0,
+      "chaitin_briggs": {
+        "ratio_mean": 1.0,
+        "ci_lo": 1.0,
+        "ci_hi": 1.0,
+        "optimal_frac": 1.0,
+        "raw_valid_frac": 1.0,
+        "time_mean_s": 6.488330545835197e-05
+      },
+      "dsatur": {
+        "ratio_mean": 1.0,
+        "ci_lo": 1.0,
+        "ci_hi": 1.0,
+        "optimal_frac": 1.0,
+        "raw_valid_frac": 1.0,
+        "time_mean_s": 5.0433501019142565e-05
+      },
+      "meanfield": {
+        "ratio_mean": 1.0,
+        "ci_lo": 1.0,
+        "ci_hi": 1.0,
+        "optimal_frac": 1.0,
+        "raw_valid_frac": 0.2,
+        "time_mean_s": 0.015668058302253485
+      },
+      "sa_qubo": {
+        "ratio_mean": 0.7,
+        "ci_lo": 0.4,
+        "ci_hi": 1.0,
+        "optimal_frac": 0.7,
+        "raw_valid_frac": 1.0,
+        "time_mean_s": 0.06489457080315333
+      },
+      "exact_time_mean_s": 9.167968528345228e-07,
+      "audit": {
+        "n": 2,
+        "onehot_argmin_optimal_frac": 1.0,
+        "global_argmin_feasible_frac": null
+      }
+    }
+  },
+  "graph_stats": {
+    "bytecode": {
+      "n": 10.133333333333333,
+      "m": 37.44444444444444,
+      "mean_degree": 7.116205707872374,
+      "max_degree": 8.911111111111111,
+      "isolated_frac": 0.004691358024691358,
+      "clique_number": 7.533333333333333,
+      "is_chordal": 1.0,
+      "density": 0.784035039035039
+    },
+    "chordal": {
+      "n": 10.6,
+      "m": 14.9,
+      "mean_degree": 2.5514368964368965,
+      "max_degree": 4.5,
+      "isolated_frac": 0.08115800865800867,
+      "clique_number": 4.0,
+      "is_chordal": 1.0,
+      "density": 0.2616489066489066
+    },
+    "random": {
+      "n": 10.6,
+      "m": 14.9,
+      "mean_degree": 2.5514368964368965,
+      "max_degree": 4.5,
+      "isolated_frac": 0.1180988455988456,
+      "clique_number": 2.8,
+      "is_chordal": 0.2,
+      "density": 0.2616489066489066
+    }
+  },
+  "big": [
+    {
+      "name": "interval-30",
+      "kind": "chordal",
+      "n": 30,
+      "m": 90,
+      "k": 3,
+      "methods": {
+        "chaitin_briggs": {
+          "cost": 28.0,
+          "n_spilled": 10,
+          "time_s": 0.0003334170032758266,
+          "ratio_to_best": 1.0
+        },
+        "dsatur": {
+          "cost": 81.0,
+          "n_spilled": 12,
+          "time_s": 0.0003420000139158219,
+          "ratio_to_best": 0.345679012345679
+        },
+        "meanfield": {
+          "cost": 43.0,
+          "n_spilled": 11,
+          "time_s": 0.020103291026316583,
+          "ratio_to_best": 0.6511627906976745
+        },
+        "sa_qubo": {
+          "cost": 77.0,
+          "n_spilled": 14,
+          "time_s": 0.0800149999849964,
+          "raw_valid": true,
+          "ratio_to_best": 0.36363636363636365
+        }
+      },
+      "opt_cost": 28.0,
+      "exact": {
+        "exact": true,
+        "expanded": 93429,
+        "time_s": 0.06131962497602217
+      }
+    },
+    {
+      "name": "random-30-90",
+      "kind": "random",
+      "n": 30,
+      "m": 90,
+      "k": 3,
+      "methods": {
+        "chaitin_briggs": {
+          "cost": 27.0,
+          "n_spilled": 6,
+          "time_s": 0.00031499998294748366,
+          "ratio_to_best": 0.7777777777777778
+        },
+        "dsatur": {
+          "cost": 49.0,
+          "n_spilled": 7,
+          "time_s": 0.00034187501296401024,
+          "ratio_to_best": 0.42857142857142855
+        },
+        "meanfield": {
+          "cost": 33.0,
+          "n_spilled": 6,
+          "time_s": 0.019892832991899922,
+          "ratio_to_best": 0.6363636363636364
+        },
+        "sa_qubo": {
+          "cost": 78.0,
+          "n_spilled": 12,
+          "time_s": 0.0775067089998629,
+          "raw_valid": true,
+          "ratio_to_best": 0.2692307692307692
+        }
+      },
+      "opt_cost": 21.0,
+      "exact": {
+        "exact": true,
+        "expanded": 5777,
+        "time_s": 0.0039025829755701125
+      }
+    },
+    {
+      "name": "interval-60",
+      "kind": "chordal",
+      "n": 60,
+      "m": 531,
+      "k": 3,
+      "methods": {
+        "chaitin_briggs": {
+          "cost": 208.0,
+          "n_spilled": 43,
+          "time_s": 0.001387666998198256,
+          "ratio_to_best": 0.9759615384615384
+        },
+        "dsatur": {
+          "cost": 248.0,
+          "n_spilled": 45,
+          "time_s": 0.0016579999937675893,
+          "ratio_to_best": 0.8185483870967742
+        },
+        "meanfield": {
+          "cost": 203.0,
+          "n_spilled": 43,
+          "time_s": 0.029269332997500896,
+          "ratio_to_best": 1.0
+        },
+        "sa_qubo": {
+          "cost": 231.0,
+          "n_spilled": 43,
+          "time_s": 0.1948707500123419,
+          "raw_valid": true,
+          "ratio_to_best": 0.8787878787878788
+        }
+      }
+    },
+    {
+      "name": "random-60-531",
+      "kind": "random",
+      "n": 60,
+      "m": 531,
+      "k": 3,
+      "methods": {
+        "chaitin_briggs": {
+          "cost": 145.0,
+          "n_spilled": 33,
+          "time_s": 0.0014502090052701533,
+          "ratio_to_best": 0.9655172413793104
+        },
+        "dsatur": {
+          "cost": 234.0,
+          "n_spilled": 36,
+          "time_s": 0.001875957997981459,
+          "ratio_to_best": 0.5982905982905983
+        },
+        "meanfield": {
+          "cost": 140.0,
+          "n_spilled": 32,
+          "time_s": 0.029412458010483533,
+          "ratio_to_best": 1.0
+        },
+        "sa_qubo": {
+          "cost": 219.0,
+          "n_spilled": 41,
+          "time_s": 0.1867074589827098,
+          "raw_valid": true,
+          "ratio_to_best": 0.639269406392694
+        }
+      }
+    },
+    {
+      "name": "interval-120",
+      "kind": "chordal",
+      "n": 120,
+      "m": 1767,
+      "k": 3,
+      "methods": {
+        "chaitin_briggs": {
+          "cost": 524.0,
+          "n_spilled": 91,
+          "time_s": 0.0051789160061161965,
+          "ratio_to_best": 1.0
+        },
+        "dsatur": {
+          "cost": 654.0,
+          "n_spilled": 104,
+          "time_s": 0.00881554200896062,
+          "ratio_to_best": 0.8012232415902141
+        },
+        "meanfield": {
+          "cost": 554.0,
+          "n_spilled": 96,
+          "time_s": 0.04516279199742712,
+          "ratio_to_best": 0.9458483754512635
+        },
+        "sa_qubo": {
+          "cost": 612.0,
+          "n_spilled": 98,
+          "time_s": 0.7311128329893108,
+          "raw_valid": true,
+          "ratio_to_best": 0.8562091503267973
+        }
+      }
+    },
+    {
+      "name": "random-120-1767",
+      "kind": "random",
+      "n": 120,
+      "m": 1767,
+      "k": 3,
+      "methods": {
+        "chaitin_briggs": {
+          "cost": 442.0,
+          "n_spilled": 82,
+          "time_s": 0.017456750007113442,
+          "ratio_to_best": 0.9909502262443439
+        },
+        "dsatur": {
+          "cost": 517.0,
+          "n_spilled": 85,
+          "time_s": 0.009735667001223192,
+          "ratio_to_best": 0.8471953578336557
+        },
+        "meanfield": {
+          "cost": 438.0,
+          "n_spilled": 82,
+          "time_s": 0.08262749999994412,
+          "ratio_to_best": 1.0
+        },
+        "sa_qubo": {
+          "cost": 550.0,
+          "n_spilled": 89,
+          "time_s": 0.607273333997,
+          "raw_valid": true,
+          "ratio_to_best": 0.7963636363636364
+        }
+      }
+    },
+    {
+      "name": "interval-240",
+      "kind": "chordal",
+      "n": 240,
+      "m": 7027,
+      "k": 3,
+      "methods": {
+        "chaitin_briggs": {
+          "cost": 1128.0,
+          "n_spilled": 200,
+          "time_s": 0.021484666998730972,
+          "ratio_to_best": 1.0
+        },
+        "dsatur": {
+          "cost": 1340.0,
+          "n_spilled": 221,
+          "time_s": 0.05664145800983533,
+          "ratio_to_best": 0.8417910447761194
+        },
+        "meanfield": {
+          "cost": 1194.0,
+          "n_spilled": 209,
+          "time_s": 0.0967698750027921,
+          "ratio_to_best": 0.9447236180904522
+        }
+      }
+    },
+    {
+      "name": "random-240-7027",
+      "kind": "random",
+      "n": 240,
+      "m": 7027,
+      "k": 3,
+      "methods": {
+        "chaitin_briggs": {
+          "cost": 1024.0,
+          "n_spilled": 189,
+          "time_s": 0.0204604169994127,
+          "ratio_to_best": 1.0
+        },
+        "dsatur": {
+          "cost": 1236.0,
+          "n_spilled": 203,
+          "time_s": 0.06388033300754614,
+          "ratio_to_best": 0.8284789644012945
+        },
+        "meanfield": {
+          "cost": 1046.0,
+          "n_spilled": 192,
+          "time_s": 0.09496758299064822,
+          "ratio_to_best": 0.9789674952198852
+        }
+      }
+    }
+  ]
+}

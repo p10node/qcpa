@@ -1,0 +1,29 @@
+[project]
+name = "quantum-walk-code-clones"
+version = "0.1.0"
+description = "Continuous-time quantum-walk graph kernels for code-clone detection on ASTs, compared honestly with Weisfeiler-Lehman, shortest-path and classical random-walk kernels"
+requires-python = ">=3.12,<3.15"
+dependencies = [
+    "qcore",
+    "numpy>=1.26",
+    "scipy>=1.13",
+    "networkx>=3.3",
+    "scikit-learn>=1.5",
+    "matplotlib>=3.9",
+]
+
+[tool.uv.sources]
+qcore = { path = "../../qcore", editable = true }
+
+[dependency-groups]
+dev = ["pytest>=8"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/qwalk_clones"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

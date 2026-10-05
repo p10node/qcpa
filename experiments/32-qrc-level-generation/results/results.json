@@ -1,0 +1,2278 @@
+{
+  "timestamp": "2026-09-24T05:23:30.794174+00:00",
+  "seed": 0,
+  "backend": "aer",
+  "qcore_version": "0.1.0",
+  "platform": "macOS-27.0-arm64-arm-64bit-Mach-O",
+  "python": "3.13.5",
+  "wall_clock_s": 571.74,
+  "config": {
+    "n_train": 300,
+    "n_test": 150,
+    "n_gen": 200,
+    "length": 40,
+    "seeds": 3,
+    "qrc_configs": [
+      [
+        1,
+        1
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        3,
+        3
+      ]
+    ],
+    "K": 8
+  },
+  "metrics": {
+    "train_reference": {
+      "playable": 1.0,
+      "diversity_hamming": 0.7087801507537689,
+      "novel_trigram_frac_within_train": 0.0
+    },
+    "models": {
+      "markov1": {
+        "n_seeds": 3,
+        "fit_s": 0.004061610995753047,
+        "gen_s_per_level": 0.0002719884033528312,
+        "unfiltered_playable": {
+          "mean": 0.515,
+          "ci_lo": 0.49499999999999994,
+          "ci_hi": 0.54
+        },
+        "filtered_playable": {
+          "mean": 1.0,
+          "ci_lo": 1.0,
+          "ci_hi": 1.0
+        },
+        "unfiltered_js_divergence_tiles": {
+          "mean": 0.00031902720976338266,
+          "ci_lo": 0.00015907856082954881,
+          "ci_hi": 0.0004053883958531918
+        },
+        "filtered_js_divergence_tiles": {
+          "mean": 0.0006037266957825121,
+          "ci_lo": 0.00040483967970519224,
+          "ci_hi": 0.0007587519533159711
+        },
+        "unfiltered_novel_trigram_frac": {
+          "mean": 0.02885336947312664,
+          "ci_lo": 0.02543138791079032,
+          "ci_hi": 0.03235512994525613
+        },
+        "filtered_novel_trigram_frac": {
+          "mean": 0.02346177271410034,
+          "ci_lo": 0.022885998717650843,
+          "ci_hi": 0.02458932026131662
+        },
+        "unfiltered_illegal_bigram_frac": {
+          "mean": 0.002760421882325907,
+          "ci_lo": 0.0022318345354336066,
+          "ci_hi": 0.003390355838691752
+        },
+        "filtered_illegal_bigram_frac": {
+          "mean": 0.0019835823218176158,
+          "ci_lo": 0.0017410130718954247,
+          "ci_hi": 0.00229405929038282
+        },
+        "unfiltered_diversity_hamming": {
+          "mean": 0.7389685929648242,
+          "ci_lo": 0.7367349246231156,
+          "ci_hi": 0.7423517587939698
+        },
+        "filtered_diversity_hamming": {
+          "mean": 0.7168768844221106,
+          "ci_lo": 0.7123680904522613,
+          "ci_hi": 0.7229108040201004
+        },
+        "unfiltered_duplicate_frac": {
+          "mean": 0.0,
+          "ci_lo": 0.0,
+          "ci_hi": 0.0
+        },
+        "filtered_duplicate_frac": {
+          "mean": 0.0,
+          "ci_lo": 0.0,
+          "ci_hi": 0.0
+        },
+        "nll_test": {
+          "mean": 1.2909029200714564,
+          "ci_lo": 1.2909029200714564,
+          "ci_hi": 1.2909029200714564
+        },
+        "nll_train": 1.2809144352401307,
+        "failure_reasons": {
+          "wall without run-up": 56,
+          "gap of 4": 150,
+          "ends with gap": 79,
+          "high platform after gap": 1,
+          "W right after gap": 2,
+          "P right after gap": 1,
+          "gap after wall": 1,
+          "high platform without run-up": 1
+        }
+      },
+      "markov2": {
+        "n_seeds": 3,
+        "fit_s": 0.00375784766220022,
+        "gen_s_per_level": 0.00026642458333905476,
+        "unfiltered_playable": {
+          "mean": 0.5766666666666667,
+          "ci_lo": 0.555,
+          "ci_hi": 0.59
+        },
+        "filtered_playable": {
+          "mean": 1.0,
+          "ci_lo": 1.0,
+          "ci_hi": 1.0
+        },
+        "unfiltered_js_divergence_tiles": {
+          "mean": 0.0008318624463174587,
+          "ci_lo": 0.0007008704050889842,
+          "ci_hi": 0.001075780529288299
+        },
+        "filtered_js_divergence_tiles": {
+          "mean": 0.0002651403879308264,
+          "ci_lo": 0.00013701657708356844,
+          "ci_hi": 0.00038606183566918797
+        },
+        "unfiltered_novel_trigram_frac": {
+          "mean": 0.02110016948074329,
+          "ci_lo": 0.019694851185068366,
+          "ci_hi": 0.023446390284299276
+        },
+        "filtered_novel_trigram_frac": {
+          "mean": 0.013125859103977941,
+          "ci_lo": 0.007997862787420628,
+          "ci_hi": 0.016719908028262526
+        },
+        "unfiltered_illegal_bigram_frac": {
+          "mean": 0.020273576946838824,
+          "ci_lo": 0.017156650847357874,
+          "ci_hi": 0.023875418551027646
+        },
+        "filtered_illegal_bigram_frac": {
+          "mean": 0.011655547322250446,
+          "ci_lo": 0.006656559355938479,
+          "ci_hi": 0.015321988368192435
+        },
+        "unfiltered_diversity_hamming": {
+          "mean": 0.7498668341708542,
+          "ci_lo": 0.7480188442211055,
+          "ci_hi": 0.752285175879397
+        },
+        "filtered_diversity_hamming": {
+          "mean": 0.7267114740368509,
+          "ci_lo": 0.7227097989949748,
+          "ci_hi": 0.7302298994974875
+        },
+        "unfiltered_duplicate_frac": {
+          "mean": 0.0,
+          "ci_lo": 0.0,
+          "ci_hi": 0.0
+        },
+        "filtered_duplicate_frac": {
+          "mean": 0.0,
+          "ci_lo": 0.0,
+          "ci_hi": 0.0
+        },
+        "nll_test": {
+          "mean": 1.263204592872838,
+          "ci_lo": 1.263204592872838,
+          "ci_hi": 1.263204592872838
+        },
+        "nll_train": 1.2455424753227498,
+        "failure_reasons": {
+          "W right after gap": 9,
+          "P right after gap": 4,
+          "gap of 4": 107,
+          "high platform after gap": 8,
+          "ends with gap": 92,
+          "high platform without run-up": 7,
+          "gap after wall": 2,
+          "wall without run-up": 25
+        }
+      },
+      "markov3": {
+        "n_seeds": 3,
+        "fit_s": 0.0038438056653831154,
+        "gen_s_per_level": 0.0002752050699685545,
+        "unfiltered_playable": {
+          "mean": 0.5099999999999999,
+          "ci_lo": 0.46,
+          "ci_hi": 0.57
+        },
+        "filtered_playable": {
+          "mean": 1.0,
+          "ci_lo": 1.0,
+          "ci_hi": 1.0
+        },
+        "unfiltered_js_divergence_tiles": {
+          "mean": 0.006068022690505287,
+          "ci_lo": 0.005941359547539066,
+          "ci_hi": 0.00614837156954896
+        },
+        "filtered_js_divergence_tiles": {
+          "mean": 0.0013801717385286745,
+          "ci_lo": 0.0008567657455046057,
+          "ci_hi": 0.0018285217678731041
+        },
+        "unfiltered_novel_trigram_frac": {
+          "mean": 0.11643229503238435,
+          "ci_lo": 0.11078019798161598,
+          "ci_hi": 0.12373533583219261
+        },
+        "filtered_novel_trigram_frac": {
+          "mean": 0.0602383250244492,
+          "ci_lo": 0.05624803688938055,
+          "ci_hi": 0.06569759704599855
+        },
+        "unfiltered_illegal_bigram_frac": {
+          "mean": 0.09864203902832845,
+          "ci_lo": 0.09354846466205417,
+          "ci_hi": 0.10763418295543532
+        },
+        "filtered_illegal_bigram_frac": {
+          "mean": 0.04622247309457567,
+          "ci_lo": 0.043420819523314814,
+          "ci_hi": 0.04947068859036149
+        },
+        "unfiltered_diversity_hamming": {
+          "mean": 0.7714702680067002,
+          "ci_lo": 0.7703002512562813,
+          "ci_hi": 0.7732336683417085
+        },
+        "filtered_diversity_hamming": {
+          "mean": 0.7365196817420436,
+          "ci_lo": 0.7326394472361809,
+          "ci_hi": 0.7418052763819095
+        },
+        "unfiltered_duplicate_frac": {
+          "mean": 0.0,
+          "ci_lo": 0.0,
+          "ci_hi": 0.0
+        },
+        "filtered_duplicate_frac": {
+          "mean": 0.0,
+          "ci_lo": 0.0,
+          "ci_hi": 0.0
+        },
+        "nll_test": {
+          "mean": 1.2716615034256102,
+          "ci_lo": 1.2716615034256102,
+          "ci_hi": 1.2716615034256102
+        },
+        "nll_train": 1.2351968357811631,
+        "failure_reasons": {
+          "W right after gap": 32,
+          "P right after gap": 18,
+          "wall without run-up": 109,
+          "high platform without run-up": 36,
+          "high platform after gap": 28,
+          "ends with gap": 69,
+          "gap after wall": 2
+        }
+      },
+      "wfc2": {
+        "n_seeds": 3,
+        "fit_s": 0.001066513330442831,
+        "gen_s_per_level": 0.0001769921533074618,
+        "unfiltered_playable": {
+          "mean": 0.6266666666666666,
+          "ci_lo": 0.615,
+          "ci_hi": 0.635
+        },
+        "unfiltered_js_divergence_tiles": {
+          "mean": 0.004593628148902285,
+          "ci_lo": 0.00425927263249927,
+          "ci_hi": 0.004764523469054146
+        },
+        "unfiltered_novel_trigram_frac": {
+          "mean": 0.0,
+          "ci_lo": 0.0,
+          "ci_hi": 0.0
+        },
+        "unfiltered_illegal_bigram_frac": {
+          "mean": 0.0,
+          "ci_lo": 0.0,
+          "ci_hi": 0.0
+        },
+        "unfiltered_diversity_hamming": {
+          "mean": 0.7452889447236181,
+          "ci_lo": 0.743744974874372,
+          "ci_hi": 0.7471608040201007
+        },
+        "unfiltered_duplicate_frac": {
+          "mean": 0.0,
+          "ci_lo": 0.0,
+          "ci_hi": 0.0
+        },
+        "failure_reasons": {
+          "ends with gap": 118,
+          "gap of 4": 106
+        }
+      },
+      "wfc3": {
+        "n_seeds": 3,
+        "fit_s": 0.0010620556665041174,
+        "gen_s_per_level": 0.00017353472166481272,
+        "unfiltered_playable": {
+          "mean": 0.7666666666666666,
+          "ci_lo": 0.75,
+          "ci_hi": 0.795
+        },
+        "unfiltered_js_divergence_tiles": {
+          "mean": 0.003461421011149405,
+          "ci_lo": 0.0033249098049576258,
+          "ci_hi": 0.0036774020308859637
+        },
+        "unfiltered_novel_trigram_frac": {
+          "mean": 0.0,
+          "ci_lo": 0.0,
+          "ci_hi": 0.0
+        },
+        "unfiltered_illegal_bigram_frac": {
+          "mean": 0.0,
+          "ci_lo": 0.0,
+          "ci_hi": 0.0
+        },
+        "unfiltered_diversity_hamming": {
+          "mean": 0.7259317420435512,
+          "ci_lo": 0.7239836683417086,
+          "ci_hi": 0.7272525125628141
+        },
+        "unfiltered_duplicate_frac": {
+          "mean": 0.0,
+          "ci_lo": 0.0,
+          "ci_hi": 0.0
+        },
+        "failure_reasons": {
+          "ends with gap": 140
+        }
+      },
+      "esn_taps1": {
+        "n_seeds": 3,
+        "fit_s": 0.281457111001752,
+        "gen_s_per_level": 0.0006085449299765362,
+        "unfiltered_playable": {
+          "mean": 0.2866666666666667,
+          "ci_lo": 0.26,
+          "ci_hi": 0.31
+        },
+        "filtered_playable": {
+          "mean": 1.0,
+          "ci_lo": 1.0,
+          "ci_hi": 1.0
+        },
+        "unfiltered_js_divergence_tiles": {
+          "mean": 0.0038297184615860374,
+          "ci_lo": 0.0034070332766557923,
+          "ci_hi": 0.0042888691841669515
+        },
+        "filtered_js_divergence_tiles": {
+          "mean": 0.002138885949440545,
+          "ci_lo": 0.0018384481907235675,
+          "ci_hi": 0.0026351587321992564
+        },
+        "unfiltered_novel_trigram_frac": {
+          "mean": 0.12061883395682112,
+          "ci_lo": 0.12024366609112047,
+          "ci_hi": 0.12120035343997483
+        },
+        "filtered_novel_trigram_frac": {
+          "mean": 0.08838441089184475,
+          "ci_lo": 0.0819393083962704,
+          "ci_hi": 0.09715132977634068
+        },
+        "unfiltered_illegal_bigram_frac": {
+          "mean": 0.07979330148876017,
+          "ci_lo": 0.07892677050070372,
+          "ci_hi": 0.08083786186312604
+        },
+        "filtered_illegal_bigram_frac": {
+          "mean": 0.05582359130925559,
+          "ci_lo": 0.05231848706661938,
+          "ci_hi": 0.06191180728997898
+        },
+        "unfiltered_diversity_hamming": {
+          "mean": 0.7526289782244556,
+          "ci_lo": 0.7506243718592964,
+          "ci_hi": 0.7539849246231155
+        },
+        "filtered_diversity_hamming": {
+          "mean": 0.727753768844221,
+          "ci_lo": 0.7233379396984926,
+          "ci_hi": 0.7326984924623116
+        },
+        "unfiltered_duplicate_frac": {
+          "mean": 0.0,
+          "ci_lo": 0.0,
+          "ci_hi": 0.0
+        },
+        "filtered_duplicate_frac": {
+          "mean": 0.0,
+          "ci_lo": 0.0,
+          "ci_hi": 0.0
+        },
+        "nll_test": {
+          "mean": 1.3161919672000737,
+          "ci_lo": 1.3143618214891306,
+          "ci_hi": 1.3172640564474534
+        },
+        "nll_train": 1.3032197873718487,
+        "failure_reasons": {
+          "wall without run-up": 125,
+          "gap after wall": 16,
+          "P right after gap": 42,
+          "high platform after gap": 26,
+          "gap of 4": 96,
+          "W right after gap": 37,
+          "high platform without run-up": 39,
+          "ends with gap": 47
+        }
+      },
+      "qrc_d1_taps1": {
+        "n_seeds": 3,
+        "fit_s": 18.232526278001995,
+        "gen_s_per_level": 0.06275523507002315,
+        "unfiltered_playable": {
+          "mean": 0.15333333333333335,
+          "ci_lo": 0.125,
+          "ci_hi": 0.17
+        },
+        "filtered_playable": {
+          "mean": 1.0,
+          "ci_lo": 1.0,
+          "ci_hi": 1.0
+        },
+        "unfiltered_js_divergence_tiles": {
+          "mean": 0.003342908861719626,
+          "ci_lo": 0.003183232119247847,
+          "ci_hi": 0.003607327567955629
+        },
+        "filtered_js_divergence_tiles": {
+          "mean": 0.0016344132765518174,
+          "ci_lo": 0.0013856266882377323,
+          "ci_hi": 0.00190666792734603
+        },
+        "unfiltered_novel_trigram_frac": {
+          "mean": 0.27554365661216246,
+          "ci_lo": 0.25737328747274935,
+          "ci_hi": 0.2876067221325952
+        },
+        "filtered_novel_trigram_frac": {
+          "mean": 0.1976561486484225,
+          "ci_lo": 0.18343933355165554,
+          "ci_hi": 0.21331366750036893
+        },
+        "unfiltered_illegal_bigram_frac": {
+          "mean": 0.2056269606707171,
+          "ci_lo": 0.19638952577929392,
+          "ci_hi": 0.21165176431307134
+        },
+        "filtered_illegal_bigram_frac": {
+          "mean": 0.14300202814583451,
+          "ci_lo": 0.1356003279142598,
+          "ci_hi": 0.15212300305716478
+        },
+        "unfiltered_diversity_hamming": {
+          "mean": 0.7522780569514239,
+          "ci_lo": 0.7506972361809044,
+          "ci_hi": 0.754998743718593
+        },
+        "filtered_diversity_hamming": {
+          "mean": 0.7182269681742044,
+          "ci_lo": 0.7160150753768845,
+          "ci_hi": 0.7207826633165829
+        },
+        "unfiltered_duplicate_frac": {
+          "mean": 0.0,
+          "ci_lo": 0.0,
+          "ci_hi": 0.0
+        },
+        "filtered_duplicate_frac": {
+          "mean": 0.0,
+          "ci_lo": 0.0,
+          "ci_hi": 0.0
+        },
+        "nll_test": {
+          "mean": 1.4582529415842886,
+          "ci_lo": 1.4261016989955833,
+          "ci_hi": 1.4885964933746514
+        },
+        "nll_train": 1.438200664355696,
+        "failure_reasons": {
+          "high platform without run-up": 78,
+          "high platform after gap": 48,
+          "P right after gap": 156,
+          "wall without run-up": 112,
+          "gap after wall": 16,
+          "W right after gap": 31,
+          "ends with gap": 24,
+          "gap of 4": 43
+        }
+      },
+      "esn_taps3": {
+        "n_seeds": 3,
+        "fit_s": 0.349415375002233,
+        "gen_s_per_level": 0.0006273641666484763,
+        "unfiltered_playable": {
+          "mean": 0.39166666666666666,
+          "ci_lo": 0.275,
+          "ci_hi": 0.625
+        },
+        "filtered_playable": {
+          "mean": 1.0,
+          "ci_lo": 1.0,
+          "ci_hi": 1.0
+        },
+        "unfiltered_js_divergence_tiles": {
+          "mean": 0.056023280941332236,
+          "ci_lo": 0.011453717277917455,
+          "ci_hi": 0.1333590869972335
+        },
+        "filtered_js_divergence_tiles": {
+          "mean": 0.05096003016226516,
+          "ci_lo": 0.017759624630267142,
+          "ci_hi": 0.10478375240804431
+        },
+        "unfiltered_novel_trigram_frac": {
+          "mean": 0.10871630837995087,
+          "ci_lo": 0.09536449390431717,
+          "ci_hi": 0.12545095339631215
+        },
+        "filtered_novel_trigram_frac": {
+          "mean": 0.0794486072240994,
+          "ci_lo": 0.07410828221347471,
+          "ci_hi": 0.08732513484876196
+        },
+        "unfiltered_illegal_bigram_frac": {
+          "mean": 0.0676353417967195,
+          "ci_lo": 0.06566949953211562,
+          "ci_hi": 0.07019847870138117
+        },
+        "filtered_illegal_bigram_frac": {
+          "mean": 0.04584359606824776,
+          "ci_lo": 0.04244160412600815,
+          "ci_hi": 0.04809687601270419
+        },
+        "unfiltered_diversity_hamming": {
+          "mean": 0.6387336683417084,
+          "ci_lo": 0.5389685929648241,
+          "ci_hi": 0.6995364321608039
+        },
+        "filtered_diversity_hamming": {
+          "mean": 0.621428810720268,
+          "ci_lo": 0.5602650753768844,
+          "ci_hi": 0.6655615577889447
+        },
+        "unfiltered_duplicate_frac": {
+          "mean": 0.02833333333333332,
+          "ci_lo": 0.0,
+          "ci_hi": 0.08499999999999996
+        },
+        "filtered_duplicate_frac": {
+          "mean": 0.026666666666666655,
+          "ci_lo": 0.0,
+          "ci_hi": 0.07999999999999996
+        },
+        "nll_test": {
+          "mean": 1.6647634213299225,
+          "ci_lo": 1.5799472741320744,
+          "ci_hi": 1.765327496622714
+        },
+        "nll_train": 1.661006892056445,
+        "failure_reasons": {
+          "gap of 4": 158,
+          "wall without run-up": 94,
+          "P right after gap": 21,
+          "high platform after gap": 18,
+          "ends with gap": 31,
+          "W right after gap": 22,
+          "gap after wall": 2,
+          "high platform without run-up": 19
+        }
+      },
+      "qrc_d2_taps3": {
+        "n_seeds": 3,
+        "fit_s": 18.290851860995947,
+        "gen_s_per_level": 0.06234255888834014,
+        "unfiltered_playable": {
+          "mean": 0.3033333333333333,
+          "ci_lo": 0.275,
+          "ci_hi": 0.335
+        },
+        "filtered_playable": {
+          "mean": 1.0,
+          "ci_lo": 1.0,
+          "ci_hi": 1.0
+        },
+        "unfiltered_js_divergence_tiles": {
+          "mean": 0.0037600306431693066,
+          "ci_lo": 0.003397115925989673,
+          "ci_hi": 0.00403613327238618
+        },
+        "filtered_js_divergence_tiles": {
+          "mean": 0.002169779218673679,
+          "ci_lo": 0.0015898758938275052,
+          "ci_hi": 0.0025884811742831193
+        },
+        "unfiltered_novel_trigram_frac": {
+          "mean": 0.14872017914756513,
+          "ci_lo": 0.12288477751594003,
+          "ci_hi": 0.17772756935777578
+        },
+        "filtered_novel_trigram_frac": {
+          "mean": 0.10537381847002662,
+          "ci_lo": 0.09356942382446036,
+          "ci_hi": 0.12062722391739517
+        },
+        "unfiltered_illegal_bigram_frac": {
+          "mean": 0.10974951121713472,
+          "ci_lo": 0.08861872802400633,
+          "ci_hi": 0.13363898881270836
+        },
+        "filtered_illegal_bigram_frac": {
+          "mean": 0.07478671221740275,
+          "ci_lo": 0.06448095630738146,
+          "ci_hi": 0.08592402321770003
+        },
+        "unfiltered_diversity_hamming": {
+          "mean": 0.7445016750418761,
+          "ci_lo": 0.7417022613065326,
+          "ci_hi": 0.7472675879396985
+        },
+        "filtered_diversity_hamming": {
+          "mean": 0.7166909547738692,
+          "ci_lo": 0.707145728643216,
+          "ci_hi": 0.723611809045226
+        },
+        "unfiltered_duplicate_frac": {
+          "mean": 0.0,
+          "ci_lo": 0.0,
+          "ci_hi": 0.0
+        },
+        "filtered_duplicate_frac": {
+          "mean": 0.0,
+          "ci_lo": 0.0,
+          "ci_hi": 0.0
+        },
+        "nll_test": {
+          "mean": 1.3233143063097879,
+          "ci_lo": 1.2983870372845683,
+          "ci_hi": 1.3609897395453618
+        },
+        "nll_train": 1.2902931856650355,
+        "failure_reasons": {
+          "gap of 4": 61,
+          "P right after gap": 61,
+          "wall without run-up": 111,
+          "high platform after gap": 41,
+          "high platform without run-up": 42,
+          "W right after gap": 36,
+          "ends with gap": 49,
+          "gap after wall": 17
+        }
+      },
+      "qrc_d3_taps3": {
+        "n_seeds": 3,
+        "fit_s": 18.226825777999085,
+        "gen_s_per_level": 0.06220336062498973,
+        "unfiltered_playable": {
+          "mean": 0.33666666666666667,
+          "ci_lo": 0.305,
+          "ci_hi": 0.375
+        },
+        "filtered_playable": {
+          "mean": 1.0,
+          "ci_lo": 1.0,
+          "ci_hi": 1.0
+        },
+        "unfiltered_js_divergence_tiles": {
+          "mean": 0.004149825647402864,
+          "ci_lo": 0.0035602213330555143,
+          "ci_hi": 0.004779958413698059
+        },
+        "filtered_js_divergence_tiles": {
+          "mean": 0.002241529133161598,
+          "ci_lo": 0.0015592962821214121,
+          "ci_hi": 0.002691087912877494
+        },
+        "unfiltered_novel_trigram_frac": {
+          "mean": 0.11765080010964253,
+          "ci_lo": 0.11176498097761893,
+          "ci_hi": 0.1291962453508182
+        },
+        "filtered_novel_trigram_frac": {
+          "mean": 0.07993672897350301,
+          "ci_lo": 0.07645887798948692,
+          "ci_hi": 0.0867365785219617
+        },
+        "unfiltered_illegal_bigram_frac": {
+          "mean": 0.08338028470279617,
+          "ci_lo": 0.07791941839811675,
+          "ci_hi": 0.09294479843005891
+        },
+        "filtered_illegal_bigram_frac": {
+          "mean": 0.05329471917812375,
+          "ci_lo": 0.05062227489703428,
+          "ci_hi": 0.057495177637045654
+        },
+        "unfiltered_diversity_hamming": {
+          "mean": 0.7449715242881072,
+          "ci_lo": 0.7438077889447235,
+          "ci_hi": 0.7461871859296482
+        },
+        "filtered_diversity_hamming": {
+          "mean": 0.7193907035175879,
+          "ci_lo": 0.7144711055276383,
+          "ci_hi": 0.7226670854271356
+        },
+        "unfiltered_duplicate_frac": {
+          "mean": 0.0,
+          "ci_lo": 0.0,
+          "ci_hi": 0.0
+        },
+        "filtered_duplicate_frac": {
+          "mean": 0.0,
+          "ci_lo": 0.0,
+          "ci_hi": 0.0
+        },
+        "nll_test": {
+          "mean": 1.2956278308229006,
+          "ci_lo": 1.2925641427966401,
+          "ci_hi": 1.2995408970856324
+        },
+        "nll_train": 1.2706042474168342,
+        "failure_reasons": {
+          "W right after gap": 37,
+          "wall without run-up": 116,
+          "P right after gap": 29,
+          "high platform without run-up": 48,
+          "gap of 4": 67,
+          "high platform after gap": 35,
+          "gap after wall": 12,
+          "ends with gap": 54
+        }
+      }
+    }
+  },
+  "per_seed": {
+    "markov1": [
+      {
+        "seed": 0,
+        "fit_s": 0.004055999990669079,
+        "gen_s_per_level": 0.0002707418749923818,
+        "unfiltered": {
+          "playable": 0.54,
+          "failure_reasons": {
+            "wall without run-up": 19,
+            "gap of 4": 51,
+            "ends with gap": 20,
+            "high platform after gap": 1,
+            "W right after gap": 1
+          },
+          "js_divergence_tiles": 0.00015907856082954881,
+          "novel_trigram_frac": 0.03235512994525613,
+          "illegal_bigram_frac": 0.003390355838691752,
+          "diversity_hamming": 0.737819095477387,
+          "duplicate_frac": 0.0,
+          "tile_hist": [
+            0.392,
+            0.21975,
+            0.182,
+            0.0315,
+            0.111125,
+            0.0345,
+            0.020125,
+            0.009
+          ]
+        },
+        "example": "GLGGGPPPPPPPGEGHGE_G_GGLLL_LLLLL_GH_G_LL",
+        "nll_test": 1.2909029200714564,
+        "nll_train": 1.2809144352401307,
+        "filtered": {
+          "playable": 1.0,
+          "failure_reasons": {},
+          "js_divergence_tiles": 0.00040483967970519224,
+          "novel_trigram_frac": 0.02458932026131662,
+          "illegal_bigram_frac": 0.0017410130718954247,
+          "diversity_hamming": 0.7229108040201004,
+          "duplicate_frac": 0.0,
+          "tile_hist": [
+            0.3905,
+            0.217125,
+            0.189375,
+            0.026375,
+            0.117875,
+            0.033,
+            0.021375,
+            0.004375
+          ]
+        },
+        "filter_s_per_level": 0.0018806943749950732
+      },
+      {
+        "seed": 1,
+        "fit_s": 0.004220832997816615,
+        "gen_s_per_level": 0.0002707618749991525,
+        "unfiltered": {
+          "playable": 0.51,
+          "failure_reasons": {
+            "ends with gap": 25,
+            "gap of 4": 55,
+            "wall without run-up": 15,
+            "P right after gap": 1,
+            "W right after gap": 1,
+            "gap after wall": 1
+          },
+          "js_divergence_tiles": 0.0004053883958531918,
+          "novel_trigram_frac": 0.028773590563333475,
+          "illegal_bigram_frac": 0.0026590752728523626,
+          "diversity_hamming": 0.7423517587939699,
+          "duplicate_frac": 0.0,
+          "tile_hist": [
+            0.38325,
+            0.222125,
+            0.176875,
+            0.031125,
+            0.125125,
+            0.035,
+            0.01975,
+            0.00675
+          ]
+        },
+        "example": "G_LGC__L__GPPGPG_G_GGPG_LLLLGGCLGLLLLG__",
+        "nll_test": 1.2909029200714564,
+        "nll_train": 1.2809144352401307,
+        "filtered": {
+          "playable": 1.0,
+          "failure_reasons": {},
+          "js_divergence_tiles": 0.0006475884543263729,
+          "novel_trigram_frac": 0.022909999163333562,
+          "illegal_bigram_frac": 0.00229405929038282,
+          "diversity_hamming": 0.7123680904522613,
+          "duplicate_frac": 0.0,
+          "tile_hist": [
+            0.417625,
+            0.211,
+            0.177125,
+            0.02525,
+            0.108125,
+            0.038875,
+            0.0165,
+            0.0055
+          ]
+        },
+        "filter_s_per_level": 0.0019211927099968306
+      },
+      {
+        "seed": 2,
+        "fit_s": 0.003907999998773448,
+        "gen_s_per_level": 0.0002744614600669593,
+        "unfiltered": {
+          "playable": 0.495,
+          "failure_reasons": {
+            "gap of 4": 44,
+            "ends with gap": 34,
+            "wall without run-up": 22,
+            "high platform without run-up": 1
+          },
+          "js_divergence_tiles": 0.0003926146726074074,
+          "novel_trigram_frac": 0.025431387910790325,
+          "illegal_bigram_frac": 0.0022318345354336066,
+          "diversity_hamming": 0.7367349246231156,
+          "duplicate_frac": 0.0,
+          "tile_hist": [
+            0.3945,
+            0.212875,
+            0.19025,
+            0.029125,
+            0.105125,
+            0.043625,
+            0.0175,
+            0.007
+          ]
+        },
+        "example": "GGGPGLLGGGLLG____LL_GG_LLGE__GGGE_LL___L",
+        "nll_test": 1.2909029200714564,
+        "nll_train": 1.2809144352401307,
+        "filtered": {
+          "playable": 1.0,
+          "failure_reasons": {},
+          "js_divergence_tiles": 0.0007587519533159711,
+          "novel_trigram_frac": 0.022885998717650843,
+          "illegal_bigram_frac": 0.001915674603174603,
+          "diversity_hamming": 0.7153517587939698,
+          "duplicate_frac": 0.0,
+          "tile_hist": [
+            0.406125,
+            0.212375,
+            0.195875,
+            0.0245,
+            0.10125,
+            0.03525,
+            0.020875,
+            0.00375
+          ]
+        },
+        "filter_s_per_level": 0.0018785562500124797
+      }
+    ],
+    "markov2": [
+      {
+        "seed": 0,
+        "fit_s": 0.003891791988280602,
+        "gen_s_per_level": 0.00027344521004124545,
+        "unfiltered": {
+          "playable": 0.59,
+          "failure_reasons": {
+            "W right after gap": 5,
+            "P right after gap": 1,
+            "gap of 4": 34,
+            "high platform after gap": 4,
+            "ends with gap": 30,
+            "high platform without run-up": 3,
+            "gap after wall": 1,
+            "wall without run-up": 4
+          },
+          "js_divergence_tiles": 0.0007189364045750929,
+          "novel_trigram_frac": 0.020159266972862234,
+          "illegal_bigram_frac": 0.019788661442130952,
+          "diversity_hamming": 0.7492964824120603,
+          "duplicate_frac": 0.0,
+          "tile_hist": [
+            0.370375,
+            0.223,
+            0.18525,
+            0.035875,
+            0.114625,
+            0.038625,
+            0.020375,
+            0.011875
+          ]
+        },
+        "example": "GHGGGEPPPPPPGPGLGE_G_GGHHH_WWEEEH___G_LL",
+        "nll_test": 1.263204592872838,
+        "nll_train": 1.2455424753227498,
+        "filtered": {
+          "playable": 1.0,
+          "failure_reasons": {},
+          "js_divergence_tiles": 0.00027234275103972267,
+          "novel_trigram_frac": 0.007997862787420628,
+          "illegal_bigram_frac": 0.006656559355938479,
+          "diversity_hamming": 0.7302298994974875,
+          "duplicate_frac": 0.0,
+          "tile_hist": [
+            0.374625,
+            0.22125,
+            0.18975,
+            0.028,
+            0.120375,
+            0.03675,
+            0.021,
+            0.00825
+          ]
+        },
+        "filter_s_per_level": 0.001858732085020165
+      },
+      {
+        "seed": 1,
+        "fit_s": 0.0036279589985497296,
+        "gen_s_per_level": 0.0002620964599918807,
+        "unfiltered": {
+          "playable": 0.555,
+          "failure_reasons": {
+            "ends with gap": 33,
+            "gap of 4": 37,
+            "P right after gap": 1,
+            "wall without run-up": 10,
+            "high platform without run-up": 3,
+            "high platform after gap": 3,
+            "W right after gap": 1,
+            "gap after wall": 1
+          },
+          "js_divergence_tiles": 0.001075780529288299,
+          "novel_trigram_frac": 0.023446390284299276,
+          "illegal_bigram_frac": 0.023875418551027646,
+          "diversity_hamming": 0.752285175879397,
+          "duplicate_frac": 0.0,
+          "tile_hist": [
+            0.361375,
+            0.228125,
+            0.1825,
+            0.03625,
+            0.119625,
+            0.037,
+            0.023375,
+            0.01175
+          ]
+        },
+        "example": "GLLGEG_L__GPPGPG_G_GGPG_LLLLGGWGGHHHHG__",
+        "nll_test": 1.263204592872838,
+        "nll_train": 1.2455424753227498,
+        "filtered": {
+          "playable": 1.0,
+          "failure_reasons": {},
+          "js_divergence_tiles": 0.00038606183566918797,
+          "novel_trigram_frac": 0.014659806496250672,
+          "illegal_bigram_frac": 0.012988094242620422,
+          "diversity_hamming": 0.7227097989949748,
+          "duplicate_frac": 0.0,
+          "tile_hist": [
+            0.394875,
+            0.21675,
+            0.1855,
+            0.0235,
+            0.1095,
+            0.0395,
+            0.0225,
+            0.007875
+          ]
+        },
+        "filter_s_per_level": 0.00193301250001241
+      },
+      {
+        "seed": 2,
+        "fit_s": 0.0037537919997703284,
+        "gen_s_per_level": 0.00026373207998403814,
+        "unfiltered": {
+          "playable": 0.585,
+          "failure_reasons": {
+            "gap of 4": 36,
+            "ends with gap": 29,
+            "wall without run-up": 11,
+            "W right after gap": 3,
+            "P right after gap": 2,
+            "high platform without run-up": 1,
+            "high platform after gap": 1
+          },
+          "js_divergence_tiles": 0.0007008704050889842,
+          "novel_trigram_frac": 0.019694851185068366,
+          "illegal_bigram_frac": 0.017156650847357874,
+          "diversity_hamming": 0.7480188442211055,
+          "duplicate_frac": 0.0,
+          "tile_hist": [
+            0.371875,
+            0.221875,
+            0.18575,
+            0.03125,
+            0.112375,
+            0.042625,
+            0.02425,
+            0.01
+          ]
+        },
+        "example": "GG__G__GGGHL_____LL_G__LLGE__GGGCPPPPPPP",
+        "nll_test": 1.263204592872838,
+        "nll_train": 1.2455424753227498,
+        "filtered": {
+          "playable": 1.0,
+          "failure_reasons": {},
+          "js_divergence_tiles": 0.00013701657708356844,
+          "novel_trigram_frac": 0.016719908028262526,
+          "illegal_bigram_frac": 0.015321988368192435,
+          "diversity_hamming": 0.7271947236180905,
+          "duplicate_frac": 0.0,
+          "tile_hist": [
+            0.38425,
+            0.2265,
+            0.181875,
+            0.031375,
+            0.111375,
+            0.0375,
+            0.019625,
+            0.0075
+          ]
+        },
+        "filter_s_per_level": 0.0020109804149979027
+      }
+    ],
+    "markov3": [
+      {
+        "seed": 0,
+        "fit_s": 0.004003374997409992,
+        "gen_s_per_level": 0.00028492728997662196,
+        "unfiltered": {
+          "playable": 0.5,
+          "failure_reasons": {
+            "W right after gap": 13,
+            "P right after gap": 4,
+            "wall without run-up": 35,
+            "high platform without run-up": 11,
+            "high platform after gap": 12,
+            "ends with gap": 25
+          },
+          "js_divergence_tiles": 0.005941359547539066,
+          "novel_trigram_frac": 0.11078019798161598,
+          "illegal_bigram_frac": 0.09354846466205416,
+          "diversity_hamming": 0.7703002512562813,
+          "duplicate_frac": 0.0,
+          "tile_hist": [
+            0.347625,
+            0.212125,
+            0.177,
+            0.040625,
+            0.11325,
+            0.048625,
+            0.035875,
+            0.024875
+          ]
+        },
+        "example": "GHGGGEPPPPPPGPGLGE_G_GGHHH_WWEEEH_EPLHWW",
+        "nll_test": 1.2716615034256102,
+        "nll_train": 1.2351968357811631,
+        "filtered": {
+          "playable": 1.0,
+          "failure_reasons": {},
+          "js_divergence_tiles": 0.0018285217678731041,
+          "novel_trigram_frac": 0.06569759704599855,
+          "illegal_bigram_frac": 0.04947068859036149,
+          "diversity_hamming": 0.7418052763819095,
+          "duplicate_frac": 0.0,
+          "tile_hist": [
+            0.360375,
+            0.222,
+            0.18125,
+            0.035,
+            0.116375,
+            0.044875,
+            0.031125,
+            0.009
+          ]
+        },
+        "filter_s_per_level": 0.0019548685399786337
+      },
+      {
+        "seed": 1,
+        "fit_s": 0.003687958000227809,
+        "gen_s_per_level": 0.00027253395994193853,
+        "unfiltered": {
+          "playable": 0.46,
+          "failure_reasons": {
+            "ends with gap": 24,
+            "P right after gap": 8,
+            "high platform after gap": 10,
+            "high platform without run-up": 12,
+            "wall without run-up": 46,
+            "W right after gap": 8
+          },
+          "js_divergence_tiles": 0.006114336954427835,
+          "novel_trigram_frac": 0.12373533583219261,
+          "illegal_bigram_frac": 0.10763418295543532,
+          "diversity_hamming": 0.7732336683417085,
+          "duplicate_frac": 0.0,
+          "tile_hist": [
+            0.33675,
+            0.21925,
+            0.179625,
+            0.03875,
+            0.115,
+            0.050125,
+            0.036125,
+            0.024375
+          ]
+        },
+        "example": "GLLGEG_L__GLL_LG_G_GGPG_LLLLGGWGGPPPPG__",
+        "nll_test": 1.2716615034256102,
+        "nll_train": 1.2351968357811631,
+        "filtered": {
+          "playable": 1.0,
+          "failure_reasons": {},
+          "js_divergence_tiles": 0.001455227702208314,
+          "novel_trigram_frac": 0.05624803688938056,
+          "illegal_bigram_frac": 0.043420819523314814,
+          "diversity_hamming": 0.7326394472361809,
+          "duplicate_frac": 0.0,
+          "tile_hist": [
+            0.38175,
+            0.217125,
+            0.18275,
+            0.0265,
+            0.105625,
+            0.048,
+            0.029875,
+            0.008375
+          ]
+        },
+        "filter_s_per_level": 0.0018982758349739015
+      },
+      {
+        "seed": 2,
+        "fit_s": 0.0038400839985115454,
+        "gen_s_per_level": 0.00026815395998710303,
+        "unfiltered": {
+          "playable": 0.57,
+          "failure_reasons": {
+            "wall without run-up": 28,
+            "ends with gap": 20,
+            "high platform without run-up": 13,
+            "W right after gap": 11,
+            "high platform after gap": 6,
+            "gap after wall": 2,
+            "P right after gap": 6
+          },
+          "js_divergence_tiles": 0.00614837156954896,
+          "novel_trigram_frac": 0.1147813512833445,
+          "illegal_bigram_frac": 0.09474346946749583,
+          "diversity_hamming": 0.7708768844221106,
+          "duplicate_frac": 0.0,
+          "tile_hist": [
+            0.346375,
+            0.212875,
+            0.17825,
+            0.039375,
+            0.1075,
+            0.057125,
+            0.036625,
+            0.021875
+          ]
+        },
+        "example": "GGGEG__GG___G___LLL_G__LLGE__GGGCPPPPPPP",
+        "nll_test": 1.2716615034256102,
+        "nll_train": 1.2351968357811631,
+        "filtered": {
+          "playable": 1.0,
+          "failure_reasons": {},
+          "js_divergence_tiles": 0.0008567657455046057,
+          "novel_trigram_frac": 0.05876934113796849,
+          "illegal_bigram_frac": 0.045775911170050684,
+          "diversity_hamming": 0.7351143216080402,
+          "duplicate_frac": 0.0,
+          "tile_hist": [
+            0.371625,
+            0.222125,
+            0.183625,
+            0.028,
+            0.117,
+            0.043,
+            0.02675,
+            0.007875
+          ]
+        },
+        "filter_s_per_level": 0.0019039847899693996
+      }
+    ],
+    "wfc2": [
+      {
+        "seed": 0,
+        "fit_s": 0.00109833299939055,
+        "gen_s_per_level": 0.00017678708500170614,
+        "unfiltered": {
+          "playable": 0.615,
+          "failure_reasons": {
+            "ends with gap": 42,
+            "gap of 4": 35
+          },
+          "js_divergence_tiles": 0.004764523469054146,
+          "novel_trigram_frac": 0.0,
+          "illegal_bigram_frac": 0.0,
+          "diversity_hamming": 0.7471608040201005,
+          "duplicate_frac": 0.0,
+          "tile_hist": [
+            0.351375,
+            0.19825,
+            0.1935,
+            0.033,
+            0.137125,
+            0.05425,
+            0.011625,
+            0.020875
+          ]
+        },
+        "example": "GGCELGLGGG_L_L__LL___LGELGLL_GPPPGGCGHG_"
+      },
+      {
+        "seed": 1,
+        "fit_s": 0.0010245409939670935,
+        "gen_s_per_level": 0.00017593187498277985,
+        "unfiltered": {
+          "playable": 0.635,
+          "failure_reasons": {
+            "gap of 4": 34,
+            "ends with gap": 39
+          },
+          "js_divergence_tiles": 0.00475708834515344,
+          "novel_trigram_frac": 0.0,
+          "illegal_bigram_frac": 0.0,
+          "diversity_hamming": 0.7449610552763818,
+          "duplicate_frac": 0.0,
+          "tile_hist": [
+            0.341375,
+            0.214875,
+            0.194875,
+            0.028,
+            0.133875,
+            0.05525,
+            0.010625,
+            0.021125
+          ]
+        },
+        "example": "GGH_LLG_LLGLL_GE____GGCCCPPGLLGLGHHG__LG"
+      },
+      {
+        "seed": 2,
+        "fit_s": 0.0010766659979708493,
+        "gen_s_per_level": 0.0001782574999378994,
+        "unfiltered": {
+          "playable": 0.63,
+          "failure_reasons": {
+            "gap of 4": 37,
+            "ends with gap": 37
+          },
+          "js_divergence_tiles": 0.00425927263249927,
+          "novel_trigram_frac": 0.0,
+          "illegal_bigram_frac": 0.0,
+          "diversity_hamming": 0.743744974874372,
+          "duplicate_frac": 0.0,
+          "tile_hist": [
+            0.34275,
+            0.221125,
+            0.20125,
+            0.02775,
+            0.118625,
+            0.053375,
+            0.012125,
+            0.023
+          ]
+        },
+        "example": "GGCLGL_L_G__LLLGWGGPG__GLG_L_LLL_GPPPPPG"
+      }
+    ],
+    "wfc3": [
+      {
+        "seed": 0,
+        "fit_s": 0.0010963749955408275,
+        "gen_s_per_level": 0.00017741854004270862,
+        "unfiltered": {
+          "playable": 0.795,
+          "failure_reasons": {
+            "ends with gap": 41
+          },
+          "js_divergence_tiles": 0.0033249098049576258,
+          "novel_trigram_frac": 0.0,
+          "illegal_bigram_frac": 0.0,
+          "diversity_hamming": 0.7272525125628141,
+          "duplicate_frac": 0.0,
+          "tile_hist": [
+            0.365625,
+            0.196875,
+            0.19175,
+            0.033125,
+            0.12825,
+            0.05275,
+            0.013375,
+            0.01825
+          ]
+        },
+        "example": "GGGCE_G_GGG_L_L__LL___LGELG_L_GPPPGGCGHG"
+      },
+      {
+        "seed": 1,
+        "fit_s": 0.0010418330057291314,
+        "gen_s_per_level": 0.00017177437497593927,
+        "unfiltered": {
+          "playable": 0.75,
+          "failure_reasons": {
+            "ends with gap": 50
+          },
+          "js_divergence_tiles": 0.0036774020308859637,
+          "novel_trigram_frac": 0.0,
+          "illegal_bigram_frac": 0.0,
+          "diversity_hamming": 0.7265590452261307,
+          "duplicate_frac": 0.0,
+          "tile_hist": [
+            0.361875,
+            0.20275,
+            0.19325,
+            0.030375,
+            0.128375,
+            0.05375,
+            0.010625,
+            0.019
+          ]
+        },
+        "example": "GGGH_LLG_LLGLL_GE___LGGCCCLLGHHG_GLLGL_L"
+      },
+      {
+        "seed": 2,
+        "fit_s": 0.0010479589982423931,
+        "gen_s_per_level": 0.00017141124997579026,
+        "unfiltered": {
+          "playable": 0.755,
+          "failure_reasons": {
+            "ends with gap": 49
+          },
+          "js_divergence_tiles": 0.0033819511976046256,
+          "novel_trigram_frac": 0.0,
+          "illegal_bigram_frac": 0.0,
+          "diversity_hamming": 0.7239836683417086,
+          "duplicate_frac": 0.0,
+          "tile_hist": [
+            0.362875,
+            0.207125,
+            0.198625,
+            0.029125,
+            0.1185,
+            0.053,
+            0.010875,
+            0.019875
+          ]
+        },
+        "example": "GGGCLGGHH_G__LLLGWGGPG__GLG_L_LLL_GPPPPP"
+      }
+    ],
+    "esn_taps1": [
+      {
+        "seed": 0,
+        "fit_s": 0.28298420799546875,
+        "gen_s_per_level": 0.0006086539549869485,
+        "unfiltered": {
+          "playable": 0.31,
+          "failure_reasons": {
+            "wall without run-up": 42,
+            "gap after wall": 8,
+            "P right after gap": 9,
+            "high platform after gap": 11,
+            "gap of 4": 28,
+            "W right after gap": 13,
+            "high platform without run-up": 13,
+            "ends with gap": 14
+          },
+          "js_divergence_tiles": 0.0042888691841669515,
+          "novel_trigram_frac": 0.12120035343997483,
+          "illegal_bigram_frac": 0.07961527210245073,
+          "diversity_hamming": 0.7532776381909548,
+          "duplicate_frac": 0.0,
+          "tile_hist": [
+            0.385,
+            0.20075,
+            0.165875,
+            0.045125,
+            0.1095,
+            0.044875,
+            0.027375,
+            0.0215
+          ]
+        },
+        "example": "G_GGGEPPPPPPGEGHGE_G_GGPPPPWPPPP_GLL__LL",
+        "nll_test": 1.3169500236636373,
+        "nll_train": 1.3013951050105712,
+        "filtered": {
+          "playable": 1.0,
+          "failure_reasons": {},
+          "js_divergence_tiles": 0.0026351587321992564,
+          "novel_trigram_frac": 0.08606259450292317,
+          "illegal_bigram_frac": 0.053240479571168425,
+          "diversity_hamming": 0.7326984924623116,
+          "duplicate_frac": 0.0,
+          "tile_hist": [
+            0.39175,
+            0.1975,
+            0.169375,
+            0.03,
+            0.12475,
+            0.044875,
+            0.034625,
+            0.007125
+          ]
+        },
+        "filter_s_per_level": 0.002270351874976768
+      },
+      {
+        "seed": 1,
+        "fit_s": 0.2810683749994496,
+        "gen_s_per_level": 0.0006074956249358366,
+        "unfiltered": {
+          "playable": 0.26,
+          "failure_reasons": {
+            "ends with gap": 22,
+            "wall without run-up": 39,
+            "P right after gap": 21,
+            "gap of 4": 34,
+            "gap after wall": 6,
+            "high platform without run-up": 7,
+            "W right after gap": 13,
+            "high platform after gap": 6
+          },
+          "js_divergence_tiles": 0.0034070332766557923,
+          "novel_trigram_frac": 0.12041248233936809,
+          "illegal_bigram_frac": 0.08083786186312604,
+          "diversity_hamming": 0.7539849246231156,
+          "duplicate_frac": 0.0,
+          "tile_hist": [
+            0.37875,
+            0.21025,
+            0.163625,
+            0.043,
+            0.114875,
+            0.04175,
+            0.030125,
+            0.017625
+          ]
+        },
+        "example": "GGCGCG_L__GLL_LG_G_GGPG_CCL_GGWGGHHHHG__",
+        "nll_test": 1.3172640564474534,
+        "nll_train": 1.3053472801967223,
+        "filtered": {
+          "playable": 1.0,
+          "failure_reasons": {},
+          "js_divergence_tiles": 0.0018384481907235675,
+          "novel_trigram_frac": 0.0819393083962704,
+          "illegal_bigram_frac": 0.05231848706661938,
+          "diversity_hamming": 0.7233379396984925,
+          "duplicate_frac": 0.0,
+          "tile_hist": [
+            0.40925,
+            0.202875,
+            0.167125,
+            0.032125,
+            0.106625,
+            0.044875,
+            0.029125,
+            0.008
+          ]
+        },
+        "filter_s_per_level": 0.0023050733299896818
+      },
+      {
+        "seed": 2,
+        "fit_s": 0.2803187500103377,
+        "gen_s_per_level": 0.0006094852100068238,
+        "unfiltered": {
+          "playable": 0.29,
+          "failure_reasons": {
+            "gap of 4": 34,
+            "high platform after gap": 9,
+            "high platform without run-up": 19,
+            "W right after gap": 11,
+            "wall without run-up": 44,
+            "ends with gap": 11,
+            "P right after gap": 12,
+            "gap after wall": 2
+          },
+          "js_divergence_tiles": 0.003793252923935368,
+          "novel_trigram_frac": 0.12024366609112047,
+          "illegal_bigram_frac": 0.07892677050070372,
+          "diversity_hamming": 0.7506243718592964,
+          "duplicate_frac": 0.0,
+          "tile_hist": [
+            0.379,
+            0.2115,
+            0.16175,
+            0.039125,
+            0.110625,
+            0.04725,
+            0.0335,
+            0.01725
+          ]
+        },
+        "example": "GGGEGLLGG___G____LL_G__LLGE__GGGCPPPPPPP",
+        "nll_test": 1.3143618214891306,
+        "nll_train": 1.3029169769082525,
+        "filtered": {
+          "playable": 1.0,
+          "failure_reasons": {},
+          "js_divergence_tiles": 0.0019430509253988107,
+          "novel_trigram_frac": 0.09715132977634068,
+          "illegal_bigram_frac": 0.06191180728997898,
+          "diversity_hamming": 0.7272248743718592,
+          "duplicate_frac": 0.0,
+          "tile_hist": [
+            0.392625,
+            0.20625,
+            0.185,
+            0.037875,
+            0.097625,
+            0.0425,
+            0.0315,
+            0.006625
+          ]
+        },
+        "filter_s_per_level": 0.0023196079149784055
+      }
+    ],
+    "qrc_d1_taps1": [
+      {
+        "seed": 0,
+        "fit_s": 18.26013054199575,
+        "gen_s_per_level": 0.06230018541500613,
+        "unfiltered": {
+          "playable": 0.125,
+          "failure_reasons": {
+            "high platform without run-up": 22,
+            "high platform after gap": 23,
+            "P right after gap": 69,
+            "wall without run-up": 30,
+            "gap after wall": 6,
+            "W right after gap": 13,
+            "ends with gap": 7,
+            "gap of 4": 5
+          },
+          "js_divergence_tiles": 0.0032381668979554017,
+          "novel_trigram_frac": 0.2876067221325952,
+          "illegal_bigram_frac": 0.20883959191978607,
+          "diversity_hamming": 0.7511381909547739,
+          "duplicate_frac": 0.0,
+          "tile_hist": [
+            0.371625,
+            0.205625,
+            0.174,
+            0.039,
+            0.120875,
+            0.04225,
+            0.025375,
+            0.02125
+          ]
+        },
+        "example": "GGGGGPPHHHEPGEGPGE_G_GGLL_GWCLLL_GP_G_LE",
+        "nll_test": 1.4885964933746512,
+        "nll_train": 1.46990786803425,
+        "filtered": {
+          "playable": 1.0,
+          "failure_reasons": {},
+          "js_divergence_tiles": 0.0019066679273460302,
+          "novel_trigram_frac": 0.2133136675003689,
+          "illegal_bigram_frac": 0.15212300305716478,
+          "diversity_hamming": 0.7207826633165829,
+          "duplicate_frac": 0.0,
+          "tile_hist": [
+            0.391125,
+            0.218375,
+            0.18225,
+            0.02675,
+            0.099,
+            0.0415,
+            0.03525,
+            0.00575
+          ]
+        },
+        "filter_s_per_level": 0.06429030895502365
+      },
+      {
+        "seed": 1,
+        "fit_s": 18.257303208010853,
+        "gen_s_per_level": 0.06334874750005838,
+        "unfiltered": {
+          "playable": 0.165,
+          "failure_reasons": {
+            "ends with gap": 3,
+            "P right after gap": 56,
+            "wall without run-up": 47,
+            "high platform without run-up": 26,
+            "W right after gap": 5,
+            "gap after wall": 2,
+            "gap of 4": 15,
+            "high platform after gap": 13
+          },
+          "js_divergence_tiles": 0.003183232119247847,
+          "novel_trigram_frac": 0.2816509602311428,
+          "illegal_bigram_frac": 0.21165176431307134,
+          "diversity_hamming": 0.754998743718593,
+          "duplicate_frac": 0.0,
+          "tile_hist": [
+            0.366,
+            0.209125,
+            0.17575,
+            0.0405,
+            0.119375,
+            0.042375,
+            0.027,
+            0.019875
+          ]
+        },
+        "example": "GGCGEG_L__GH__L_GG_GGLG_CCPLGGCLGPPLLG__",
+        "nll_test": 1.4600606323826315,
+        "nll_train": 1.4375574944890268,
+        "filtered": {
+          "playable": 1.0,
+          "failure_reasons": {},
+          "js_divergence_tiles": 0.0013856266882377323,
+          "novel_trigram_frac": 0.19621544489324308,
+          "illegal_bigram_frac": 0.14128275346607894,
+          "diversity_hamming": 0.7160150753768845,
+          "duplicate_frac": 0.0,
+          "tile_hist": [
+            0.4105,
+            0.208875,
+            0.173375,
+            0.030125,
+            0.099,
+            0.045375,
+            0.026,
+            0.00675
+          ]
+        },
+        "filter_s_per_level": 0.06432877541999915
+      },
+      {
+        "seed": 2,
+        "fit_s": 18.180145083999378,
+        "gen_s_per_level": 0.06261677229500492,
+        "unfiltered": {
+          "playable": 0.17,
+          "failure_reasons": {
+            "high platform without run-up": 30,
+            "gap of 4": 23,
+            "high platform after gap": 12,
+            "P right after gap": 31,
+            "ends with gap": 14,
+            "W right after gap": 13,
+            "wall without run-up": 35,
+            "gap after wall": 8
+          },
+          "js_divergence_tiles": 0.003607327567955629,
+          "novel_trigram_frac": 0.25737328747274935,
+          "illegal_bigram_frac": 0.19638952577929392,
+          "diversity_hamming": 0.7506972361809046,
+          "duplicate_frac": 0.0,
+          "tile_hist": [
+            0.37375,
+            0.204375,
+            0.173875,
+            0.040375,
+            0.1115,
+            0.046375,
+            0.030625,
+            0.019125
+          ]
+        },
+        "example": "GG_LGLLGGGLLG_L__EL_GG_LLGE__GGGEHPPL__L",
+        "nll_test": 1.4261016989955833,
+        "nll_train": 1.4071366305438107,
+        "filtered": {
+          "playable": 1.0,
+          "failure_reasons": {},
+          "js_divergence_tiles": 0.00161094521407169,
+          "novel_trigram_frac": 0.18343933355165554,
+          "illegal_bigram_frac": 0.1356003279142598,
+          "diversity_hamming": 0.7178831658291457,
+          "duplicate_frac": 0.0,
+          "tile_hist": [
+            0.404125,
+            0.201125,
+            0.18075,
+            0.026625,
+            0.106125,
+            0.044625,
+            0.030125,
+            0.0065
+          ]
+        },
+        "filter_s_per_level": 0.06380322771001375
+      }
+    ],
+    "esn_taps3": [
+      {
+        "seed": 0,
+        "fit_s": 0.34476291701139417,
+        "gen_s_per_level": 0.0006310572900110855,
+        "unfiltered": {
+          "playable": 0.275,
+          "failure_reasons": {
+            "gap of 4": 80,
+            "wall without run-up": 26,
+            "P right after gap": 4,
+            "high platform after gap": 9,
+            "ends with gap": 14,
+            "W right after gap": 5,
+            "gap after wall": 1,
+            "high platform without run-up": 6
+          },
+          "js_divergence_tiles": 0.02325703854884574,
+          "novel_trigram_frac": 0.09536449390431717,
+          "illegal_bigram_frac": 0.06566949953211562,
+          "diversity_hamming": 0.6776959798994975,
+          "duplicate_frac": 0.0,
+          "tile_hist": [
+            0.3185,
+            0.17925,
+            0.347375,
+            0.034,
+            0.045375,
+            0.032625,
+            0.029625,
+            0.01325
+          ]
+        },
+        "example": "GGGGGEPGGGCEGPGHGEGGGGGPGGGWPGGHGGPGGGCC",
+        "nll_test": 1.649015493234979,
+        "nll_train": 1.6798558094079001,
+        "filtered": {
+          "playable": 1.0,
+          "failure_reasons": {},
+          "js_divergence_tiles": 0.03033671344848405,
+          "novel_trigram_frac": 0.07691240461006156,
+          "illegal_bigram_frac": 0.04699230806603097,
+          "diversity_hamming": 0.6384597989949748,
+          "duplicate_frac": 0.0,
+          "tile_hist": [
+            0.32725,
+            0.14625,
+            0.38175,
+            0.031875,
+            0.043375,
+            0.034125,
+            0.028,
+            0.007375
+          ]
+        },
+        "filter_s_per_level": 0.0022531272900232577
+      },
+      {
+        "seed": 1,
+        "fit_s": 0.35058470799413044,
+        "gen_s_per_level": 0.0006245964599656872,
+        "unfiltered": {
+          "playable": 0.275,
+          "failure_reasons": {
+            "ends with gap": 12,
+            "wall without run-up": 31,
+            "gap of 4": 78,
+            "P right after gap": 8,
+            "W right after gap": 6,
+            "high platform without run-up": 6,
+            "high platform after gap": 3,
+            "gap after wall": 1
+          },
+          "js_divergence_tiles": 0.011453717277917455,
+          "novel_trigram_frac": 0.10533347783922327,
+          "illegal_bigram_frac": 0.07019847870138117,
+          "diversity_hamming": 0.6995364321608039,
+          "duplicate_frac": 0.0,
+          "tile_hist": [
+            0.372125,
+            0.172625,
+            0.27875,
+            0.03275,
+            0.0605,
+            0.037625,
+            0.03175,
+            0.013875
+          ]
+        },
+        "example": "GGCGCGGEGGGPGGPGGGGGGPGGWGGGGGC___LLL___",
+        "nll_test": 1.5799472741320744,
+        "nll_train": 1.6049390415055749,
+        "filtered": {
+          "playable": 1.0,
+          "failure_reasons": {},
+          "js_divergence_tiles": 0.017759624630267142,
+          "novel_trigram_frac": 0.07410828221347471,
+          "illegal_bigram_frac": 0.04809687601270419,
+          "diversity_hamming": 0.6655615577889447,
+          "duplicate_frac": 0.0,
+          "tile_hist": [
+            0.378625,
+            0.148125,
+            0.319625,
+            0.028125,
+            0.0555,
+            0.0355,
+            0.02825,
+            0.00625
+          ]
+        },
+        "filter_s_per_level": 0.0022437543750129406
+      },
+      {
+        "seed": 2,
+        "fit_s": 0.3528985000011744,
+        "gen_s_per_level": 0.0006264387499686563,
+        "unfiltered": {
+          "playable": 0.625,
+          "failure_reasons": {
+            "high platform after gap": 6,
+            "wall without run-up": 37,
+            "W right after gap": 11,
+            "P right after gap": 9,
+            "high platform without run-up": 7,
+            "ends with gap": 5
+          },
+          "js_divergence_tiles": 0.1333590869972335,
+          "novel_trigram_frac": 0.12545095339631215,
+          "illegal_bigram_frac": 0.0670380471566617,
+          "diversity_hamming": 0.5389685929648241,
+          "duplicate_frac": 0.08499999999999996,
+          "tile_hist": [
+            0.191875,
+            0.105,
+            0.0605,
+            0.017,
+            0.5755,
+            0.022125,
+            0.015875,
+            0.012125
+          ]
+        },
+        "example": "GG_LGL_GG__GGL_GLEG_G__LG_LGLGG_LGE_GL_L",
+        "nll_test": 1.765327496622714,
+        "nll_train": 1.6982258252558595,
+        "filtered": {
+          "playable": 1.0,
+          "failure_reasons": {},
+          "js_divergence_tiles": 0.1047837524080443,
+          "novel_trigram_frac": 0.08732513484876195,
+          "illegal_bigram_frac": 0.04244160412600815,
+          "diversity_hamming": 0.5602650753768844,
+          "duplicate_frac": 0.07999999999999996,
+          "tile_hist": [
+            0.229125,
+            0.11825,
+            0.07,
+            0.02025,
+            0.51475,
+            0.025125,
+            0.01875,
+            0.00375
+          ]
+        },
+        "filter_s_per_level": 0.002242951250009355
+      }
+    ],
+    "qrc_d2_taps3": [
+      {
+        "seed": 0,
+        "fit_s": 18.465301666990854,
+        "gen_s_per_level": 0.06255633103995933,
+        "unfiltered": {
+          "playable": 0.3,
+          "failure_reasons": {
+            "gap of 4": 23,
+            "P right after gap": 19,
+            "wall without run-up": 44,
+            "high platform after gap": 9,
+            "high platform without run-up": 13,
+            "W right after gap": 11,
+            "ends with gap": 18,
+            "gap after wall": 3
+          },
+          "js_divergence_tiles": 0.003846842731132066,
+          "novel_trigram_frac": 0.12288477751594003,
+          "illegal_bigram_frac": 0.08861872802400633,
+          "diversity_hamming": 0.744535175879397,
+          "duplicate_frac": 0.0,
+          "tile_hist": [
+            0.3815,
+            0.2025,
+            0.161,
+            0.04075,
+            0.123125,
+            0.043875,
+            0.027125,
+            0.020125
+          ]
+        },
+        "example": "GGGGGEPPPPPPGEGPGPPG_GGHLLGWCPPP_GPPGLLH",
+        "nll_test": 1.2983870372845683,
+        "nll_train": 1.2703230422209772,
+        "filtered": {
+          "playable": 1.0,
+          "failure_reasons": {},
+          "js_divergence_tiles": 0.002330980587910413,
+          "novel_trigram_frac": 0.09356942382446035,
+          "illegal_bigram_frac": 0.06448095630738146,
+          "diversity_hamming": 0.7236118090452262,
+          "duplicate_frac": 0.0,
+          "tile_hist": [
+            0.389875,
+            0.198625,
+            0.16725,
+            0.03725,
+            0.125125,
+            0.043125,
+            0.030375,
+            0.008375
+          ]
+        },
+        "filter_s_per_level": 0.06430667520995485
+      },
+      {
+        "seed": 1,
+        "fit_s": 18.2228545830003,
+        "gen_s_per_level": 0.061959167710010664,
+        "unfiltered": {
+          "playable": 0.275,
+          "failure_reasons": {
+            "ends with gap": 15,
+            "high platform without run-up": 11,
+            "wall without run-up": 33,
+            "P right after gap": 36,
+            "gap of 4": 17,
+            "gap after wall": 4,
+            "high platform after gap": 16,
+            "W right after gap": 13
+          },
+          "js_divergence_tiles": 0.003397115925989673,
+          "novel_trigram_frac": 0.17772756935777578,
+          "illegal_bigram_frac": 0.13363898881270836,
+          "diversity_hamming": 0.7417022613065327,
+          "duplicate_frac": 0.0,
+          "tile_hist": [
+            0.3855,
+            0.199375,
+            0.172375,
+            0.0385,
+            0.110625,
+            0.0435,
+            0.0315,
+            0.018625
+          ]
+        },
+        "example": "GGWGEG_LG_GL__LG_G_GGPG_CCH_GGWGGHHHHG__",
+        "nll_test": 1.3609897395453618,
+        "nll_train": 1.3244315644050597,
+        "filtered": {
+          "playable": 1.0,
+          "failure_reasons": {},
+          "js_divergence_tiles": 0.0025884811742831193,
+          "novel_trigram_frac": 0.12062722391739517,
+          "illegal_bigram_frac": 0.08592402321770003,
+          "diversity_hamming": 0.707145728643216,
+          "duplicate_frac": 0.0,
+          "tile_hist": [
+            0.415625,
+            0.20875,
+            0.170625,
+            0.0345,
+            0.087875,
+            0.042625,
+            0.0315,
+            0.0085
+          ]
+        },
+        "filter_s_per_level": 0.06344082000003254
+      },
+      {
+        "seed": 2,
+        "fit_s": 18.18439933299669,
+        "gen_s_per_level": 0.06251217791505041,
+        "unfiltered": {
+          "playable": 0.335,
+          "failure_reasons": {
+            "gap after wall": 10,
+            "ends with gap": 16,
+            "high platform without run-up": 18,
+            "W right after gap": 12,
+            "wall without run-up": 34,
+            "high platform after gap": 16,
+            "gap of 4": 21,
+            "P right after gap": 6
+          },
+          "js_divergence_tiles": 0.00403613327238618,
+          "novel_trigram_frac": 0.1455481905689796,
+          "illegal_bigram_frac": 0.10699081681468949,
+          "diversity_hamming": 0.7472675879396985,
+          "duplicate_frac": 0.0,
+          "tile_hist": [
+            0.37625,
+            0.2025,
+            0.165375,
+            0.042625,
+            0.1165,
+            0.048375,
+            0.03,
+            0.018375
+          ]
+        },
+        "example": "GGGEGLLGGGPPG___LHH_G__LLGE__GGGCPPPPPPP",
+        "nll_test": 1.310566142099433,
+        "nll_train": 1.2761249503690695,
+        "filtered": {
+          "playable": 1.0,
+          "failure_reasons": {},
+          "js_divergence_tiles": 0.0015898758938275052,
+          "novel_trigram_frac": 0.10192480766822437,
+          "illegal_bigram_frac": 0.07395515712712677,
+          "diversity_hamming": 0.7193153266331658,
+          "duplicate_frac": 0.0,
+          "tile_hist": [
+            0.40025,
+            0.205,
+            0.172125,
+            0.03375,
+            0.108,
+            0.043875,
+            0.0295,
+            0.0075
+          ]
+        },
+        "filter_s_per_level": 0.06418238250000285
+      }
+    ],
+    "qrc_d3_taps3": [
+      {
+        "seed": 0,
+        "fit_s": 18.400544042000547,
+        "gen_s_per_level": 0.062371268335045894,
+        "unfiltered": {
+          "playable": 0.305,
+          "failure_reasons": {
+            "W right after gap": 17,
+            "wall without run-up": 41,
+            "P right after gap": 13,
+            "high platform without run-up": 15,
+            "gap of 4": 27,
+            "high platform after gap": 9,
+            "gap after wall": 1,
+            "ends with gap": 16
+          },
+          "js_divergence_tiles": 0.0035602213330555143,
+          "novel_trigram_frac": 0.11199117400049045,
+          "illegal_bigram_frac": 0.0792766372802128,
+          "diversity_hamming": 0.7449195979899498,
+          "duplicate_frac": 0.0,
+          "tile_hist": [
+            0.37775,
+            0.213,
+            0.16125,
+            0.041875,
+            0.117375,
+            0.040875,
+            0.027625,
+            0.02025
+          ]
+        },
+        "example": "GGGGGEPPPPPPGPGHGE_G_GGHHH_WELLL_GPPPPPP",
+        "nll_test": 1.2947784525864294,
+        "nll_train": 1.2693941399120447,
+        "filtered": {
+          "playable": 1.0,
+          "failure_reasons": {},
+          "js_divergence_tiles": 0.0015592962821214121,
+          "novel_trigram_frac": 0.0867365785219617,
+          "illegal_bigram_frac": 0.057495177637045654,
+          "diversity_hamming": 0.7226670854271358,
+          "duplicate_frac": 0.0,
+          "tile_hist": [
+            0.3865,
+            0.21025,
+            0.173875,
+            0.03225,
+            0.114125,
+            0.04275,
+            0.0315,
+            0.00875
+          ]
+        },
+        "filter_s_per_level": 0.06368742603997816
+      },
+      {
+        "seed": 1,
+        "fit_s": 18.215214958996512,
+        "gen_s_per_level": 0.06204640478994406,
+        "unfiltered": {
+          "playable": 0.33,
+          "failure_reasons": {
+            "ends with gap": 19,
+            "wall without run-up": 38,
+            "high platform without run-up": 17,
+            "gap after wall": 4,
+            "high platform after gap": 13,
+            "gap of 4": 17,
+            "W right after gap": 14,
+            "P right after gap": 12
+          },
+          "js_divergence_tiles": 0.00410929719545502,
+          "novel_trigram_frac": 0.1291962453508182,
+          "illegal_bigram_frac": 0.0929447984300589,
+          "diversity_hamming": 0.7461871859296483,
+          "duplicate_frac": 0.0,
+          "tile_hist": [
+            0.379,
+            0.19875,
+            0.166125,
+            0.0445,
+            0.11975,
+            0.04325,
+            0.029,
+            0.019625
+          ]
+        },
+        "example": "GGCGC__L__GHH_LG_G_GGPG_CCPPGGWGGHHHHGL_",
+        "nll_test": 1.2995408970856324,
+        "nll_train": 1.2687927066531204,
+        "filtered": {
+          "playable": 1.0,
+          "failure_reasons": {},
+          "js_divergence_tiles": 0.0024742032044858878,
+          "novel_trigram_frac": 0.07661473040906042,
+          "illegal_bigram_frac": 0.05062227489703429,
+          "diversity_hamming": 0.7144711055276383,
+          "duplicate_frac": 0.0,
+          "tile_hist": [
+            0.406875,
+            0.21025,
+            0.154,
+            0.035875,
+            0.111,
+            0.04125,
+            0.031375,
+            0.009375
+          ]
+        },
+        "filter_s_per_level": 0.06370422562504245
+      },
+      {
+        "seed": 2,
+        "fit_s": 18.0647183330002,
+        "gen_s_per_level": 0.06219240874997922,
+        "unfiltered": {
+          "playable": 0.375,
+          "failure_reasons": {
+            "high platform without run-up": 16,
+            "high platform after gap": 13,
+            "ends with gap": 19,
+            "gap after wall": 7,
+            "wall without run-up": 37,
+            "gap of 4": 23,
+            "W right after gap": 6,
+            "P right after gap": 4
+          },
+          "js_divergence_tiles": 0.004779958413698059,
+          "novel_trigram_frac": 0.11176498097761892,
+          "illegal_bigram_frac": 0.07791941839811675,
+          "diversity_hamming": 0.7438077889447235,
+          "duplicate_frac": 0.0,
+          "tile_hist": [
+            0.38575,
+            0.2015,
+            0.153,
+            0.043875,
+            0.118375,
+            0.047625,
+            0.032625,
+            0.01725
+          ]
+        },
+        "example": "GG_LG_LGG___G___LHH_G__LLGE__GGGCPPPG__L",
+        "nll_test": 1.2925641427966401,
+        "nll_train": 1.2736258956853372,
+        "filtered": {
+          "playable": 1.0,
+          "failure_reasons": {},
+          "js_divergence_tiles": 0.002691087912877494,
+          "novel_trigram_frac": 0.07645887798948692,
+          "illegal_bigram_frac": 0.05176670500029128,
+          "diversity_hamming": 0.7210339195979899,
+          "duplicate_frac": 0.0,
+          "tile_hist": [
+            0.40025,
+            0.1985,
+            0.161875,
+            0.040125,
+            0.116,
+            0.04375,
+            0.031,
+            0.0085
+          ]
+        },
+        "filter_s_per_level": 0.06331738812499679
+      }
+    ]
+  }
+}

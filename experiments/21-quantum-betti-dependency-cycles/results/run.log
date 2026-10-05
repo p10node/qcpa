@@ -1,0 +1,1920 @@
+register/ancilla state vs qcore aer: max|diff| = 1.67e-16
+dep_django_app           n= 7 beta=[1, 1, 0] n_k=[7, 9, 2] cyc=3 scc>1=1 lam_min(k=1)=0.8471732408217677
+dep_circular_import      n= 7 beta=[1, 1, 0] n_k=[7, 8, 1] cyc=2 scc>1=2 lam_min(k=1)=0.3588135238067079
+dep_microservices        n= 8 beta=[1, 2, 0] n_k=[8, 9] cyc=2 scc>1=1 lam_min(k=1)=0.5857864376269055
+dep_split_packages       n= 6 beta=[2, 0, 0] n_k=[6, 6, 2] cyc=2 scc>1=2 lam_min(k=1)=3.0
+dep_layered_n6_s0        n= 6 beta=[1, 0, 0] n_k=[6, 8, 3] cyc=3 scc>1=1 lam_min(k=1)=0.885092458523244
+dep_layered_n8_s0        n= 8 beta=[1, 2, 0] n_k=[8, 13, 4] cyc=6 scc>1=0 lam_min(k=1)=0.9565791841363619
+dep_layered_n10_s0       n=10 beta=[1, 5, 0] n_k=[10, 18, 4] cyc=9 scc>1=1 lam_min(k=1)=1.2709660652005048
+dep_layered_n10_s1       n=10 beta=[1, 2, 0] n_k=[10, 16, 5] cyc=7 scc>1=0 lam_min(k=1)=0.8991517642262076
+val_cycle_c4             n= 4 beta=[1, 1, 0] n_k=[4, 4] cyc=1 scc>1=0 lam_min(k=1)=1.9999999999999987
+val_cycle_c5             n= 5 beta=[1, 1, 0] n_k=[5, 5] cyc=1 scc>1=0 lam_min(k=1)=1.381966011250105
+val_complete_k4          n= 4 beta=[1, 0, 0] n_k=[4, 6, 4, 1] cyc=3 scc>1=0 lam_min(k=1)=4.0
+val_bowtie               n= 5 beta=[1, 0, 0] n_k=[5, 6, 2] cyc=2 scc>1=0 lam_min(k=1)=0.9999999999999994
+val_wheel_w7             n= 7 beta=[1, 0, 0] n_k=[7, 12, 6] cyc=6 scc>1=0 lam_min(k=1)=0.9999999999999999
+val_cycle_c6             n= 6 beta=[1, 1, 0] n_k=[6, 6] cyc=1 scc>1=0 lam_min(k=1)=0.999999999999999
+val_complete_k5          n= 5 beta=[1, 0, 0] n_k=[5, 10, 10, 5, 1] cyc=6 scc>1=0 lam_min(k=1)=5.0
+val_octahedron           n= 6 beta=[1, 0, 1] n_k=[6, 12, 8] cyc=7 scc>1=0 lam_min(k=1)=1.9999999999999987
+val_two_c4               n= 8 beta=[2, 2, 0] n_k=[8, 8] cyc=2 scc>1=0 lam_min(k=1)=1.9999999999999987
+full 2^10 register QPE (131072 amplitudes): max|diff| vs weight block = 9.71e-15 (1060.6 ms vs 4.72 ms)
+{
+  "summary": {
+    "n_graphs": 17,
+    "n_dependency_graphs": 8,
+    "validation_all_correct": true,
+    "euler_all_ok": true,
+    "exact_rank_ms": {
+      "mean": 0.08587647058823529,
+      "max": 0.2487,
+      "build_mean": 0.03405882352941176
+    },
+    "qpe_k1": {
+      "m3_S64": {
+        "mean_abs_err": 0.33138786764705885,
+        "max_abs_err": 0.9625,
+        "mean_bias_inf_S": 0.220818481563761,
+        "max_bias_inf_S": 0.6832913943197276,
+        "frac_resolving_gap": 0.5882352941176471,
+        "n_controlled_u": 448,
+        "mean_ms_simulate": 0.25117647058823533,
+        "graphs": 17
+      },
+      "m3_S256": {
+        "mean_abs_err": 0.25622702205882353,
+        "max_abs_err": 0.7234375,
+        "mean_bias_inf_S": 0.220818481563761,
+        "max_bias_inf_S": 0.6832913943197276,
+        "frac_resolving_gap": 0.5882352941176471,
+        "n_controlled_u": 1792,
+        "mean_ms_simulate": 0.25117647058823533,
+        "graphs": 17
+      },
+      "m3_S1024": {
+        "mean_abs_err": 0.22934570312500002,
+        "max_abs_err": 0.705078125,
+        "mean_bias_inf_S": 0.220818481563761,
+        "max_bias_inf_S": 0.6832913943197276,
+        "frac_resolving_gap": 0.5882352941176471,
+        "n_controlled_u": 7168,
+        "mean_ms_simulate": 0.25117647058823533,
+        "graphs": 17
+      },
+      "m5_S64": {
+        "mean_abs_err": 0.22348345588235294,
+        "max_abs_err": 0.859375,
+        "mean_bias_inf_S": 0.013682082247543205,
+        "max_bias_inf_S": 0.04858244797089428,
+        "frac_resolving_gap": 1.0,
+        "n_controlled_u": 1984,
+        "mean_ms_simulate": 0.9852941176470589,
+        "graphs": 17
+      },
+      "m5_S256": {
+        "mean_abs_err": 0.11321231617647058,
+        "max_abs_err": 0.45625,
+        "mean_bias_inf_S": 0.013682082247543205,
+        "max_bias_inf_S": 0.04858244797089428,
+        "frac_resolving_gap": 1.0,
+        "n_controlled_u": 7936,
+        "mean_ms_simulate": 0.9852941176470589,
+        "graphs": 17
+      },
+      "m5_S1024": {
+        "mean_abs_err": 0.05352998621323529,
+        "max_abs_err": 0.14609375,
+        "mean_bias_inf_S": 0.013682082247543205,
+        "max_bias_inf_S": 0.04858244797089428,
+        "frac_resolving_gap": 1.0,
+        "n_controlled_u": 31744,
+        "mean_ms_simulate": 0.9852941176470589,
+        "graphs": 17
+      },
+      "m7_S64": {
+        "mean_abs_err": 0.24025735294117645,
+        "max_abs_err": 1.109375,
+        "mean_bias_inf_S": 0.000870111125843997,
+        "max_bias_inf_S": 0.0018550218516479866,
+        "frac_resolving_gap": 1.0,
+        "n_controlled_u": 8128,
+        "mean_ms_simulate": 2.196470588235294,
+        "graphs": 17
+      },
+      "m7_S256": {
+        "mean_abs_err": 0.10037913602941176,
+        "max_abs_err": 0.39375,
+        "mean_bias_inf_S": 0.000870111125843997,
+        "max_bias_inf_S": 0.0018550218516479866,
+        "frac_resolving_gap": 1.0,
+        "n_controlled_u": 32512,
+        "mean_ms_simulate": 2.196470588235294,
+        "graphs": 17
+      },
+      "m7_S1024": {
+        "mean_abs_err": 0.053463924632352944,
+        "max_abs_err": 0.221875,
+        "mean_bias_inf_S": 0.000870111125843997,
+        "max_bias_inf_S": 0.0018550218516479866,
+        "frac_resolving_gap": 1.0,
+        "n_controlled_u": 130048,
+        "mean_ms_simulate": 2.196470588235294,
+        "graphs": 17
+      }
+    },
+    "qpe_k0": {
+      "m3_S64": {
+        "mean_abs_err": 0.32284007352941174,
+        "max_abs_err": 0.64375,
+        "mean_bias_inf_S": 0.1636804952789272,
+        "max_bias_inf_S": 0.6832913943197256,
+        "frac_resolving_gap": 0.6470588235294118,
+        "n_controlled_u": 448,
+        "mean_ms_simulate": 1.6735294117647062,
+        "graphs": 17
+      },
+      "m3_S256": {
+        "mean_abs_err": 0.21253446691176472,
+        "max_abs_err": 0.7267578125,
+        "mean_bias_inf_S": 0.1636804952789272,
+        "max_bias_inf_S": 0.6832913943197256,
+        "frac_resolving_gap": 0.6470588235294118,
+        "n_controlled_u": 1792,
+        "mean_ms_simulate": 1.6735294117647062,
+        "graphs": 17
+      },
+      "m3_S1024": {
+        "mean_abs_err": 0.17747300091911763,
+        "max_abs_err": 0.680615234375,
+        "mean_bias_inf_S": 0.1636804952789272,
+        "max_bias_inf_S": 0.6832913943197256,
+        "frac_resolving_gap": 0.6470588235294118,
+        "n_controlled_u": 7168,
+        "mean_ms_simulate": 1.6735294117647062,
+        "graphs": 17
+      },
+      "m5_S64": {
+        "mean_abs_err": 0.2462316176470588,
+        "max_abs_err": 0.41875,
+        "mean_bias_inf_S": 0.010922377538060312,
+        "max_bias_inf_S": 0.04858244797088851,
+        "frac_resolving_gap": 1.0,
+        "n_controlled_u": 1984,
+        "mean_ms_simulate": 0.45588235294117646,
+        "graphs": 17
+      },
+      "m5_S256": {
+        "mean_abs_err": 0.1218405330882353,
+        "max_abs_err": 0.18125,
+        "mean_bias_inf_S": 0.010922377538060312,
+        "max_bias_inf_S": 0.04858244797088851,
+        "frac_resolving_gap": 1.0,
+        "n_controlled_u": 7936,
+        "mean_ms_simulate": 0.45588235294117646,
+        "graphs": 17
+      },
+      "m5_S1024": {
+        "mean_abs_err": 0.06075080422794117,
+        "max_abs_err": 0.1013671875,
+        "mean_bias_inf_S": 0.010922377538060312,
+        "max_bias_inf_S": 0.04858244797088851,
+        "frac_resolving_gap": 1.0,
+        "n_controlled_u": 31744,
+        "mean_ms_simulate": 0.45588235294117646,
+        "graphs": 17
+      },
+      "m7_S64": {
+        "mean_abs_err": 0.24227941176470585,
+        "max_abs_err": 0.4,
+        "mean_bias_inf_S": 0.0006652520541399982,
+        "max_bias_inf_S": 0.0018503029900878154,
+        "frac_resolving_gap": 1.0,
+        "n_controlled_u": 8128,
+        "mean_ms_simulate": 1.286470588235294,
+        "graphs": 17
+      },
+      "m7_S256": {
+        "mean_abs_err": 0.1240234375,
+        "max_abs_err": 0.199609375,
+        "mean_bias_inf_S": 0.0006652520541399982,
+        "max_bias_inf_S": 0.0018503029900878154,
+        "frac_resolving_gap": 1.0,
+        "n_controlled_u": 32512,
+        "mean_ms_simulate": 1.286470588235294,
+        "graphs": 17
+      },
+      "m7_S1024": {
+        "mean_abs_err": 0.0610006893382353,
+        "max_abs_err": 0.08359375,
+        "mean_bias_inf_S": 0.0006652520541399982,
+        "max_bias_inf_S": 0.0018503029900878154,
+        "frac_resolving_gap": 1.0,
+        "n_controlled_u": 130048,
+        "mean_ms_simulate": 1.286470588235294,
+        "graphs": 17
+      }
+    },
+    "m_required_k1": {
+      "min": 1,
+      "max": 5,
+      "mean": 3.0588235294117645
+    },
+    "lambda_min_k1": {
+      "min": 0.3588135238067079,
+      "max": 5.0,
+      "mean": 1.657972275623047
+    },
+    "S_for_pm_half_k1": {
+      "m3": {
+        "median": 69,
+        "max": 1031
+      },
+      "m5": {
+        "median": 62,
+        "max": 1001
+      },
+      "m7": {
+        "median": 62,
+        "max": 999
+      }
+    },
+    "stochastic_k1": {
+      "S64": {
+        "mean_abs_err": 0.09606633908346926,
+        "mean_filter_bias": 0.02890319739619042,
+        "mean_degree": 21.176470588235293,
+        "max_degree": 32,
+        "mean_matvecs": 1355.2941176470588,
+        "mean_ms_simulate": 0.2701764705882353
+      },
+      "S256": {
+        "mean_abs_err": 0.06093214420285481,
+        "mean_filter_bias": 0.02890319739619042,
+        "mean_degree": 21.176470588235293,
+        "max_degree": 32,
+        "mean_matvecs": 5421.176470588235,
+        "mean_ms_simulate": 0.35711764705882354
+      },
+      "S1024": {
+        "mean_abs_err": 0.04099730446546479,
+        "mean_filter_bias": 0.02890319739619042,
+        "mean_degree": 21.176470588235293,
+        "max_degree": 32,
+        "mean_matvecs": 21684.70588235294,
+        "mean_ms_simulate": 0.6828235294117647
+      }
+    },
+    "interpretation": [
+      {
+        "graph": "dep_django_app",
+        "n": 7,
+        "edges": 9,
+        "beta0": 1,
+        "beta1": 1,
+        "beta2": 0,
+        "cycle_basis": 3,
+        "scc_nontrivial": 1,
+        "directed_2cycles": 0,
+        "triangles": 2,
+        "control_rewired_beta1": 1.2333333333333334,
+        "control_gnm_beta1": 1.0333333333333334
+      },
+      {
+        "graph": "dep_circular_import",
+        "n": 7,
+        "edges": 8,
+        "beta0": 1,
+        "beta1": 1,
+        "beta2": 0,
+        "cycle_basis": 2,
+        "scc_nontrivial": 2,
+        "directed_2cycles": 0,
+        "triangles": 1,
+        "control_rewired_beta1": 1.4333333333333333,
+        "control_gnm_beta1": 0.8
+      },
+      {
+        "graph": "dep_microservices",
+        "n": 8,
+        "edges": 9,
+        "beta0": 1,
+        "beta1": 2,
+        "beta2": 0,
+        "cycle_basis": 2,
+        "scc_nontrivial": 1,
+        "directed_2cycles": 1,
+        "triangles": 0,
+        "control_rewired_beta1": 1.0,
+        "control_gnm_beta1": 0.9666666666666667
+      },
+      {
+        "graph": "dep_split_packages",
+        "n": 6,
+        "edges": 6,
+        "beta0": 2,
+        "beta1": 0,
+        "beta2": 0,
+        "cycle_basis": 2,
+        "scc_nontrivial": 2,
+        "directed_2cycles": 1,
+        "triangles": 2,
+        "control_rewired_beta1": 0.8333333333333334,
+        "control_gnm_beta1": 0.4666666666666667
+      },
+      {
+        "graph": "dep_layered_n6_s0",
+        "n": 6,
+        "edges": 8,
+        "beta0": 1,
+        "beta1": 0,
+        "beta2": 0,
+        "cycle_basis": 3,
+        "scc_nontrivial": 1,
+        "directed_2cycles": 0,
+        "triangles": 3,
+        "control_rewired_beta1": 0.0,
+        "control_gnm_beta1": 0.7333333333333333
+      },
+      {
+        "graph": "dep_layered_n8_s0",
+        "n": 8,
+        "edges": 13,
+        "beta0": 1,
+        "beta1": 2,
+        "beta2": 0,
+        "cycle_basis": 6,
+        "scc_nontrivial": 0,
+        "directed_2cycles": 0,
+        "triangles": 4,
+        "control_rewired_beta1": 0.6,
+        "control_gnm_beta1": 1.5333333333333334
+      },
+      {
+        "graph": "dep_layered_n10_s0",
+        "n": 10,
+        "edges": 18,
+        "beta0": 1,
+        "beta1": 5,
+        "beta2": 0,
+        "cycle_basis": 9,
+        "scc_nontrivial": 1,
+        "directed_2cycles": 0,
+        "triangles": 4,
+        "control_rewired_beta1": 2.1333333333333333,
+        "control_gnm_beta1": 2.933333333333333
+      },
+      {
+        "graph": "dep_layered_n10_s1",
+        "n": 10,
+        "edges": 16,
+        "beta0": 1,
+        "beta1": 2,
+        "beta2": 0,
+        "cycle_basis": 7,
+        "scc_nontrivial": 0,
+        "directed_2cycles": 0,
+        "triangles": 5,
+        "control_rewired_beta1": 0.9,
+        "control_gnm_beta1": 2.6
+      }
+    ],
+    "beta1_equals_cycle_basis_fraction": 0.125,
+    "mean_cycles_filled_by_triangles": 2.625,
+    "beta1_vs_cycle_basis_pearson": 0.8157339987300349,
+    "control_beta1": {
+      "n_dependency_graphs": 8,
+      "n_outside_rewired_range": 1,
+      "mean_abs_z_vs_rewired": 1.6530588561543857,
+      "max_z_vs_rewired": 2.9455962413115078
+    }
+  },
+  "consistency": {
+    "backend": "aer",
+    "n": 4,
+    "m": 3,
+    "simplex": [
+      0,
+      2
+    ],
+    "max_abs_diff": 1.6653345369377348e-16
+  },
+  "full_register_check": {
+    "graph": "dep_layered_n10_s0",
+    "n": 10,
+    "k": 1,
+    "m": 7,
+    "n_k": 18,
+    "register_dim": 1024,
+    "joint_amplitudes": 131072,
+    "dirac_restriction_matches_classical_laplacian": true,
+    "max_offweight_entry": 0.0,
+    "max_abs_diff_full_vs_block": 9.71445146547012e-15,
+    "ms_build_dirac": 23.6,
+    "ms_full_register": 1060.6,
+    "ms_weight_block": 4.72
+  },
+  "graphs": [
+    {
+      "graph": "dep_django_app",
+      "kind": "dependency",
+      "n": 7,
+      "edges": 9,
+      "labels": [
+        "urls",
+        "views",
+        "forms",
+        "models",
+        "signals",
+        "utils",
+        "admin"
+      ],
+      "note": "Django-app layout; views->forms->models->signals->utils->views is circular",
+      "betti": [
+        1,
+        1,
+        0
+      ],
+      "expected": null,
+      "n_simplices": [
+        7,
+        9,
+        2
+      ],
+      "complex_dim": 2,
+      "euler_ok": true,
+      "chi_faces": 0,
+      "chi_betti": 0,
+      "diagnostics": {
+        "n_components": 1,
+        "circuit_rank": 3,
+        "n_cycle_basis": 3,
+        "shortest_basis_cycle": 3,
+        "longest_basis_cycle": 4,
+        "n_scc_nontrivial": 1,
+        "largest_scc": 5,
+        "n_triangles": 2,
+        "n_directed_2cycles": 0
+      },
+      "spectrum": {
+        "0": {
+          "n_k": 7,
+          "kernel_dim": 1,
+          "lambda_min": 0.8471732408217677,
+          "lambda_max": 5.64250689492283,
+          "Lambda": 8.0,
+          "m_required": 4,
+          "lambda_min_over_Lambda": 0.10589665510272096
+        },
+        "1": {
+          "n_k": 9,
+          "kernel_dim": 1,
+          "lambda_min": 0.8471732408217677,
+          "lambda_max": 5.64250689492283,
+          "Lambda": 8.0,
+          "m_required": 4,
+          "lambda_min_over_Lambda": 0.10589665510272096
+        },
+        "2": {
+          "n_k": 2,
+          "kernel_dim": 0,
+          "lambda_min": 2.0,
+          "lambda_max": 4.0,
+          "Lambda": 8.0,
+          "m_required": 2,
+          "lambda_min_over_Lambda": 0.25
+        }
+      },
+      "control": {
+        "rewired": {
+          "beta_mean": [
+            1.0,
+            1.2333333333333334,
+            0.0
+          ],
+          "beta_std": [
+            0.0,
+            0.8172001541568767,
+            0.0
+          ],
+          "beta1_min": 0.0,
+          "beta1_max": 3.0,
+          "n_samples": 30
+        },
+        "gnm": {
+          "beta_mean": [
+            1.1333333333333333,
+            1.0333333333333334,
+            0.0
+          ],
+          "beta_std": [
+            0.34574590364176044,
+            0.889917986664224,
+            0.0
+          ],
+          "beta1_min": 0.0,
+          "beta1_max": 3.0,
+          "n_samples": 30
+        },
+        "beta1_inside_rewired_range": true,
+        "beta1_z_vs_rewired": -0.2855277647054148
+      },
+      "ms_build_complex": 0.0593,
+      "ms_exact_ranks": 0.0823
+    },
+    {
+      "graph": "dep_circular_import",
+      "kind": "dependency",
+      "n": 7,
+      "edges": 8,
+      "labels": [
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f",
+        "g"
+      ],
+      "note": "a->b->c->a (3-module) plus d->e->f->g->d (4-module)",
+      "betti": [
+        1,
+        1,
+        0
+      ],
+      "expected": null,
+      "n_simplices": [
+        7,
+        8,
+        1
+      ],
+      "complex_dim": 2,
+      "euler_ok": true,
+      "chi_faces": 0,
+      "chi_betti": 0,
+      "diagnostics": {
+        "n_components": 1,
+        "circuit_rank": 2,
+        "n_cycle_basis": 2,
+        "shortest_basis_cycle": 3,
+        "longest_basis_cycle": 4,
+        "n_scc_nontrivial": 2,
+        "largest_scc": 4,
+        "n_triangles": 1,
+        "n_directed_2cycles": 0
+      },
+      "spectrum": {
+        "0": {
+          "n_k": 7,
+          "kernel_dim": 1,
+          "lambda_min": 0.3588135238067082,
+          "lambda_max": 4.775712855736216,
+          "Lambda": 8.0,
+          "m_required": 5,
+          "lambda_min_over_Lambda": 0.04485169047583853
+        },
+        "1": {
+          "n_k": 8,
+          "kernel_dim": 1,
+          "lambda_min": 0.3588135238067079,
+          "lambda_max": 4.775712855736215,
+          "Lambda": 8.0,
+          "m_required": 5,
+          "lambda_min_over_Lambda": 0.044851690475838486
+        },
+        "2": {
+          "n_k": 1,
+          "kernel_dim": 0,
+          "lambda_min": 3.0,
+          "lambda_max": 3.0,
+          "Lambda": 8.0,
+          "m_required": 2,
+          "lambda_min_over_Lambda": 0.375
+        }
+      },
+      "control": {
+        "rewired": {
+          "beta_mean": [
+            1.0,
+            1.4333333333333333,
+            0.0
+          ],
+          "beta_std": [
+            0.0,
+            0.5683207771559353,
+            0.0
+          ],
+          "beta1_min": 0.0,
+          "beta1_max": 2.0,
+          "n_samples": 30
+        },
+        "gnm": {
+          "beta_mean": [
+            1.2,
+            0.8,
+            0.0
+          ],
+          "beta_std": [
+            0.4068381021724863,
+            0.8469010445797932,
+            0.0
+          ],
+          "beta1_min": 0.0,
+          "beta1_max": 3.0,
+          "n_samples": 30
+        },
+        "beta1_inside_rewired_range": true,
+        "beta1_z_vs_rewired": -0.7624801885686395
+      },
+      "ms_build_complex": 0.0267,
+      "ms_exact_ranks": 0.0686
+    },
+    {
+      "graph": "dep_microservices",
+      "kind": "dependency",
+      "n": 8,
+      "edges": 9,
+      "labels": [
+        "gateway",
+        "auth",
+        "users",
+        "orders",
+        "payments",
+        "inventory",
+        "notify",
+        "audit"
+      ],
+      "note": "two chordless 4-cycles of service calls; payments<->orders is mutual",
+      "betti": [
+        1,
+        2,
+        0
+      ],
+      "expected": null,
+      "n_simplices": [
+        8,
+        9
+      ],
+      "complex_dim": 1,
+      "euler_ok": true,
+      "chi_faces": -1,
+      "chi_betti": -1,
+      "diagnostics": {
+        "n_components": 1,
+        "circuit_rank": 2,
+        "n_cycle_basis": 2,
+        "shortest_basis_cycle": 4,
+        "longest_basis_cycle": 4,
+        "n_scc_nontrivial": 1,
+        "largest_scc": 5,
+        "n_triangles": 0,
+        "n_directed_2cycles": 1
+      },
+      "spectrum": {
+        "0": {
+          "n_k": 8,
+          "kernel_dim": 1,
+          "lambda_min": 0.5857864376269051,
+          "lambda_max": 6.2491405381295495,
+          "Lambda": 9.0,
+          "m_required": 4,
+          "lambda_min_over_Lambda": 0.06508738195854501
+        },
+        "1": {
+          "n_k": 9,
+          "kernel_dim": 2,
+          "lambda_min": 0.5857864376269055,
+          "lambda_max": 6.2491405381295495,
+          "Lambda": 9.0,
+          "m_required": 4,
+          "lambda_min_over_Lambda": 0.06508738195854506
+        }
+      },
+      "control": {
+        "rewired": {
+          "beta_mean": [
+            1.0,
+            1.0,
+            0.0
+          ],
+          "beta_std": [
+            0.0,
+            0.454858826147342,
+            0.0
+          ],
+          "beta1_min": 0.0,
+          "beta1_max": 2.0,
+          "n_samples": 30
+        },
+        "gnm": {
+          "beta_mean": [
+            1.2666666666666666,
+            0.9666666666666667,
+            0.0
+          ],
+          "beta_std": [
+            0.5208304597621878,
+            0.6686751354593718,
+            0.0
+          ],
+          "beta1_min": 0.0,
+          "beta1_max": 2.0,
+          "n_samples": 30
+        },
+        "beta1_inside_rewired_range": true,
+        "beta1_z_vs_rewired": 2.19848432637882
+      },
+      "ms_build_complex": 0.0325,
+      "ms_exact_ranks": 0.0603
+    },
+    {
+      "graph": "dep_split_packages",
+      "kind": "dependency",
+      "n": 6,
+      "edges": 6,
+      "labels": [
+        "core",
+        "coreio",
+        "coreutil",
+        "plugin",
+        "pluginapi",
+        "pluginimpl"
+      ],
+      "note": "two disconnected packages, each with a 3-module cycle",
+      "betti": [
+        2,
+        0,
+        0
+      ],
+      "expected": null,
+      "n_simplices": [
+        6,
+        6,
+        2
+      ],
+      "complex_dim": 2,
+      "euler_ok": true,
+      "chi_faces": 2,
+      "chi_betti": 2,
+      "diagnostics": {
+        "n_components": 2,
+        "circuit_rank": 2,
+        "n_cycle_basis": 2,
+        "shortest_basis_cycle": 3,
+        "longest_basis_cycle": 3,
+        "n_scc_nontrivial": 2,
+        "largest_scc": 3,
+        "n_triangles": 2,
+        "n_directed_2cycles": 1
+      },
+      "spectrum": {
+        "0": {
+          "n_k": 6,
+          "kernel_dim": 2,
+          "lambda_min": 3.0,
+          "lambda_max": 3.0,
+          "Lambda": 7.0,
+          "m_required": 2,
+          "lambda_min_over_Lambda": 0.42857142857142855
+        },
+        "1": {
+          "n_k": 6,
+          "kernel_dim": 0,
+          "lambda_min": 3.0,
+          "lambda_max": 3.0,
+          "Lambda": 7.0,
+          "m_required": 2,
+          "lambda_min_over_Lambda": 0.42857142857142855
+        },
+        "2": {
+          "n_k": 2,
+          "kernel_dim": 0,
+          "lambda_min": 3.0,
+          "lambda_max": 3.0,
+          "Lambda": 7.0,
+          "m_required": 2,
+          "lambda_min_over_Lambda": 0.42857142857142855
+        }
+      },
+      "control": {
+        "rewired": {
+          "beta_mean": [
+            1.1666666666666667,
+            0.8333333333333334,
+            0.0
+          ],
+          "beta_std": [
+            0.3790490217894516,
+            0.3790490217894517,
+            0.0
+          ],
+          "beta1_min": 0.0,
+          "beta1_max": 1.0,
+          "n_samples": 30
+        },
+        "gnm": {
+          "beta_mean": [
+            1.3666666666666667,
+            0.4666666666666667,
+            0.0
+          ],
+          "beta_std": [
+            0.4901325178535609,
+            0.571346463723366,
+            0.0
+          ],
+          "beta1_min": 0.0,
+          "beta1_max": 2.0,
+          "n_samples": 30
+        },
+        "beta1_inside_rewired_range": true,
+        "beta1_z_vs_rewired": -2.19848432637882
+      },
+      "ms_build_complex": 0.0223,
+      "ms_exact_ranks": 0.062
+    },
+    {
+      "graph": "dep_layered_n6_s0",
+      "kind": "dependency",
+      "n": 6,
+      "edges": 8,
+      "labels": [
+        "m0",
+        "m1",
+        "m2",
+        "m3",
+        "m4",
+        "m5"
+      ],
+      "note": "3 layers, 2 injected back-edges, seed 0",
+      "betti": [
+        1,
+        0,
+        0
+      ],
+      "expected": null,
+      "n_simplices": [
+        6,
+        8,
+        3
+      ],
+      "complex_dim": 2,
+      "euler_ok": true,
+      "chi_faces": 1,
+      "chi_betti": 1,
+      "diagnostics": {
+        "n_components": 1,
+        "circuit_rank": 3,
+        "n_cycle_basis": 3,
+        "shortest_basis_cycle": 3,
+        "longest_basis_cycle": 3,
+        "n_scc_nontrivial": 1,
+        "largest_scc": 3,
+        "n_triangles": 3,
+        "n_directed_2cycles": 0
+      },
+      "spectrum": {
+        "0": {
+          "n_k": 6,
+          "kernel_dim": 1,
+          "lambda_min": 0.8850924585232443,
+          "lambda_max": 5.302775637731996,
+          "Lambda": 7.0,
+          "m_required": 3,
+          "lambda_min_over_Lambda": 0.1264417797890349
+        },
+        "1": {
+          "n_k": 8,
+          "kernel_dim": 0,
+          "lambda_min": 0.885092458523244,
+          "lambda_max": 5.302775637731994,
+          "Lambda": 7.0,
+          "m_required": 3,
+          "lambda_min_over_Lambda": 0.12644177978903487
+        },
+        "2": {
+          "n_k": 3,
+          "kernel_dim": 0,
+          "lambda_min": 1.5857864376269037,
+          "lambda_max": 4.414213562373094,
+          "Lambda": 7.0,
+          "m_required": 3,
+          "lambda_min_over_Lambda": 0.22654091966098625
+        }
+      },
+      "control": {
+        "rewired": {
+          "beta_mean": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "beta_std": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "beta1_min": 0.0,
+          "beta1_max": 0.0,
+          "n_samples": 30
+        },
+        "gnm": {
+          "beta_mean": [
+            1.0666666666666667,
+            0.7333333333333333,
+            0.0
+          ],
+          "beta_std": [
+            0.2537081317024625,
+            0.8276819867946674,
+            0.0
+          ],
+          "beta1_min": 0.0,
+          "beta1_max": 3.0,
+          "n_samples": 30
+        },
+        "beta1_inside_rewired_range": true,
+        "beta1_z_vs_rewired": Infinity
+      },
+      "ms_build_complex": 0.0296,
+      "ms_exact_ranks": 0.1066
+    },
+    {
+      "graph": "dep_layered_n8_s0",
+      "kind": "dependency",
+      "n": 8,
+      "edges": 13,
+      "labels": [
+        "m0",
+        "m1",
+        "m2",
+        "m3",
+        "m4",
+        "m5",
+        "m6",
+        "m7"
+      ],
+      "note": "3 layers, 2 injected back-edges, seed 0",
+      "betti": [
+        1,
+        2,
+        0
+      ],
+      "expected": null,
+      "n_simplices": [
+        8,
+        13,
+        4
+      ],
+      "complex_dim": 2,
+      "euler_ok": true,
+      "chi_faces": -1,
+      "chi_betti": -1,
+      "diagnostics": {
+        "n_components": 1,
+        "circuit_rank": 6,
+        "n_cycle_basis": 6,
+        "shortest_basis_cycle": 3,
+        "longest_basis_cycle": 4,
+        "n_scc_nontrivial": 0,
+        "largest_scc": 1,
+        "n_triangles": 4,
+        "n_directed_2cycles": 0
+      },
+      "spectrum": {
+        "0": {
+          "n_k": 8,
+          "kernel_dim": 1,
+          "lambda_min": 0.9565791841363637,
+          "lambda_max": 7.2120858675202175,
+          "Lambda": 9.0,
+          "m_required": 4,
+          "lambda_min_over_Lambda": 0.10628657601515151
+        },
+        "1": {
+          "n_k": 13,
+          "kernel_dim": 2,
+          "lambda_min": 0.9565791841363619,
+          "lambda_max": 7.2120858675202175,
+          "Lambda": 9.0,
+          "m_required": 4,
+          "lambda_min_over_Lambda": 0.10628657601515132
+        },
+        "2": {
+          "n_k": 4,
+          "kernel_dim": 0,
+          "lambda_min": 1.9999999999999998,
+          "lambda_max": 5.999999999999998,
+          "Lambda": 9.0,
+          "m_required": 3,
+          "lambda_min_over_Lambda": 0.2222222222222222
+        }
+      },
+      "control": {
+        "rewired": {
+          "beta_mean": [
+            1.0,
+            0.6,
+            0.0
+          ],
+          "beta_std": [
+            0.0,
+            0.6746646676632054,
+            0.0
+          ],
+          "beta1_min": 0.0,
+          "beta1_max": 2.0,
+          "n_samples": 30
+        },
+        "gnm": {
+          "beta_mean": [
+            1.0,
+            1.5333333333333334,
+            0.0
+          ],
+          "beta_std": [
+            0.0,
+            0.7302967433402215,
+            0.0
+          ],
+          "beta1_min": 0.0,
+          "beta1_max": 3.0,
+          "n_samples": 30
+        },
+        "beta1_inside_rewired_range": true,
+        "beta1_z_vs_rewired": 2.0751049626610714
+      },
+      "ms_build_complex": 0.035,
+      "ms_exact_ranks": 0.084
+    },
+    {
+      "graph": "dep_layered_n10_s0",
+      "kind": "dependency",
+      "n": 10,
+      "edges": 18,
+      "labels": [
+        "m0",
+        "m1",
+        "m2",
+        "m3",
+        "m4",
+        "m5",
+        "m6",
+        "m7",
+        "m8",
+        "m9"
+      ],
+      "note": "3 layers, 2 injected back-edges, seed 0",
+      "betti": [
+        1,
+        5,
+        0
+      ],
+      "expected": null,
+      "n_simplices": [
+        10,
+        18,
+        4
+      ],
+      "complex_dim": 2,
+      "euler_ok": true,
+      "chi_faces": -4,
+      "chi_betti": -4,
+      "diagnostics": {
+        "n_components": 1,
+        "circuit_rank": 9,
+        "n_cycle_basis": 9,
+        "shortest_basis_cycle": 3,
+        "longest_basis_cycle": 4,
+        "n_scc_nontrivial": 1,
+        "largest_scc": 7,
+        "n_triangles": 4,
+        "n_directed_2cycles": 0
+      },
+      "spectrum": {
+        "0": {
+          "n_k": 10,
+          "kernel_dim": 1,
+          "lambda_min": 1.2709660652005053,
+          "lambda_max": 8.109331422505765,
+          "Lambda": 11.0,
+          "m_required": 4,
+          "lambda_min_over_Lambda": 0.1155423695636823
+        },
+        "1": {
+          "n_k": 18,
+          "kernel_dim": 5,
+          "lambda_min": 1.2709660652005048,
+          "lambda_max": 8.109331422505765,
+          "Lambda": 11.0,
+          "m_required": 4,
+          "lambda_min_over_Lambda": 0.11554236956368226
+        },
+        "2": {
+          "n_k": 4,
+          "kernel_dim": 0,
+          "lambda_min": 1.9999999999999996,
+          "lambda_max": 4.999999999999998,
+          "Lambda": 11.0,
+          "m_required": 3,
+          "lambda_min_over_Lambda": 0.18181818181818177
+        }
+      },
+      "control": {
+        "rewired": {
+          "beta_mean": [
+            1.0,
+            2.1333333333333333,
+            0.0
+          ],
+          "beta_std": [
+            0.0,
+            0.9732042112432564,
+            0.0
+          ],
+          "beta1_min": 1.0,
+          "beta1_max": 4.0,
+          "n_samples": 30
+        },
+        "gnm": {
+          "beta_mean": [
+            1.0,
+            2.933333333333333,
+            0.0
+          ],
+          "beta_std": [
+            0.0,
+            1.6174337556830538,
+            0.0
+          ],
+          "beta1_min": 0.0,
+          "beta1_max": 6.0,
+          "n_samples": 30
+        },
+        "beta1_inside_rewired_range": false,
+        "beta1_z_vs_rewired": 2.9455962413115078
+      },
+      "ms_build_complex": 0.0442,
+      "ms_exact_ranks": 0.0982
+    },
+    {
+      "graph": "dep_layered_n10_s1",
+      "kind": "dependency",
+      "n": 10,
+      "edges": 16,
+      "labels": [
+        "m0",
+        "m1",
+        "m2",
+        "m3",
+        "m4",
+        "m5",
+        "m6",
+        "m7",
+        "m8",
+        "m9"
+      ],
+      "note": "3 layers, 2 injected back-edges, seed 1",
+      "betti": [
+        1,
+        2,
+        0
+      ],
+      "expected": null,
+      "n_simplices": [
+        10,
+        16,
+        5
+      ],
+      "complex_dim": 2,
+      "euler_ok": true,
+      "chi_faces": -1,
+      "chi_betti": -1,
+      "diagnostics": {
+        "n_components": 1,
+        "circuit_rank": 7,
+        "n_cycle_basis": 7,
+        "shortest_basis_cycle": 3,
+        "longest_basis_cycle": 4,
+        "n_scc_nontrivial": 0,
+        "largest_scc": 1,
+        "n_triangles": 5,
+        "n_directed_2cycles": 0
+      },
+      "spectrum": {
+        "0": {
+          "n_k": 10,
+          "kernel_dim": 1,
+          "lambda_min": 0.8991517642262068,
+          "lambda_max": 8.158666295643178,
+          "Lambda": 11.0,
+          "m_required": 4,
+          "lambda_min_over_Lambda": 0.08174106947510971
+        },
+        "1": {
+          "n_k": 16,
+          "kernel_dim": 2,
+          "lambda_min": 0.8991517642262076,
+          "lambda_max": 8.158666295643183,
+          "Lambda": 11.0,
+          "m_required": 4,
+          "lambda_min_over_Lambda": 0.08174106947510978
+        },
+        "2": {
+          "n_k": 5,
+          "kernel_dim": 0,
+          "lambda_min": 1.9999999999999996,
+          "lambda_max": 7.0,
+          "Lambda": 11.0,
+          "m_required": 3,
+          "lambda_min_over_Lambda": 0.18181818181818177
+        }
+      },
+      "control": {
+        "rewired": {
+          "beta_mean": [
+            1.0,
+            0.9,
+            0.0
+          ],
+          "beta_std": [
+            0.0,
+            0.9948141396330238,
+            0.0
+          ],
+          "beta1_min": 0.0,
+          "beta1_max": 4.0,
+          "n_samples": 30
+        },
+        "gnm": {
+          "beta_mean": [
+            1.0666666666666667,
+            2.6,
+            0.0
+          ],
+          "beta_std": [
+            0.2537081317024625,
+            1.6525841832592434,
+            0.0
+          ],
+          "beta1_min": 0.0,
+          "beta1_max": 6.0,
+          "n_samples": 30
+        },
+        "beta1_inside_rewired_range": true,
+        "beta1_z_vs_rewired": 1.105734183076427
+      },
+      "ms_build_complex": 0.041,
+      "ms_exact_ranks": 0.0922
+    },
+    {
+      "graph": "val_cycle_c4",
+      "kind": "validation",
+      "n": 4,
+      "edges": 4,
+      "labels": [
+        "v0",
+        "v1",
+        "v2",
+        "v3"
+      ],
+      "note": "C_n: beta_1 = 1 for n >= 4",
+      "betti": [
+        1,
+        1,
+        0
+      ],
+      "expected": [
+        1,
+        1,
+        0
+      ],
+      "n_simplices": [
+        4,
+        4
+      ],
+      "complex_dim": 1,
+      "euler_ok": true,
+      "chi_faces": 0,
+      "chi_betti": 0,
+      "diagnostics": {
+        "n_components": 1,
+        "circuit_rank": 1,
+        "n_cycle_basis": 1,
+        "shortest_basis_cycle": 4,
+        "longest_basis_cycle": 4,
+        "n_scc_nontrivial": 0,
+        "largest_scc": 1,
+        "n_triangles": 0,
+        "n_directed_2cycles": 0
+      },
+      "spectrum": {
+        "0": {
+          "n_k": 4,
+          "kernel_dim": 1,
+          "lambda_min": 2.0,
+          "lambda_max": 3.9999999999999996,
+          "Lambda": 5.0,
+          "m_required": 2,
+          "lambda_min_over_Lambda": 0.4
+        },
+        "1": {
+          "n_k": 4,
+          "kernel_dim": 1,
+          "lambda_min": 1.9999999999999987,
+          "lambda_max": 3.999999999999999,
+          "Lambda": 5.0,
+          "m_required": 2,
+          "lambda_min_over_Lambda": 0.39999999999999974
+        }
+      },
+      "control": null,
+      "ms_build_complex": 0.0189,
+      "ms_exact_ranks": 0.0417
+    },
+    {
+      "graph": "val_cycle_c5",
+      "kind": "validation",
+      "n": 5,
+      "edges": 5,
+      "labels": [
+        "v0",
+        "v1",
+        "v2",
+        "v3",
+        "v4"
+      ],
+      "note": "C_n: beta_1 = 1",
+      "betti": [
+        1,
+        1,
+        0
+      ],
+      "expected": [
+        1,
+        1,
+        0
+      ],
+      "n_simplices": [
+        5,
+        5
+      ],
+      "complex_dim": 1,
+      "euler_ok": true,
+      "chi_faces": 0,
+      "chi_betti": 0,
+      "diagnostics": {
+        "n_components": 1,
+        "circuit_rank": 1,
+        "n_cycle_basis": 1,
+        "shortest_basis_cycle": 5,
+        "longest_basis_cycle": 5,
+        "n_scc_nontrivial": 0,
+        "largest_scc": 1,
+        "n_triangles": 0,
+        "n_directed_2cycles": 0
+      },
+      "spectrum": {
+        "0": {
+          "n_k": 5,
+          "kernel_dim": 1,
+          "lambda_min": 1.3819660112501049,
+          "lambda_max": 3.6180339887498936,
+          "Lambda": 6.0,
+          "m_required": 3,
+          "lambda_min_over_Lambda": 0.23032766854168416
+        },
+        "1": {
+          "n_k": 5,
+          "kernel_dim": 1,
+          "lambda_min": 1.381966011250105,
+          "lambda_max": 3.618033988749897,
+          "Lambda": 6.0,
+          "m_required": 3,
+          "lambda_min_over_Lambda": 0.23032766854168418
+        }
+      },
+      "control": null,
+      "ms_build_complex": 0.0177,
+      "ms_exact_ranks": 0.0384
+    },
+    {
+      "graph": "val_complete_k4",
+      "kind": "validation",
+      "n": 4,
+      "edges": 6,
+      "labels": [
+        "v0",
+        "v1",
+        "v2",
+        "v3"
+      ],
+      "note": "K_4's clique complex contains the solid tetrahedron: beta_1 = beta_2 = 0",
+      "betti": [
+        1,
+        0,
+        0
+      ],
+      "expected": [
+        1,
+        0,
+        0
+      ],
+      "n_simplices": [
+        4,
+        6,
+        4,
+        1
+      ],
+      "complex_dim": 3,
+      "euler_ok": true,
+      "chi_faces": 1,
+      "chi_betti": 1,
+      "diagnostics": {
+        "n_components": 1,
+        "circuit_rank": 3,
+        "n_cycle_basis": 3,
+        "shortest_basis_cycle": 3,
+        "longest_basis_cycle": 3,
+        "n_scc_nontrivial": 0,
+        "largest_scc": 1,
+        "n_triangles": 4,
+        "n_directed_2cycles": 0
+      },
+      "spectrum": {
+        "0": {
+          "n_k": 4,
+          "kernel_dim": 1,
+          "lambda_min": 3.9999999999999964,
+          "lambda_max": 4.0,
+          "Lambda": 5.0,
+          "m_required": 1,
+          "lambda_min_over_Lambda": 0.7999999999999993
+        },
+        "1": {
+          "n_k": 6,
+          "kernel_dim": 0,
+          "lambda_min": 4.0,
+          "lambda_max": 4.0,
+          "Lambda": 5.0,
+          "m_required": 1,
+          "lambda_min_over_Lambda": 0.8
+        },
+        "2": {
+          "n_k": 4,
+          "kernel_dim": 0,
+          "lambda_min": 4.0,
+          "lambda_max": 4.0,
+          "Lambda": 5.0,
+          "m_required": 1,
+          "lambda_min_over_Lambda": 0.8
+        }
+      },
+      "control": null,
+      "ms_build_complex": 0.026,
+      "ms_exact_ranks": 0.0831
+    },
+    {
+      "graph": "val_bowtie",
+      "kind": "validation",
+      "n": 5,
+      "edges": 6,
+      "labels": [
+        "v0",
+        "v1",
+        "v2",
+        "v3",
+        "v4"
+      ],
+      "note": "two triangles sharing a vertex: both are filled",
+      "betti": [
+        1,
+        0,
+        0
+      ],
+      "expected": [
+        1,
+        0,
+        0
+      ],
+      "n_simplices": [
+        5,
+        6,
+        2
+      ],
+      "complex_dim": 2,
+      "euler_ok": true,
+      "chi_faces": 1,
+      "chi_betti": 1,
+      "diagnostics": {
+        "n_components": 1,
+        "circuit_rank": 2,
+        "n_cycle_basis": 2,
+        "shortest_basis_cycle": 3,
+        "longest_basis_cycle": 3,
+        "n_scc_nontrivial": 0,
+        "largest_scc": 1,
+        "n_triangles": 2,
+        "n_directed_2cycles": 0
+      },
+      "spectrum": {
+        "0": {
+          "n_k": 5,
+          "kernel_dim": 1,
+          "lambda_min": 0.9999999999999986,
+          "lambda_max": 5.0,
+          "Lambda": 6.0,
+          "m_required": 3,
+          "lambda_min_over_Lambda": 0.16666666666666644
+        },
+        "1": {
+          "n_k": 6,
+          "kernel_dim": 0,
+          "lambda_min": 0.9999999999999994,
+          "lambda_max": 4.999999999999998,
+          "Lambda": 6.0,
+          "m_required": 3,
+          "lambda_min_over_Lambda": 0.16666666666666657
+        },
+        "2": {
+          "n_k": 2,
+          "kernel_dim": 0,
+          "lambda_min": 3.0,
+          "lambda_max": 3.0,
+          "Lambda": 6.0,
+          "m_required": 1,
+          "lambda_min_over_Lambda": 0.5
+        }
+      },
+      "control": null,
+      "ms_build_complex": 0.0548,
+      "ms_exact_ranks": 0.2487
+    },
+    {
+      "graph": "val_wheel_w7",
+      "kind": "validation",
+      "n": 7,
+      "edges": 12,
+      "labels": [
+        "v0",
+        "v1",
+        "v2",
+        "v3",
+        "v4",
+        "v5",
+        "v6"
+      ],
+      "note": "hub triangles fill the rim cycle",
+      "betti": [
+        1,
+        0,
+        0
+      ],
+      "expected": [
+        1,
+        0,
+        0
+      ],
+      "n_simplices": [
+        7,
+        12,
+        6
+      ],
+      "complex_dim": 2,
+      "euler_ok": true,
+      "chi_faces": 1,
+      "chi_betti": 1,
+      "diagnostics": {
+        "n_components": 1,
+        "circuit_rank": 6,
+        "n_cycle_basis": 6,
+        "shortest_basis_cycle": 3,
+        "longest_basis_cycle": 6,
+        "n_scc_nontrivial": 0,
+        "largest_scc": 1,
+        "n_triangles": 6,
+        "n_directed_2cycles": 0
+      },
+      "spectrum": {
+        "0": {
+          "n_k": 7,
+          "kernel_dim": 1,
+          "lambda_min": 2.000000000000001,
+          "lambda_max": 7.0,
+          "Lambda": 8.0,
+          "m_required": 2,
+          "lambda_min_over_Lambda": 0.2500000000000001
+        },
+        "1": {
+          "n_k": 12,
+          "kernel_dim": 0,
+          "lambda_min": 0.9999999999999999,
+          "lambda_max": 7.0000000000000036,
+          "Lambda": 8.0,
+          "m_required": 4,
+          "lambda_min_over_Lambda": 0.12499999999999999
+        },
+        "2": {
+          "n_k": 6,
+          "kernel_dim": 0,
+          "lambda_min": 0.9999999999999999,
+          "lambda_max": 4.999999999999998,
+          "Lambda": 8.0,
+          "m_required": 4,
+          "lambda_min_over_Lambda": 0.12499999999999999
+        }
+      },
+      "control": null,
+      "ms_build_complex": 0.0355,
+      "ms_exact_ranks": 0.093
+    },
+    {
+      "graph": "val_cycle_c6",
+      "kind": "validation",
+      "n": 6,
+      "edges": 6,
+      "labels": [
+        "v0",
+        "v1",
+        "v2",
+        "v3",
+        "v4",
+        "v5"
+      ],
+      "note": "C_n: beta_1 = 1",
+      "betti": [
+        1,
+        1,
+        0
+      ],
+      "expected": [
+        1,
+        1,
+        0
+      ],
+      "n_simplices": [
+        6,
+        6
+      ],
+      "complex_dim": 1,
+      "euler_ok": true,
+      "chi_faces": 0,
+      "chi_betti": 0,
+      "diagnostics": {
+        "n_components": 1,
+        "circuit_rank": 1,
+        "n_cycle_basis": 1,
+        "shortest_basis_cycle": 6,
+        "longest_basis_cycle": 6,
+        "n_scc_nontrivial": 0,
+        "largest_scc": 1,
+        "n_triangles": 0,
+        "n_directed_2cycles": 0
+      },
+      "spectrum": {
+        "0": {
+          "n_k": 6,
+          "kernel_dim": 1,
+          "lambda_min": 0.9999999999999998,
+          "lambda_max": 3.999999999999999,
+          "Lambda": 7.0,
+          "m_required": 3,
+          "lambda_min_over_Lambda": 0.14285714285714282
+        },
+        "1": {
+          "n_k": 6,
+          "kernel_dim": 1,
+          "lambda_min": 0.999999999999999,
+          "lambda_max": 3.999999999999999,
+          "Lambda": 7.0,
+          "m_required": 3,
+          "lambda_min_over_Lambda": 0.1428571428571427
+        }
+      },
+      "control": null,
+      "ms_build_complex": 0.0222,
+      "ms_exact_ranks": 0.0463
+    },
+    {
+      "graph": "val_complete_k5",
+      "kind": "validation",
+      "n": 5,
+      "edges": 10,
+      "labels": [
+        "v0",
+        "v1",
+        "v2",
+        "v3",
+        "v4"
+      ],
+      "note": "solid 4-simplex",
+      "betti": [
+        1,
+        0,
+        0
+      ],
+      "expected": [
+        1,
+        0,
+        0
+      ],
+      "n_simplices": [
+        5,
+        10,
+        10,
+        5,
+        1
+      ],
+      "complex_dim": 4,
+      "euler_ok": true,
+      "chi_faces": 1,
+      "chi_betti": 1,
+      "diagnostics": {
+        "n_components": 1,
+        "circuit_rank": 6,
+        "n_cycle_basis": 6,
+        "shortest_basis_cycle": 3,
+        "longest_basis_cycle": 3,
+        "n_scc_nontrivial": 0,
+        "largest_scc": 1,
+        "n_triangles": 10,
+        "n_directed_2cycles": 0
+      },
+      "spectrum": {
+        "0": {
+          "n_k": 5,
+          "kernel_dim": 1,
+          "lambda_min": 4.999999999999999,
+          "lambda_max": 5.000000000000001,
+          "Lambda": 6.0,
+          "m_required": 1,
+          "lambda_min_over_Lambda": 0.8333333333333331
+        },
+        "1": {
+          "n_k": 10,
+          "kernel_dim": 0,
+          "lambda_min": 5.0,
+          "lambda_max": 5.0,
+          "Lambda": 6.0,
+          "m_required": 1,
+          "lambda_min_over_Lambda": 0.8333333333333334
+        },
+        "2": {
+          "n_k": 10,
+          "kernel_dim": 0,
+          "lambda_min": 5.0,
+          "lambda_max": 5.0,
+          "Lambda": 6.0,
+          "m_required": 1,
+          "lambda_min_over_Lambda": 0.8333333333333334
+        }
+      },
+      "control": null,
+      "ms_build_complex": 0.0412,
+      "ms_exact_ranks": 0.1105
+    },
+    {
+      "graph": "val_octahedron",
+      "kind": "validation",
+      "n": 6,
+      "edges": 12,
+      "labels": [
+        "v0",
+        "v1",
+        "v2",
+        "v3",
+        "v4",
+        "v5"
+      ],
+      "note": "8 triangles, no 4-clique: the clique complex is a hollow 2-sphere",
+      "betti": [
+        1,
+        0,
+        1
+      ],
+      "expected": [
+        1,
+        0,
+        1
+      ],
+      "n_simplices": [
+        6,
+        12,
+        8
+      ],
+      "complex_dim": 2,
+      "euler_ok": true,
+      "chi_faces": 2,
+      "chi_betti": 2,
+      "diagnostics": {
+        "n_components": 1,
+        "circuit_rank": 7,
+        "n_cycle_basis": 7,
+        "shortest_basis_cycle": 3,
+        "longest_basis_cycle": 4,
+        "n_scc_nontrivial": 0,
+        "largest_scc": 1,
+        "n_triangles": 8,
+        "n_directed_2cycles": 0
+      },
+      "spectrum": {
+        "0": {
+          "n_k": 6,
+          "kernel_dim": 1,
+          "lambda_min": 3.999999999999998,
+          "lambda_max": 5.999999999999999,
+          "Lambda": 7.0,
+          "m_required": 1,
+          "lambda_min_over_Lambda": 0.5714285714285711
+        },
+        "1": {
+          "n_k": 12,
+          "kernel_dim": 0,
+          "lambda_min": 1.9999999999999987,
+          "lambda_max": 6.000000000000001,
+          "Lambda": 7.0,
+          "m_required": 2,
+          "lambda_min_over_Lambda": 0.28571428571428553
+        },
+        "2": {
+          "n_k": 8,
+          "kernel_dim": 1,
+          "lambda_min": 1.9999999999999987,
+          "lambda_max": 6.000000000000001,
+          "Lambda": 7.0,
+          "m_required": 2,
+          "lambda_min_over_Lambda": 0.28571428571428553
+        }
+      },
+      "control": null,
+      "ms_build_complex": 0.0445,
+      "ms_exact_ranks": 0.0934
+    },
+    {
+      "graph": "val_two_c4",
+      "kind": "validation",
+      "n": 8,
+      "edges": 8,
+      "labels": [
+        "v0",
+        "v1",
+        "v2",
+        "v3",
+        "v4",
+        "v5",
+        "v6",
+        "v7"
+      ],
+      "note": "two disjoint 4-cycles",
+      "betti": [
+        2,
+        2,
+        0
+      ],
+      "expected": [
+        2,
+        2,
+        0
+      ],
+      "n_simplices": [
+        8,
+        8
+      ],
+      "complex_dim": 1,
+      "euler_ok": true,
+      "chi_faces": 0,
+      "chi_betti": 0,
+      "diagnostics": {
+        "n_components": 2,
+        "circuit_rank": 2,
+        "n_cycle_basis": 2,
+        "shortest_basis_cycle": 4,
+        "longest_basis_cycle": 4,
+        "n_scc_nontrivial": 0,
+        "largest_scc": 1,
+        "n_triangles": 0,
+        "n_directed_2cycles": 0
+      },
+      "spectrum": {
+        "0": {
+          "n_k": 8,
+          "kernel_dim": 2,
+          "lambda_min": 2.0,
+          "lambda_max": 3.9999999999999996,
+          "Lambda": 9.0,
+          "m_required": 3,
+          "lambda_min_over_Lambda": 0.2222222222222222
+        },
+        "1": {
+          "n_k": 8,
+          "kernel_dim": 2,
+          "lambda_min": 1.9999999999999987,
+          "lambda_max": 3.999999999999999,
+          "Lambda": 9.0,
+          "m_required": 3,
+          "lambda_min_over_Lambda": 0.22222222222222207
+        }
+      },
+      "control": null,
+      "ms_build_complex": 0.0276,
+      "ms_exact_ranks": 0.0506
+    }
+  ]
+}

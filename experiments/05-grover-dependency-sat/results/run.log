@@ -1,0 +1,157 @@
+realistic hand-written instance:
+  realistic_example: n=6 C=9 N=17 M=1 k_opt=6 P(k_opt)=0.9966 dev=6.66e-16 ccx/iter=56 [2.85s]
+n_vars=6 {'allow_wide': True}:
+  n6_seed0: n=6 C=10 N=18 M=3 k_opt=3 P(k_opt)=0.9981 dev=4.44e-16 ccx/iter=62 [2.11s]
+  n6_seed1: n=6 C=8 N=15 M=2 k_opt=4 P(k_opt)=0.9992 dev=9.99e-16 ccx/iter=42 [0.42s]
+  n6_seed2: n=6 C=8 N=15 M=2 k_opt=4 P(k_opt)=0.9992 dev=7.77e-16 ccx/iter=44 [0.53s]
+  n6_seed3: n=6 C=8 N=15 M=2 k_opt=4 P(k_opt)=0.9992 dev=6.66e-16 ccx/iter=42 [0.57s]
+  n6_seed4: n=6 C=8 N=15 M=2 k_opt=4 P(k_opt)=0.9992 dev=5.55e-16 ccx/iter=44 [0.41s]
+n_vars=8 {'allow_wide': True}:
+  n8_seed0: n=8 C=13 N=23 M=3 k_opt=7 P(k_opt)=0.9968 dev=7.77e-16 ccx/iter=84 [69.99s]
+  n8_seed1: n=8 C=11 N=20 M=2 k_opt=8 P(k_opt)=0.9956 dev=7.77e-16 ccx/iter=64 [16.94s]
+  n8_seed2: n=8 C=11 N=20 M=2 k_opt=8 P(k_opt)=0.9956 dev=1.33e-15 ccx/iter=64 [17.18s]
+  n8_seed3: n=8 C=11 N=20 M=2 k_opt=8 P(k_opt)=0.9956 dev=3.33e-16 ccx/iter=64 [18.36s]
+  n8_seed4: n=8 C=11 N=20 M=2 k_opt=8 P(k_opt)=0.9956 dev=1.22e-15 ccx/iter=66 [16.87s]
+n_vars=10 {'free_packages': 2}:
+  n10_seed0: n=10 C=12 N=23 M=8 k_opt=8 P(k_opt)=0.9956 dev=1.22e-15 ccx/iter=74 [83.17s]
+  n10_seed1: n=10 C=12 N=23 M=8 k_opt=8 P(k_opt)=0.9956 dev=1.11e-15 ccx/iter=74 [76.62s]
+  n10_seed2: n=10 C=12 N=23 M=8 k_opt=8 P(k_opt)=0.9956 dev=1.22e-15 ccx/iter=74 [9.17s]
+  n10_seed3: n=10 C=12 N=23 M=8 k_opt=8 P(k_opt)=0.9956 dev=1.11e-15 ccx/iter=72 [9.56s]
+  n10_seed4: n=10 C=12 N=23 M=8 k_opt=8 P(k_opt)=0.9956 dev=1.22e-15 ccx/iter=72 [8.57s]
+n_vars=12 {'free_packages': 2}:
+  n12_seed0: SKIPPED (qubit budget 28 > cap 24)
+  n12_seed1: SKIPPED (qubit budget 28 > cap 24)
+  n12_seed2: SKIPPED (qubit budget 28 > cap 24)
+  n12_seed3: SKIPPED (qubit budget 28 > cap 24)
+  n12_seed4: SKIPPED (qubit budget 28 > cap 24)
+{
+  "per_size": {
+    "6": {
+      "instances": 5,
+      "simulated": 5,
+      "n_clauses_mean": 8.4,
+      "total_qubits_mean": 15.6,
+      "M_values": [
+        2,
+        3
+      ],
+      "k_opt_values": [
+        3,
+        4
+      ],
+      "gates_per_iteration_mean": 162.0,
+      "ccx_per_iteration_mean": 46.8,
+      "t_count_per_iteration_mean": 327.6,
+      "depth_per_iteration_mean": 90.0,
+      "pysat_time_s_mean": 6.263340474106371e-05,
+      "brute_force_time_s_mean": 7.129159639589489e-05,
+      "dpll_clause_evaluations_mean": 41.0,
+      "grover_clause_evaluations_mean": 63.2,
+      "grover_over_dpll_clause_evaluations": 1.5414634146341464,
+      "bbht_mean_oracle_calls": 3.002,
+      "p_success_at_k_opt_mean": 0.9989736175164576,
+      "p_success_at_k_opt_min": 0.998138825409114,
+      "max_abs_theory_deviation": 9.992007221626409e-16
+    },
+    "8": {
+      "instances": 5,
+      "simulated": 5,
+      "n_clauses_mean": 11.4,
+      "total_qubits_mean": 20.6,
+      "M_values": [
+        2,
+        3
+      ],
+      "k_opt_values": [
+        7,
+        8
+      ],
+      "gates_per_iteration_mean": 220.0,
+      "ccx_per_iteration_mean": 68.4,
+      "t_count_per_iteration_mean": 478.8,
+      "depth_per_iteration_mean": 125.6,
+      "pysat_time_s_mean": 0.0003163499990478158,
+      "brute_force_time_s_mean": 0.0005235663964413106,
+      "dpll_clause_evaluations_mean": 67.2,
+      "grover_clause_evaluations_mean": 177.2,
+      "grover_over_dpll_clause_evaluations": 2.6369047619047614,
+      "bbht_mean_oracle_calls": 8.4675,
+      "p_success_at_k_opt_mean": 0.9958651019923263,
+      "p_success_at_k_opt_min": 0.9956198656943209,
+      "max_abs_theory_deviation": 1.3322676295501878e-15
+    },
+    "10": {
+      "instances": 5,
+      "simulated": 5,
+      "n_clauses_mean": 12.0,
+      "total_qubits_mean": 23.0,
+      "M_values": [
+        8
+      ],
+      "k_opt_values": [
+        8
+      ],
+      "gates_per_iteration_mean": 254.0,
+      "ccx_per_iteration_mean": 73.2,
+      "t_count_per_iteration_mean": 512.4,
+      "depth_per_iteration_mean": 138.0,
+      "pysat_time_s_mean": 0.00024785020505078135,
+      "brute_force_time_s_mean": 0.0010291751939803361,
+      "dpll_clause_evaluations_mean": 122.8,
+      "grover_clause_evaluations_mean": 192.0,
+      "grover_over_dpll_clause_evaluations": 1.5635179153094463,
+      "bbht_mean_oracle_calls": 9.145500000000002,
+      "p_success_at_k_opt_mean": 0.9956198656943211,
+      "p_success_at_k_opt_min": 0.995619865694321,
+      "max_abs_theory_deviation": 1.2212453270876722e-15
+    },
+    "12": {
+      "instances": 5,
+      "simulated": 0,
+      "n_clauses_mean": 15.0,
+      "total_qubits_mean": 28.0,
+      "M_values": [
+        8
+      ],
+      "k_opt_values": [
+        17
+      ],
+      "gates_per_iteration_mean": 312.0,
+      "ccx_per_iteration_mean": 95.2,
+      "t_count_per_iteration_mean": 666.4,
+      "depth_per_iteration_mean": 175.6,
+      "pysat_time_s_mean": 0.0001543336024042219,
+      "brute_force_time_s_mean": 0.004708933201618493,
+      "dpll_clause_evaluations_mean": 154.0,
+      "grover_clause_evaluations_mean": 510.0,
+      "grover_over_dpll_clause_evaluations": 3.311688311688312,
+      "bbht_mean_oracle_calls": 22.433500000000002,
+      "skipped_reason": "qubit budget 28 > cap 24"
+    }
+  },
+  "n_instances": 21,
+  "n_simulated": 16,
+  "n_skipped_over_qubit_cap": 5,
+  "all_solvers_agree": true,
+  "max_abs_theory_deviation_overall": 1.3322676295501878e-15,
+  "extrapolation_200_vars": {
+    "assumptions": {
+      "avg_versions": 3.0,
+      "deps_per_package": 2.0,
+      "avg_clause_len": 4.0,
+      "M_assumed": 1
+    },
+    "n_vars": 201,
+    "n_packages": 67,
+    "n_clauses": 536,
+    "total_qubits": 739,
+    "ccx_per_iteration": 3216,
+    "t_count_per_iteration": 22512,
+    "M_assumed": 1,
+    "k_opt": 1.408005805825053e+30,
+    "total_t_count": 3.1697026700733595e+34,
+    "total_t_count_log10": 34.50101852568695,
+    "k_opt_log10": 30.14860444559628
+  }
+}
+uv run python run.py --out results  1360.23s user 80.79s system 342% cpu 7:00.94 total

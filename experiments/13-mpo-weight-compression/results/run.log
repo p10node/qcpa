@@ -1,0 +1,1180 @@
+[seed 0] small MLP (64, 512, 256, 10) test acc 0.9778 (0.8s)
+[seed 0] wide MLP (64, 1024, 1024, 10) test acc 0.9756 (6.4s)
+[seed 0] mpo        chi=  2 ratio=0.0008 acc=0.0956 healed=0.4356 err=1.000
+[seed 0] mpo        chi=  4 ratio=0.0026 acc=0.1044 healed=0.5400 err=0.999
+[seed 0] mpo        chi=  8 ratio=0.0092 acc=0.1622 healed=0.8200 err=0.996
+[seed 0] mpo        chi= 16 ratio=0.0329 acc=0.2244 healed=0.9378 err=0.984
+[seed 0] mpo        chi= 32 ratio=0.1089 acc=0.8467 healed=0.9733 err=0.947
+[seed 0] mpo        chi= 64 ratio=0.3330 acc=0.9711 healed=0.9689 err=0.815
+[seed 0] svd        chi=  2 ratio=0.0037 acc=0.1600 healed=0.1800 err=0.996
+[seed 0] svd        chi=  4 ratio=0.0037 acc=0.1600 healed=0.1800 err=0.996
+[seed 0] svd        chi=  8 ratio=0.0065 acc=0.1400 healed=0.1800 err=0.994
+[seed 0] svd        chi= 16 ratio=0.0315 acc=0.2867 healed=0.8044 err=0.976
+[seed 0] svd        chi= 32 ratio=0.1085 acc=0.9222 healed=0.9711 err=0.926
+[seed 0] svd        chi= 64 ratio=0.3225 acc=0.9756 healed=0.9822 err=0.765
+[seed 0] prune      chi=  2 ratio=0.0008 acc=0.0867 healed=0.1289 err=0.996
+[seed 0] prune      chi=  4 ratio=0.0026 acc=0.1311 healed=0.6044 err=0.990
+[seed 0] prune      chi=  8 ratio=0.0092 acc=0.5178 healed=0.8778 err=0.972
+[seed 0] prune      chi= 16 ratio=0.0329 acc=0.9111 healed=0.9511 err=0.918
+[seed 0] prune      chi= 32 ratio=0.1087 acc=0.9689 healed=0.9778 err=0.792
+[seed 0] prune      chi= 64 ratio=0.3190 acc=0.9778 healed=0.9778 err=0.487
+[seed 0] int8       chi=  2 ratio=0.2500 acc=0.9756 healed=0.9756 err=0.013
+[seed 0] int4       chi=  2 ratio=0.1250 acc=0.9778 healed=0.9778 err=0.227
+[seed 0] random_mpo chi=  2 ratio=0.0008 acc=0.1222 healed=0.1222 err=1.414
+[seed 0] random_mpo chi=  4 ratio=0.0026 acc=0.0933 healed=0.0933 err=1.434
+[seed 0] random_mpo chi=  8 ratio=0.0092 acc=0.0622 healed=0.0622 err=1.421
+[seed 0] random_mpo chi= 16 ratio=0.0329 acc=0.0978 healed=0.0978 err=1.415
+[seed 0] random_mpo chi= 32 ratio=0.1089 acc=0.0733 healed=0.0733 err=1.418
+[seed 0] random_mpo chi= 64 ratio=0.3330 acc=0.1444 healed=0.1444 err=1.414
+[seed 0] ablate small L1 chi2:0.164 chi4:0.391 chi8:0.716 chi16:0.891 chi32:0.978
+[seed 0] ablate small L2 chi2:0.202 chi4:0.329 chi8:0.547 chi16:0.869 chi32:0.969
+[seed 0] ablate small L3 chi2:0.538 chi4:0.720 chi8:0.878 chi16:0.971 chi32:0.978
+[seed 0] ablate wide L1 chi2:0.191 chi4:0.358 chi8:0.616 chi16:0.871 chi32:0.969
+[seed 0] ablate wide L2 chi2:0.091 chi4:0.109 chi8:0.160 chi16:0.536 chi32:0.911
+[seed 0] ablate wide L3 chi2:0.516 chi4:0.698 chi8:0.816 chi16:0.853 chi32:0.956
+[seed 1] small MLP (64, 512, 256, 10) test acc 0.9756 (1.1s)
+[seed 1] wide MLP (64, 1024, 1024, 10) test acc 0.9800 (6.8s)
+[seed 1] mpo        chi=  2 ratio=0.0008 acc=0.0978 healed=0.3822 err=1.000
+[seed 1] mpo        chi=  4 ratio=0.0026 acc=0.1000 healed=0.6200 err=0.999
+[seed 1] mpo        chi=  8 ratio=0.0092 acc=0.1244 healed=0.8600 err=0.996
+[seed 1] mpo        chi= 16 ratio=0.0329 acc=0.2822 healed=0.9644 err=0.984
+[seed 1] mpo        chi= 32 ratio=0.1089 acc=0.7044 healed=0.9844 err=0.947
+[seed 1] mpo        chi= 64 ratio=0.3330 acc=0.9756 healed=0.9733 err=0.815
+[seed 1] svd        chi=  2 ratio=0.0037 acc=0.1311 healed=0.1444 err=0.996
+[seed 1] svd        chi=  4 ratio=0.0037 acc=0.1311 healed=0.1444 err=0.996
+[seed 1] svd        chi=  8 ratio=0.0065 acc=0.1178 healed=0.1467 err=0.993
+[seed 1] svd        chi= 16 ratio=0.0315 acc=0.3889 healed=0.8533 err=0.974
+[seed 1] svd        chi= 32 ratio=0.1085 acc=0.9200 healed=0.9733 err=0.924
+[seed 1] svd        chi= 64 ratio=0.3225 acc=0.9778 healed=0.9800 err=0.762
+[seed 1] prune      chi=  2 ratio=0.0008 acc=0.0933 healed=0.1444 err=0.996
+[seed 1] prune      chi=  4 ratio=0.0026 acc=0.2000 healed=0.4778 err=0.990
+[seed 1] prune      chi=  8 ratio=0.0092 acc=0.4778 healed=0.8933 err=0.971
+[seed 1] prune      chi= 16 ratio=0.0329 acc=0.9444 healed=0.9711 err=0.918
+[seed 1] prune      chi= 32 ratio=0.1087 acc=0.9778 healed=0.9778 err=0.791
+[seed 1] prune      chi= 64 ratio=0.3190 acc=0.9822 healed=0.9800 err=0.486
+[seed 1] int8       chi=  2 ratio=0.2500 acc=0.9800 healed=0.9800 err=0.012
+[seed 1] int4       chi=  2 ratio=0.1250 acc=0.9822 healed=0.9822 err=0.215
+[seed 1] random_mpo chi=  2 ratio=0.0008 acc=0.0733 healed=0.0733 err=1.424
+[seed 1] random_mpo chi=  4 ratio=0.0026 acc=0.1400 healed=0.1400 err=1.416
+[seed 1] random_mpo chi=  8 ratio=0.0092 acc=0.1356 healed=0.1356 err=1.414
+[seed 1] random_mpo chi= 16 ratio=0.0329 acc=0.1044 healed=0.1044 err=1.417
+[seed 1] random_mpo chi= 32 ratio=0.1089 acc=0.1400 healed=0.1400 err=1.414
+[seed 1] random_mpo chi= 64 ratio=0.3330 acc=0.1089 healed=0.1089 err=1.416
+[seed 1] ablate small L1 chi2:0.253 chi4:0.384 chi8:0.704 chi16:0.902 chi32:0.976
+[seed 1] ablate small L2 chi2:0.133 chi4:0.300 chi8:0.664 chi16:0.860 chi32:0.958
+[seed 1] ablate small L3 chi2:0.493 chi4:0.713 chi8:0.933 chi16:0.962 chi32:0.976
+[seed 1] ablate wide L1 chi2:0.127 chi4:0.316 chi8:0.642 chi16:0.851 chi32:0.971
+[seed 1] ablate wide L2 chi2:0.169 chi4:0.167 chi8:0.433 chi16:0.664 chi32:0.882
+[seed 1] ablate wide L3 chi2:0.482 chi4:0.762 chi8:0.827 chi16:0.909 chi32:0.971
+[seed 2] small MLP (64, 512, 256, 10) test acc 0.9867 (0.8s)
+[seed 2] wide MLP (64, 1024, 1024, 10) test acc 0.9800 (6.0s)
+[seed 2] mpo        chi=  2 ratio=0.0008 acc=0.1044 healed=0.2756 err=1.000
+[seed 2] mpo        chi=  4 ratio=0.0026 acc=0.1556 healed=0.5378 err=0.999
+[seed 2] mpo        chi=  8 ratio=0.0092 acc=0.1489 healed=0.8000 err=0.996
+[seed 2] mpo        chi= 16 ratio=0.0329 acc=0.2533 healed=0.9244 err=0.984
+[seed 2] mpo        chi= 32 ratio=0.1089 acc=0.7222 healed=0.9778 err=0.947
+[seed 2] mpo        chi= 64 ratio=0.3330 acc=0.9711 healed=0.9622 err=0.815
+[seed 2] svd        chi=  2 ratio=0.0037 acc=0.0911 healed=0.1800 err=0.997
+[seed 2] svd        chi=  4 ratio=0.0037 acc=0.0911 healed=0.1800 err=0.997
+[seed 2] svd        chi=  8 ratio=0.0065 acc=0.1044 healed=0.1867 err=0.995
+[seed 2] svd        chi= 16 ratio=0.0315 acc=0.3756 healed=0.7289 err=0.977
+[seed 2] svd        chi= 32 ratio=0.1085 acc=0.9000 healed=0.9644 err=0.928
+[seed 2] svd        chi= 64 ratio=0.3225 acc=0.9733 healed=0.9778 err=0.766
+[seed 2] prune      chi=  2 ratio=0.0008 acc=0.0911 healed=0.1200 err=0.996
+[seed 2] prune      chi=  4 ratio=0.0026 acc=0.0844 healed=0.4644 err=0.990
+[seed 2] prune      chi=  8 ratio=0.0092 acc=0.3867 healed=0.8889 err=0.972
+[seed 2] prune      chi= 16 ratio=0.0329 acc=0.8956 healed=0.9511 err=0.919
+[seed 2] prune      chi= 32 ratio=0.1087 acc=0.9578 healed=0.9689 err=0.792
+[seed 2] prune      chi= 64 ratio=0.3190 acc=0.9756 healed=0.9800 err=0.489
+[seed 2] int8       chi=  2 ratio=0.2500 acc=0.9800 healed=0.9800 err=0.014
+[seed 2] int4       chi=  2 ratio=0.1250 acc=0.9756 healed=0.9756 err=0.245
+[seed 2] random_mpo chi=  2 ratio=0.0008 acc=0.0511 healed=0.0511 err=1.419
+[seed 2] random_mpo chi=  4 ratio=0.0026 acc=0.1400 healed=0.1400 err=1.415
+[seed 2] random_mpo chi=  8 ratio=0.0092 acc=0.0956 healed=0.0956 err=1.420
+[seed 2] random_mpo chi= 16 ratio=0.0329 acc=0.0978 healed=0.0978 err=1.416
+[seed 2] random_mpo chi= 32 ratio=0.1089 acc=0.0489 healed=0.0489 err=1.416
+[seed 2] random_mpo chi= 64 ratio=0.3330 acc=0.1089 healed=0.1089 err=1.423
+[seed 2] ablate small L1 chi2:0.242 chi4:0.462 chi8:0.676 chi16:0.833 chi32:0.987
+[seed 2] ablate small L2 chi2:0.202 chi4:0.247 chi8:0.602 chi16:0.844 chi32:0.973
+[seed 2] ablate small L3 chi2:0.622 chi4:0.751 chi8:0.956 chi16:0.971 chi32:0.987
+[seed 2] ablate wide L1 chi2:0.176 chi4:0.320 chi8:0.724 chi16:0.867 chi32:0.964
+[seed 2] ablate wide L2 chi2:0.109 chi4:0.147 chi8:0.236 chi16:0.558 chi32:0.864
+[seed 2] ablate wide L3 chi2:0.569 chi4:0.742 chi8:0.873 chi16:0.938 chi32:0.960
+[seed 3] small MLP (64, 512, 256, 10) test acc 0.9800 (0.8s)
+[seed 3] wide MLP (64, 1024, 1024, 10) test acc 0.9778 (6.7s)
+[seed 3] mpo        chi=  2 ratio=0.0008 acc=0.0956 healed=0.1933 err=1.000
+[seed 3] mpo        chi=  4 ratio=0.0026 acc=0.0911 healed=0.3667 err=0.999
+[seed 3] mpo        chi=  8 ratio=0.0092 acc=0.1200 healed=0.8044 err=0.996
+[seed 3] mpo        chi= 16 ratio=0.0329 acc=0.1356 healed=0.9689 err=0.984
+[seed 3] mpo        chi= 32 ratio=0.1089 acc=0.7022 healed=0.9800 err=0.947
+[seed 3] mpo        chi= 64 ratio=0.3330 acc=0.9600 healed=0.9733 err=0.815
+[seed 3] svd        chi=  2 ratio=0.0037 acc=0.1667 healed=0.1889 err=0.997
+[seed 3] svd        chi=  4 ratio=0.0037 acc=0.1667 healed=0.1889 err=0.997
+[seed 3] svd        chi=  8 ratio=0.0065 acc=0.1667 healed=0.2000 err=0.994
+[seed 3] svd        chi= 16 ratio=0.0315 acc=0.4422 healed=0.8800 err=0.976
+[seed 3] svd        chi= 32 ratio=0.1085 acc=0.9311 healed=0.9778 err=0.927
+[seed 3] svd        chi= 64 ratio=0.3225 acc=0.9756 healed=0.9733 err=0.765
+[seed 3] prune      chi=  2 ratio=0.0008 acc=0.0956 healed=0.1289 err=0.996
+[seed 3] prune      chi=  4 ratio=0.0026 acc=0.1200 healed=0.5044 err=0.990
+[seed 3] prune      chi=  8 ratio=0.0092 acc=0.3422 healed=0.8756 err=0.971
+[seed 3] prune      chi= 16 ratio=0.0329 acc=0.9133 healed=0.9733 err=0.918
+[seed 3] prune      chi= 32 ratio=0.1087 acc=0.9644 healed=0.9756 err=0.792
+[seed 3] prune      chi= 64 ratio=0.3190 acc=0.9800 healed=0.9756 err=0.487
+[seed 3] int8       chi=  2 ratio=0.2500 acc=0.9778 healed=0.9778 err=0.013
+[seed 3] int4       chi=  2 ratio=0.1250 acc=0.9756 healed=0.9756 err=0.232
+[seed 3] random_mpo chi=  2 ratio=0.0008 acc=0.0867 healed=0.0867 err=1.428
+[seed 3] random_mpo chi=  4 ratio=0.0026 acc=0.1133 healed=0.1133 err=1.415
+[seed 3] random_mpo chi=  8 ratio=0.0092 acc=0.1200 healed=0.1200 err=1.415
+[seed 3] random_mpo chi= 16 ratio=0.0329 acc=0.0844 healed=0.0844 err=1.422
+[seed 3] random_mpo chi= 32 ratio=0.1089 acc=0.1578 healed=0.1578 err=1.429
+[seed 3] random_mpo chi= 64 ratio=0.3330 acc=0.1444 healed=0.1444 err=1.417
+[seed 3] ablate small L1 chi2:0.142 chi4:0.398 chi8:0.700 chi16:0.940 chi32:0.980
+[seed 3] ablate small L2 chi2:0.169 chi4:0.380 chi8:0.738 chi16:0.862 chi32:0.973
+[seed 3] ablate small L3 chi2:0.676 chi4:0.756 chi8:0.938 chi16:0.969 chi32:0.980
+[seed 3] ablate wide L1 chi2:0.136 chi4:0.258 chi8:0.582 chi16:0.882 chi32:0.969
+[seed 3] ablate wide L2 chi2:0.200 chi4:0.251 chi8:0.213 chi16:0.658 chi32:0.900
+[seed 3] ablate wide L3 chi2:0.251 chi4:0.682 chi8:0.882 chi16:0.913 chi32:0.956
+[seed 4] small MLP (64, 512, 256, 10) test acc 0.9867 (0.7s)
+[seed 4] wide MLP (64, 1024, 1024, 10) test acc 0.9844 (6.1s)
+[seed 4] mpo        chi=  2 ratio=0.0008 acc=0.0956 healed=0.3000 err=1.000
+[seed 4] mpo        chi=  4 ratio=0.0026 acc=0.1000 healed=0.4911 err=0.999
+[seed 4] mpo        chi=  8 ratio=0.0092 acc=0.1356 healed=0.8222 err=0.996
+[seed 4] mpo        chi= 16 ratio=0.0329 acc=0.2333 healed=0.9511 err=0.984
+[seed 4] mpo        chi= 32 ratio=0.1089 acc=0.8178 healed=0.9822 err=0.947
+[seed 4] mpo        chi= 64 ratio=0.3330 acc=0.9778 healed=0.9756 err=0.815
+[seed 4] svd        chi=  2 ratio=0.0037 acc=0.1467 healed=0.1333 err=0.997
+[seed 4] svd        chi=  4 ratio=0.0037 acc=0.1467 healed=0.1333 err=0.997
+[seed 4] svd        chi=  8 ratio=0.0065 acc=0.1667 healed=0.1556 err=0.995
+[seed 4] svd        chi= 16 ratio=0.0315 acc=0.3000 healed=0.8089 err=0.977
+[seed 4] svd        chi= 32 ratio=0.1085 acc=0.9333 healed=0.9733 err=0.928
+[seed 4] svd        chi= 64 ratio=0.3225 acc=0.9800 healed=0.9800 err=0.767
+[seed 4] prune      chi=  2 ratio=0.0008 acc=0.0956 healed=0.1133 err=0.996
+[seed 4] prune      chi=  4 ratio=0.0026 acc=0.1667 healed=0.3778 err=0.990
+[seed 4] prune      chi=  8 ratio=0.0092 acc=0.4000 healed=0.8978 err=0.972
+[seed 4] prune      chi= 16 ratio=0.0329 acc=0.8578 healed=0.9622 err=0.919
+[seed 4] prune      chi= 32 ratio=0.1087 acc=0.9778 healed=0.9844 err=0.794
+[seed 4] prune      chi= 64 ratio=0.3190 acc=0.9844 healed=0.9867 err=0.490
+[seed 4] int8       chi=  2 ratio=0.2500 acc=0.9844 healed=0.9844 err=0.012
+[seed 4] int4       chi=  2 ratio=0.1250 acc=0.9844 healed=0.9844 err=0.215
+[seed 4] random_mpo chi=  2 ratio=0.0008 acc=0.0556 healed=0.0556 err=1.424
+[seed 4] random_mpo chi=  4 ratio=0.0026 acc=0.0644 healed=0.0644 err=1.424
+[seed 4] random_mpo chi=  8 ratio=0.0092 acc=0.1000 healed=0.1000 err=1.415
+[seed 4] random_mpo chi= 16 ratio=0.0329 acc=0.0867 healed=0.0867 err=1.418
+[seed 4] random_mpo chi= 32 ratio=0.1089 acc=0.0978 healed=0.0978 err=1.420
+[seed 4] random_mpo chi= 64 ratio=0.3330 acc=0.0289 healed=0.0289 err=1.424
+[seed 4] ablate small L1 chi2:0.156 chi4:0.304 chi8:0.502 chi16:0.902 chi32:0.987
+[seed 4] ablate small L2 chi2:0.147 chi4:0.191 chi8:0.482 chi16:0.851 chi32:0.967
+[seed 4] ablate small L3 chi2:0.393 chi4:0.747 chi8:0.936 chi16:0.969 chi32:0.987
+[seed 4] ablate wide L1 chi2:0.200 chi4:0.367 chi8:0.696 chi16:0.851 chi32:0.976
+[seed 4] ablate wide L2 chi2:0.169 chi4:0.136 chi8:0.444 chi16:0.684 chi32:0.927
+[seed 4] ablate wide L3 chi2:0.458 chi4:0.707 chi8:0.904 chi16:0.927 chi32:0.971
+{
+  "n_seeds": 5,
+  "main_model": "wide",
+  "baseline": {
+    "small": {
+      "acc_mean": 0.9813333333333333,
+      "acc_ci95": 0.006352278202193424,
+      "params": 166400,
+      "flops": 332800,
+      "dims": [
+        64,
+        512,
+        256,
+        10
+      ],
+      "train_s_mean": 0.8511419167974964
+    },
+    "wide": {
+      "acc_mean": 0.9795555555555555,
+      "acc_ci95": 0.0040926340733155415,
+      "params": 1124352,
+      "flops": 2248704,
+      "dims": [
+        64,
+        1024,
+        1024,
+        10
+      ],
+      "train_s_mean": 6.403152291598962
+    }
+  },
+  "curve": {
+    "mpo": {
+      "2": {
+        "acc_mean": 0.09777777777777778,
+        "acc_ci95": 0.0047791669573734015,
+        "acc_healed_mean": 0.31733333333333336,
+        "acc_healed_ci95": 0.11715297041473445,
+        "acc_drop_mean": 0.8817777777777778,
+        "acc_drop_ci95": 0.005981918671862002,
+        "ratio": 0.0007684426229508197,
+        "bit_ratio": 0.0007684426229508197,
+        "flops_ratio": 0.09175774134790528,
+        "max_rel_fro_err": 0.9996018529051998,
+        "compress_s": 0.06344080021372064,
+        "heal_s": 1.6682748581981286,
+        "params": 864
+      },
+      "4": {
+        "acc_mean": 0.11022222222222222,
+        "acc_ci95": 0.03203586990395518,
+        "acc_healed_mean": 0.5111111111111112,
+        "acc_healed_ci95": 0.11559262749748833,
+        "acc_drop_mean": 0.8693333333333333,
+        "acc_drop_ci95": 0.03202398495830263,
+        "ratio": 0.0025614754098360654,
+        "bit_ratio": 0.0025614754098360654,
+        "flops_ratio": 0.30009107468123863,
+        "max_rel_fro_err": 0.9987263313867963,
+        "compress_s": 0.06942770858295262,
+        "heal_s": 1.8249541998025962,
+        "params": 2880
+      },
+      "8": {
+        "acc_mean": 0.1382222222222222,
+        "acc_ci95": 0.02167375487356346,
+        "acc_healed_mean": 0.8213333333333332,
+        "acc_healed_ci95": 0.02937017472522509,
+        "acc_drop_mean": 0.8413333333333334,
+        "acc_drop_ci95": 0.023380500156491478,
+        "ratio": 0.009221311475409836,
+        "bit_ratio": 0.009221311475409836,
+        "flops_ratio": 1.0664845173041895,
+        "max_rel_fro_err": 0.9957115306032647,
+        "compress_s": 0.13227668280014768,
+        "heal_s": 1.8056046417972538,
+        "params": 10368
+      },
+      "16": {
+        "acc_mean": 0.22577777777777777,
+        "acc_ci95": 0.06841613003915888,
+        "acc_healed_mean": 0.9493333333333334,
+        "acc_healed_ci95": 0.02295327302010415,
+        "acc_drop_mean": 0.7537777777777779,
+        "acc_drop_ci95": 0.06717521094169276,
+        "ratio": 0.032900728597449906,
+        "bit_ratio": 0.032900728597449906,
+        "flops_ratio": 3.8069216757741353,
+        "max_rel_fro_err": 0.9843618752591612,
+        "compress_s": 0.24021800018963405,
+        "heal_s": 2.1114953500044065,
+        "params": 36992
+      },
+      "32": {
+        "acc_mean": 0.7586666666666667,
+        "acc_ci95": 0.08488012203483099,
+        "acc_healed_mean": 0.9795555555555555,
+        "acc_healed_ci95": 0.0053075297513332734,
+        "acc_drop_mean": 0.22088888888888886,
+        "acc_drop_ci95": 0.08499216913331786,
+        "ratio": 0.10894808743169397,
+        "bit_ratio": 0.10894808743169397,
+        "flops_ratio": 12.200364298724955,
+        "max_rel_fro_err": 0.9473371692596423,
+        "compress_s": 0.2045297912089154,
+        "heal_s": 2.441915724799037,
+        "params": 122496
+      },
+      "64": {
+        "acc_mean": 0.971111111111111,
+        "acc_ci95": 0.008504589930566363,
+        "acc_healed_mean": 0.9706666666666667,
+        "acc_healed_ci95": 0.006587627033481377,
+        "acc_drop_mean": 0.008444444444444432,
+        "acc_drop_ci95": 0.006870485383144064,
+        "ratio": 0.33299180327868855,
+        "bit_ratio": 0.33299180327868855,
+        "flops_ratio": 39.12932604735884,
+        "max_rel_fro_err": 0.8150879970375765,
+        "compress_s": 0.22768280819873327,
+        "heal_s": 3.3819986000016797,
+        "params": 374400
+      }
+    },
+    "svd": {
+      "2": {
+        "acc_mean": 0.1391111111111111,
+        "acc_ci95": 0.0373570701323602,
+        "acc_healed_mean": 0.16533333333333333,
+        "acc_healed_ci95": 0.030700955884350338,
+        "acc_drop_mean": 0.8404444444444443,
+        "acc_drop_ci95": 0.03879671101453107,
+        "ratio": 0.0037088029371584704,
+        "bit_ratio": 0.0037088029371584704,
+        "flops_ratio": 0.0037088029371584704,
+        "max_rel_fro_err": 0.9968471088400882,
+        "compress_s": 0.44084705799468793,
+        "heal_s": 0.7536068750021514,
+        "params": 4170
+      },
+      "4": {
+        "acc_mean": 0.1391111111111111,
+        "acc_ci95": 0.0373570701323602,
+        "acc_healed_mean": 0.16533333333333333,
+        "acc_healed_ci95": 0.030700955884350338,
+        "acc_drop_mean": 0.8404444444444443,
+        "acc_drop_ci95": 0.03879671101453107,
+        "ratio": 0.0037088029371584704,
+        "bit_ratio": 0.0037088029371584704,
+        "flops_ratio": 0.0037088029371584704,
+        "max_rel_fro_err": 0.9968471088400882,
+        "compress_s": 0.44957493380643426,
+        "heal_s": 0.6490013334027026,
+        "params": 4170
+      },
+      "8": {
+        "acc_mean": 0.1391111111111111,
+        "acc_ci95": 0.03498924710287012,
+        "acc_healed_mean": 0.17377777777777778,
+        "acc_healed_ci95": 0.027481941532576222,
+        "acc_drop_mean": 0.8404444444444443,
+        "acc_drop_ci95": 0.034595359351478984,
+        "ratio": 0.006497965050091076,
+        "bit_ratio": 0.006497965050091076,
+        "flops_ratio": 0.006497965050091076,
+        "max_rel_fro_err": 0.994034610561261,
+        "compress_s": 0.45162384180584925,
+        "heal_s": 0.6234505165950395,
+        "params": 7306
+      },
+      "16": {
+        "acc_mean": 0.3586666666666667,
+        "acc_ci95": 0.08048321488552221,
+        "acc_healed_mean": 0.8151111111111111,
+        "acc_healed_ci95": 0.07148543251248016,
+        "acc_drop_mean": 0.6208888888888888,
+        "acc_drop_ci95": 0.08118959331306809,
+        "ratio": 0.031522156762295084,
+        "bit_ratio": 0.031522156762295084,
+        "flops_ratio": 0.031522156762295084,
+        "max_rel_fro_err": 0.9761424026371582,
+        "compress_s": 0.4508120912010781,
+        "heal_s": 0.6812222000036854,
+        "params": 35442
+      },
+      "32": {
+        "acc_mean": 0.9213333333333333,
+        "acc_ci95": 0.016393773404026247,
+        "acc_healed_mean": 0.9720000000000001,
+        "acc_healed_ci95": 0.006045221161406715,
+        "acc_drop_mean": 0.058222222222222175,
+        "acc_drop_ci95": 0.016253852437538262,
+        "ratio": 0.10852473246812386,
+        "bit_ratio": 0.10852473246812386,
+        "flops_ratio": 0.10852473246812386,
+        "max_rel_fro_err": 0.9265950963144463,
+        "compress_s": 0.4469289832049981,
+        "heal_s": 0.6951074917917139,
+        "params": 122020
+      },
+      "64": {
+        "acc_mean": 0.9764444444444443,
+        "acc_ci95": 0.00314603283773836,
+        "acc_healed_mean": 0.9786666666666666,
+        "acc_healed_ci95": 0.004184614862996502,
+        "acc_drop_mean": 0.0031111111111111088,
+        "acc_drop_ci95": 0.0031460328377383544,
+        "ratio": 0.32249331170309653,
+        "bit_ratio": 0.32249331170309653,
+        "flops_ratio": 0.32249331170309653,
+        "max_rel_fro_err": 0.7648519977861666,
+        "compress_s": 0.3917762243945617,
+        "heal_s": 1.0665741166041698,
+        "params": 362596
+      }
+    },
+    "prune": {
+      "2": {
+        "acc_mean": 0.09244444444444444,
+        "acc_ci95": 0.004617113927482524,
+        "acc_healed_mean": 0.1271111111111111,
+        "acc_healed_ci95": 0.014522168106480719,
+        "acc_drop_mean": 0.8871111111111112,
+        "acc_drop_ci95": 0.0035976261882415283,
+        "ratio": 0.0007684426229508197,
+        "bit_ratio": 0.0009818989071038251,
+        "flops_ratio": 0.0007684426229508197,
+        "max_rel_fro_err": 0.9964507153107057,
+        "compress_s": 0.013362533797044307,
+        "heal_s": 1.3459848166094162,
+        "params": 864
+      },
+      "4": {
+        "acc_mean": 0.14044444444444443,
+        "acc_ci95": 0.05509531787345608,
+        "acc_healed_mean": 0.48577777777777775,
+        "acc_healed_ci95": 0.10128000873704829,
+        "acc_drop_mean": 0.8391111111111111,
+        "acc_drop_ci95": 0.053808977310150344,
+        "ratio": 0.0025614754098360654,
+        "bit_ratio": 0.0032729963570127503,
+        "flops_ratio": 0.0025614754098360654,
+        "max_rel_fro_err": 0.990132041901717,
+        "compress_s": 0.009800966590410099,
+        "heal_s": 1.2992875336029102,
+        "params": 2880
+      },
+      "8": {
+        "acc_mean": 0.42488888888888887,
+        "acc_ci95": 0.08854151150656453,
+        "acc_healed_mean": 0.8866666666666667,
+        "acc_healed_ci95": 0.012027306422228618,
+        "acc_drop_mean": 0.5546666666666666,
+        "acc_drop_ci95": 0.09010134621028583,
+        "ratio": 0.009221311475409836,
+        "bit_ratio": 0.0117827868852459,
+        "flops_ratio": 0.009221311475409836,
+        "max_rel_fro_err": 0.9716053339402964,
+        "compress_s": 0.01955159140052274,
+        "heal_s": 1.3937156666012016,
+        "params": 10368
+      },
+      "16": {
+        "acc_mean": 0.9044444444444444,
+        "acc_ci95": 0.03916779296181844,
+        "acc_healed_mean": 0.9617777777777778,
+        "acc_healed_ci95": 0.013146329215239897,
+        "acc_drop_mean": 0.0751111111111111,
+        "acc_drop_ci95": 0.04181884875843073,
+        "ratio": 0.032900728597449906,
+        "bit_ratio": 0.04209357923497268,
+        "flops_ratio": 0.032900728597449906,
+        "max_rel_fro_err": 0.9185842418182766,
+        "compress_s": 0.00902039201464504,
+        "heal_s": 1.3097291416081134,
+        "params": 36992
+      },
+      "32": {
+        "acc_mean": 0.9693333333333334,
+        "acc_ci95": 0.01075754989852919,
+        "acc_healed_mean": 0.9768888888888888,
+        "acc_healed_ci95": 0.00692567089122378,
+        "acc_drop_mean": 0.010222222222222221,
+        "acc_drop_ci95": 0.009677075534811336,
+        "ratio": 0.10866347905282332,
+        "bit_ratio": 0.1386291837431694,
+        "flops_ratio": 0.10866347905282332,
+        "max_rel_fro_err": 0.7922782535539961,
+        "compress_s": 0.0096488080045674,
+        "heal_s": 1.296991058200365,
+        "params": 122176
+      },
+      "64": {
+        "acc_mean": 0.9799999999999999,
+        "acc_ci95": 0.004362762581061266,
+        "acc_healed_mean": 0.9799999999999999,
+        "acc_healed_ci95": 0.0051620903008560105,
+        "acc_drop_mean": -0.0004444444444444473,
+        "acc_drop_ci95": 0.003597626188241586,
+        "ratio": 0.31898907103825136,
+        "bit_ratio": 0.41138718123861573,
+        "flops_ratio": 0.31898907103825136,
+        "max_rel_fro_err": 0.48781549593649265,
+        "compress_s": 0.015458783798385412,
+        "heal_s": 1.3238149999990128,
+        "params": 358656
+      }
+    },
+    "int8": {
+      "2": {
+        "acc_mean": 0.9795555555555555,
+        "acc_ci95": 0.0040926340733155415,
+        "acc_healed_mean": 0.9795555555555555,
+        "acc_healed_ci95": 0.0040926340733155415,
+        "acc_drop_mean": 0.0,
+        "acc_drop_ci95": 0.0,
+        "ratio": 0.25,
+        "bit_ratio": 0.25000266820355194,
+        "flops_ratio": 1.0,
+        "max_rel_fro_err": 0.01255212351357233,
+        "compress_s": 0.00030439220718108116,
+        "heal_s": 0.0,
+        "params": 281088
+      }
+    },
+    "int4": {
+      "2": {
+        "acc_mean": 0.979111111111111,
+        "acc_ci95": 0.005012432591775678,
+        "acc_healed_mean": 0.979111111111111,
+        "acc_healed_ci95": 0.005012432591775678,
+        "acc_drop_mean": 0.0004444444444444473,
+        "acc_drop_ci95": 0.003597626188241586,
+        "ratio": 0.125,
+        "bit_ratio": 0.1250026682035519,
+        "flops_ratio": 1.0,
+        "max_rel_fro_err": 0.2269554357636387,
+        "compress_s": 0.0002849998010788113,
+        "heal_s": 0.0,
+        "params": 140544
+      }
+    },
+    "random_mpo": {
+      "2": {
+        "acc_mean": 0.07777777777777777,
+        "acc_ci95": 0.03555049230728343,
+        "acc_healed_mean": 0.07777777777777777,
+        "acc_healed_ci95": 0.03555049230728343,
+        "acc_drop_mean": 0.9017777777777777,
+        "acc_drop_ci95": 0.039041240795903855,
+        "ratio": 0.0007684426229508197,
+        "bit_ratio": 0.0007684426229508197,
+        "flops_ratio": 0.09175774134790528,
+        "max_rel_fro_err": 1.4218703906963026,
+        "compress_s": 0.05407824161229655,
+        "heal_s": 0.0,
+        "params": 864
+      },
+      "4": {
+        "acc_mean": 0.11022222222222222,
+        "acc_ci95": 0.040061469763350774,
+        "acc_healed_mean": 0.11022222222222222,
+        "acc_healed_ci95": 0.040061469763350774,
+        "acc_drop_mean": 0.8693333333333333,
+        "acc_drop_ci95": 0.04154486339698391,
+        "ratio": 0.0025614754098360654,
+        "bit_ratio": 0.0025614754098360654,
+        "flops_ratio": 0.30009107468123863,
+        "max_rel_fro_err": 1.4208481283949403,
+        "compress_s": 0.08562053299974651,
+        "heal_s": 0.0,
+        "params": 2880
+      },
+      "8": {
+        "acc_mean": 0.10266666666666666,
+        "acc_ci95": 0.034429909530156205,
+        "acc_healed_mean": 0.10266666666666666,
+        "acc_healed_ci95": 0.034429909530156205,
+        "acc_drop_mean": 0.8768888888888888,
+        "acc_drop_ci95": 0.03320288767348367,
+        "ratio": 0.009221311475409836,
+        "bit_ratio": 0.009221311475409836,
+        "flops_ratio": 1.0664845173041895,
+        "max_rel_fro_err": 1.417179421193802,
+        "compress_s": 0.17384259179234504,
+        "heal_s": 0.0,
+        "params": 10368
+      },
+      "16": {
+        "acc_mean": 0.09422222222222223,
+        "acc_ci95": 0.010434210500915267,
+        "acc_healed_mean": 0.09422222222222223,
+        "acc_healed_ci95": 0.010434210500915267,
+        "acc_drop_mean": 0.8853333333333333,
+        "acc_drop_ci95": 0.012121886959332147,
+        "ratio": 0.032900728597449906,
+        "bit_ratio": 0.032900728597449906,
+        "flops_ratio": 3.8069216757741353,
+        "max_rel_fro_err": 1.4176489168371287,
+        "compress_s": 0.28160701658925974,
+        "heal_s": 0.0,
+        "params": 36992
+      },
+      "32": {
+        "acc_mean": 0.10355555555555555,
+        "acc_ci95": 0.05623057710806631,
+        "acc_healed_mean": 0.10355555555555555,
+        "acc_healed_ci95": 0.05623057710806631,
+        "acc_drop_mean": 0.876,
+        "acc_drop_ci95": 0.056460283653970746,
+        "ratio": 0.10894808743169397,
+        "bit_ratio": 0.10894808743169397,
+        "flops_ratio": 12.200364298724955,
+        "max_rel_fro_err": 1.4192321182192953,
+        "compress_s": 0.26181478319340384,
+        "heal_s": 0.0,
+        "params": 122496
+      },
+      "64": {
+        "acc_mean": 0.10711111111111109,
+        "acc_ci95": 0.05861059371555657,
+        "acc_healed_mean": 0.10711111111111109,
+        "acc_healed_ci95": 0.05861059371555657,
+        "acc_drop_mean": 0.8724444444444444,
+        "acc_drop_ci95": 0.06254442802561469,
+        "ratio": 0.33299180327868855,
+        "bit_ratio": 0.33299180327868855,
+        "flops_ratio": 39.12932604735884,
+        "max_rel_fro_err": 1.4191472575751558,
+        "compress_s": 0.2195221749949269,
+        "heal_s": 0.0,
+        "params": 374400
+      }
+    }
+  },
+  "ablation": {
+    "small": {
+      "0": {
+        "2": {
+          "acc_mean": 0.19155555555555556,
+          "acc_ci95": 0.06466314739762827,
+          "acc_drop_mean": 0.7897777777777778,
+          "acc_drop_ci95": 0.06566211328585278,
+          "layer_ratio": 0.0078125,
+          "model_ratio": 0.8046153846153846,
+          "rel_fro_err": 0.9929918206606118,
+          "params": 256,
+          "shape": [
+            512,
+            64
+          ],
+          "bond_dims": [
+            2,
+            2
+          ]
+        },
+        "4": {
+          "acc_mean": 0.388,
+          "acc_ci95": 0.06971143094585674,
+          "acc_drop_mean": 0.5933333333333334,
+          "acc_drop_ci95": 0.07029329860753888,
+          "layer_ratio": 0.0234375,
+          "model_ratio": 0.8076923076923077,
+          "rel_fro_err": 0.9801029666532661,
+          "params": 768,
+          "shape": [
+            512,
+            64
+          ],
+          "bond_dims": [
+            4,
+            4
+          ]
+        },
+        "8": {
+          "acc_mean": 0.6595555555555556,
+          "acc_ci95": 0.11070418710440619,
+          "acc_drop_mean": 0.3217777777777778,
+          "acc_drop_ci95": 0.11520337009104549,
+          "layer_ratio": 0.078125,
+          "model_ratio": 0.8184615384615384,
+          "rel_fro_err": 0.937977384019911,
+          "params": 2560,
+          "shape": [
+            512,
+            64
+          ],
+          "bond_dims": [
+            8,
+            8
+          ]
+        },
+        "16": {
+          "acc_mean": 0.8937777777777779,
+          "acc_ci95": 0.04784739403457423,
+          "acc_drop_mean": 0.08755555555555554,
+          "acc_drop_ci95": 0.05119883589972413,
+          "layer_ratio": 0.28125,
+          "model_ratio": 0.8584615384615384,
+          "rel_fro_err": 0.8009928580565997,
+          "params": 9216,
+          "shape": [
+            512,
+            64
+          ],
+          "bond_dims": [
+            16,
+            16
+          ]
+        },
+        "32": {
+          "acc_mean": 0.9813333333333333,
+          "acc_ci95": 0.006352278202193424,
+          "acc_drop_mean": 0.0,
+          "acc_drop_ci95": 0.0,
+          "layer_ratio": 1.0625,
+          "model_ratio": 1.0123076923076924,
+          "rel_fro_err": 2.87729965074314e-15,
+          "params": 34816,
+          "shape": [
+            512,
+            64
+          ],
+          "bond_dims": [
+            32,
+            32
+          ]
+        }
+      },
+      "1": {
+        "2": {
+          "acc_mean": 0.17066666666666666,
+          "acc_ci95": 0.03908996319199453,
+          "acc_drop_mean": 0.8106666666666665,
+          "acc_drop_ci95": 0.038153599731406695,
+          "layer_ratio": 0.00341796875,
+          "model_ratio": 0.215,
+          "rel_fro_err": 0.997000516853934,
+          "params": 448,
+          "shape": [
+            256,
+            512
+          ],
+          "bond_dims": [
+            2,
+            2
+          ]
+        },
+        "4": {
+          "acc_mean": 0.28933333333333333,
+          "acc_ci95": 0.09074965655313648,
+          "acc_drop_mean": 0.692,
+          "acc_drop_ci95": 0.09541592168527677,
+          "layer_ratio": 0.0107421875,
+          "model_ratio": 0.22076923076923077,
+          "rel_fro_err": 0.9907644751294061,
+          "params": 1408,
+          "shape": [
+            256,
+            512
+          ],
+          "bond_dims": [
+            4,
+            4
+          ]
+        },
+        "8": {
+          "acc_mean": 0.6066666666666667,
+          "acc_ci95": 0.12359791860726105,
+          "acc_drop_mean": 0.37466666666666665,
+          "acc_drop_ci95": 0.12678461293266535,
+          "layer_ratio": 0.037109375,
+          "model_ratio": 0.24153846153846154,
+          "rel_fro_err": 0.9711687331867696,
+          "params": 4864,
+          "shape": [
+            256,
+            512
+          ],
+          "bond_dims": [
+            8,
+            8
+          ]
+        },
+        "16": {
+          "acc_mean": 0.8573333333333333,
+          "acc_ci95": 0.011931976202353776,
+          "acc_drop_mean": 0.12399999999999997,
+          "acc_drop_ci95": 0.017603084748820857,
+          "layer_ratio": 0.13671875,
+          "model_ratio": 0.32,
+          "rel_fro_err": 0.9047918275887555,
+          "params": 17920,
+          "shape": [
+            256,
+            512
+          ],
+          "bond_dims": [
+            16,
+            16
+          ]
+        },
+        "32": {
+          "acc_mean": 0.9680000000000002,
+          "acc_ci95": 0.007949331743266962,
+          "acc_drop_mean": 0.013333333333333308,
+          "acc_drop_ci95": 0.007034743284629633,
+          "layer_ratio": 0.5234375,
+          "model_ratio": 0.6246153846153846,
+          "rel_fro_err": 0.6517587172100161,
+          "params": 68608,
+          "shape": [
+            256,
+            512
+          ],
+          "bond_dims": [
+            32,
+            32
+          ]
+        }
+      },
+      "2": {
+        "2": {
+          "acc_mean": 0.5444444444444445,
+          "acc_ci95": 0.1370490880445294,
+          "acc_drop_mean": 0.4368888888888889,
+          "acc_drop_ci95": 0.1378881465013665,
+          "layer_ratio": 0.05625,
+          "model_ratio": 0.9854807692307691,
+          "rel_fro_err": 0.9541476198281748,
+          "params": 144,
+          "shape": [
+            10,
+            256
+          ],
+          "bond_dims": [
+            2,
+            2
+          ]
+        },
+        "4": {
+          "acc_mean": 0.7373333333333333,
+          "acc_ci95": 0.023927674687447983,
+          "acc_drop_mean": 0.244,
+          "acc_drop_ci95": 0.01954985019280857,
+          "layer_ratio": 0.1625,
+          "model_ratio": 0.9871153846153845,
+          "rel_fro_err": 0.8765382366293106,
+          "params": 416,
+          "shape": [
+            10,
+            256
+          ],
+          "bond_dims": [
+            4,
+            4
+          ]
+        },
+        "8": {
+          "acc_mean": 0.9279999999999999,
+          "acc_ci95": 0.03653276416301147,
+          "acc_drop_mean": 0.0533333333333333,
+          "acc_drop_ci95": 0.0335677655266406,
+          "layer_ratio": 0.525,
+          "model_ratio": 0.9926923076923077,
+          "rel_fro_err": 0.7074612041203925,
+          "params": 1344,
+          "shape": [
+            10,
+            256
+          ],
+          "bond_dims": [
+            8,
+            8
+          ]
+        },
+        "16": {
+          "acc_mean": 0.9684444444444444,
+          "acc_ci95": 0.004533915871055068,
+          "acc_drop_mean": 0.012888888888888861,
+          "acc_drop_ci95": 0.005307529751333324,
+          "layer_ratio": 1.025,
+          "model_ratio": 1.0003846153846154,
+          "rel_fro_err": 0.4613380975829792,
+          "params": 2624,
+          "shape": [
+            10,
+            256
+          ],
+          "bond_dims": [
+            8,
+            16
+          ]
+        },
+        "32": {
+          "acc_mean": 0.9813333333333333,
+          "acc_ci95": 0.006352278202193424,
+          "acc_drop_mean": 0.0,
+          "acc_drop_ci95": 0.0,
+          "layer_ratio": 2.025,
+          "model_ratio": 1.0157692307692308,
+          "rel_fro_err": 1.9954750293698855e-15,
+          "params": 5184,
+          "shape": [
+            10,
+            256
+          ],
+          "bond_dims": [
+            8,
+            32
+          ]
+        }
+      }
+    },
+    "wide": {
+      "0": {
+        "2": {
+          "acc_mean": 0.1657777777777778,
+          "acc_ci95": 0.04095423555002533,
+          "acc_drop_mean": 0.8137777777777778,
+          "acc_drop_ci95": 0.040146898891966744,
+          "layer_ratio": 0.003662109375,
+          "model_ratio": 0.941925660291439,
+          "rel_fro_err": 0.9961683134403231,
+          "params": 240,
+          "shape": [
+            1024,
+            64
+          ],
+          "bond_dims": [
+            2,
+            2,
+            2
+          ]
+        },
+        "4": {
+          "acc_mean": 0.3235555555555556,
+          "acc_ci95": 0.053525247532564886,
+          "acc_drop_mean": 0.6559999999999999,
+          "acc_drop_ci95": 0.05233133261339064,
+          "layer_ratio": 0.01220703125,
+          "model_ratio": 0.9424237249544627,
+          "rel_fro_err": 0.989020081074268,
+          "params": 800,
+          "shape": [
+            1024,
+            64
+          ],
+          "bond_dims": [
+            4,
+            4,
+            4
+          ]
+        },
+        "8": {
+          "acc_mean": 0.6519999999999999,
+          "acc_ci95": 0.07196839389488455,
+          "acc_drop_mean": 0.3275555555555555,
+          "acc_drop_ci95": 0.06930066747516095,
+          "layer_ratio": 0.0439453125,
+          "model_ratio": 0.9442736794171221,
+          "rel_fro_err": 0.9642680939089232,
+          "params": 2880,
+          "shape": [
+            1024,
+            64
+          ],
+          "bond_dims": [
+            8,
+            8,
+            8
+          ]
+        },
+        "16": {
+          "acc_mean": 0.8644444444444443,
+          "acc_ci95": 0.016670092415614787,
+          "acc_drop_mean": 0.11511111111111108,
+          "acc_drop_ci95": 0.019839779760987355,
+          "layer_ratio": 0.1494140625,
+          "model_ratio": 0.9504212204007286,
+          "rel_fro_err": 0.8875635259575457,
+          "params": 9792,
+          "shape": [
+            1024,
+            64
+          ],
+          "bond_dims": [
+            8,
+            16,
+            16
+          ]
+        },
+        "32": {
+          "acc_mean": 0.9697777777777778,
+          "acc_ci95": 0.005012432591775628,
+          "acc_drop_mean": 0.009777777777777752,
+          "acc_drop_ci95": 0.004184614862996547,
+          "layer_ratio": 0.5478515625,
+          "model_ratio": 0.9736452641165755,
+          "rel_fro_err": 0.6233246221307833,
+          "params": 35904,
+          "shape": [
+            1024,
+            64
+          ],
+          "bond_dims": [
+            8,
+            32,
+            32
+          ]
+        }
+      },
+      "1": {
+        "2": {
+          "acc_mean": 0.14755555555555555,
+          "acc_ci95": 0.05670248807992975,
+          "acc_drop_mean": 0.8320000000000001,
+          "acc_drop_ci95": 0.05527466957666436,
+          "layer_ratio": 0.000457763671875,
+          "model_ratio": 0.06782217668488161,
+          "rel_fro_err": 0.9996018529051998,
+          "params": 480,
+          "shape": [
+            1024,
+            1024
+          ],
+          "bond_dims": [
+            2,
+            2,
+            2
+          ]
+        },
+        "4": {
+          "acc_mean": 0.16177777777777777,
+          "acc_ci95": 0.06720353937501104,
+          "acc_drop_mean": 0.8177777777777777,
+          "acc_drop_ci95": 0.06778447121254352,
+          "layer_ratio": 0.00152587890625,
+          "model_ratio": 0.06881830601092896,
+          "rel_fro_err": 0.9987263313867963,
+          "params": 1600,
+          "shape": [
+            1024,
+            1024
+          ],
+          "bond_dims": [
+            4,
+            4,
+            4
+          ]
+        },
+        "8": {
+          "acc_mean": 0.29733333333333334,
+          "acc_ci95": 0.16410483749905524,
+          "acc_drop_mean": 0.6822222222222222,
+          "acc_drop_ci95": 0.16071318330686782,
+          "layer_ratio": 0.0054931640625,
+          "model_ratio": 0.07251821493624773,
+          "rel_fro_err": 0.9957115306032647,
+          "params": 5760,
+          "shape": [
+            1024,
+            1024
+          ],
+          "bond_dims": [
+            8,
+            8,
+            8
+          ]
+        },
+        "16": {
+          "acc_mean": 0.62,
+          "acc_ci95": 0.08457460292479359,
+          "acc_drop_mean": 0.3595555555555555,
+          "acc_drop_ci95": 0.08200136947526422,
+          "layer_ratio": 0.020751953125,
+          "model_ratio": 0.08674863387978142,
+          "rel_fro_err": 0.9843618752591612,
+          "params": 21760,
+          "shape": [
+            1024,
+            1024
+          ],
+          "bond_dims": [
+            16,
+            16,
+            16
+          ]
+        },
+        "32": {
+          "acc_mean": 0.896888888888889,
+          "acc_ci95": 0.030200906881596972,
+          "acc_drop_mean": 0.08266666666666664,
+          "acc_drop_ci95": 0.02967961443205437,
+          "layer_ratio": 0.072509765625,
+          "model_ratio": 0.13501821493624772,
+          "rel_fro_err": 0.9473371692596423,
+          "params": 76032,
+          "shape": [
+            1024,
+            1024
+          ],
+          "bond_dims": [
+            16,
+            32,
+            32
+          ]
+        }
+      },
+      "2": {
+        "2": {
+          "acc_mean": 0.45511111111111113,
+          "acc_ci95": 0.15074465356601155,
+          "acc_drop_mean": 0.5244444444444444,
+          "acc_drop_ci95": 0.15029701261694717,
+          "layer_ratio": 0.0140625,
+          "model_ratio": 0.9910206056466302,
+          "rel_fro_err": 0.9888591016559385,
+          "params": 144,
+          "shape": [
+            10,
+            1024
+          ],
+          "bond_dims": [
+            2,
+            2,
+            2
+          ]
+        },
+        "4": {
+          "acc_mean": 0.7182222222222222,
+          "acc_ci95": 0.04099139911080315,
+          "acc_drop_mean": 0.2613333333333333,
+          "acc_drop_ci95": 0.04006146976335078,
+          "layer_ratio": 0.046875,
+          "model_ratio": 0.9913194444444444,
+          "rel_fro_err": 0.9638007909295538,
+          "params": 480,
+          "shape": [
+            10,
+            1024
+          ],
+          "bond_dims": [
+            4,
+            4,
+            4
+          ]
+        },
+        "8": {
+          "acc_mean": 0.8604444444444445,
+          "acc_ci95": 0.04700459112764665,
+          "acc_drop_mean": 0.11911111111111108,
+          "acc_drop_ci95": 0.04426000598847495,
+          "layer_ratio": 0.16875,
+          "model_ratio": 0.9924294171220399,
+          "rel_fro_err": 0.8890148489881373,
+          "params": 1728,
+          "shape": [
+            10,
+            1024
+          ],
+          "bond_dims": [
+            8,
+            8,
+            8
+          ]
+        },
+        "16": {
+          "acc_mean": 0.908,
+          "acc_ci95": 0.04048681285072389,
+          "acc_drop_mean": 0.07155555555555553,
+          "acc_drop_ci95": 0.037600838266177466,
+          "layer_ratio": 0.53125,
+          "model_ratio": 0.99573087431694,
+          "rel_fro_err": 0.6649841083559082,
+          "params": 5440,
+          "shape": [
+            10,
+            1024
+          ],
+          "bond_dims": [
+            8,
+            16,
+            16
+          ]
+        },
+        "32": {
+          "acc_mean": 0.9626666666666667,
+          "acc_ci95": 0.009833167469368008,
+          "acc_drop_mean": 0.016888888888888842,
+          "acc_drop_ci95": 0.006925670891223776,
+          "layer_ratio": 1.03125,
+          "model_ratio": 1.0002846083788706,
+          "rel_fro_err": 0.36213854576261273,
+          "params": 10560,
+          "shape": [
+            10,
+            1024
+          ],
+          "bond_dims": [
+            8,
+            32,
+            16
+          ]
+        }
+      }
+    }
+  }
+}
+uv run python run.py --out results  194.98s user 7.24s system 96% cpu 3:28.86 total

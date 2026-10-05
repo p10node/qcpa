@@ -1,0 +1,1 @@
+"""Cold-start seed-item selection as a coverage/diversity QUBO with cardinality constraint: SA, SB, QAOA vs greedy (submodular), popularity, exact ILP, and Golden-Alt extreme-value estimation of the optimum from sampler minima"""

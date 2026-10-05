@@ -1,0 +1,744 @@
+markov1        fit 0.0s | nll=1.291 | playable=0.52 JS=0.0002 novel3=0.03 illegal2=0.003 div=0.74 | filtered: JS=0.0004 novel3=0.02 div=0.72 dup=0.00 | GLGGGPPPPPPPGEGHGE_G_GGLLL_LLLLL_GH_G_LL
+markov2        fit 0.0s | nll=1.263 | playable=0.58 JS=0.0007 novel3=0.02 illegal2=0.020 div=0.75 | filtered: JS=0.0003 novel3=0.01 div=0.73 dup=0.00 | GHGGGEPPPPPPGPGLGE_G_GGHHH_WWEEEH___G_LL
+markov3        fit 0.0s | nll=1.272 | playable=0.51 JS=0.0059 novel3=0.11 illegal2=0.094 div=0.77 | filtered: JS=0.0018 novel3=0.07 div=0.74 dup=0.00 | GHGGGEPPPPPPGPGLGE_G_GGHHH_WWEEEH_EPLHWW
+wfc2           fit 0.0s | nll=nan | playable=0.63 JS=0.0048 novel3=0.00 illegal2=0.000 div=0.75 | GGCELGLGGG_L_L__LL___LGELGLL_GPPPGGCGHG_
+wfc3           fit 0.0s | nll=nan | playable=0.77 JS=0.0033 novel3=0.00 illegal2=0.000 div=0.73 | GGGCE_G_GGG_L_L__LL___LGELG_L_GPPPGGCGHG
+esn_taps1      fit 0.3s | nll=1.317 | playable=0.29 JS=0.0043 novel3=0.12 illegal2=0.080 div=0.75 | filtered: JS=0.0026 novel3=0.09 div=0.73 dup=0.00 | G_GGGEPPPPPPGEGHGE_G_GGPPPPWPPPP_GLL__LL
+qrc_d1_taps1   fit 18.3s | nll=1.489 | playable=0.15 JS=0.0032 novel3=0.29 illegal2=0.209 div=0.75 | filtered: JS=0.0019 novel3=0.21 div=0.72 dup=0.00 | GGGGGPPHHHEPGEGPGE_G_GGLL_GWCLLL_GP_G_LE
+esn_taps3      fit 0.4s | nll=1.649 | playable=0.39 JS=0.0233 novel3=0.10 illegal2=0.066 div=0.68 | filtered: JS=0.0303 novel3=0.08 div=0.64 dup=0.00 | GGGGGEPGGGCEGPGHGEGGGGGPGGGWPGGHGGPGGGCC
+qrc_d2_taps3   fit 18.5s | nll=1.298 | playable=0.30 JS=0.0038 novel3=0.12 illegal2=0.089 div=0.74 | filtered: JS=0.0023 novel3=0.09 div=0.72 dup=0.00 | GGGGGEPPPPPPGEGPGPPG_GGHLLGWCPPP_GPPGLLH
+esn_taps3      fit 0.3s | nll=1.649 | playable=0.39 JS=0.0233 novel3=0.10 illegal2=0.066 div=0.68 | filtered: JS=0.0303 novel3=0.08 div=0.64 dup=0.00 | GGGGGEPGGGCEGPGHGEGGGGGPGGGWPGGHGGPGGGCC
+qrc_d3_taps3   fit 18.4s | nll=1.295 | playable=0.34 JS=0.0036 novel3=0.11 illegal2=0.079 div=0.74 | filtered: JS=0.0016 novel3=0.09 div=0.72 dup=0.00 | GGGGGEPPPPPPGPGHGE_G_GGHHH_WELLL_GPPPPPP
+{
+  "train_reference": {
+    "playable": 1.0,
+    "diversity_hamming": 0.7087801507537689,
+    "novel_trigram_frac_within_train": 0.0
+  },
+  "models": {
+    "markov1": {
+      "n_seeds": 3,
+      "fit_s": 0.004061610995753047,
+      "gen_s_per_level": 0.0002719884033528312,
+      "unfiltered_playable": {
+        "mean": 0.515,
+        "ci_lo": 0.49499999999999994,
+        "ci_hi": 0.54
+      },
+      "filtered_playable": {
+        "mean": 1.0,
+        "ci_lo": 1.0,
+        "ci_hi": 1.0
+      },
+      "unfiltered_js_divergence_tiles": {
+        "mean": 0.00031902720976338266,
+        "ci_lo": 0.00015907856082954881,
+        "ci_hi": 0.0004053883958531918
+      },
+      "filtered_js_divergence_tiles": {
+        "mean": 0.0006037266957825121,
+        "ci_lo": 0.00040483967970519224,
+        "ci_hi": 0.0007587519533159711
+      },
+      "unfiltered_novel_trigram_frac": {
+        "mean": 0.02885336947312664,
+        "ci_lo": 0.02543138791079032,
+        "ci_hi": 0.03235512994525613
+      },
+      "filtered_novel_trigram_frac": {
+        "mean": 0.02346177271410034,
+        "ci_lo": 0.022885998717650843,
+        "ci_hi": 0.02458932026131662
+      },
+      "unfiltered_illegal_bigram_frac": {
+        "mean": 0.002760421882325907,
+        "ci_lo": 0.0022318345354336066,
+        "ci_hi": 0.003390355838691752
+      },
+      "filtered_illegal_bigram_frac": {
+        "mean": 0.0019835823218176158,
+        "ci_lo": 0.0017410130718954247,
+        "ci_hi": 0.00229405929038282
+      },
+      "unfiltered_diversity_hamming": {
+        "mean": 0.7389685929648242,
+        "ci_lo": 0.7367349246231156,
+        "ci_hi": 0.7423517587939698
+      },
+      "filtered_diversity_hamming": {
+        "mean": 0.7168768844221106,
+        "ci_lo": 0.7123680904522613,
+        "ci_hi": 0.7229108040201004
+      },
+      "unfiltered_duplicate_frac": {
+        "mean": 0.0,
+        "ci_lo": 0.0,
+        "ci_hi": 0.0
+      },
+      "filtered_duplicate_frac": {
+        "mean": 0.0,
+        "ci_lo": 0.0,
+        "ci_hi": 0.0
+      },
+      "nll_test": {
+        "mean": 1.2909029200714564,
+        "ci_lo": 1.2909029200714564,
+        "ci_hi": 1.2909029200714564
+      },
+      "nll_train": 1.2809144352401307,
+      "failure_reasons": {
+        "wall without run-up": 56,
+        "gap of 4": 150,
+        "ends with gap": 79,
+        "high platform after gap": 1,
+        "W right after gap": 2,
+        "P right after gap": 1,
+        "gap after wall": 1,
+        "high platform without run-up": 1
+      }
+    },
+    "markov2": {
+      "n_seeds": 3,
+      "fit_s": 0.00375784766220022,
+      "gen_s_per_level": 0.00026642458333905476,
+      "unfiltered_playable": {
+        "mean": 0.5766666666666667,
+        "ci_lo": 0.555,
+        "ci_hi": 0.59
+      },
+      "filtered_playable": {
+        "mean": 1.0,
+        "ci_lo": 1.0,
+        "ci_hi": 1.0
+      },
+      "unfiltered_js_divergence_tiles": {
+        "mean": 0.0008318624463174587,
+        "ci_lo": 0.0007008704050889842,
+        "ci_hi": 0.001075780529288299
+      },
+      "filtered_js_divergence_tiles": {
+        "mean": 0.0002651403879308264,
+        "ci_lo": 0.00013701657708356844,
+        "ci_hi": 0.00038606183566918797
+      },
+      "unfiltered_novel_trigram_frac": {
+        "mean": 0.02110016948074329,
+        "ci_lo": 0.019694851185068366,
+        "ci_hi": 0.023446390284299276
+      },
+      "filtered_novel_trigram_frac": {
+        "mean": 0.013125859103977941,
+        "ci_lo": 0.007997862787420628,
+        "ci_hi": 0.016719908028262526
+      },
+      "unfiltered_illegal_bigram_frac": {
+        "mean": 0.020273576946838824,
+        "ci_lo": 0.017156650847357874,
+        "ci_hi": 0.023875418551027646
+      },
+      "filtered_illegal_bigram_frac": {
+        "mean": 0.011655547322250446,
+        "ci_lo": 0.006656559355938479,
+        "ci_hi": 0.015321988368192435
+      },
+      "unfiltered_diversity_hamming": {
+        "mean": 0.7498668341708542,
+        "ci_lo": 0.7480188442211055,
+        "ci_hi": 0.752285175879397
+      },
+      "filtered_diversity_hamming": {
+        "mean": 0.7267114740368509,
+        "ci_lo": 0.7227097989949748,
+        "ci_hi": 0.7302298994974875
+      },
+      "unfiltered_duplicate_frac": {
+        "mean": 0.0,
+        "ci_lo": 0.0,
+        "ci_hi": 0.0
+      },
+      "filtered_duplicate_frac": {
+        "mean": 0.0,
+        "ci_lo": 0.0,
+        "ci_hi": 0.0
+      },
+      "nll_test": {
+        "mean": 1.263204592872838,
+        "ci_lo": 1.263204592872838,
+        "ci_hi": 1.263204592872838
+      },
+      "nll_train": 1.2455424753227498,
+      "failure_reasons": {
+        "W right after gap": 9,
+        "P right after gap": 4,
+        "gap of 4": 107,
+        "high platform after gap": 8,
+        "ends with gap": 92,
+        "high platform without run-up": 7,
+        "gap after wall": 2,
+        "wall without run-up": 25
+      }
+    },
+    "markov3": {
+      "n_seeds": 3,
+      "fit_s": 0.0038438056653831154,
+      "gen_s_per_level": 0.0002752050699685545,
+      "unfiltered_playable": {
+        "mean": 0.5099999999999999,
+        "ci_lo": 0.46,
+        "ci_hi": 0.57
+      },
+      "filtered_playable": {
+        "mean": 1.0,
+        "ci_lo": 1.0,
+        "ci_hi": 1.0
+      },
+      "unfiltered_js_divergence_tiles": {
+        "mean": 0.006068022690505287,
+        "ci_lo": 0.005941359547539066,
+        "ci_hi": 0.00614837156954896
+      },
+      "filtered_js_divergence_tiles": {
+        "mean": 0.0013801717385286745,
+        "ci_lo": 0.0008567657455046057,
+        "ci_hi": 0.0018285217678731041
+      },
+      "unfiltered_novel_trigram_frac": {
+        "mean": 0.11643229503238435,
+        "ci_lo": 0.11078019798161598,
+        "ci_hi": 0.12373533583219261
+      },
+      "filtered_novel_trigram_frac": {
+        "mean": 0.0602383250244492,
+        "ci_lo": 0.05624803688938055,
+        "ci_hi": 0.06569759704599855
+      },
+      "unfiltered_illegal_bigram_frac": {
+        "mean": 0.09864203902832845,
+        "ci_lo": 0.09354846466205417,
+        "ci_hi": 0.10763418295543532
+      },
+      "filtered_illegal_bigram_frac": {
+        "mean": 0.04622247309457567,
+        "ci_lo": 0.043420819523314814,
+        "ci_hi": 0.04947068859036149
+      },
+      "unfiltered_diversity_hamming": {
+        "mean": 0.7714702680067002,
+        "ci_lo": 0.7703002512562813,
+        "ci_hi": 0.7732336683417085
+      },
+      "filtered_diversity_hamming": {
+        "mean": 0.7365196817420436,
+        "ci_lo": 0.7326394472361809,
+        "ci_hi": 0.7418052763819095
+      },
+      "unfiltered_duplicate_frac": {
+        "mean": 0.0,
+        "ci_lo": 0.0,
+        "ci_hi": 0.0
+      },
+      "filtered_duplicate_frac": {
+        "mean": 0.0,
+        "ci_lo": 0.0,
+        "ci_hi": 0.0
+      },
+      "nll_test": {
+        "mean": 1.2716615034256102,
+        "ci_lo": 1.2716615034256102,
+        "ci_hi": 1.2716615034256102
+      },
+      "nll_train": 1.2351968357811631,
+      "failure_reasons": {
+        "W right after gap": 32,
+        "P right after gap": 18,
+        "wall without run-up": 109,
+        "high platform without run-up": 36,
+        "high platform after gap": 28,
+        "ends with gap": 69,
+        "gap after wall": 2
+      }
+    },
+    "wfc2": {
+      "n_seeds": 3,
+      "fit_s": 0.001066513330442831,
+      "gen_s_per_level": 0.0001769921533074618,
+      "unfiltered_playable": {
+        "mean": 0.6266666666666666,
+        "ci_lo": 0.615,
+        "ci_hi": 0.635
+      },
+      "unfiltered_js_divergence_tiles": {
+        "mean": 0.004593628148902285,
+        "ci_lo": 0.00425927263249927,
+        "ci_hi": 0.004764523469054146
+      },
+      "unfiltered_novel_trigram_frac": {
+        "mean": 0.0,
+        "ci_lo": 0.0,
+        "ci_hi": 0.0
+      },
+      "unfiltered_illegal_bigram_frac": {
+        "mean": 0.0,
+        "ci_lo": 0.0,
+        "ci_hi": 0.0
+      },
+      "unfiltered_diversity_hamming": {
+        "mean": 0.7452889447236181,
+        "ci_lo": 0.743744974874372,
+        "ci_hi": 0.7471608040201007
+      },
+      "unfiltered_duplicate_frac": {
+        "mean": 0.0,
+        "ci_lo": 0.0,
+        "ci_hi": 0.0
+      },
+      "failure_reasons": {
+        "ends with gap": 118,
+        "gap of 4": 106
+      }
+    },
+    "wfc3": {
+      "n_seeds": 3,
+      "fit_s": 0.0010620556665041174,
+      "gen_s_per_level": 0.00017353472166481272,
+      "unfiltered_playable": {
+        "mean": 0.7666666666666666,
+        "ci_lo": 0.75,
+        "ci_hi": 0.795
+      },
+      "unfiltered_js_divergence_tiles": {
+        "mean": 0.003461421011149405,
+        "ci_lo": 0.0033249098049576258,
+        "ci_hi": 0.0036774020308859637
+      },
+      "unfiltered_novel_trigram_frac": {
+        "mean": 0.0,
+        "ci_lo": 0.0,
+        "ci_hi": 0.0
+      },
+      "unfiltered_illegal_bigram_frac": {
+        "mean": 0.0,
+        "ci_lo": 0.0,
+        "ci_hi": 0.0
+      },
+      "unfiltered_diversity_hamming": {
+        "mean": 0.7259317420435512,
+        "ci_lo": 0.7239836683417086,
+        "ci_hi": 0.7272525125628141
+      },
+      "unfiltered_duplicate_frac": {
+        "mean": 0.0,
+        "ci_lo": 0.0,
+        "ci_hi": 0.0
+      },
+      "failure_reasons": {
+        "ends with gap": 140
+      }
+    },
+    "esn_taps1": {
+      "n_seeds": 3,
+      "fit_s": 0.281457111001752,
+      "gen_s_per_level": 0.0006085449299765362,
+      "unfiltered_playable": {
+        "mean": 0.2866666666666667,
+        "ci_lo": 0.26,
+        "ci_hi": 0.31
+      },
+      "filtered_playable": {
+        "mean": 1.0,
+        "ci_lo": 1.0,
+        "ci_hi": 1.0
+      },
+      "unfiltered_js_divergence_tiles": {
+        "mean": 0.0038297184615860374,
+        "ci_lo": 0.0034070332766557923,
+        "ci_hi": 0.0042888691841669515
+      },
+      "filtered_js_divergence_tiles": {
+        "mean": 0.002138885949440545,
+        "ci_lo": 0.0018384481907235675,
+        "ci_hi": 0.0026351587321992564
+      },
+      "unfiltered_novel_trigram_frac": {
+        "mean": 0.12061883395682112,
+        "ci_lo": 0.12024366609112047,
+        "ci_hi": 0.12120035343997483
+      },
+      "filtered_novel_trigram_frac": {
+        "mean": 0.08838441089184475,
+        "ci_lo": 0.0819393083962704,
+        "ci_hi": 0.09715132977634068
+      },
+      "unfiltered_illegal_bigram_frac": {
+        "mean": 0.07979330148876017,
+        "ci_lo": 0.07892677050070372,
+        "ci_hi": 0.08083786186312604
+      },
+      "filtered_illegal_bigram_frac": {
+        "mean": 0.05582359130925559,
+        "ci_lo": 0.05231848706661938,
+        "ci_hi": 0.06191180728997898
+      },
+      "unfiltered_diversity_hamming": {
+        "mean": 0.7526289782244556,
+        "ci_lo": 0.7506243718592964,
+        "ci_hi": 0.7539849246231155
+      },
+      "filtered_diversity_hamming": {
+        "mean": 0.727753768844221,
+        "ci_lo": 0.7233379396984926,
+        "ci_hi": 0.7326984924623116
+      },
+      "unfiltered_duplicate_frac": {
+        "mean": 0.0,
+        "ci_lo": 0.0,
+        "ci_hi": 0.0
+      },
+      "filtered_duplicate_frac": {
+        "mean": 0.0,
+        "ci_lo": 0.0,
+        "ci_hi": 0.0
+      },
+      "nll_test": {
+        "mean": 1.3161919672000737,
+        "ci_lo": 1.3143618214891306,
+        "ci_hi": 1.3172640564474534
+      },
+      "nll_train": 1.3032197873718487,
+      "failure_reasons": {
+        "wall without run-up": 125,
+        "gap after wall": 16,
+        "P right after gap": 42,
+        "high platform after gap": 26,
+        "gap of 4": 96,
+        "W right after gap": 37,
+        "high platform without run-up": 39,
+        "ends with gap": 47
+      }
+    },
+    "qrc_d1_taps1": {
+      "n_seeds": 3,
+      "fit_s": 18.232526278001995,
+      "gen_s_per_level": 0.06275523507002315,
+      "unfiltered_playable": {
+        "mean": 0.15333333333333335,
+        "ci_lo": 0.125,
+        "ci_hi": 0.17
+      },
+      "filtered_playable": {
+        "mean": 1.0,
+        "ci_lo": 1.0,
+        "ci_hi": 1.0
+      },
+      "unfiltered_js_divergence_tiles": {
+        "mean": 0.003342908861719626,
+        "ci_lo": 0.003183232119247847,
+        "ci_hi": 0.003607327567955629
+      },
+      "filtered_js_divergence_tiles": {
+        "mean": 0.0016344132765518174,
+        "ci_lo": 0.0013856266882377323,
+        "ci_hi": 0.00190666792734603
+      },
+      "unfiltered_novel_trigram_frac": {
+        "mean": 0.27554365661216246,
+        "ci_lo": 0.25737328747274935,
+        "ci_hi": 0.2876067221325952
+      },
+      "filtered_novel_trigram_frac": {
+        "mean": 0.1976561486484225,
+        "ci_lo": 0.18343933355165554,
+        "ci_hi": 0.21331366750036893
+      },
+      "unfiltered_illegal_bigram_frac": {
+        "mean": 0.2056269606707171,
+        "ci_lo": 0.19638952577929392,
+        "ci_hi": 0.21165176431307134
+      },
+      "filtered_illegal_bigram_frac": {
+        "mean": 0.14300202814583451,
+        "ci_lo": 0.1356003279142598,
+        "ci_hi": 0.15212300305716478
+      },
+      "unfiltered_diversity_hamming": {
+        "mean": 0.7522780569514239,
+        "ci_lo": 0.7506972361809044,
+        "ci_hi": 0.754998743718593
+      },
+      "filtered_diversity_hamming": {
+        "mean": 0.7182269681742044,
+        "ci_lo": 0.7160150753768845,
+        "ci_hi": 0.7207826633165829
+      },
+      "unfiltered_duplicate_frac": {
+        "mean": 0.0,
+        "ci_lo": 0.0,
+        "ci_hi": 0.0
+      },
+      "filtered_duplicate_frac": {
+        "mean": 0.0,
+        "ci_lo": 0.0,
+        "ci_hi": 0.0
+      },
+      "nll_test": {
+        "mean": 1.4582529415842886,
+        "ci_lo": 1.4261016989955833,
+        "ci_hi": 1.4885964933746514
+      },
+      "nll_train": 1.438200664355696,
+      "failure_reasons": {
+        "high platform without run-up": 78,
+        "high platform after gap": 48,
+        "P right after gap": 156,
+        "wall without run-up": 112,
+        "gap after wall": 16,
+        "W right after gap": 31,
+        "ends with gap": 24,
+        "gap of 4": 43
+      }
+    },
+    "esn_taps3": {
+      "n_seeds": 3,
+      "fit_s": 0.349415375002233,
+      "gen_s_per_level": 0.0006273641666484763,
+      "unfiltered_playable": {
+        "mean": 0.39166666666666666,
+        "ci_lo": 0.275,
+        "ci_hi": 0.625
+      },
+      "filtered_playable": {
+        "mean": 1.0,
+        "ci_lo": 1.0,
+        "ci_hi": 1.0
+      },
+      "unfiltered_js_divergence_tiles": {
+        "mean": 0.056023280941332236,
+        "ci_lo": 0.011453717277917455,
+        "ci_hi": 0.1333590869972335
+      },
+      "filtered_js_divergence_tiles": {
+        "mean": 0.05096003016226516,
+        "ci_lo": 0.017759624630267142,
+        "ci_hi": 0.10478375240804431
+      },
+      "unfiltered_novel_trigram_frac": {
+        "mean": 0.10871630837995087,
+        "ci_lo": 0.09536449390431717,
+        "ci_hi": 0.12545095339631215
+      },
+      "filtered_novel_trigram_frac": {
+        "mean": 0.0794486072240994,
+        "ci_lo": 0.07410828221347471,
+        "ci_hi": 0.08732513484876196
+      },
+      "unfiltered_illegal_bigram_frac": {
+        "mean": 0.0676353417967195,
+        "ci_lo": 0.06566949953211562,
+        "ci_hi": 0.07019847870138117
+      },
+      "filtered_illegal_bigram_frac": {
+        "mean": 0.04584359606824776,
+        "ci_lo": 0.04244160412600815,
+        "ci_hi": 0.04809687601270419
+      },
+      "unfiltered_diversity_hamming": {
+        "mean": 0.6387336683417084,
+        "ci_lo": 0.5389685929648241,
+        "ci_hi": 0.6995364321608039
+      },
+      "filtered_diversity_hamming": {
+        "mean": 0.621428810720268,
+        "ci_lo": 0.5602650753768844,
+        "ci_hi": 0.6655615577889447
+      },
+      "unfiltered_duplicate_frac": {
+        "mean": 0.02833333333333332,
+        "ci_lo": 0.0,
+        "ci_hi": 0.08499999999999996
+      },
+      "filtered_duplicate_frac": {
+        "mean": 0.026666666666666655,
+        "ci_lo": 0.0,
+        "ci_hi": 0.07999999999999996
+      },
+      "nll_test": {
+        "mean": 1.6647634213299225,
+        "ci_lo": 1.5799472741320744,
+        "ci_hi": 1.765327496622714
+      },
+      "nll_train": 1.661006892056445,
+      "failure_reasons": {
+        "gap of 4": 158,
+        "wall without run-up": 94,
+        "P right after gap": 21,
+        "high platform after gap": 18,
+        "ends with gap": 31,
+        "W right after gap": 22,
+        "gap after wall": 2,
+        "high platform without run-up": 19
+      }
+    },
+    "qrc_d2_taps3": {
+      "n_seeds": 3,
+      "fit_s": 18.290851860995947,
+      "gen_s_per_level": 0.06234255888834014,
+      "unfiltered_playable": {
+        "mean": 0.3033333333333333,
+        "ci_lo": 0.275,
+        "ci_hi": 0.335
+      },
+      "filtered_playable": {
+        "mean": 1.0,
+        "ci_lo": 1.0,
+        "ci_hi": 1.0
+      },
+      "unfiltered_js_divergence_tiles": {
+        "mean": 0.0037600306431693066,
+        "ci_lo": 0.003397115925989673,
+        "ci_hi": 0.00403613327238618
+      },
+      "filtered_js_divergence_tiles": {
+        "mean": 0.002169779218673679,
+        "ci_lo": 0.0015898758938275052,
+        "ci_hi": 0.0025884811742831193
+      },
+      "unfiltered_novel_trigram_frac": {
+        "mean": 0.14872017914756513,
+        "ci_lo": 0.12288477751594003,
+        "ci_hi": 0.17772756935777578
+      },
+      "filtered_novel_trigram_frac": {
+        "mean": 0.10537381847002662,
+        "ci_lo": 0.09356942382446036,
+        "ci_hi": 0.12062722391739517
+      },
+      "unfiltered_illegal_bigram_frac": {
+        "mean": 0.10974951121713472,
+        "ci_lo": 0.08861872802400633,
+        "ci_hi": 0.13363898881270836
+      },
+      "filtered_illegal_bigram_frac": {
+        "mean": 0.07478671221740275,
+        "ci_lo": 0.06448095630738146,
+        "ci_hi": 0.08592402321770003
+      },
+      "unfiltered_diversity_hamming": {
+        "mean": 0.7445016750418761,
+        "ci_lo": 0.7417022613065326,
+        "ci_hi": 0.7472675879396985
+      },
+      "filtered_diversity_hamming": {
+        "mean": 0.7166909547738692,
+        "ci_lo": 0.707145728643216,
+        "ci_hi": 0.723611809045226
+      },
+      "unfiltered_duplicate_frac": {
+        "mean": 0.0,
+        "ci_lo": 0.0,
+        "ci_hi": 0.0
+      },
+      "filtered_duplicate_frac": {
+        "mean": 0.0,
+        "ci_lo": 0.0,
+        "ci_hi": 0.0
+      },
+      "nll_test": {
+        "mean": 1.3233143063097879,
+        "ci_lo": 1.2983870372845683,
+        "ci_hi": 1.3609897395453618
+      },
+      "nll_train": 1.2902931856650355,
+      "failure_reasons": {
+        "gap of 4": 61,
+        "P right after gap": 61,
+        "wall without run-up": 111,
+        "high platform after gap": 41,
+        "high platform without run-up": 42,
+        "W right after gap": 36,
+        "ends with gap": 49,
+        "gap after wall": 17
+      }
+    },
+    "qrc_d3_taps3": {
+      "n_seeds": 3,
+      "fit_s": 18.226825777999085,
+      "gen_s_per_level": 0.06220336062498973,
+      "unfiltered_playable": {
+        "mean": 0.33666666666666667,
+        "ci_lo": 0.305,
+        "ci_hi": 0.375
+      },
+      "filtered_playable": {
+        "mean": 1.0,
+        "ci_lo": 1.0,
+        "ci_hi": 1.0
+      },
+      "unfiltered_js_divergence_tiles": {
+        "mean": 0.004149825647402864,
+        "ci_lo": 0.0035602213330555143,
+        "ci_hi": 0.004779958413698059
+      },
+      "filtered_js_divergence_tiles": {
+        "mean": 0.002241529133161598,
+        "ci_lo": 0.0015592962821214121,
+        "ci_hi": 0.002691087912877494
+      },
+      "unfiltered_novel_trigram_frac": {
+        "mean": 0.11765080010964253,
+        "ci_lo": 0.11176498097761893,
+        "ci_hi": 0.1291962453508182
+      },
+      "filtered_novel_trigram_frac": {
+        "mean": 0.07993672897350301,
+        "ci_lo": 0.07645887798948692,
+        "ci_hi": 0.0867365785219617
+      },
+      "unfiltered_illegal_bigram_frac": {
+        "mean": 0.08338028470279617,
+        "ci_lo": 0.07791941839811675,
+        "ci_hi": 0.09294479843005891
+      },
+      "filtered_illegal_bigram_frac": {
+        "mean": 0.05329471917812375,
+        "ci_lo": 0.05062227489703428,
+        "ci_hi": 0.057495177637045654
+      },
+      "unfiltered_diversity_hamming": {
+        "mean": 0.7449715242881072,
+        "ci_lo": 0.7438077889447235,
+        "ci_hi": 0.7461871859296482
+      },
+      "filtered_diversity_hamming": {
+        "mean": 0.7193907035175879,
+        "ci_lo": 0.7144711055276383,
+        "ci_hi": 0.7226670854271356
+      },
+      "unfiltered_duplicate_frac": {
+        "mean": 0.0,
+        "ci_lo": 0.0,
+        "ci_hi": 0.0
+      },
+      "filtered_duplicate_frac": {
+        "mean": 0.0,
+        "ci_lo": 0.0,
+        "ci_hi": 0.0
+      },
+      "nll_test": {
+        "mean": 1.2956278308229006,
+        "ci_lo": 1.2925641427966401,
+        "ci_hi": 1.2995408970856324
+      },
+      "nll_train": 1.2706042474168342,
+      "failure_reasons": {
+        "W right after gap": 37,
+        "wall without run-up": 116,
+        "P right after gap": 29,
+        "high platform without run-up": 48,
+        "gap of 4": 67,
+        "high platform after gap": 35,
+        "gap after wall": 12,
+        "ends with gap": 54
+      }
+    }
+  }
+}

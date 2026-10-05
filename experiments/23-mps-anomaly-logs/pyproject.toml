@@ -1,0 +1,28 @@
+[project]
+name = "mps-anomaly-logs"
+version = "0.1.0"
+description = "Matrix-product-state density models for anomaly detection on log-derived tabular features, vs Isolation Forest / OC-SVM / GMM (quantum-inspired, no qubits)"
+requires-python = ">=3.12,<3.15"
+dependencies = [
+    "qcore[quimb]",
+    "numpy>=2.0",
+    "scipy>=1.14",
+    "scikit-learn>=1.5",
+    "matplotlib>=3.9",
+]
+
+[tool.uv.sources]
+qcore = { path = "../../qcore", editable = true }
+
+[dependency-groups]
+dev = ["pytest>=8"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/mps_logs"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

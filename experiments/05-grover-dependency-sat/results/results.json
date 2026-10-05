@@ -1,0 +1,2177 @@
+{
+  "timestamp": "2026-09-21T04:37:47.884762+00:00",
+  "seed": 0,
+  "backend": "aer",
+  "qcore_version": "0.1.0",
+  "platform": "macOS-27.0-arm64-arm-64bit-Mach-O",
+  "python": "3.13.5",
+  "wall_clock_s": 420.6,
+  "config": {
+    "quick": false,
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "shots": 1024,
+    "qubit_cap": 24,
+    "bbht_circuit_max_qubits": 20,
+    "sizes": {
+      "6": {
+        "allow_wide": true
+      },
+      "8": {
+        "allow_wide": true
+      },
+      "10": {
+        "free_packages": 2
+      },
+      "12": {
+        "free_packages": 2
+      }
+    },
+    "sweep_seeds_rule": "5 if total_qubits<=20 else 3 if <=22 else 2",
+    "t_count_convention": "ccx = 7 T (Amy/Maslov/Mosca 2013); h/x/cx Clifford",
+    "figures": [
+      "success_vs_iterations.png",
+      "resources_vs_nvars.png"
+    ]
+  },
+  "metrics": {
+    "per_size": {
+      "6": {
+        "instances": 5,
+        "simulated": 5,
+        "n_clauses_mean": 8.4,
+        "total_qubits_mean": 15.6,
+        "M_values": [
+          2,
+          3
+        ],
+        "k_opt_values": [
+          3,
+          4
+        ],
+        "gates_per_iteration_mean": 162.0,
+        "ccx_per_iteration_mean": 46.8,
+        "t_count_per_iteration_mean": 327.6,
+        "depth_per_iteration_mean": 90.0,
+        "pysat_time_s_mean": 6.263340474106371e-05,
+        "brute_force_time_s_mean": 7.129159639589489e-05,
+        "dpll_clause_evaluations_mean": 41.0,
+        "grover_clause_evaluations_mean": 63.2,
+        "grover_over_dpll_clause_evaluations": 1.5414634146341464,
+        "bbht_mean_oracle_calls": 3.002,
+        "p_success_at_k_opt_mean": 0.9989736175164576,
+        "p_success_at_k_opt_min": 0.998138825409114,
+        "max_abs_theory_deviation": 9.992007221626409e-16
+      },
+      "8": {
+        "instances": 5,
+        "simulated": 5,
+        "n_clauses_mean": 11.4,
+        "total_qubits_mean": 20.6,
+        "M_values": [
+          2,
+          3
+        ],
+        "k_opt_values": [
+          7,
+          8
+        ],
+        "gates_per_iteration_mean": 220.0,
+        "ccx_per_iteration_mean": 68.4,
+        "t_count_per_iteration_mean": 478.8,
+        "depth_per_iteration_mean": 125.6,
+        "pysat_time_s_mean": 0.0003163499990478158,
+        "brute_force_time_s_mean": 0.0005235663964413106,
+        "dpll_clause_evaluations_mean": 67.2,
+        "grover_clause_evaluations_mean": 177.2,
+        "grover_over_dpll_clause_evaluations": 2.6369047619047614,
+        "bbht_mean_oracle_calls": 8.4675,
+        "p_success_at_k_opt_mean": 0.9958651019923263,
+        "p_success_at_k_opt_min": 0.9956198656943209,
+        "max_abs_theory_deviation": 1.3322676295501878e-15
+      },
+      "10": {
+        "instances": 5,
+        "simulated": 5,
+        "n_clauses_mean": 12.0,
+        "total_qubits_mean": 23.0,
+        "M_values": [
+          8
+        ],
+        "k_opt_values": [
+          8
+        ],
+        "gates_per_iteration_mean": 254.0,
+        "ccx_per_iteration_mean": 73.2,
+        "t_count_per_iteration_mean": 512.4,
+        "depth_per_iteration_mean": 138.0,
+        "pysat_time_s_mean": 0.00024785020505078135,
+        "brute_force_time_s_mean": 0.0010291751939803361,
+        "dpll_clause_evaluations_mean": 122.8,
+        "grover_clause_evaluations_mean": 192.0,
+        "grover_over_dpll_clause_evaluations": 1.5635179153094463,
+        "bbht_mean_oracle_calls": 9.145500000000002,
+        "p_success_at_k_opt_mean": 0.9956198656943211,
+        "p_success_at_k_opt_min": 0.995619865694321,
+        "max_abs_theory_deviation": 1.2212453270876722e-15
+      },
+      "12": {
+        "instances": 5,
+        "simulated": 0,
+        "n_clauses_mean": 15.0,
+        "total_qubits_mean": 28.0,
+        "M_values": [
+          8
+        ],
+        "k_opt_values": [
+          17
+        ],
+        "gates_per_iteration_mean": 312.0,
+        "ccx_per_iteration_mean": 95.2,
+        "t_count_per_iteration_mean": 666.4,
+        "depth_per_iteration_mean": 175.6,
+        "pysat_time_s_mean": 0.0001543336024042219,
+        "brute_force_time_s_mean": 0.004708933201618493,
+        "dpll_clause_evaluations_mean": 154.0,
+        "grover_clause_evaluations_mean": 510.0,
+        "grover_over_dpll_clause_evaluations": 3.311688311688312,
+        "bbht_mean_oracle_calls": 22.433500000000002,
+        "skipped_reason": "qubit budget 28 > cap 24"
+      }
+    },
+    "n_instances": 21,
+    "n_simulated": 16,
+    "n_skipped_over_qubit_cap": 5,
+    "all_solvers_agree": true,
+    "max_abs_theory_deviation_overall": 1.3322676295501878e-15,
+    "extrapolation_200_vars": {
+      "assumptions": {
+        "avg_versions": 3.0,
+        "deps_per_package": 2.0,
+        "avg_clause_len": 4.0,
+        "M_assumed": 1
+      },
+      "n_vars": 201,
+      "n_packages": 67,
+      "n_clauses": 536,
+      "total_qubits": 739,
+      "ccx_per_iteration": 3216,
+      "t_count_per_iteration": 22512,
+      "M_assumed": 1,
+      "k_opt": 1.408005805825053e+30,
+      "total_t_count": 3.1697026700733595e+34,
+      "total_t_count_log10": 34.50101852568695,
+      "k_opt_log10": 30.14860444559628
+    }
+  },
+  "instances": [
+    {
+      "name": "realistic_example",
+      "seed": 0,
+      "n_vars": 6,
+      "n_clauses": 9,
+      "max_clause_len": 3,
+      "clause_types": {
+        "at_least_one": 4,
+        "at_most_one": 2,
+        "dependency": 3,
+        "conflict": 0,
+        "other": 0
+      },
+      "qubits": {
+        "vars": 6,
+        "clause_flags": 9,
+        "ladder_ancillas": 1,
+        "padding_for_diffusion": 0,
+        "phase_kickback_output": 1,
+        "total": 17
+      },
+      "gates_per_iteration": {
+        "count_ops": {
+          "x": 116,
+          "cx": 6,
+          "ccx": 56,
+          "h": 14
+        },
+        "n_gates": 192,
+        "n_two_qubit": 62,
+        "depth": 112,
+        "n_ccx": 56,
+        "t_count_estimate": 392
+      },
+      "classical": {
+        "M": 1,
+        "brute_force_time_s": 7.612499757669866e-05,
+        "brute_force_evals": 64,
+        "dpll_sat": true,
+        "dpll_clause_evaluations": 46,
+        "dpll_time_s": 2.1832995116710663e-05,
+        "pysat_sat": true,
+        "pysat_time_s": 0.00010400000610388815,
+        "pysat_decisions_plus_conflicts": 2,
+        "agree": true
+      },
+      "M": 1,
+      "k_opt": 6,
+      "theta": 0.1253278311680654,
+      "bbht_analytic": {
+        "mean_oracle_calls": 5.1225,
+        "median_oracle_calls": 4.0,
+        "success_rate": 1.0,
+        "reps": 400,
+        "sqrt_bound": 6.283185307179586
+      },
+      "grover_oracle_calls_known_M": 6,
+      "grover_clause_evaluations_at_k_opt": 108,
+      "classical_expected_random_guesses": 64.0,
+      "simulated": true,
+      "sweep": {
+        "full_sweep": true,
+        "k": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "p_success_measured": [
+          0.015624999999999995,
+          0.1348266601562499,
+          0.34389519691467263,
+          0.591380150057375,
+          0.8163770193968951,
+          0.9635154816192107,
+          0.9965856807867985,
+          0.9074492475732601,
+          0.7180421010897395
+        ],
+        "p_success_theory": [
+          0.015625,
+          0.13482666015625,
+          0.34389519691467285,
+          0.5913801500573754,
+          0.8163770193968958,
+          0.9635154816192113,
+          0.9965856807867991,
+          0.9074492475732605,
+          0.7180421010897398
+        ],
+        "max_abs_theory_deviation": 6.661338147750939e-16,
+        "statevector_time_s": 2.85
+      },
+      "p_success_at_k_opt": 0.9965856807867985,
+      "shots": 1024,
+      "p_success_sampled": 0.9921875,
+      "bbht_circuit": {
+        "found": true,
+        "oracle_calls": 6,
+        "trials": 8,
+        "time_s": 0.79
+      },
+      "note": "app=1.0 -> web in {1.x,2.x}; web=2.x -> json in {2.x}; plugin=1.0 -> json in {1.x}. Unique SAT solution: app=1.0, web=1.x, json=1.x, plugin=1.0 (web=2.x is excluded because it would force json=2.x, contradicting plugin's requirement of json=1.x).",
+      "var_names": [
+        "app=1.0",
+        "web=1.x",
+        "web=2.x",
+        "json=1.x",
+        "json=2.x",
+        "plugin=1.0"
+      ],
+      "clauses": [
+        [
+          1
+        ],
+        [
+          -1,
+          2,
+          3
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          -2,
+          -3
+        ],
+        [
+          -3,
+          5
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          -4,
+          -5
+        ],
+        [
+          6
+        ],
+        [
+          -6,
+          4
+        ]
+      ],
+      "clause_descriptions": [
+        "install >=1 version of app",
+        "app=1.0 -> web in ['1.x', '2.x']",
+        "install >=1 version of web",
+        "not both web=1.x and web=2.x",
+        "web=2.x -> json in ['2.x']",
+        "install >=1 version of json",
+        "not both json=1.x and json=2.x",
+        "install >=1 version of plugin",
+        "plugin=1.0 -> json in ['1.x']"
+      ],
+      "solutions": [
+        [
+          1,
+          1,
+          0,
+          1,
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "name": "n6_seed0",
+      "seed": 0,
+      "n_vars": 6,
+      "n_clauses": 10,
+      "max_clause_len": 3,
+      "clause_types": {
+        "at_least_one": 3,
+        "at_most_one": 4,
+        "dependency": 3,
+        "conflict": 0,
+        "other": 0
+      },
+      "qubits": {
+        "vars": 6,
+        "clause_flags": 10,
+        "ladder_ancillas": 1,
+        "padding_for_diffusion": 0,
+        "phase_kickback_output": 1,
+        "total": 18
+      },
+      "gates_per_iteration": {
+        "count_ops": {
+          "x": 104,
+          "ccx": 62,
+          "cx": 2,
+          "h": 14
+        },
+        "n_gates": 182,
+        "n_two_qubit": 64,
+        "depth": 112,
+        "n_ccx": 62,
+        "t_count_estimate": 434
+      },
+      "classical": {
+        "M": 3,
+        "brute_force_time_s": 9.374998626299202e-05,
+        "brute_force_evals": 64,
+        "dpll_sat": true,
+        "dpll_clause_evaluations": 41,
+        "dpll_time_s": 2.0415987819433212e-05,
+        "pysat_sat": true,
+        "pysat_time_s": 7.945799734443426e-05,
+        "pysat_decisions_plus_conflicts": 3,
+        "agree": true
+      },
+      "M": 3,
+      "k_opt": 3,
+      "theta": 0.2182345143674596,
+      "bbht_analytic": {
+        "mean_oracle_calls": 2.2275,
+        "median_oracle_calls": 2.0,
+        "success_rate": 1.0,
+        "reps": 400,
+        "sqrt_bound": 3.6275987284684352
+      },
+      "grover_oracle_calls_known_M": 3,
+      "grover_clause_evaluations_at_k_opt": 60,
+      "classical_expected_random_guesses": 21.333333333333332,
+      "simulated": true,
+      "sweep": {
+        "full_sweep": true,
+        "k": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "p_success_measured": [
+          0.046875,
+          0.3707885742187499,
+          0.7870681285858151,
+          0.998138825409114,
+          0.8531180962563667,
+          0.455673102982857
+        ],
+        "p_success_theory": [
+          0.04687499999999999,
+          0.37078857421875,
+          0.7870681285858153,
+          0.9981388254091145,
+          0.8531180962563668,
+          0.4556731029828572
+        ],
+        "max_abs_theory_deviation": 4.440892098500626e-16,
+        "statevector_time_s": 2.11
+      },
+      "p_success_at_k_opt": 0.998138825409114,
+      "shots": 1024,
+      "p_success_sampled": 0.9951171875,
+      "bbht_circuit": {
+        "found": true,
+        "oracle_calls": 6,
+        "trials": 8,
+        "time_s": 0.94
+      }
+    },
+    {
+      "name": "n6_seed1",
+      "seed": 1,
+      "n_vars": 6,
+      "n_clauses": 8,
+      "max_clause_len": 2,
+      "clause_types": {
+        "at_least_one": 4,
+        "at_most_one": 2,
+        "dependency": 2,
+        "conflict": 0,
+        "other": 0
+      },
+      "qubits": {
+        "vars": 6,
+        "clause_flags": 8,
+        "ladder_ancillas": 0,
+        "padding_for_diffusion": 0,
+        "phase_kickback_output": 1,
+        "total": 15
+      },
+      "gates_per_iteration": {
+        "count_ops": {
+          "x": 96,
+          "cx": 6,
+          "ccx": 42,
+          "h": 14
+        },
+        "n_gates": 158,
+        "n_two_qubit": 48,
+        "depth": 82,
+        "n_ccx": 42,
+        "t_count_estimate": 294
+      },
+      "classical": {
+        "M": 2,
+        "brute_force_time_s": 5.25419891346246e-05,
+        "brute_force_evals": 64,
+        "dpll_sat": true,
+        "dpll_clause_evaluations": 41,
+        "dpll_time_s": 1.9291008356958628e-05,
+        "pysat_sat": true,
+        "pysat_time_s": 5.066700396127999e-05,
+        "pysat_decisions_plus_conflicts": 3,
+        "agree": true
+      },
+      "M": 2,
+      "k_opt": 4,
+      "theta": 0.17771060084511175,
+      "bbht_analytic": {
+        "mean_oracle_calls": 3.02,
+        "median_oracle_calls": 2.0,
+        "success_rate": 1.0,
+        "reps": 400,
+        "sqrt_bound": 4.442882938158366
+      },
+      "grover_oracle_calls_known_M": 4,
+      "grover_clause_evaluations_at_k_opt": 64,
+      "classical_expected_random_guesses": 32.0,
+      "simulated": true,
+      "sweep": {
+        "full_sweep": true,
+        "k": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "p_success_measured": [
+          0.03124999999999999,
+          0.2583007812499999,
+          0.6024246215820309,
+          0.8969365358352654,
+          0.9991823155432931,
+          0.8596366611600383,
+          0.5458919990273897
+        ],
+        "p_success_theory": [
+          0.03125000000000001,
+          0.2583007812500001,
+          0.6024246215820311,
+          0.8969365358352662,
+          0.9991823155432941,
+          0.8596366611600388,
+          0.5458919990273896
+        ],
+        "max_abs_theory_deviation": 9.992007221626409e-16,
+        "statevector_time_s": 0.42
+      },
+      "p_success_at_k_opt": 0.9991823155432931,
+      "shots": 1024,
+      "p_success_sampled": 0.9990234375,
+      "bbht_circuit": {
+        "found": true,
+        "oracle_calls": 1,
+        "trials": 5,
+        "time_s": 0.02
+      }
+    },
+    {
+      "name": "n6_seed2",
+      "seed": 2,
+      "n_vars": 6,
+      "n_clauses": 8,
+      "max_clause_len": 2,
+      "clause_types": {
+        "at_least_one": 4,
+        "at_most_one": 2,
+        "dependency": 2,
+        "conflict": 0,
+        "other": 0
+      },
+      "qubits": {
+        "vars": 6,
+        "clause_flags": 8,
+        "ladder_ancillas": 0,
+        "padding_for_diffusion": 0,
+        "phase_kickback_output": 1,
+        "total": 15
+      },
+      "gates_per_iteration": {
+        "count_ops": {
+          "x": 96,
+          "cx": 4,
+          "ccx": 44,
+          "h": 14
+        },
+        "n_gates": 158,
+        "n_two_qubit": 48,
+        "depth": 86,
+        "n_ccx": 44,
+        "t_count_estimate": 308
+      },
+      "classical": {
+        "M": 2,
+        "brute_force_time_s": 6.104199565015733e-05,
+        "brute_force_evals": 64,
+        "dpll_sat": true,
+        "dpll_clause_evaluations": 49,
+        "dpll_time_s": 2.129099448211491e-05,
+        "pysat_sat": true,
+        "pysat_time_s": 6.329201278276742e-05,
+        "pysat_decisions_plus_conflicts": 3,
+        "agree": true
+      },
+      "M": 2,
+      "k_opt": 4,
+      "theta": 0.17771060084511175,
+      "bbht_analytic": {
+        "mean_oracle_calls": 3.1275,
+        "median_oracle_calls": 2.0,
+        "success_rate": 1.0,
+        "reps": 400,
+        "sqrt_bound": 4.442882938158366
+      },
+      "grover_oracle_calls_known_M": 4,
+      "grover_clause_evaluations_at_k_opt": 64,
+      "classical_expected_random_guesses": 32.0,
+      "simulated": true,
+      "sweep": {
+        "full_sweep": true,
+        "k": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "p_success_measured": [
+          0.03124999999999999,
+          0.2583007812499999,
+          0.6024246215820309,
+          0.8969365358352658,
+          0.9991823155432941,
+          0.859636661160039,
+          0.5458919990273904
+        ],
+        "p_success_theory": [
+          0.03125000000000001,
+          0.2583007812500001,
+          0.6024246215820311,
+          0.8969365358352662,
+          0.9991823155432941,
+          0.8596366611600388,
+          0.5458919990273896
+        ],
+        "max_abs_theory_deviation": 7.771561172376096e-16,
+        "statevector_time_s": 0.53
+      },
+      "p_success_at_k_opt": 0.9991823155432941,
+      "shots": 1024,
+      "p_success_sampled": 0.998046875,
+      "bbht_circuit": {
+        "found": true,
+        "oracle_calls": 2,
+        "trials": 6,
+        "time_s": 0.04
+      }
+    },
+    {
+      "name": "n6_seed3",
+      "seed": 3,
+      "n_vars": 6,
+      "n_clauses": 8,
+      "max_clause_len": 2,
+      "clause_types": {
+        "at_least_one": 4,
+        "at_most_one": 2,
+        "dependency": 2,
+        "conflict": 0,
+        "other": 0
+      },
+      "qubits": {
+        "vars": 6,
+        "clause_flags": 8,
+        "ladder_ancillas": 0,
+        "padding_for_diffusion": 0,
+        "phase_kickback_output": 1,
+        "total": 15
+      },
+      "gates_per_iteration": {
+        "count_ops": {
+          "x": 92,
+          "ccx": 42,
+          "cx": 6,
+          "h": 14
+        },
+        "n_gates": 154,
+        "n_two_qubit": 48,
+        "depth": 84,
+        "n_ccx": 42,
+        "t_count_estimate": 294
+      },
+      "classical": {
+        "M": 2,
+        "brute_force_time_s": 8.666599751450121e-05,
+        "brute_force_evals": 64,
+        "dpll_sat": true,
+        "dpll_clause_evaluations": 41,
+        "dpll_time_s": 1.9708008039742708e-05,
+        "pysat_sat": true,
+        "pysat_time_s": 6.53750030323863e-05,
+        "pysat_decisions_plus_conflicts": 3,
+        "agree": true
+      },
+      "M": 2,
+      "k_opt": 4,
+      "theta": 0.17771060084511175,
+      "bbht_analytic": {
+        "mean_oracle_calls": 3.3325,
+        "median_oracle_calls": 3.0,
+        "success_rate": 1.0,
+        "reps": 400,
+        "sqrt_bound": 4.442882938158366
+      },
+      "grover_oracle_calls_known_M": 4,
+      "grover_clause_evaluations_at_k_opt": 64,
+      "classical_expected_random_guesses": 32.0,
+      "simulated": true,
+      "sweep": {
+        "full_sweep": true,
+        "k": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "p_success_measured": [
+          0.03124999999999999,
+          0.25830078124999983,
+          0.602424621582031,
+          0.8969365358352659,
+          0.999182315543294,
+          0.859636661160039,
+          0.5458919990273903
+        ],
+        "p_success_theory": [
+          0.03125000000000001,
+          0.2583007812500001,
+          0.6024246215820311,
+          0.8969365358352662,
+          0.9991823155432941,
+          0.8596366611600388,
+          0.5458919990273896
+        ],
+        "max_abs_theory_deviation": 6.661338147750939e-16,
+        "statevector_time_s": 0.57
+      },
+      "p_success_at_k_opt": 0.999182315543294,
+      "shots": 1024,
+      "p_success_sampled": 0.9990234375,
+      "bbht_circuit": {
+        "found": true,
+        "oracle_calls": 5,
+        "trials": 8,
+        "time_s": 0.11
+      }
+    },
+    {
+      "name": "n6_seed4",
+      "seed": 4,
+      "n_vars": 6,
+      "n_clauses": 8,
+      "max_clause_len": 2,
+      "clause_types": {
+        "at_least_one": 4,
+        "at_most_one": 2,
+        "dependency": 2,
+        "conflict": 0,
+        "other": 0
+      },
+      "qubits": {
+        "vars": 6,
+        "clause_flags": 8,
+        "ladder_ancillas": 0,
+        "padding_for_diffusion": 0,
+        "phase_kickback_output": 1,
+        "total": 15
+      },
+      "gates_per_iteration": {
+        "count_ops": {
+          "x": 96,
+          "cx": 4,
+          "ccx": 44,
+          "h": 14
+        },
+        "n_gates": 158,
+        "n_two_qubit": 48,
+        "depth": 86,
+        "n_ccx": 44,
+        "t_count_estimate": 308
+      },
+      "classical": {
+        "M": 2,
+        "brute_force_time_s": 6.245801341719925e-05,
+        "brute_force_evals": 64,
+        "dpll_sat": true,
+        "dpll_clause_evaluations": 33,
+        "dpll_time_s": 1.6416975995525718e-05,
+        "pysat_sat": true,
+        "pysat_time_s": 5.43750065844506e-05,
+        "pysat_decisions_plus_conflicts": 3,
+        "agree": true
+      },
+      "M": 2,
+      "k_opt": 4,
+      "theta": 0.17771060084511175,
+      "bbht_analytic": {
+        "mean_oracle_calls": 3.3025,
+        "median_oracle_calls": 3.0,
+        "success_rate": 1.0,
+        "reps": 400,
+        "sqrt_bound": 4.442882938158366
+      },
+      "grover_oracle_calls_known_M": 4,
+      "grover_clause_evaluations_at_k_opt": 64,
+      "classical_expected_random_guesses": 32.0,
+      "simulated": true,
+      "sweep": {
+        "full_sweep": true,
+        "k": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "p_success_measured": [
+          0.03124999999999999,
+          0.2583007812499999,
+          0.602424621582031,
+          0.8969365358352657,
+          0.9991823155432935,
+          0.8596366611600387,
+          0.54589199902739
+        ],
+        "p_success_theory": [
+          0.03125000000000001,
+          0.2583007812500001,
+          0.6024246215820311,
+          0.8969365358352662,
+          0.9991823155432941,
+          0.8596366611600388,
+          0.5458919990273896
+        ],
+        "max_abs_theory_deviation": 5.551115123125783e-16,
+        "statevector_time_s": 0.41
+      },
+      "p_success_at_k_opt": 0.9991823155432935,
+      "shots": 1024,
+      "p_success_sampled": 0.998046875,
+      "bbht_circuit": {
+        "found": true,
+        "oracle_calls": 4,
+        "trials": 10,
+        "time_s": 0.09
+      }
+    },
+    {
+      "name": "n8_seed0",
+      "seed": 0,
+      "n_vars": 8,
+      "n_clauses": 13,
+      "max_clause_len": 3,
+      "clause_types": {
+        "at_least_one": 4,
+        "at_most_one": 5,
+        "dependency": 3,
+        "conflict": 1,
+        "other": 0
+      },
+      "qubits": {
+        "vars": 8,
+        "clause_flags": 13,
+        "ladder_ancillas": 1,
+        "padding_for_diffusion": 0,
+        "phase_kickback_output": 1,
+        "total": 23
+      },
+      "gates_per_iteration": {
+        "count_ops": {
+          "x": 136,
+          "ccx": 84,
+          "cx": 2,
+          "h": 18
+        },
+        "n_gates": 240,
+        "n_two_qubit": 86,
+        "depth": 144,
+        "n_ccx": 84,
+        "t_count_estimate": 588
+      },
+      "classical": {
+        "M": 3,
+        "brute_force_time_s": 0.0003886659978888929,
+        "brute_force_evals": 256,
+        "dpll_sat": true,
+        "dpll_clause_evaluations": 79,
+        "dpll_time_s": 3.354201908223331e-05,
+        "pysat_sat": true,
+        "pysat_time_s": 0.00012854099622927606,
+        "pysat_decisions_plus_conflicts": 3,
+        "agree": true
+      },
+      "M": 3,
+      "k_opt": 7,
+      "theta": 0.10846573026975442,
+      "bbht_analytic": {
+        "mean_oracle_calls": 6.7675,
+        "median_oracle_calls": 5.0,
+        "success_rate": 1.0,
+        "reps": 400,
+        "sqrt_bound": 7.2551974569368705
+      },
+      "grover_oracle_calls_known_M": 7,
+      "grover_clause_evaluations_at_k_opt": 182,
+      "classical_expected_random_guesses": 85.33333333333333,
+      "simulated": true,
+      "sweep": {
+        "full_sweep": true,
+        "k": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "p_success_measured": [
+          0.01171875,
+          0.10219860076904297,
+          0.2663921385537833,
+          0.4738738518360035,
+          0.6861968118116987,
+          0.8640169934267787,
+          0.9743838308009102,
+          0.9968460471843457,
+          0.9272413324611116,
+          0.7784676305948149
+        ],
+        "p_success_theory": [
+          0.011718749999999998,
+          0.10219860076904294,
+          0.2663921385537833,
+          0.47387385183600367,
+          0.686196811811699,
+          0.8640169934267792,
+          0.9743838308009107,
+          0.9968460471843464,
+          0.9272413324611121,
+          0.7784676305948156
+        ],
+        "max_abs_theory_deviation": 7.771561172376096e-16,
+        "statevector_time_s": 69.99
+      },
+      "p_success_at_k_opt": 0.9968460471843457,
+      "shots": 1024,
+      "p_success_sampled": 0.9921875
+    },
+    {
+      "name": "n8_seed1",
+      "seed": 1,
+      "n_vars": 8,
+      "n_clauses": 11,
+      "max_clause_len": 2,
+      "clause_types": {
+        "at_least_one": 5,
+        "at_most_one": 3,
+        "dependency": 2,
+        "conflict": 1,
+        "other": 0
+      },
+      "qubits": {
+        "vars": 8,
+        "clause_flags": 11,
+        "ladder_ancillas": 0,
+        "padding_for_diffusion": 0,
+        "phase_kickback_output": 1,
+        "total": 20
+      },
+      "gates_per_iteration": {
+        "count_ops": {
+          "x": 124,
+          "ccx": 64,
+          "cx": 6,
+          "h": 18
+        },
+        "n_gates": 212,
+        "n_two_qubit": 70,
+        "depth": 120,
+        "n_ccx": 64,
+        "t_count_estimate": 448
+      },
+      "classical": {
+        "M": 2,
+        "brute_force_time_s": 0.0003192919830325991,
+        "brute_force_evals": 256,
+        "dpll_sat": true,
+        "dpll_clause_evaluations": 67,
+        "dpll_time_s": 2.895898069255054e-05,
+        "pysat_sat": true,
+        "pysat_time_s": 0.00033412501215934753,
+        "pysat_decisions_plus_conflicts": 3,
+        "agree": true
+      },
+      "M": 2,
+      "k_opt": 8,
+      "theta": 0.08850384314401546,
+      "bbht_analytic": {
+        "mean_oracle_calls": 8.31,
+        "median_oracle_calls": 7.0,
+        "success_rate": 1.0,
+        "reps": 400,
+        "sqrt_bound": 8.885765876316732
+      },
+      "grover_oracle_calls_known_M": 8,
+      "grover_clause_evaluations_at_k_opt": 176,
+      "classical_expected_random_guesses": 128.0,
+      "simulated": true,
+      "sweep": {
+        "full_sweep": true,
+        "k": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "p_success_measured": [
+          0.007812499999999997,
+          0.0688552856445312,
+          0.18337012082338316,
+          0.3371544820329288,
+          0.5111355041622185,
+          0.6837354627870145,
+          0.8335479177263114,
+          0.9419926133382239,
+          0.9956198656943216,
+          0.9877786386137211,
+          0.919441428033177
+        ],
+        "p_success_theory": [
+          0.007812500000000002,
+          0.06885528564453122,
+          0.18337012082338336,
+          0.3371544820329291,
+          0.5111355041622191,
+          0.6837354627870149,
+          0.8335479177263119,
+          0.9419926133382247,
+          0.9956198656943223,
+          0.9877786386137216,
+          0.9194414280331772
+        ],
+        "max_abs_theory_deviation": 7.771561172376096e-16,
+        "statevector_time_s": 16.94
+      },
+      "p_success_at_k_opt": 0.9956198656943216,
+      "shots": 1024,
+      "p_success_sampled": 0.9931640625,
+      "bbht_circuit": {
+        "found": true,
+        "oracle_calls": 14,
+        "trials": 11,
+        "time_s": 2.61
+      }
+    },
+    {
+      "name": "n8_seed2",
+      "seed": 2,
+      "n_vars": 8,
+      "n_clauses": 11,
+      "max_clause_len": 2,
+      "clause_types": {
+        "at_least_one": 5,
+        "at_most_one": 3,
+        "dependency": 2,
+        "conflict": 1,
+        "other": 0
+      },
+      "qubits": {
+        "vars": 8,
+        "clause_flags": 11,
+        "ladder_ancillas": 0,
+        "padding_for_diffusion": 0,
+        "phase_kickback_output": 1,
+        "total": 20
+      },
+      "gates_per_iteration": {
+        "count_ops": {
+          "x": 132,
+          "cx": 6,
+          "ccx": 64,
+          "h": 18
+        },
+        "n_gates": 220,
+        "n_two_qubit": 70,
+        "depth": 122,
+        "n_ccx": 64,
+        "t_count_estimate": 448
+      },
+      "classical": {
+        "M": 2,
+        "brute_force_time_s": 0.0002493330102879554,
+        "brute_force_evals": 256,
+        "dpll_sat": true,
+        "dpll_clause_evaluations": 56,
+        "dpll_time_s": 2.7583999326452613e-05,
+        "pysat_sat": true,
+        "pysat_time_s": 0.00020808298722840846,
+        "pysat_decisions_plus_conflicts": 4,
+        "agree": true
+      },
+      "M": 2,
+      "k_opt": 8,
+      "theta": 0.08850384314401546,
+      "bbht_analytic": {
+        "mean_oracle_calls": 8.485,
+        "median_oracle_calls": 7.0,
+        "success_rate": 1.0,
+        "reps": 400,
+        "sqrt_bound": 8.885765876316732
+      },
+      "grover_oracle_calls_known_M": 8,
+      "grover_clause_evaluations_at_k_opt": 176,
+      "classical_expected_random_guesses": 128.0,
+      "simulated": true,
+      "sweep": {
+        "full_sweep": true,
+        "k": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "p_success_measured": [
+          0.007812499999999997,
+          0.0688552856445312,
+          0.18337012082338322,
+          0.33715448203292886,
+          0.5111355041622185,
+          0.6837354627870142,
+          0.8335479177263112,
+          0.9419926133382236,
+          0.9956198656943209,
+          0.9877786386137204,
+          0.919441428033176
+        ],
+        "p_success_theory": [
+          0.007812500000000002,
+          0.06885528564453122,
+          0.18337012082338336,
+          0.3371544820329291,
+          0.5111355041622191,
+          0.6837354627870149,
+          0.8335479177263119,
+          0.9419926133382247,
+          0.9956198656943223,
+          0.9877786386137216,
+          0.9194414280331772
+        ],
+        "max_abs_theory_deviation": 1.3322676295501878e-15,
+        "statevector_time_s": 17.18
+      },
+      "p_success_at_k_opt": 0.9956198656943209,
+      "shots": 1024,
+      "p_success_sampled": 0.9912109375,
+      "bbht_circuit": {
+        "found": true,
+        "oracle_calls": 2,
+        "trials": 6,
+        "time_s": 1.14
+      }
+    },
+    {
+      "name": "n8_seed3",
+      "seed": 3,
+      "n_vars": 8,
+      "n_clauses": 11,
+      "max_clause_len": 2,
+      "clause_types": {
+        "at_least_one": 5,
+        "at_most_one": 3,
+        "dependency": 2,
+        "conflict": 1,
+        "other": 0
+      },
+      "qubits": {
+        "vars": 8,
+        "clause_flags": 11,
+        "ladder_ancillas": 0,
+        "padding_for_diffusion": 0,
+        "phase_kickback_output": 1,
+        "total": 20
+      },
+      "gates_per_iteration": {
+        "count_ops": {
+          "x": 124,
+          "ccx": 64,
+          "cx": 6,
+          "h": 18
+        },
+        "n_gates": 212,
+        "n_two_qubit": 70,
+        "depth": 120,
+        "n_ccx": 64,
+        "t_count_estimate": 448
+      },
+      "classical": {
+        "M": 2,
+        "brute_force_time_s": 0.0014093749923631549,
+        "brute_force_evals": 256,
+        "dpll_sat": true,
+        "dpll_clause_evaluations": 67,
+        "dpll_time_s": 7.9624995123595e-05,
+        "pysat_sat": true,
+        "pysat_time_s": 0.0006587090028915554,
+        "pysat_decisions_plus_conflicts": 3,
+        "agree": true
+      },
+      "M": 2,
+      "k_opt": 8,
+      "theta": 0.08850384314401546,
+      "bbht_analytic": {
+        "mean_oracle_calls": 9.165,
+        "median_oracle_calls": 8.0,
+        "success_rate": 1.0,
+        "reps": 400,
+        "sqrt_bound": 8.885765876316732
+      },
+      "grover_oracle_calls_known_M": 8,
+      "grover_clause_evaluations_at_k_opt": 176,
+      "classical_expected_random_guesses": 128.0,
+      "simulated": true,
+      "sweep": {
+        "full_sweep": true,
+        "k": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "p_success_measured": [
+          0.007812499999999997,
+          0.0688552856445312,
+          0.18337012082338322,
+          0.33715448203292886,
+          0.5111355041622188,
+          0.6837354627870147,
+          0.8335479177263116,
+          0.9419926133382244,
+          0.9956198656943219,
+          0.9877786386137217,
+          0.9194414280331772
+        ],
+        "p_success_theory": [
+          0.007812500000000002,
+          0.06885528564453122,
+          0.18337012082338336,
+          0.3371544820329291,
+          0.5111355041622191,
+          0.6837354627870149,
+          0.8335479177263119,
+          0.9419926133382247,
+          0.9956198656943223,
+          0.9877786386137216,
+          0.9194414280331772
+        ],
+        "max_abs_theory_deviation": 3.3306690738754696e-16,
+        "statevector_time_s": 18.36
+      },
+      "p_success_at_k_opt": 0.9956198656943219,
+      "shots": 1024,
+      "p_success_sampled": 0.9912109375,
+      "bbht_circuit": {
+        "found": true,
+        "oracle_calls": 28,
+        "trials": 13,
+        "time_s": 9.06
+      }
+    },
+    {
+      "name": "n8_seed4",
+      "seed": 4,
+      "n_vars": 8,
+      "n_clauses": 11,
+      "max_clause_len": 2,
+      "clause_types": {
+        "at_least_one": 5,
+        "at_most_one": 3,
+        "dependency": 2,
+        "conflict": 1,
+        "other": 0
+      },
+      "qubits": {
+        "vars": 8,
+        "clause_flags": 11,
+        "ladder_ancillas": 0,
+        "padding_for_diffusion": 0,
+        "phase_kickback_output": 1,
+        "total": 20
+      },
+      "gates_per_iteration": {
+        "count_ops": {
+          "x": 128,
+          "cx": 4,
+          "ccx": 66,
+          "h": 18
+        },
+        "n_gates": 216,
+        "n_two_qubit": 70,
+        "depth": 122,
+        "n_ccx": 66,
+        "t_count_estimate": 462
+      },
+      "classical": {
+        "M": 2,
+        "brute_force_time_s": 0.00025116599863395095,
+        "brute_force_evals": 256,
+        "dpll_sat": true,
+        "dpll_clause_evaluations": 67,
+        "dpll_time_s": 2.924998989328742e-05,
+        "pysat_sat": true,
+        "pysat_time_s": 0.0002522919967304915,
+        "pysat_decisions_plus_conflicts": 3,
+        "agree": true
+      },
+      "M": 2,
+      "k_opt": 8,
+      "theta": 0.08850384314401546,
+      "bbht_analytic": {
+        "mean_oracle_calls": 9.61,
+        "median_oracle_calls": 8.0,
+        "success_rate": 1.0,
+        "reps": 400,
+        "sqrt_bound": 8.885765876316732
+      },
+      "grover_oracle_calls_known_M": 8,
+      "grover_clause_evaluations_at_k_opt": 176,
+      "classical_expected_random_guesses": 128.0,
+      "simulated": true,
+      "sweep": {
+        "full_sweep": true,
+        "k": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "p_success_measured": [
+          0.007812499999999997,
+          0.0688552856445312,
+          0.18337012082338316,
+          0.3371544820329287,
+          0.5111355041622183,
+          0.6837354627870142,
+          0.8335479177263113,
+          0.9419926133382235,
+          0.9956198656943211,
+          0.9877786386137207,
+          0.9194414280331764
+        ],
+        "p_success_theory": [
+          0.007812500000000002,
+          0.06885528564453122,
+          0.18337012082338336,
+          0.3371544820329291,
+          0.5111355041622191,
+          0.6837354627870149,
+          0.8335479177263119,
+          0.9419926133382247,
+          0.9956198656943223,
+          0.9877786386137216,
+          0.9194414280331772
+        ],
+        "max_abs_theory_deviation": 1.2212453270876722e-15,
+        "statevector_time_s": 16.87
+      },
+      "p_success_at_k_opt": 0.9956198656943211,
+      "shots": 1024,
+      "p_success_sampled": 0.9912109375,
+      "bbht_circuit": {
+        "found": true,
+        "oracle_calls": 12,
+        "trials": 11,
+        "time_s": 3.73
+      }
+    },
+    {
+      "name": "n10_seed0",
+      "seed": 0,
+      "n_vars": 10,
+      "n_clauses": 12,
+      "max_clause_len": 2,
+      "clause_types": {
+        "at_least_one": 6,
+        "at_most_one": 4,
+        "dependency": 2,
+        "conflict": 0,
+        "other": 0
+      },
+      "qubits": {
+        "vars": 10,
+        "clause_flags": 12,
+        "ladder_ancillas": 0,
+        "padding_for_diffusion": 0,
+        "phase_kickback_output": 1,
+        "total": 23
+      },
+      "gates_per_iteration": {
+        "count_ops": {
+          "x": 152,
+          "cx": 6,
+          "ccx": 74,
+          "h": 22
+        },
+        "n_gates": 254,
+        "n_two_qubit": 80,
+        "depth": 138,
+        "n_ccx": 74,
+        "t_count_estimate": 518
+      },
+      "classical": {
+        "M": 8,
+        "brute_force_time_s": 0.0008940410043578595,
+        "brute_force_evals": 1024,
+        "dpll_sat": true,
+        "dpll_clause_evaluations": 142,
+        "dpll_time_s": 5.77080063521862e-05,
+        "pysat_sat": true,
+        "pysat_time_s": 0.0002690000110305846,
+        "pysat_decisions_plus_conflicts": 5,
+        "agree": true
+      },
+      "M": 8,
+      "k_opt": 8,
+      "theta": 0.08850384314401546,
+      "bbht_analytic": {
+        "mean_oracle_calls": 9.39,
+        "median_oracle_calls": 8.0,
+        "success_rate": 1.0,
+        "reps": 400,
+        "sqrt_bound": 8.885765876316732
+      },
+      "grover_oracle_calls_known_M": 8,
+      "grover_clause_evaluations_at_k_opt": 192,
+      "classical_expected_random_guesses": 128.0,
+      "simulated": true,
+      "sweep": {
+        "full_sweep": true,
+        "k": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "p_success_measured": [
+          0.007812499999999998,
+          0.0688552856445312,
+          0.18337012082338322,
+          0.33715448203292886,
+          0.5111355041622185,
+          0.6837354627870142,
+          0.833547917726311,
+          0.9419926133382237,
+          0.995619865694321,
+          0.9877786386137207,
+          0.9194414280331762
+        ],
+        "p_success_theory": [
+          0.007812500000000002,
+          0.06885528564453122,
+          0.18337012082338336,
+          0.3371544820329291,
+          0.5111355041622191,
+          0.6837354627870149,
+          0.8335479177263119,
+          0.9419926133382247,
+          0.9956198656943223,
+          0.9877786386137216,
+          0.9194414280331772
+        ],
+        "max_abs_theory_deviation": 1.2212453270876722e-15,
+        "statevector_time_s": 83.17
+      },
+      "p_success_at_k_opt": 0.995619865694321,
+      "shots": 1024,
+      "p_success_sampled": 0.9892578125
+    },
+    {
+      "name": "n10_seed1",
+      "seed": 1,
+      "n_vars": 10,
+      "n_clauses": 12,
+      "max_clause_len": 2,
+      "clause_types": {
+        "at_least_one": 6,
+        "at_most_one": 4,
+        "dependency": 2,
+        "conflict": 0,
+        "other": 0
+      },
+      "qubits": {
+        "vars": 10,
+        "clause_flags": 12,
+        "ladder_ancillas": 0,
+        "padding_for_diffusion": 0,
+        "phase_kickback_output": 1,
+        "total": 23
+      },
+      "gates_per_iteration": {
+        "count_ops": {
+          "x": 156,
+          "cx": 6,
+          "ccx": 74,
+          "h": 22
+        },
+        "n_gates": 258,
+        "n_two_qubit": 80,
+        "depth": 138,
+        "n_ccx": 74,
+        "t_count_estimate": 518
+      },
+      "classical": {
+        "M": 8,
+        "brute_force_time_s": 0.0008887499861884862,
+        "brute_force_evals": 1024,
+        "dpll_sat": true,
+        "dpll_clause_evaluations": 121,
+        "dpll_time_s": 5.6958990171551704e-05,
+        "pysat_sat": true,
+        "pysat_time_s": 0.0003035420086234808,
+        "pysat_decisions_plus_conflicts": 5,
+        "agree": true
+      },
+      "M": 8,
+      "k_opt": 8,
+      "theta": 0.08850384314401546,
+      "bbht_analytic": {
+        "mean_oracle_calls": 8.29,
+        "median_oracle_calls": 7.0,
+        "success_rate": 1.0,
+        "reps": 400,
+        "sqrt_bound": 8.885765876316732
+      },
+      "grover_oracle_calls_known_M": 8,
+      "grover_clause_evaluations_at_k_opt": 192,
+      "classical_expected_random_guesses": 128.0,
+      "simulated": true,
+      "sweep": {
+        "full_sweep": true,
+        "k": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "p_success_measured": [
+          0.007812499999999998,
+          0.0688552856445312,
+          0.18337012082338322,
+          0.3371544820329288,
+          0.5111355041622185,
+          0.6837354627870145,
+          0.8335479177263113,
+          0.9419926133382238,
+          0.9956198656943211,
+          0.9877786386137206,
+          0.9194414280331763
+        ],
+        "p_success_theory": [
+          0.007812500000000002,
+          0.06885528564453122,
+          0.18337012082338336,
+          0.3371544820329291,
+          0.5111355041622191,
+          0.6837354627870149,
+          0.8335479177263119,
+          0.9419926133382247,
+          0.9956198656943223,
+          0.9877786386137216,
+          0.9194414280331772
+        ],
+        "max_abs_theory_deviation": 1.1102230246251565e-15,
+        "statevector_time_s": 76.62
+      },
+      "p_success_at_k_opt": 0.9956198656943211,
+      "shots": 1024,
+      "p_success_sampled": 0.9892578125
+    },
+    {
+      "name": "n10_seed2",
+      "seed": 2,
+      "n_vars": 10,
+      "n_clauses": 12,
+      "max_clause_len": 2,
+      "clause_types": {
+        "at_least_one": 6,
+        "at_most_one": 4,
+        "dependency": 2,
+        "conflict": 0,
+        "other": 0
+      },
+      "qubits": {
+        "vars": 10,
+        "clause_flags": 12,
+        "ladder_ancillas": 0,
+        "padding_for_diffusion": 0,
+        "phase_kickback_output": 1,
+        "total": 23
+      },
+      "gates_per_iteration": {
+        "count_ops": {
+          "x": 152,
+          "cx": 6,
+          "ccx": 74,
+          "h": 22
+        },
+        "n_gates": 254,
+        "n_two_qubit": 80,
+        "depth": 138,
+        "n_ccx": 74,
+        "t_count_estimate": 518
+      },
+      "classical": {
+        "M": 8,
+        "brute_force_time_s": 0.0009880419820547104,
+        "brute_force_evals": 1024,
+        "dpll_sat": true,
+        "dpll_clause_evaluations": 121,
+        "dpll_time_s": 5.4541975259780884e-05,
+        "pysat_sat": true,
+        "pysat_time_s": 0.0002501669805496931,
+        "pysat_decisions_plus_conflicts": 5,
+        "agree": true
+      },
+      "M": 8,
+      "k_opt": 8,
+      "theta": 0.08850384314401546,
+      "bbht_analytic": {
+        "mean_oracle_calls": 8.7325,
+        "median_oracle_calls": 7.0,
+        "success_rate": 1.0,
+        "reps": 400,
+        "sqrt_bound": 8.885765876316732
+      },
+      "grover_oracle_calls_known_M": 8,
+      "grover_clause_evaluations_at_k_opt": 192,
+      "classical_expected_random_guesses": 128.0,
+      "simulated": true,
+      "sweep": {
+        "full_sweep": false,
+        "k": [
+          8
+        ],
+        "p_success_measured": [
+          0.995619865694321
+        ],
+        "p_success_theory": [
+          0.9956198656943223
+        ],
+        "max_abs_theory_deviation": 1.2212453270876722e-15,
+        "statevector_time_s": 9.17
+      },
+      "p_success_at_k_opt": 0.995619865694321,
+      "shots": 1024,
+      "p_success_sampled": 0.9892578125
+    },
+    {
+      "name": "n10_seed3",
+      "seed": 3,
+      "n_vars": 10,
+      "n_clauses": 12,
+      "max_clause_len": 2,
+      "clause_types": {
+        "at_least_one": 6,
+        "at_most_one": 4,
+        "dependency": 2,
+        "conflict": 0,
+        "other": 0
+      },
+      "qubits": {
+        "vars": 10,
+        "clause_flags": 12,
+        "ladder_ancillas": 0,
+        "padding_for_diffusion": 0,
+        "phase_kickback_output": 1,
+        "total": 23
+      },
+      "gates_per_iteration": {
+        "count_ops": {
+          "x": 152,
+          "ccx": 72,
+          "cx": 8,
+          "h": 22
+        },
+        "n_gates": 254,
+        "n_two_qubit": 80,
+        "depth": 140,
+        "n_ccx": 72,
+        "t_count_estimate": 504
+      },
+      "classical": {
+        "M": 8,
+        "brute_force_time_s": 0.0012052090023644269,
+        "brute_force_evals": 1024,
+        "dpll_sat": true,
+        "dpll_clause_evaluations": 121,
+        "dpll_time_s": 4.7583976993337274e-05,
+        "pysat_sat": true,
+        "pysat_time_s": 0.0002059590187855065,
+        "pysat_decisions_plus_conflicts": 5,
+        "agree": true
+      },
+      "M": 8,
+      "k_opt": 8,
+      "theta": 0.08850384314401546,
+      "bbht_analytic": {
+        "mean_oracle_calls": 9.4575,
+        "median_oracle_calls": 8.0,
+        "success_rate": 1.0,
+        "reps": 400,
+        "sqrt_bound": 8.885765876316732
+      },
+      "grover_oracle_calls_known_M": 8,
+      "grover_clause_evaluations_at_k_opt": 192,
+      "classical_expected_random_guesses": 128.0,
+      "simulated": true,
+      "sweep": {
+        "full_sweep": false,
+        "k": [
+          8
+        ],
+        "p_success_measured": [
+          0.9956198656943211
+        ],
+        "p_success_theory": [
+          0.9956198656943223
+        ],
+        "max_abs_theory_deviation": 1.1102230246251565e-15,
+        "statevector_time_s": 9.56
+      },
+      "p_success_at_k_opt": 0.9956198656943211,
+      "shots": 1024,
+      "p_success_sampled": 0.9912109375
+    },
+    {
+      "name": "n10_seed4",
+      "seed": 4,
+      "n_vars": 10,
+      "n_clauses": 12,
+      "max_clause_len": 2,
+      "clause_types": {
+        "at_least_one": 6,
+        "at_most_one": 4,
+        "dependency": 2,
+        "conflict": 0,
+        "other": 0
+      },
+      "qubits": {
+        "vars": 10,
+        "clause_flags": 12,
+        "ladder_ancillas": 0,
+        "padding_for_diffusion": 0,
+        "phase_kickback_output": 1,
+        "total": 23
+      },
+      "gates_per_iteration": {
+        "count_ops": {
+          "x": 148,
+          "ccx": 72,
+          "cx": 8,
+          "h": 22
+        },
+        "n_gates": 250,
+        "n_two_qubit": 80,
+        "depth": 136,
+        "n_ccx": 72,
+        "t_count_estimate": 504
+      },
+      "classical": {
+        "M": 8,
+        "brute_force_time_s": 0.001169833994936198,
+        "brute_force_evals": 1024,
+        "dpll_sat": true,
+        "dpll_clause_evaluations": 109,
+        "dpll_time_s": 4.1834020521491766e-05,
+        "pysat_sat": true,
+        "pysat_time_s": 0.00021058300626464188,
+        "pysat_decisions_plus_conflicts": 5,
+        "agree": true
+      },
+      "M": 8,
+      "k_opt": 8,
+      "theta": 0.08850384314401546,
+      "bbht_analytic": {
+        "mean_oracle_calls": 9.8575,
+        "median_oracle_calls": 8.0,
+        "success_rate": 1.0,
+        "reps": 400,
+        "sqrt_bound": 8.885765876316732
+      },
+      "grover_oracle_calls_known_M": 8,
+      "grover_clause_evaluations_at_k_opt": 192,
+      "classical_expected_random_guesses": 128.0,
+      "simulated": true,
+      "sweep": {
+        "full_sweep": false,
+        "k": [
+          8
+        ],
+        "p_success_measured": [
+          0.995619865694321
+        ],
+        "p_success_theory": [
+          0.9956198656943223
+        ],
+        "max_abs_theory_deviation": 1.2212453270876722e-15,
+        "statevector_time_s": 8.57
+      },
+      "p_success_at_k_opt": 0.995619865694321,
+      "shots": 1024,
+      "p_success_sampled": 0.98828125
+    },
+    {
+      "name": "n12_seed0",
+      "seed": 0,
+      "n_vars": 12,
+      "n_clauses": 15,
+      "max_clause_len": 2,
+      "clause_types": {
+        "at_least_one": 7,
+        "at_most_one": 5,
+        "dependency": 2,
+        "conflict": 1,
+        "other": 0
+      },
+      "qubits": {
+        "vars": 12,
+        "clause_flags": 15,
+        "ladder_ancillas": 0,
+        "padding_for_diffusion": 0,
+        "phase_kickback_output": 1,
+        "total": 28
+      },
+      "gates_per_iteration": {
+        "count_ops": {
+          "x": 184,
+          "ccx": 94,
+          "cx": 8,
+          "h": 26
+        },
+        "n_gates": 312,
+        "n_two_qubit": 102,
+        "depth": 176,
+        "n_ccx": 94,
+        "t_count_estimate": 658
+      },
+      "classical": {
+        "M": 8,
+        "brute_force_time_s": 0.004796499997610226,
+        "brute_force_evals": 4096,
+        "dpll_sat": true,
+        "dpll_clause_evaluations": 136,
+        "dpll_time_s": 0.0003137500025331974,
+        "pysat_sat": true,
+        "pysat_time_s": 0.0003047079953830689,
+        "pysat_decisions_plus_conflicts": 10,
+        "agree": true
+      },
+      "M": 8,
+      "k_opt": 17,
+      "theta": 0.044208572607224716,
+      "bbht_analytic": {
+        "mean_oracle_calls": 22.28,
+        "median_oracle_calls": 19.0,
+        "success_rate": 1.0,
+        "reps": 400,
+        "sqrt_bound": 17.771531752633464
+      },
+      "grover_oracle_calls_known_M": 17,
+      "grover_clause_evaluations_at_k_opt": 510,
+      "classical_expected_random_guesses": 512.0,
+      "simulated": false,
+      "skip_reason": "qubit budget 28 > cap 24"
+    },
+    {
+      "name": "n12_seed1",
+      "seed": 1,
+      "n_vars": 12,
+      "n_clauses": 15,
+      "max_clause_len": 2,
+      "clause_types": {
+        "at_least_one": 7,
+        "at_most_one": 5,
+        "dependency": 2,
+        "conflict": 1,
+        "other": 0
+      },
+      "qubits": {
+        "vars": 12,
+        "clause_flags": 15,
+        "ladder_ancillas": 0,
+        "padding_for_diffusion": 0,
+        "phase_kickback_output": 1,
+        "total": 28
+      },
+      "gates_per_iteration": {
+        "count_ops": {
+          "x": 184,
+          "cx": 6,
+          "ccx": 96,
+          "h": 26
+        },
+        "n_gates": 312,
+        "n_two_qubit": 102,
+        "depth": 176,
+        "n_ccx": 96,
+        "t_count_estimate": 672
+      },
+      "classical": {
+        "M": 8,
+        "brute_force_time_s": 0.005114750005304813,
+        "brute_force_evals": 4096,
+        "dpll_sat": true,
+        "dpll_clause_evaluations": 181,
+        "dpll_time_s": 6.858300184831023e-05,
+        "pysat_sat": true,
+        "pysat_time_s": 0.00015491701196879148,
+        "pysat_decisions_plus_conflicts": 5,
+        "agree": true
+      },
+      "M": 8,
+      "k_opt": 17,
+      "theta": 0.044208572607224716,
+      "bbht_analytic": {
+        "mean_oracle_calls": 22.7975,
+        "median_oracle_calls": 19.0,
+        "success_rate": 1.0,
+        "reps": 400,
+        "sqrt_bound": 17.771531752633464
+      },
+      "grover_oracle_calls_known_M": 17,
+      "grover_clause_evaluations_at_k_opt": 510,
+      "classical_expected_random_guesses": 512.0,
+      "simulated": false,
+      "skip_reason": "qubit budget 28 > cap 24"
+    },
+    {
+      "name": "n12_seed2",
+      "seed": 2,
+      "n_vars": 12,
+      "n_clauses": 15,
+      "max_clause_len": 2,
+      "clause_types": {
+        "at_least_one": 7,
+        "at_most_one": 5,
+        "dependency": 2,
+        "conflict": 1,
+        "other": 0
+      },
+      "qubits": {
+        "vars": 12,
+        "clause_flags": 15,
+        "ladder_ancillas": 0,
+        "padding_for_diffusion": 0,
+        "phase_kickback_output": 1,
+        "total": 28
+      },
+      "gates_per_iteration": {
+        "count_ops": {
+          "x": 188,
+          "cx": 6,
+          "ccx": 96,
+          "h": 26
+        },
+        "n_gates": 316,
+        "n_two_qubit": 102,
+        "depth": 174,
+        "n_ccx": 96,
+        "t_count_estimate": 672
+      },
+      "classical": {
+        "M": 8,
+        "brute_force_time_s": 0.004028875002404675,
+        "brute_force_evals": 4096,
+        "dpll_sat": true,
+        "dpll_clause_evaluations": 136,
+        "dpll_time_s": 5.354199674911797e-05,
+        "pysat_sat": true,
+        "pysat_time_s": 0.00011895899660885334,
+        "pysat_decisions_plus_conflicts": 6,
+        "agree": true
+      },
+      "M": 8,
+      "k_opt": 17,
+      "theta": 0.044208572607224716,
+      "bbht_analytic": {
+        "mean_oracle_calls": 21.885,
+        "median_oracle_calls": 18.0,
+        "success_rate": 1.0,
+        "reps": 400,
+        "sqrt_bound": 17.771531752633464
+      },
+      "grover_oracle_calls_known_M": 17,
+      "grover_clause_evaluations_at_k_opt": 510,
+      "classical_expected_random_guesses": 512.0,
+      "simulated": false,
+      "skip_reason": "qubit budget 28 > cap 24"
+    },
+    {
+      "name": "n12_seed3",
+      "seed": 3,
+      "n_vars": 12,
+      "n_clauses": 15,
+      "max_clause_len": 2,
+      "clause_types": {
+        "at_least_one": 7,
+        "at_most_one": 5,
+        "dependency": 2,
+        "conflict": 1,
+        "other": 0
+      },
+      "qubits": {
+        "vars": 12,
+        "clause_flags": 15,
+        "ladder_ancillas": 0,
+        "padding_for_diffusion": 0,
+        "phase_kickback_output": 1,
+        "total": 28
+      },
+      "gates_per_iteration": {
+        "count_ops": {
+          "x": 184,
+          "ccx": 94,
+          "cx": 8,
+          "h": 26
+        },
+        "n_gates": 312,
+        "n_two_qubit": 102,
+        "depth": 176,
+        "n_ccx": 94,
+        "t_count_estimate": 658
+      },
+      "classical": {
+        "M": 8,
+        "brute_force_time_s": 0.004415375005919486,
+        "brute_force_evals": 4096,
+        "dpll_sat": true,
+        "dpll_clause_evaluations": 166,
+        "dpll_time_s": 8.183301542885602e-05,
+        "pysat_sat": true,
+        "pysat_time_s": 9.02090105228126e-05,
+        "pysat_decisions_plus_conflicts": 5,
+        "agree": true
+      },
+      "M": 8,
+      "k_opt": 17,
+      "theta": 0.044208572607224716,
+      "bbht_analytic": {
+        "mean_oracle_calls": 22.0325,
+        "median_oracle_calls": 19.0,
+        "success_rate": 1.0,
+        "reps": 400,
+        "sqrt_bound": 17.771531752633464
+      },
+      "grover_oracle_calls_known_M": 17,
+      "grover_clause_evaluations_at_k_opt": 510,
+      "classical_expected_random_guesses": 512.0,
+      "simulated": false,
+      "skip_reason": "qubit budget 28 > cap 24"
+    },
+    {
+      "name": "n12_seed4",
+      "seed": 4,
+      "n_vars": 12,
+      "n_clauses": 15,
+      "max_clause_len": 2,
+      "clause_types": {
+        "at_least_one": 7,
+        "at_most_one": 5,
+        "dependency": 2,
+        "conflict": 1,
+        "other": 0
+      },
+      "qubits": {
+        "vars": 12,
+        "clause_flags": 15,
+        "ladder_ancillas": 0,
+        "padding_for_diffusion": 0,
+        "phase_kickback_output": 1,
+        "total": 28
+      },
+      "gates_per_iteration": {
+        "count_ops": {
+          "x": 180,
+          "ccx": 96,
+          "cx": 6,
+          "h": 26
+        },
+        "n_gates": 308,
+        "n_two_qubit": 102,
+        "depth": 176,
+        "n_ccx": 96,
+        "t_count_estimate": 672
+      },
+      "classical": {
+        "M": 8,
+        "brute_force_time_s": 0.005189165996853262,
+        "brute_force_evals": 4096,
+        "dpll_sat": true,
+        "dpll_clause_evaluations": 151,
+        "dpll_time_s": 6.737498915754259e-05,
+        "pysat_sat": true,
+        "pysat_time_s": 0.00010287499753758311,
+        "pysat_decisions_plus_conflicts": 5,
+        "agree": true
+      },
+      "M": 8,
+      "k_opt": 17,
+      "theta": 0.044208572607224716,
+      "bbht_analytic": {
+        "mean_oracle_calls": 23.1725,
+        "median_oracle_calls": 20.0,
+        "success_rate": 1.0,
+        "reps": 400,
+        "sqrt_bound": 17.771531752633464
+      },
+      "grover_oracle_calls_known_M": 17,
+      "grover_clause_evaluations_at_k_opt": 510,
+      "classical_expected_random_guesses": 512.0,
+      "simulated": false,
+      "skip_reason": "qubit budget 28 > cap 24"
+    }
+  ]
+}

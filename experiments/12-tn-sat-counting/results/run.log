@@ -1,0 +1,46 @@
+mobile_phone                     nf=  13 nv=  13 nc=  24 ctc=0.154 w=4 log10flops=2.36 path=5.00s contract=0.0010s log10count=1.7482 agree=True
+eshop                            nf=  21 nv=  21 nc=  37 ctc=0.095 w=4 log10flops=2.49 path=4.61s contract=0.0010s log10count=3.1875 agree=True
+gpl                              nf=  21 nv=  21 nc=  37 ctc=0.143 w=5 log10flops=2.79 path=5.01s contract=0.0010s log10count=3.1511 agree=True
+random_n20_seed0                 nf=  20 nv=  20 nc=  32 ctc=0.100 w=5 log10flops=2.52 path=5.10s contract=0.0009s log10count=2.9279 agree=True
+random_n20_seed1                 nf=  20 nv=  20 nc=  38 ctc=0.100 w=5 log10flops=2.68 path=5.07s contract=0.0010s log10count=2.2625 agree=True
+random_n20_seed2                 nf=  20 nv=  20 nc=  35 ctc=0.100 w=4 log10flops=2.44 path=5.00s contract=0.0008s log10count=1.7243 agree=True
+random_n30_seed0                 nf=  30 nv=  30 nc=  44 ctc=0.067 w=4 log10flops=2.61 path=5.04s contract=0.0010s log10count=2.2718 agree=True
+random_n30_seed1                 nf=  30 nv=  30 nc=  47 ctc=0.067 w=6 log10flops=3.20 path=5.04s contract=0.0012s log10count=4.7060 agree=True
+random_n30_seed2                 nf=  30 nv=  30 nc=  46 ctc=0.067 w=3 log10flops=2.53 path=5.01s contract=0.0010s log10count=3.7147 agree=True
+random_n50_seed0                 nf=  50 nv=  50 nc=  78 ctc=0.080 w=5 log10flops=2.84 path=5.01s contract=0.0016s log10count=3.5715 agree=True
+random_n50_seed1                 nf=  50 nv=  50 nc= 104 ctc=0.080 w=10 log10flops=3.60 path=5.03s contract=0.0022s log10count=5.2272 agree=True
+random_n50_seed2                 nf=  50 nv=  50 nc=  87 ctc=0.080 w=7 log10flops=3.06 path=5.47s contract=0.0018s log10count=5.3975 agree=True
+random_n80_seed0                 nf=  80 nv=  80 nc= 119 ctc=0.075 w=5 log10flops=3.19 path=5.38s contract=0.0025s log10count=10.7425 agree=None
+random_n80_seed1                 nf=  80 nv=  80 nc= 135 ctc=0.075 w=6 log10flops=3.20 path=5.62s contract=0.0027s log10count=7.1728 agree=None
+random_n80_seed2                 nf=  80 nv=  80 nc= 127 ctc=0.075 w=4 log10flops=3.05 path=5.13s contract=0.0026s log10count=8.1883 agree=None
+random_n120_seed0                nf= 120 nv= 120 nc= 195 ctc=0.075 w=7 log10flops=3.74 path=5.02s contract=0.0043s log10count=12.7120 agree=None
+random_n120_seed1                nf= 120 nv= 120 nc= 202 ctc=0.075 w=7 log10flops=3.79 path=5.12s contract=0.0043s log10count=11.0281 agree=None
+random_n120_seed2                nf= 120 nv= 120 nc= 225 ctc=0.075 w=6 log10flops=3.54 path=5.26s contract=0.0046s log10count=2.8954 agree=None
+ctc0_seed0                       nf=  50 nv=  50 nc=  74 ctc=0.000 w=6 log10flops=3.11 path=5.21s contract=0.0016s log10count=7.0398 agree=True
+ctc0_seed1                       nf=  50 nv=  50 nc=  99 ctc=0.000 w=6 log10flops=3.05 path=5.12s contract=0.0021s log10count=2.7566 agree=True
+ctc0_seed2                       nf=  50 nv=  50 nc=  82 ctc=0.000 w=4 log10flops=2.80 path=5.04s contract=0.0018s log10count=4.0350 agree=True
+ctc0.05_seed0                    nf=  50 nv=  50 nc=  76 ctc=0.040 w=6 log10flops=3.12 path=5.40s contract=0.0016s log10count=6.8577 agree=True
+ctc0.05_seed1                    nf=  50 nv=  50 nc= 101 ctc=0.040 w=6 log10flops=3.05 path=5.24s contract=0.0021s log10count=2.7348 agree=True
+ctc0.05_seed2                    nf=  50 nv=  50 nc=  84 ctc=0.040 w=4 log10flops=2.85 path=5.11s contract=0.0017s log10count=3.9138 agree=True
+ctc0.1_seed0                     nf=  50 nv=  50 nc=  79 ctc=0.100 w=5 log10flops=3.13 path=5.13s contract=0.0017s log10count=6.4613 agree=True
+ctc0.1_seed1                     nf=  50 nv=  50 nc= 104 ctc=0.100 w=6 log10flops=3.07 path=5.08s contract=0.0020s log10count=2.7135 agree=True
+ctc0.1_seed2                     nf=  50 nv=  50 nc=  87 ctc=0.100 w=4 log10flops=2.89 path=5.22s contract=0.0017s log10count=3.5914 agree=True
+ctc0.2_seed0                     nf=  50 nv=  50 nc=  84 ctc=0.200 w=6 log10flops=3.30 path=5.10s contract=0.0020s log10count=4.8608 agree=True
+ctc0.2_seed1                     nf=  50 nv=  50 nc= 109 ctc=0.200 w=6 log10flops=3.25 path=5.07s contract=0.0025s log10count=1.7076 agree=True
+ctc0.2_seed2                     nf=  50 nv=  50 nc=  92 ctc=0.200 w=4 log10flops=2.99 path=5.02s contract=0.0021s log10count=3.1281 agree=True
+ctcx0.4_seed0                    nf=  50 nv=  50 nc=  94 ctc=0.400 w=8 log10flops=3.69 path=5.52s contract=0.0022s log10count=3.6870 agree=True
+ctcx0.4_seed1                    nf=  50 nv=  50 nc= 119 ctc=0.400 w=6 log10flops=3.48 path=5.11s contract=0.0024s log10count=1.4914 agree=True
+ctcx0.4_seed2                    nf=  50 nv=  50 nc= 102 ctc=0.400 w=8 log10flops=3.58 path=5.07s contract=0.0023s log10count=0.6990 agree=True
+ctcx0.8_seed0                    nf=  50 nv=  50 nc= 114 ctc=0.800 w=10 log10flops=4.36 path=5.36s contract=0.0026s log10count=-0.0000 agree=True
+ctcx0.8_seed1                    nf=  50 nv=  50 nc= 139 ctc=0.800 w=11 log10flops=4.47 path=5.30s contract=0.0029s log10count=0.6990 agree=True
+ctcx0.8_seed2                    nf=  50 nv=  50 nc= 122 ctc=0.800 w=11 log10flops=4.36 path=5.28s contract=0.0026s log10count=UNSAT agree=True
+ctcx1.6_seed0                    nf=  50 nv=  50 nc= 154 ctc=1.600 w=18 log10flops=6.68 path=5.28s contract=0.0136s log10count=0.0000 agree=True
+ctcx1.6_seed1                    nf=  50 nv=  50 nc= 179 ctc=1.600 w=19 log10flops=6.60 path=5.97s contract=0.0077s log10count=UNSAT agree=True
+ctcx1.6_seed2                    nf=  50 nv=  50 nc= 162 ctc=1.600 w=19 log10flops=6.79 path=5.06s contract=0.0156s log10count=UNSAT agree=True
+[skip] ctcx3.2_seed0              nf=  50 nv=  50 nc= 234 ctc=3.200 estimated contraction width 32 > 26  (DPLL: 0.00118s)
+[skip] ctcx3.2_seed1              nf=  50 nv=  50 nc= 259 ctc=3.200 estimated contraction width 27 > 26  (DPLL: 0.0009s)
+[skip] ctcx3.2_seed2              nf=  50 nv=  50 nc= 242 ctc=3.200 estimated contraction width 32 > 26  (DPLL: 0.0011s)
+{
+  "wall_clock_s": 222.86
+}
+agreement 33/33, skipped 3, peak RSS 262.0 MB

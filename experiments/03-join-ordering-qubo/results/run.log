@@ -1,0 +1,510 @@
+chain_n4_s0      n=4 greedy=1.000 ga=1.000 sa_adj=0.741 sa_pre=1.000 rho_adj=0.37 rho_pre=0.97 argmin_opt_pre=True adjacency_p1_uniform=1.000(pf=0.015) adjacency_p1_warm=1.000(pf=0.255) adjacency_p2_uniform=0.015(pf=0.002) adjacency_p2_warm=1.000(pf=0.227) adjacency_random_bits=0.013(pf=0.001) prefix_log_p1_uniform=0.015(pf=0.000) prefix_log_p1_warm=1.000(pf=0.176) prefix_log_p2_uniform=0.775(pf=0.000) prefix_log_p2_warm=1.000(pf=0.434) prefix_log_random_bits=0.013(pf=0.001)
+chain_n4_s1      n=4 greedy=1.000 ga=1.000 sa_adj=0.656 sa_pre=1.000 rho_adj=0.38 rho_pre=0.95 argmin_opt_pre=True adjacency_p1_uniform=0.004(pf=0.002) adjacency_p1_warm=1.000(pf=0.186) adjacency_p2_uniform=0.034(pf=0.000) adjacency_p2_warm=1.000(pf=0.247) adjacency_random_bits=0.656(pf=0.001) prefix_log_p1_uniform=0.002(pf=0.001) prefix_log_p1_warm=1.000(pf=0.202) prefix_log_p2_uniform=0.656(pf=0.000) prefix_log_p2_warm=1.000(pf=0.257) prefix_log_random_bits=0.656(pf=0.001)
+chain_n4_s2      n=4 greedy=1.000 ga=1.000 sa_adj=0.798 sa_pre=0.798 rho_adj=0.44 rho_pre=0.92 argmin_opt_pre=False adjacency_p1_uniform=0.004(pf=0.001) adjacency_p1_warm=1.000(pf=0.239) adjacency_p2_uniform=0.706(pf=0.000) adjacency_p2_warm=1.000(pf=0.198) adjacency_random_bits=0.094(pf=0.000) prefix_log_p1_uniform=0.706(pf=0.001) prefix_log_p1_warm=1.000(pf=0.176) prefix_log_p2_uniform=0.121(pf=0.001) prefix_log_p2_warm=1.000(pf=0.358) prefix_log_random_bits=0.706(pf=0.000)
+chain_n4_s3      n=4 greedy=1.000 ga=1.000 sa_adj=0.546 sa_pre=1.000 rho_adj=0.47 rho_pre=0.95 argmin_opt_pre=True adjacency_p1_uniform=0.002(pf=0.000) adjacency_p1_warm=1.000(pf=0.225) adjacency_p2_uniform=1.000(pf=0.000) adjacency_p2_warm=1.000(pf=0.260) adjacency_random_bits=1.000(pf=0.000) prefix_log_p1_uniform=0.773(pf=0.002) prefix_log_p1_warm=1.000(pf=0.179) prefix_log_p2_uniform=1.000(pf=0.001) prefix_log_p2_warm=1.000(pf=0.208) prefix_log_random_bits=0.008(pf=0.000)
+chain_n4_s4      n=4 greedy=0.997 ga=1.000 sa_adj=0.817 sa_pre=1.000 rho_adj=0.40 rho_pre=0.97 argmin_opt_pre=True adjacency_p1_uniform=0.000(pf=0.001) adjacency_p1_warm=0.997(pf=0.209) adjacency_p2_uniform=0.091(pf=0.000) adjacency_p2_warm=0.997(pf=0.210) adjacency_random_bits=0.997(pf=0.001) prefix_log_p1_uniform=0.817(pf=0.002) prefix_log_p1_warm=0.997(pf=0.179) prefix_log_p2_uniform=0.001(pf=0.000) prefix_log_p2_warm=1.000(pf=0.202) prefix_log_random_bits=0.997(pf=0.001)
+star_n4_s0       n=4 greedy=1.000 ga=1.000 sa_adj=0.988 sa_pre=1.000 rho_adj=0.25 rho_pre=0.99 argmin_opt_pre=True adjacency_p1_uniform=0.922(pf=0.005) adjacency_p1_warm=1.000(pf=0.194) adjacency_p2_uniform=0.922(pf=0.001) adjacency_p2_warm=1.000(pf=0.176) adjacency_random_bits=1.000(pf=0.001) prefix_log_p1_uniform=1.000(pf=0.001) prefix_log_p1_warm=1.000(pf=0.197) prefix_log_p2_uniform=0.988(pf=0.000) prefix_log_p2_warm=1.000(pf=0.444) prefix_log_random_bits=1.000(pf=0.001)
+star_n4_s1       n=4 greedy=1.000 ga=1.000 sa_adj=0.996 sa_pre=1.000 rho_adj=0.25 rho_pre=0.99 argmin_opt_pre=True adjacency_p1_uniform=0.130(pf=0.015) adjacency_p1_warm=1.000(pf=0.305) adjacency_p2_uniform=0.996(pf=0.000) adjacency_p2_warm=1.000(pf=0.191) adjacency_random_bits=0.001(pf=0.000) prefix_log_p1_uniform=1.000(pf=0.001) prefix_log_p1_warm=1.000(pf=0.175) prefix_log_p2_uniform=0.987(pf=0.001) prefix_log_p2_warm=1.000(pf=0.219) prefix_log_random_bits=1.000(pf=0.000)
+star_n4_s2       n=4 greedy=1.000 ga=1.000 sa_adj=0.011 sa_pre=1.000 rho_adj=0.26 rho_pre=0.96 argmin_opt_pre=True adjacency_p1_uniform=0.003(pf=0.002) adjacency_p1_warm=1.000(pf=0.174) adjacency_p2_uniform=0.708(pf=0.000) adjacency_p2_warm=1.000(pf=0.349) adjacency_random_bits=0.283(pf=0.000) prefix_log_p1_uniform=0.810(pf=0.000) prefix_log_p1_warm=1.000(pf=0.197) prefix_log_p2_uniform=0.011(pf=0.000) prefix_log_p2_warm=1.000(pf=0.079) prefix_log_random_bits=0.283(pf=0.000)
+star_n4_s3       n=4 greedy=1.000 ga=1.000 sa_adj=0.986 sa_pre=1.000 rho_adj=0.26 rho_pre=0.99 argmin_opt_pre=True adjacency_p1_uniform=1.000(pf=0.002) adjacency_p1_warm=1.000(pf=0.322) adjacency_p2_uniform=0.724(pf=0.000) adjacency_p2_warm=0.319(pf=0.082) adjacency_random_bits=0.000(pf=0.001) prefix_log_p1_uniform=0.726(pf=0.001) prefix_log_p1_warm=1.000(pf=0.189) prefix_log_p2_uniform=0.726(pf=0.001) prefix_log_p2_warm=1.000(pf=0.209) prefix_log_random_bits=0.000(pf=0.001)
+star_n4_s4       n=4 greedy=0.928 ga=1.000 sa_adj=1.000 sa_pre=1.000 rho_adj=0.30 rho_pre=0.99 argmin_opt_pre=True adjacency_p1_uniform=0.000(pf=0.000) adjacency_p1_warm=0.952(pf=0.251) adjacency_p2_uniform=0.349(pf=0.002) adjacency_p2_warm=0.928(pf=0.179) adjacency_random_bits=0.000(pf=0.001) prefix_log_p1_uniform=0.349(pf=0.000) prefix_log_p1_warm=0.928(pf=0.194) prefix_log_p2_uniform=0.894(pf=0.001) prefix_log_p2_warm=0.928(pf=0.185) prefix_log_random_bits=0.000(pf=0.001)
+cycle_n4_s0      n=4 greedy=1.000 ga=1.000 sa_adj=0.822 sa_pre=1.000 rho_adj=0.73 rho_pre=0.98 argmin_opt_pre=True adjacency_p1_uniform=0.822(pf=0.019) adjacency_p1_warm=1.000(pf=0.176) adjacency_p2_uniform=1.000(pf=0.004) adjacency_p2_warm=1.000(pf=0.184) adjacency_random_bits=0.001(pf=0.000) prefix_log_p1_uniform=0.001(pf=0.001) prefix_log_p1_warm=1.000(pf=0.178) prefix_log_p2_uniform=0.078(pf=0.000) prefix_log_p2_warm=1.000(pf=0.201) prefix_log_random_bits=1.000(pf=0.000)
+cycle_n4_s1      n=4 greedy=0.931 ga=1.000 sa_adj=0.931 sa_pre=1.000 rho_adj=0.61 rho_pre=1.00 argmin_opt_pre=True adjacency_p1_uniform=0.050(pf=0.002) adjacency_p1_warm=0.931(pf=0.176) adjacency_p2_uniform=0.003(pf=0.002) adjacency_p2_warm=0.931(pf=0.171) adjacency_random_bits=0.073(pf=0.001) prefix_log_p1_uniform=0.549(pf=0.000) prefix_log_p1_warm=0.931(pf=0.210) prefix_log_p2_uniform=0.073(pf=0.000) prefix_log_p2_warm=0.931(pf=0.162) prefix_log_random_bits=0.073(pf=0.001)
+cycle_n4_s2      n=4 greedy=1.000 ga=1.000 sa_adj=0.550 sa_pre=1.000 rho_adj=0.74 rho_pre=0.87 argmin_opt_pre=True adjacency_p1_uniform=0.550(pf=0.001) adjacency_p1_warm=1.000(pf=0.185) adjacency_p2_uniform=0.007(pf=0.001) adjacency_p2_warm=1.000(pf=0.324) adjacency_random_bits=0.000(pf=0.000) prefix_log_p1_uniform=0.550(pf=0.000) prefix_log_p1_warm=1.000(pf=0.194) prefix_log_p2_uniform=0.014(pf=0.000) prefix_log_p2_warm=1.000(pf=0.123) prefix_log_random_bits=0.028(pf=0.000)
+cycle_n4_s3      n=4 greedy=1.000 ga=1.000 sa_adj=0.154 sa_pre=1.000 rho_adj=0.71 rho_pre=0.97 argmin_opt_pre=True adjacency_p1_uniform=0.154(pf=0.002) adjacency_p1_warm=0.207(pf=0.213) adjacency_p2_uniform=0.079(pf=0.000) adjacency_p2_warm=1.000(pf=0.217) adjacency_random_bits=0.207(pf=0.000) prefix_log_p1_uniform=0.744(pf=0.004) prefix_log_p1_warm=1.000(pf=0.191) prefix_log_p2_uniform=0.207(pf=0.000) prefix_log_p2_warm=1.000(pf=0.424) prefix_log_random_bits=0.207(pf=0.000)
+cycle_n4_s4      n=4 greedy=1.000 ga=1.000 sa_adj=1.000 sa_pre=1.000 rho_adj=0.45 rho_pre=0.98 argmin_opt_pre=True adjacency_p1_uniform=0.002(pf=0.001) adjacency_p1_warm=1.000(pf=0.176) adjacency_p2_uniform=0.033(pf=0.001) adjacency_p2_warm=1.000(pf=0.208) adjacency_random_bits=0.064(pf=0.001) prefix_log_p1_uniform=1.000(pf=0.002) prefix_log_p1_warm=1.000(pf=0.179) prefix_log_p2_uniform=0.000(pf=0.000) prefix_log_p2_warm=1.000(pf=0.205) prefix_log_random_bits=0.064(pf=0.001)
+chain_n5_s0      n=5 greedy=1.000 ga=1.000 sa_adj=1.000 sa_pre=1.000 rho_adj=0.33 rho_pre=0.93 argmin_opt_pre=True
+chain_n5_s1      n=5 greedy=0.944 ga=1.000 sa_adj=1.000 sa_pre=0.944 rho_adj=0.36 rho_pre=0.83 argmin_opt_pre=False
+chain_n5_s2      n=5 greedy=0.701 ga=1.000 sa_adj=0.701 sa_pre=0.985 rho_adj=0.32 rho_pre=0.87 argmin_opt_pre=False
+chain_n5_s3      n=5 greedy=0.953 ga=1.000 sa_adj=0.887 sa_pre=0.953 rho_adj=0.31 rho_pre=0.83 argmin_opt_pre=False
+chain_n5_s4      n=5 greedy=0.978 ga=1.000 sa_adj=0.996 sa_pre=1.000 rho_adj=0.32 rho_pre=0.88 argmin_opt_pre=True
+star_n5_s0       n=5 greedy=0.999 ga=1.000 sa_adj=0.005 sa_pre=1.000 rho_adj=0.20 rho_pre=0.97 argmin_opt_pre=True
+star_n5_s1       n=5 greedy=1.000 ga=1.000 sa_adj=0.994 sa_pre=1.000 rho_adj=0.18 rho_pre=0.99 argmin_opt_pre=True
+star_n5_s2       n=5 greedy=1.000 ga=1.000 sa_adj=0.000 sa_pre=1.000 rho_adj=0.19 rho_pre=0.99 argmin_opt_pre=True
+star_n5_s3       n=5 greedy=1.000 ga=1.000 sa_adj=0.000 sa_pre=1.000 rho_adj=0.22 rho_pre=0.98 argmin_opt_pre=True
+star_n5_s4       n=5 greedy=1.000 ga=1.000 sa_adj=0.000 sa_pre=1.000 rho_adj=0.15 rho_pre=0.99 argmin_opt_pre=True
+cycle_n5_s0      n=5 greedy=1.000 ga=1.000 sa_adj=0.764 sa_pre=1.000 rho_adj=0.68 rho_pre=0.89 argmin_opt_pre=True
+cycle_n5_s1      n=5 greedy=0.333 ga=1.000 sa_adj=0.025 sa_pre=1.000 rho_adj=0.54 rho_pre=0.95 argmin_opt_pre=True
+cycle_n5_s2      n=5 greedy=0.664 ga=0.664 sa_adj=0.529 sa_pre=0.623 rho_adj=0.64 rho_pre=0.95 argmin_opt_pre=False
+cycle_n5_s3      n=5 greedy=0.931 ga=1.000 sa_adj=0.925 sa_pre=0.931 rho_adj=0.72 rho_pre=0.89 argmin_opt_pre=False
+cycle_n5_s4      n=5 greedy=0.891 ga=1.000 sa_adj=0.005 sa_pre=0.891 rho_adj=0.61 rho_pre=0.92 argmin_opt_pre=False
+chain_n6_s0      n=6 greedy=0.916 ga=1.000 sa_adj=0.915 sa_pre=0.916 rho_adj=0.37 rho_pre=0.84 argmin_opt_pre=False
+chain_n6_s1      n=6 greedy=0.876 ga=1.000 sa_adj=0.927 sa_pre=0.927 rho_adj=0.34 rho_pre=0.84 argmin_opt_pre=False
+chain_n6_s2      n=6 greedy=0.415 ga=1.000 sa_adj=1.000 sa_pre=1.000 rho_adj=0.38 rho_pre=0.84 argmin_opt_pre=True
+chain_n6_s3      n=6 greedy=0.979 ga=1.000 sa_adj=0.629 sa_pre=0.979 rho_adj=0.37 rho_pre=0.88 argmin_opt_pre=False
+chain_n6_s4      n=6 greedy=0.993 ga=1.000 sa_adj=0.993 sa_pre=0.993 rho_adj=0.32 rho_pre=0.85 argmin_opt_pre=False
+star_n6_s0       n=6 greedy=1.000 ga=1.000 sa_adj=0.000 sa_pre=1.000 rho_adj=0.15 rho_pre=0.99 argmin_opt_pre=True
+star_n6_s1       n=6 greedy=1.000 ga=1.000 sa_adj=0.000 sa_pre=0.995 rho_adj=0.16 rho_pre=0.99 argmin_opt_pre=True
+star_n6_s2       n=6 greedy=1.000 ga=1.000 sa_adj=0.993 sa_pre=1.000 rho_adj=0.17 rho_pre=0.99 argmin_opt_pre=True
+star_n6_s3       n=6 greedy=1.000 ga=1.000 sa_adj=0.997 sa_pre=1.000 rho_adj=0.21 rho_pre=0.98 argmin_opt_pre=True
+star_n6_s4       n=6 greedy=0.987 ga=1.000 sa_adj=0.000 sa_pre=1.000 rho_adj=0.11 rho_pre=0.99 argmin_opt_pre=True
+cycle_n6_s0      n=6 greedy=1.000 ga=1.000 sa_adj=0.004 sa_pre=1.000 rho_adj=0.55 rho_pre=0.84 argmin_opt_pre=True
+cycle_n6_s1      n=6 greedy=0.670 ga=0.974 sa_adj=0.009 sa_pre=0.909 rho_adj=0.51 rho_pre=0.88 argmin_opt_pre=False
+cycle_n6_s2      n=6 greedy=0.655 ga=1.000 sa_adj=0.137 sa_pre=1.000 rho_adj=0.55 rho_pre=0.89 argmin_opt_pre=True
+cycle_n6_s3      n=6 greedy=0.184 ga=1.000 sa_adj=0.065 sa_pre=0.760 rho_adj=0.58 rho_pre=0.89 argmin_opt_pre=False
+cycle_n6_s4      n=6 greedy=1.000 ga=1.000 sa_adj=1.000 sa_pre=0.942 rho_adj=0.49 rho_pre=0.86 argmin_opt_pre=True
+job_like_6       n=6 greedy=1.000 ga=1.000 sa_adj=0.000 sa_pre=1.000 rho_adj=0.36 rho_pre=0.92 argmin_opt_pre=True
+{
+  "per_n": {
+    "4": {
+      "greedy": {
+        "mean": 0.9903921894110926,
+        "ci_lo": 0.976414346395057,
+        "ci_hi": 0.9999933333599546
+      },
+      "ga": {
+        "mean": 1.0,
+        "ci_lo": 1.0,
+        "ci_hi": 1.0
+      },
+      "sa_adjacency": {
+        "mean": 0.7331084366489374,
+        "ci_lo": 0.5805451389200491,
+        "ci_hi": 0.8755499514705906
+      },
+      "sa_prefix_log": {
+        "mean": 0.9865193163411148,
+        "ci_lo": 0.9595579490233443,
+        "ci_hi": 1.0
+      },
+      "sa_adjacency_feasible_frac": 1.0,
+      "adjacency_spearman_mean": 0.4417249417249417,
+      "adjacency_qubo_argmin_optimal_frac": 0.2,
+      "adjacency_qubo_argmin_cost_ratio_mean": 0.737978189654937,
+      "adjacency_qubo_global_min_feasible_frac": 1.0,
+      "sa_prefix_log_feasible_frac": 1.0,
+      "prefix_log_spearman_mean": 0.965899613699757,
+      "prefix_log_qubo_argmin_optimal_frac": 0.9333333333333333,
+      "prefix_log_qubo_argmin_cost_ratio_mean": 0.9865193163411148,
+      "prefix_log_qubo_global_min_feasible_frac": 1.0,
+      "qaoa_adjacency_p1_uniform": {
+        "mean": 0.3094727963044764,
+        "ci_lo": 0.11833956352651016,
+        "ci_hi": 0.5354459645273598,
+        "p_feasible_mean": 0.0043,
+        "best_sample_feasible_frac": 0.8666666666666667,
+        "time_mean_s": 1.2010868471998644
+      },
+      "qaoa_adjacency_p1_warm": {
+        "mean": 0.9391758903777051,
+        "ci_lo": 0.8304872698720012,
+        "ci_hi": 0.999763046437861,
+        "p_feasible_mean": 0.21910000000000002,
+        "best_sample_feasible_frac": 1.0,
+        "time_mean_s": 1.6082483971995922
+      },
+      "qaoa_adjacency_p2_uniform": {
+        "mean": 0.4444230520024922,
+        "ci_lo": 0.23931483366247053,
+        "ci_hi": 0.6429596788076699,
+        "p_feasible_mean": 0.0007333333333333334,
+        "best_sample_feasible_frac": 0.4666666666666667,
+        "time_mean_s": 2.4844849638660285
+      },
+      "qaoa_adjacency_p2_warm": {
+        "mean": 0.9449665031792558,
+        "ci_lo": 0.8495148113663603,
+        "ci_hi": 0.9997697130779064,
+        "p_feasible_mean": 0.21483333333333335,
+        "best_sample_feasible_frac": 1.0,
+        "time_mean_s": 2.9104184332002965
+      },
+      "qaoa_adjacency_random_bits": {
+        "mean": 0.29264316491551284,
+        "ci_lo": 0.1051198437908584,
+        "ci_hi": 0.4942902994253536,
+        "p_feasible_mean": 0.00030000000000000003,
+        "best_sample_feasible_frac": 0.5333333333333333,
+        "time_mean_s": 0.007384291732644973
+      },
+      "qaoa_prefix_log_p1_uniform": {
+        "mean": 0.6028636108999561,
+        "ci_lo": 0.43945416270907295,
+        "ci_hi": 0.765423231986021,
+        "p_feasible_mean": 0.0008666666666666666,
+        "best_sample_feasible_frac": 0.6666666666666666,
+        "time_mean_s": 1.0935590556017512
+      },
+      "qaoa_prefix_log_p1_warm": {
+        "mean": 0.9903921894110926,
+        "ci_lo": 0.976414346395057,
+        "ci_hi": 0.9999933333599546,
+        "p_feasible_mean": 0.18780000000000002,
+        "best_sample_feasible_frac": 1.0,
+        "time_mean_s": 0.8953099526668666
+      },
+      "qaoa_prefix_log_p2_uniform": {
+        "mean": 0.4354210556441246,
+        "ci_lo": 0.2327960673309471,
+        "ci_hi": 0.6452034828416723,
+        "p_feasible_mean": 0.0002,
+        "best_sample_feasible_frac": 0.3333333333333333,
+        "time_mean_s": 1.565620766398691
+      },
+      "qaoa_prefix_log_p2_warm": {
+        "mean": 0.9906091430530953,
+        "ci_lo": 0.9766513687905559,
+        "ci_hi": 1.0,
+        "p_feasible_mean": 0.24739999999999998,
+        "best_sample_feasible_frac": 1.0,
+        "time_mean_s": 1.5072831610004263
+      },
+      "qaoa_prefix_log_random_bits": {
+        "mean": 0.40238193335375333,
+        "ci_lo": 0.19731939956166422,
+        "ci_hi": 0.6304672069214283,
+        "p_feasible_mean": 0.00030000000000000003,
+        "best_sample_feasible_frac": 0.5333333333333333,
+        "time_mean_s": 0.007369925000239164
+      },
+      "times_mean": {
+        "dp": 4.461946664378047e-05,
+        "greedy": 2.428613467297206e-05,
+        "ga": 0.021161399732227436,
+        "sa_adjacency": 0.06029718046484049,
+        "sa_prefix_log": 0.02878821933409199
+      },
+      "random_perm": {
+        "mean": 0.9663721033764087,
+        "ci_lo": 0.9165432134334461,
+        "ci_hi": 1.0,
+        "k": 24
+      }
+    },
+    "5": {
+      "greedy": {
+        "mean": 0.8929681009404827,
+        "ci_lo": 0.7968132153079466,
+        "ci_hi": 0.9687317106332781
+      },
+      "ga": {
+        "mean": 0.9775826516073461,
+        "ci_lo": 0.9327479548220385,
+        "ci_hi": 1.0
+      },
+      "sa_adjacency": {
+        "mean": 0.5220041457206414,
+        "ci_lo": 0.30320069408637246,
+        "ci_hi": 0.7394558787165748
+      },
+      "sa_prefix_log": {
+        "mean": 0.9551962849192857,
+        "ci_lo": 0.8954180653812277,
+        "ci_hi": 0.9912971768798519
+      },
+      "sa_adjacency_feasible_frac": 1.0,
+      "adjacency_spearman_mean": 0.3851597722376882,
+      "adjacency_qubo_argmin_optimal_frac": 0.13333333333333333,
+      "adjacency_qubo_argmin_cost_ratio_mean": 0.6840404371744437,
+      "sa_prefix_log_feasible_frac": 1.0,
+      "prefix_log_spearman_mean": 0.9257614926592461,
+      "prefix_log_qubo_argmin_optimal_frac": 0.6,
+      "prefix_log_qubo_argmin_cost_ratio_mean": 0.9551962849192857,
+      "times_mean": {
+        "dp": 8.799999777693301e-05,
+        "greedy": 2.9847199524131914e-05,
+        "ga": 0.02451826093310956,
+        "sa_adjacency": 0.06010930533326852,
+        "sa_prefix_log": 0.045487491867000546
+      },
+      "random_perm": {
+        "mean": 0.9976625036125308,
+        "ci_lo": 0.9931472908875751,
+        "ci_hi": 1.0,
+        "k": 120
+      }
+    },
+    "6": {
+      "greedy": {
+        "mean": 0.8449266207905713,
+        "ci_lo": 0.7161259084187689,
+        "ci_hi": 0.9581913425275707
+      },
+      "ga": {
+        "mean": 0.9982809104642382,
+        "ci_lo": 0.9948427313927144,
+        "ci_hi": 1.0
+      },
+      "sa_adjacency": {
+        "mean": 0.5112899771923509,
+        "ci_lo": 0.27996470511344623,
+        "ci_hi": 0.7378502381118822
+      },
+      "sa_prefix_log": {
+        "mean": 0.961420933553238,
+        "ci_lo": 0.92463786388696,
+        "ci_hi": 0.988599299446839
+      },
+      "sa_adjacency_feasible_frac": 1.0,
+      "adjacency_spearman_mean": 0.3506910578367763,
+      "adjacency_qubo_argmin_optimal_frac": 0.06666666666666667,
+      "adjacency_qubo_argmin_cost_ratio_mean": 0.5212551777288942,
+      "sa_prefix_log_feasible_frac": 1.0,
+      "prefix_log_spearman_mean": 0.9014678744530474,
+      "prefix_log_qubo_argmin_optimal_frac": 0.6,
+      "prefix_log_qubo_argmin_cost_ratio_mean": 0.9655969704955668,
+      "times_mean": {
+        "dp": 0.00020234453259035945,
+        "greedy": 4.7402867736915746e-05,
+        "ga": 0.029331480534165167,
+        "sa_adjacency": 0.08980874713452067,
+        "sa_prefix_log": 0.06551846126579525
+      },
+      "random_perm": {
+        "mean": 0.9976324557059039,
+        "ci_lo": 0.9929084327200118,
+        "ci_hi": 1.0,
+        "k": 720
+      }
+    }
+  },
+  "noise": {
+    "0.0": {
+      "dp": {
+        "mean": 1.0,
+        "ci_lo": 1.0,
+        "ci_hi": 1.0,
+        "n": 45
+      },
+      "ga": {
+        "mean": 0.991954520690528,
+        "ci_lo": 0.9764365919168382,
+        "ci_hi": 1.0,
+        "n": 45
+      },
+      "greedy": {
+        "mean": 0.9094289703807157,
+        "ci_lo": 0.8475833299595307,
+        "ci_hi": 0.9576468123356979,
+        "n": 45
+      },
+      "qaoa_prefix_log_p1_uniform": {
+        "mean": 0.6028636108999561,
+        "ci_lo": 0.43945416270907295,
+        "ci_hi": 0.765423231986021,
+        "n": 15
+      },
+      "qaoa_prefix_log_p1_warm": {
+        "mean": 0.9903921894110926,
+        "ci_lo": 0.976414346395057,
+        "ci_hi": 0.9999933333599546,
+        "n": 15
+      },
+      "sa_adjacency": {
+        "mean": 0.5888008531873099,
+        "ci_lo": 0.46981864433360976,
+        "ci_hi": 0.7042899477817863,
+        "n": 45
+      },
+      "sa_prefix_log": {
+        "mean": 0.9677121782712127,
+        "ci_lo": 0.9432844707542481,
+        "ci_hi": 0.9856898897296343,
+        "n": 45
+      }
+    },
+    "0.5": {
+      "dp": {
+        "mean": 0.9557244273199347,
+        "ci_lo": 0.9180181322832693,
+        "ci_hi": 0.9864550025114995,
+        "n": 45
+      },
+      "ga": {
+        "mean": 0.9476789480104627,
+        "ci_lo": 0.9067590874805204,
+        "ci_hi": 0.9795324437458742,
+        "n": 45
+      },
+      "greedy": {
+        "mean": 0.8872920261645489,
+        "ci_lo": 0.8259507040509343,
+        "ci_hi": 0.9416180253134617,
+        "n": 45
+      },
+      "qaoa_prefix_log_p1_uniform": {
+        "mean": 0.38733351059703736,
+        "ci_lo": 0.1915684023390205,
+        "ci_hi": 0.5980190700147276,
+        "n": 15
+      },
+      "qaoa_prefix_log_p1_warm": {
+        "mean": 0.9372141147391875,
+        "ci_lo": 0.8577196689987466,
+        "ci_hi": 0.9995660927159946,
+        "n": 15
+      },
+      "sa_adjacency": {
+        "mean": 0.520035912937238,
+        "ci_lo": 0.38733740123806754,
+        "ci_hi": 0.6502114921673079,
+        "n": 45
+      },
+      "sa_prefix_log": {
+        "mean": 0.9564617881009626,
+        "ci_lo": 0.9270517428449238,
+        "ci_hi": 0.9805142891523114,
+        "n": 45
+      }
+    },
+    "1.0": {
+      "dp": {
+        "mean": 0.8813965345709271,
+        "ci_lo": 0.8055418374455936,
+        "ci_hi": 0.9434867062400868,
+        "n": 45
+      },
+      "ga": {
+        "mean": 0.8965128213852439,
+        "ci_lo": 0.8322285288876227,
+        "ci_hi": 0.9500523822440723,
+        "n": 45
+      },
+      "greedy": {
+        "mean": 0.8646670220958187,
+        "ci_lo": 0.7806480731682188,
+        "ci_hi": 0.9352507636885052,
+        "n": 45
+      },
+      "qaoa_prefix_log_p1_uniform": {
+        "mean": 0.5957676263469222,
+        "ci_lo": 0.3730751931635348,
+        "ci_hi": 0.798722675603965,
+        "n": 15
+      },
+      "qaoa_prefix_log_p1_warm": {
+        "mean": 0.8995363184642109,
+        "ci_lo": 0.7719810766095153,
+        "ci_hi": 0.9924165878764867,
+        "n": 15
+      },
+      "sa_adjacency": {
+        "mean": 0.6186718897095355,
+        "ci_lo": 0.4962737488877234,
+        "ci_hi": 0.7432787933666021,
+        "n": 45
+      },
+      "sa_prefix_log": {
+        "mean": 0.8801310907946454,
+        "ci_lo": 0.8078967792705858,
+        "ci_hi": 0.9387784600317732,
+        "n": 45
+      }
+    }
+  },
+  "job_like": {
+    "query": "job_like_6",
+    "n": 6,
+    "kind": "job",
+    "opt_cost": 30339.999999999996,
+    "opt_order": [
+      3,
+      2,
+      0,
+      4,
+      5,
+      1
+    ],
+    "approx": {
+      "n_perms": 720,
+      "adjacency": {
+        "spearman_energy_vs_logcost": 0.3585397286209772,
+        "qubo_argmin_is_optimal": false,
+        "qubo_argmin_cost_ratio": 3.4477130509109375e-06
+      },
+      "prefix_log": {
+        "spearman_energy_vs_logcost": 0.9239373181031125,
+        "qubo_argmin_is_optimal": true,
+        "qubo_argmin_cost_ratio": 1.0
+      }
+    },
+    "times": {
+      "dp": 0.00021904100140091032,
+      "greedy": 5.120800051372498e-05,
+      "ga": 0.029927541996585205,
+      "sa_adjacency": 0.08724950000760145,
+      "sa_prefix_log": 0.06743320800887886
+    },
+    "sa_feasible": {
+      "adjacency": true,
+      "prefix_log": true
+    },
+    "ratio": {
+      "dp": 1.0,
+      "greedy": 1.0,
+      "ga": 1.0,
+      "sa_adjacency": 3.4477130509109375e-06,
+      "sa_prefix_log": 1.0
+    },
+    "orders": {
+      "dp": [
+        3,
+        2,
+        0,
+        4,
+        5,
+        1
+      ],
+      "greedy": [
+        3,
+        2,
+        0,
+        4,
+        5,
+        1
+      ],
+      "ga": [
+        3,
+        2,
+        0,
+        4,
+        5,
+        1
+      ],
+      "sa_adjacency": [
+        1,
+        3,
+        2,
+        0,
+        4,
+        5
+      ],
+      "sa_prefix_log": [
+        3,
+        2,
+        0,
+        4,
+        5,
+        1
+      ]
+    },
+    "qaoa": null,
+    "noise": {
+      "0.0": {
+        "dp": 1.0,
+        "greedy": 1.0,
+        "ga": 1.0,
+        "sa_adjacency": 3.4477130509109375e-06,
+        "sa_prefix_log": 1.0
+      },
+      "0.5": {
+        "dp": 1.0,
+        "greedy": 1.0,
+        "ga": 1.0,
+        "sa_adjacency": 0.0022115798144139017,
+        "sa_prefix_log": 1.0
+      },
+      "1.0": {
+        "dp": 0.6633143856580672,
+        "greedy": 0.6633143856580672,
+        "ga": 0.6633143856580672,
+        "sa_adjacency": 3.364711989692048e-06,
+        "sa_prefix_log": 0.6796594982078852
+      }
+    },
+    "random_perm": {
+      "k": 720,
+      "cost_ratio": 1.0
+    }
+  }
+}

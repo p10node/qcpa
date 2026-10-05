@@ -1,0 +1,27 @@
+[project]
+name = "llvm-phase-ordering-qubo"
+version = "0.1.0"
+description = "LLVM pass phase-ordering as a permutation QUBO: a quadratic surrogate fitted to exhaustive opt runs, warm-started QAOA / SA on the one-hot encoding vs exhaustive, GA, random search and the default pipeline, scored by real instruction counts"
+requires-python = ">=3.12,<3.15"
+dependencies = [
+    "qcore[aer,anneal]",
+    "numpy>=2.0",
+    "scipy>=1.14",
+    "matplotlib>=3.9",
+]
+
+[tool.uv.sources]
+qcore = { path = "../../qcore", editable = true }
+
+[dependency-groups]
+dev = ["pytest>=8"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/phaseq"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

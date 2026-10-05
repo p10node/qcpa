@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+.DS_Store
+experiments/*/results/partial.json
+
+# secrets and local job manifests
+keys.txt
+*.key
+.env
+results_hardware_jobs.tsv

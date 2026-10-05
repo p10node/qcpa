@@ -1,0 +1,380 @@
+reg3_n6_0 p=1 transfer=0.848 opt=0.848 ws=0.965 gw=1.000 sa=1.000
+reg3_n6_0 p=2 transfer=0.943 opt=0.943 ws=0.982 gw=1.000 sa=1.000
+reg3_n6_0 p=3 transfer=0.983 opt=0.983 ws=0.997 gw=1.000 sa=1.000
+reg3_n6_1 p=1 transfer=0.848 opt=0.848 ws=0.965 gw=1.000 sa=1.000
+reg3_n6_1 p=2 transfer=0.943 opt=0.943 ws=0.982 gw=1.000 sa=1.000
+reg3_n6_1 p=3 transfer=0.983 opt=0.983 ws=0.997 gw=1.000 sa=1.000
+reg3_n6_2 p=1 transfer=0.848 opt=0.848 ws=0.965 gw=1.000 sa=1.000
+reg3_n6_2 p=2 transfer=0.943 opt=0.943 ws=0.982 gw=1.000 sa=1.000
+reg3_n6_2 p=3 transfer=0.983 opt=0.983 ws=0.997 gw=1.000 sa=1.000
+reg3_n6_3 p=1 transfer=0.848 opt=0.848 ws=0.965 gw=1.000 sa=1.000
+reg3_n6_3 p=2 transfer=0.943 opt=0.943 ws=0.982 gw=1.000 sa=1.000
+reg3_n6_3 p=3 transfer=0.983 opt=0.983 ws=0.997 gw=1.000 sa=1.000
+reg3_n6_4 p=1 transfer=0.848 opt=0.848 ws=0.965 gw=1.000 sa=1.000
+reg3_n6_4 p=2 transfer=0.943 opt=0.943 ws=0.982 gw=1.000 sa=1.000
+reg3_n6_4 p=3 transfer=0.983 opt=0.983 ws=0.997 gw=1.000 sa=1.000
+reg3_n8_0 p=1 transfer=0.813 opt=0.815 ws=0.969 gw=1.000 sa=1.000
+reg3_n8_0 p=2 transfer=0.892 opt=0.899 ws=0.985 gw=1.000 sa=1.000
+reg3_n8_0 p=3 transfer=0.938 opt=0.948 ws=0.996 gw=1.000 sa=1.000
+reg3_n8_1 p=1 transfer=0.826 opt=0.831 ws=0.970 gw=1.000 sa=1.000
+reg3_n8_1 p=2 transfer=0.906 opt=0.925 ws=0.986 gw=1.000 sa=1.000
+reg3_n8_1 p=3 transfer=0.948 opt=0.964 ws=0.996 gw=1.000 sa=1.000
+reg3_n8_2 p=1 transfer=0.813 opt=0.815 ws=0.969 gw=1.000 sa=1.000
+reg3_n8_2 p=2 transfer=0.892 opt=0.899 ws=0.985 gw=1.000 sa=1.000
+reg3_n8_2 p=3 transfer=0.938 opt=0.948 ws=0.996 gw=1.000 sa=1.000
+reg3_n8_3 p=1 transfer=0.775 opt=0.776 ws=0.965 gw=1.000 sa=1.000
+reg3_n8_3 p=2 transfer=0.829 opt=0.842 ws=0.986 gw=1.000 sa=1.000
+reg3_n8_3 p=3 transfer=0.879 opt=0.901 ws=0.997 gw=1.000 sa=1.000
+reg3_n8_4 p=1 transfer=0.775 opt=0.776 ws=0.965 gw=1.000 sa=1.000
+reg3_n8_4 p=2 transfer=0.829 opt=0.842 ws=0.986 gw=1.000 sa=1.000
+reg3_n8_4 p=3 transfer=0.879 opt=0.901 ws=0.997 gw=1.000 sa=1.000
+reg3_n10_0 p=1 transfer=0.765 opt=0.765 ws=0.969 gw=1.000 sa=1.000
+reg3_n10_0 p=2 transfer=0.835 opt=0.836 ws=0.988 gw=1.000 sa=1.000
+reg3_n10_0 p=3 transfer=0.877 opt=0.884 ws=0.996 gw=1.000 sa=1.000
+reg3_n10_1 p=1 transfer=0.775 opt=0.775 ws=0.970 gw=1.000 sa=1.000
+reg3_n10_1 p=2 transfer=0.856 opt=0.860 ws=0.988 gw=1.000 sa=1.000
+reg3_n10_1 p=3 transfer=0.894 opt=0.911 ws=0.996 gw=1.000 sa=1.000
+reg3_n10_2 p=1 transfer=0.775 opt=0.775 ws=0.969 gw=1.000 sa=1.000
+reg3_n10_2 p=2 transfer=0.850 opt=0.851 ws=0.988 gw=1.000 sa=1.000
+reg3_n10_2 p=3 transfer=0.894 opt=0.901 ws=0.996 gw=1.000 sa=1.000
+reg3_n10_3 p=1 transfer=0.794 opt=0.799 ws=0.971 gw=1.000 sa=1.000
+reg3_n10_3 p=2 transfer=0.871 opt=0.883 ws=0.988 gw=1.000 sa=1.000
+reg3_n10_3 p=3 transfer=0.913 opt=0.932 ws=0.996 gw=1.000 sa=1.000
+reg3_n10_4 p=1 transfer=0.794 opt=0.799 ws=0.971 gw=1.000 sa=1.000
+reg3_n10_4 p=2 transfer=0.871 opt=0.883 ws=0.988 gw=1.000 sa=1.000
+reg3_n10_4 p=3 transfer=0.913 opt=0.932 ws=0.996 gw=1.000 sa=1.000
+reg3_n12_0 p=1 transfer=0.750 opt=0.751 ws=0.970 gw=1.000 sa=1.000
+reg3_n12_0 p=2 transfer=0.819 opt=0.821 ws=0.990 gw=1.000 sa=1.000
+reg3_n12_0 p=3 transfer=0.860 opt=0.877 ws=0.995 gw=1.000 sa=1.000
+reg3_n12_1 p=1 transfer=0.817 opt=0.820 ws=0.967 gw=1.000 sa=1.000
+reg3_n12_1 p=2 transfer=0.885 opt=0.889 ws=0.985 gw=1.000 sa=1.000
+reg3_n12_1 p=3 transfer=0.928 opt=0.931 ws=0.997 gw=1.000 sa=1.000
+reg3_n12_2 p=1 transfer=0.758 opt=0.759 ws=0.971 gw=1.000 sa=1.000
+reg3_n12_2 p=2 transfer=0.828 opt=0.835 ws=0.990 gw=1.000 sa=1.000
+reg3_n12_2 p=3 transfer=0.865 opt=0.880 ws=0.996 gw=1.000 sa=1.000
+reg3_n12_3 p=1 transfer=0.774 opt=0.779 ws=0.972 gw=1.000 sa=1.000
+reg3_n12_3 p=2 transfer=0.855 opt=0.873 ws=0.990 gw=1.000 sa=1.000
+reg3_n12_3 p=3 transfer=0.887 opt=0.935 ws=0.996 gw=1.000 sa=1.000
+reg3_n12_4 p=1 transfer=0.766 opt=0.769 ws=0.971 gw=1.000 sa=1.000
+reg3_n12_4 p=2 transfer=0.841 opt=0.848 ws=0.990 gw=1.000 sa=1.000
+reg3_n12_4 p=3 transfer=0.880 opt=0.890 ws=0.996 gw=1.000 sa=1.000
+reg3_n14_0 p=1 transfer=0.789 opt=0.790 ws=0.968 gw=1.000 sa=1.000
+reg3_n14_0 p=2 transfer=0.857 opt=0.862 ws=0.987 gw=1.000 sa=1.000
+reg3_n14_0 p=3 transfer=0.898 opt=0.905 ws=0.997 gw=1.000 sa=1.000
+reg3_n14_1 p=1 transfer=0.747 opt=0.749 ws=0.972 gw=1.000 sa=1.000
+reg3_n14_1 p=2 transfer=0.833 opt=0.846 ws=0.991 gw=1.000 sa=1.000
+reg3_n14_1 p=3 transfer=0.875 opt=0.901 ws=0.996 gw=1.000 sa=1.000
+reg3_n14_2 p=1 transfer=0.789 opt=0.790 ws=0.968 gw=1.000 sa=1.000
+reg3_n14_2 p=2 transfer=0.857 opt=0.859 ws=0.987 gw=1.000 sa=1.000
+reg3_n14_2 p=3 transfer=0.897 opt=0.901 ws=0.996 gw=1.000 sa=1.000
+reg3_n14_3 p=1 transfer=0.775 opt=0.775 ws=0.968 gw=1.000 sa=1.000
+reg3_n14_3 p=2 transfer=0.844 opt=0.845 ws=0.987 gw=1.000 sa=1.000
+reg3_n14_3 p=3 transfer=0.886 opt=0.893 ws=0.996 gw=1.000 sa=1.000
+reg3_n14_4 p=1 transfer=0.747 opt=0.749 ws=0.973 gw=1.000 sa=1.000
+reg3_n14_4 p=2 transfer=0.816 opt=0.828 ws=0.992 gw=1.000 sa=1.000
+reg3_n14_4 p=3 transfer=0.840 opt=0.885 ws=0.996 gw=1.000 sa=1.000
+reg3_n16_0 p=1 transfer=0.751 opt=0.755 ws=0.974 gw=1.000 sa=1.000
+reg3_n16_0 p=2 transfer=0.826 opt=0.840 ws=0.992 gw=1.000 sa=1.000
+reg3_n16_0 p=3 transfer=0.859 opt=0.891 ws=0.996 gw=1.000 sa=1.000
+reg3_n16_1 p=1 transfer=0.774 opt=0.776 ws=0.970 gw=1.000 sa=1.000
+reg3_n16_1 p=2 transfer=0.840 opt=0.843 ws=0.989 gw=1.000 sa=1.000
+reg3_n16_1 p=3 transfer=0.879 opt=0.883 ws=0.996 gw=1.000 sa=1.000
+reg3_n16_2 p=1 transfer=0.813 opt=0.815 ws=0.968 gw=1.000 sa=1.000
+reg3_n16_2 p=2 transfer=0.885 opt=0.889 ws=0.985 gw=1.000 sa=1.000
+reg3_n16_2 p=3 transfer=0.927 opt=0.933 ws=0.996 gw=1.000 sa=1.000
+reg3_n16_3 p=1 transfer=0.813 opt=0.815 ws=0.968 gw=1.000 sa=1.000
+reg3_n16_3 p=2 transfer=0.883 opt=0.886 ws=0.985 gw=1.000 sa=1.000
+reg3_n16_3 p=3 transfer=0.926 opt=0.930 ws=0.996 gw=1.000 sa=1.000
+reg3_n16_4 p=1 transfer=0.745 opt=0.748 ws=0.973 gw=1.000 sa=1.000
+reg3_n16_4 p=2 transfer=0.824 opt=0.838 ws=0.992 gw=1.000 sa=1.000
+reg3_n16_4 p=3 transfer=0.854 opt=0.884 ws=0.996 gw=1.000 sa=1.000
+reg3_n18_0 p=1 transfer=0.743 opt=0.748 ws=0.974 gw=1.000 sa=1.000
+reg3_n18_0 p=2 transfer=0.814 opt=0.825 ws=0.993 gw=1.000 sa=1.000
+reg3_n18_0 p=3 transfer=0.847 opt=0.872 ws=0.996 gw=1.000 sa=1.000
+reg3_n18_1 p=1 transfer=0.733 opt=0.735 ws=0.973 gw=1.000 sa=1.000
+reg3_n18_1 p=2 transfer=0.805 opt=0.811 ws=0.993 gw=1.000 sa=1.000
+reg3_n18_1 p=3 transfer=0.841 opt=0.865 ws=0.996 gw=1.000 sa=1.000
+reg3_n18_2 p=1 transfer=0.774 opt=0.779 ws=0.971 gw=1.000 sa=1.000
+reg3_n18_2 p=2 transfer=0.846 opt=0.855 ws=0.990 gw=1.000 sa=1.000
+reg3_n18_2 p=3 transfer=0.882 opt=0.902 ws=0.996 gw=1.000 sa=1.000
+reg3_n18_3 p=1 transfer=0.802 opt=0.806 ws=0.970 gw=1.000 sa=1.000
+reg3_n18_3 p=2 transfer=0.873 opt=0.879 ws=0.987 gw=1.000 sa=1.000
+reg3_n18_3 p=3 transfer=0.912 opt=0.921 ws=0.995 gw=1.000 sa=1.000
+reg3_n18_4 p=1 transfer=0.769 opt=0.772 ws=0.971 gw=1.000 sa=1.000
+reg3_n18_4 p=2 transfer=0.837 opt=0.843 ws=0.990 gw=1.000 sa=1.000
+reg3_n18_4 p=3 transfer=0.874 opt=0.888 ws=0.996 gw=1.000 sa=1.000
+reg3_n20_0 p=1 transfer=0.811 opt=0.812 ws=0.968 gw=1.000 sa=1.000
+reg3_n20_0 p=2 transfer=0.877 opt=0.881 ws=0.985 gw=1.000 sa=1.000
+reg3_n20_0 p=3 transfer=0.919 opt=0.923 ws=0.997 gw=1.000 sa=1.000
+reg3_n20_1 p=1 transfer=0.784 opt=0.787 ws=0.971 gw=1.000 sa=1.000
+reg3_n20_1 p=2 transfer=0.856 opt=0.860 ws=0.988 gw=1.000 sa=1.000
+reg3_n20_1 p=3 transfer=0.894 opt=0.903 ws=0.995 gw=1.000 sa=1.000
+reg3_n20_2 p=1 transfer=0.755 opt=0.758 ws=0.972 gw=1.000 sa=1.000
+reg3_n20_2 p=2 transfer=0.827 opt=0.832 ws=0.991 gw=1.000 sa=1.000
+reg3_n20_2 p=3 transfer=0.862 opt=0.872 ws=0.997 gw=1.000 sa=1.000
+reg3_n20_3 p=1 transfer=0.789 opt=0.793 ws=0.970 gw=1.000 sa=1.000
+reg3_n20_3 p=2 transfer=0.863 opt=0.870 ws=0.988 gw=1.000 sa=1.000
+reg3_n20_3 p=3 transfer=0.903 opt=0.912 ws=0.995 gw=1.000 sa=1.000
+reg3_n20_4 p=1 transfer=0.789 opt=0.793 ws=0.971 gw=1.000 sa=1.000
+reg3_n20_4 p=2 transfer=0.861 opt=0.869 ws=0.988 gw=1.000 sa=1.000
+reg3_n20_4 p=3 transfer=0.898 opt=0.914 ws=0.996 gw=1.000 sa=1.000
+{
+  "per_n": {
+    "6": {
+      "gw": 1.0,
+      "greedy": 1.0,
+      "sa": 1.0,
+      "warm_rounded": 1.0,
+      "warm_qp_rounded": 0.0,
+      "warm_qp_spread": 0.0,
+      "uniform_p_optimal": 0.09375,
+      "uniform_mean_ratio": 0.6428571428571429,
+      "uniform_best_of_shots_ratio": 1.0,
+      "p1_transfer_ratio": 0.8484603394103131,
+      "p1_opt_ratio": 0.8484603432430676,
+      "p1_ws_ratio": 0.9652012864489101,
+      "p1_opt_best_sampled_ratio": 1.0,
+      "p1_ws_best_sampled_ratio": 1.0,
+      "p1_opt_p_optimal": 0.40259999999999996,
+      "p1_opt_p_optimal_over_uniform": 4.2944,
+      "p2_transfer_ratio": 0.9432784109839248,
+      "p2_opt_ratio": 0.9432784109839248,
+      "p2_ws_ratio": 0.9824374791983589,
+      "p2_opt_best_sampled_ratio": 1.0,
+      "p2_ws_best_sampled_ratio": 1.0,
+      "p2_opt_p_optimal": 0.7181,
+      "p2_opt_p_optimal_over_uniform": 7.6597333333333335,
+      "p3_transfer_ratio": 0.9825208167999795,
+      "p3_opt_ratio": 0.9825740777726649,
+      "p3_ws_ratio": 0.9971985688387328,
+      "p3_opt_best_sampled_ratio": 1.0,
+      "p3_ws_best_sampled_ratio": 1.0,
+      "p3_opt_p_optimal": 0.9131,
+      "p3_opt_p_optimal_over_uniform": 9.739733333333334
+    },
+    "8": {
+      "gw": 1.0,
+      "greedy": 1.0,
+      "sa": 1.0,
+      "warm_rounded": 1.0,
+      "warm_qp_rounded": 0.0,
+      "warm_qp_spread": 0.0,
+      "uniform_p_optimal": 0.01875,
+      "uniform_mean_ratio": 0.6,
+      "uniform_best_of_shots_ratio": 0.9999999938402567,
+      "p1_transfer_ratio": 0.8003951878076128,
+      "p1_opt_ratio": 0.8026205867364584,
+      "p1_ws_ratio": 0.9676629545730553,
+      "p1_opt_best_sampled_ratio": 1.0,
+      "p1_ws_best_sampled_ratio": 1.0,
+      "p1_opt_p_optimal": 0.18,
+      "p1_opt_p_optimal_over_uniform": 8.796800000000001,
+      "p2_transfer_ratio": 0.8698302290895686,
+      "p2_opt_ratio": 0.881208313735133,
+      "p2_ws_ratio": 0.9855743843060946,
+      "p2_opt_best_sampled_ratio": 1.0,
+      "p2_ws_best_sampled_ratio": 1.0,
+      "p2_opt_p_optimal": 0.32520000000000004,
+      "p2_opt_p_optimal_over_uniform": 18.680533333333333,
+      "p3_transfer_ratio": 0.9167227058886681,
+      "p3_opt_ratio": 0.9323554950772556,
+      "p3_ws_ratio": 0.9961425449740012,
+      "p3_opt_best_sampled_ratio": 1.0,
+      "p3_ws_best_sampled_ratio": 1.0,
+      "p3_opt_p_optimal": 0.625,
+      "p3_opt_p_optimal_over_uniform": 43.1424
+    },
+    "10": {
+      "gw": 1.0,
+      "greedy": 1.0,
+      "sa": 1.0,
+      "warm_rounded": 1.0,
+      "warm_qp_rounded": 0.0,
+      "warm_qp_spread": 0.0,
+      "uniform_p_optimal": 0.00390625,
+      "uniform_mean_ratio": 0.5769230769230769,
+      "uniform_best_of_shots_ratio": 0.999377039346234,
+      "p1_transfer_ratio": 0.780397786115534,
+      "p1_opt_ratio": 0.7826448899036367,
+      "p1_ws_ratio": 0.9697125683050809,
+      "p1_opt_best_sampled_ratio": 1.0,
+      "p1_ws_best_sampled_ratio": 1.0,
+      "p1_opt_p_optimal": 0.0821,
+      "p1_opt_p_optimal_over_uniform": 20.29226666666667,
+      "p2_transfer_ratio": 0.8563572540221835,
+      "p2_opt_ratio": 0.8625963531863702,
+      "p2_ws_ratio": 0.9881006943501042,
+      "p2_opt_best_sampled_ratio": 1.0,
+      "p2_ws_best_sampled_ratio": 1.0,
+      "p2_opt_p_optimal": 0.2165,
+      "p2_opt_p_optimal_over_uniform": 59.99786666666667,
+      "p3_transfer_ratio": 0.897997699727024,
+      "p3_opt_ratio": 0.9119523600233995,
+      "p3_ws_ratio": 0.9961184639835962,
+      "p3_opt_best_sampled_ratio": 1.0,
+      "p3_ws_best_sampled_ratio": 1.0,
+      "p3_opt_p_optimal": 0.4093,
+      "p3_opt_p_optimal_over_uniform": 120.17493333333331
+    },
+    "12": {
+      "gw": 1.0,
+      "greedy": 1.0,
+      "sa": 1.0,
+      "warm_rounded": 1.0,
+      "warm_qp_rounded": 0.0,
+      "warm_qp_spread": 0.0,
+      "uniform_p_optimal": 0.0009765625,
+      "uniform_mean_ratio": 0.5700000000000001,
+      "uniform_best_of_shots_ratio": 0.9846959587581734,
+      "p1_transfer_ratio": 0.7733362067298291,
+      "p1_opt_ratio": 0.7756467265909015,
+      "p1_ws_ratio": 0.9701877407014059,
+      "p1_opt_best_sampled_ratio": 1.0,
+      "p1_ws_best_sampled_ratio": 1.0,
+      "p1_opt_p_optimal": 0.0427,
+      "p1_opt_p_optimal_over_uniform": 44.50986666666667,
+      "p2_transfer_ratio": 0.845479173476123,
+      "p2_opt_ratio": 0.8531183971548997,
+      "p2_ws_ratio": 0.989015017942385,
+      "p2_opt_best_sampled_ratio": 1.0,
+      "p2_ws_best_sampled_ratio": 1.0,
+      "p2_opt_p_optimal": 0.1406,
+      "p2_opt_p_optimal_over_uniform": 156.68906666666666,
+      "p3_transfer_ratio": 0.8841942772647606,
+      "p3_opt_ratio": 0.9026806597490135,
+      "p3_ws_ratio": 0.9960181441860845,
+      "p3_opt_best_sampled_ratio": 1.0,
+      "p3_ws_best_sampled_ratio": 1.0,
+      "p3_opt_p_optimal": 0.29560000000000003,
+      "p3_opt_p_optimal_over_uniform": 350.8394666666667
+    },
+    "14": {
+      "gw": 1.0,
+      "greedy": 1.0,
+      "sa": 1.0,
+      "warm_rounded": 1.0,
+      "warm_qp_rounded": 0.0,
+      "warm_qp_spread": 0.0,
+      "uniform_p_optimal": 0.0001953125,
+      "uniform_mean_ratio": 0.5710526315789475,
+      "uniform_best_of_shots_ratio": 0.958513381141406,
+      "p1_transfer_ratio": 0.7693466077730555,
+      "p1_opt_ratio": 0.7705739879082065,
+      "p1_ws_ratio": 0.9699457850703844,
+      "p1_opt_best_sampled_ratio": 1.0,
+      "p1_ws_best_sampled_ratio": 1.0,
+      "p1_opt_p_optimal": 0.0157,
+      "p1_opt_p_optimal_over_uniform": 67.7888,
+      "p2_transfer_ratio": 0.8414012846493069,
+      "p2_opt_ratio": 0.8479726791583243,
+      "p2_ws_ratio": 0.9888780883144722,
+      "p2_opt_best_sampled_ratio": 1.0,
+      "p2_ws_best_sampled_ratio": 1.0,
+      "p2_opt_p_optimal": 0.06599999999999999,
+      "p2_opt_p_optimal_over_uniform": 352.0512,
+      "p3_transfer_ratio": 0.8790409668891437,
+      "p3_opt_ratio": 0.8969660193783751,
+      "p3_ws_ratio": 0.9961888878647367,
+      "p3_opt_best_sampled_ratio": 1.0,
+      "p3_ws_best_sampled_ratio": 1.0,
+      "p3_opt_p_optimal": 0.15009999999999998,
+      "p3_opt_p_optimal_over_uniform": 845.0047999999999
+    },
+    "16": {
+      "gw": 1.0,
+      "greedy": 1.0,
+      "sa": 1.0,
+      "warm_rounded": 1.0,
+      "warm_qp_rounded": 0.0,
+      "warm_qp_spread": 0.0,
+      "uniform_p_optimal": 0.000164794921875,
+      "uniform_mean_ratio": 0.5724675324675325,
+      "uniform_best_of_shots_ratio": 0.9471084645507519,
+      "p1_transfer_ratio": 0.7793072271228498,
+      "p1_opt_ratio": 0.781955228676473,
+      "p1_ws_ratio": 0.9705991706374293,
+      "p1_opt_best_sampled_ratio": 1.0,
+      "p1_ws_best_sampled_ratio": 1.0,
+      "p1_opt_p_optimal": 0.019200000000000002,
+      "p1_opt_p_optimal_over_uniform": 170.49442461538462,
+      "p2_transfer_ratio": 0.8518777873561068,
+      "p2_opt_ratio": 0.8593440857421989,
+      "p2_ws_ratio": 0.9887952463538403,
+      "p2_opt_best_sampled_ratio": 1.0,
+      "p2_ws_best_sampled_ratio": 1.0,
+      "p2_opt_p_optimal": 0.079,
+      "p2_opt_p_optimal_over_uniform": 823.0565415384615,
+      "p3_transfer_ratio": 0.8890646510635669,
+      "p3_opt_ratio": 0.9041522860886836,
+      "p3_ws_ratio": 0.9961752609334941,
+      "p3_opt_best_sampled_ratio": 1.0,
+      "p3_ws_best_sampled_ratio": 1.0,
+      "p3_opt_p_optimal": 0.2004,
+      "p3_opt_p_optimal_over_uniform": 1966.256443076923
+    },
+    "18": {
+      "gw": 1.0,
+      "greedy": 1.0,
+      "sa": 1.0,
+      "warm_rounded": 1.0,
+      "warm_qp_rounded": 0.0,
+      "warm_qp_spread": 0.0,
+      "uniform_p_optimal": 3.35693359375e-05,
+      "uniform_mean_ratio": 0.5583913043478261,
+      "uniform_best_of_shots_ratio": 0.9164454586065747,
+      "p1_transfer_ratio": 0.7644073635888761,
+      "p1_opt_ratio": 0.7679838827436114,
+      "p1_ws_ratio": 0.9720071579968408,
+      "p1_opt_best_sampled_ratio": 1.0,
+      "p1_ws_best_sampled_ratio": 1.0,
+      "p1_opt_p_optimal": 0.0103,
+      "p1_opt_p_optimal_over_uniform": 425.0477714285715,
+      "p2_transfer_ratio": 0.8348193301117245,
+      "p2_opt_ratio": 0.8424952973434872,
+      "p2_ws_ratio": 0.9905564262164532,
+      "p2_opt_best_sampled_ratio": 1.0,
+      "p2_ws_best_sampled_ratio": 1.0,
+      "p2_opt_p_optimal": 0.05689999999999999,
+      "p2_opt_p_optimal_over_uniform": 2556.5281523809526,
+      "p3_transfer_ratio": 0.871159089866978,
+      "p3_opt_ratio": 0.8897055479193782,
+      "p3_ws_ratio": 0.9958470433507867,
+      "p3_opt_best_sampled_ratio": 1.0,
+      "p3_ws_best_sampled_ratio": 1.0,
+      "p3_opt_p_optimal": 0.1355,
+      "p3_opt_p_optimal_over_uniform": 6646.598704761904
+    },
+    "20": {
+      "gw": 1.0,
+      "greedy": 1.0,
+      "sa": 1.0,
+      "warm_rounded": 1.0,
+      "warm_qp_rounded": 0.0,
+      "warm_qp_spread": 0.0,
+      "uniform_p_optimal": 1.2969970703125e-05,
+      "uniform_mean_ratio": 0.5772649572649572,
+      "uniform_best_of_shots_ratio": 0.9169597282479677,
+      "p1_transfer_ratio": 0.7857265378037489,
+      "p1_opt_ratio": 0.7883230216007855,
+      "p1_ws_ratio": 0.9702605801422978,
+      "p1_opt_best_sampled_ratio": 1.0,
+      "p1_ws_best_sampled_ratio": 1.0,
+      "p1_opt_p_optimal": 0.006500000000000001,
+      "p1_opt_p_optimal_over_uniform": 538.2690133333333,
+      "p2_transfer_ratio": 0.856797964976854,
+      "p2_opt_ratio": 0.8622907693674255,
+      "p2_ws_ratio": 0.9881386120183558,
+      "p2_opt_best_sampled_ratio": 1.0,
+      "p2_ws_best_sampled_ratio": 1.0,
+      "p2_opt_p_optimal": 0.0366,
+      "p2_opt_p_optimal_over_uniform": 3414.862506666667,
+      "p3_transfer_ratio": 0.8952356123938106,
+      "p3_opt_ratio": 0.9048553491963744,
+      "p3_ws_ratio": 0.995886541805205,
+      "p3_opt_best_sampled_ratio": 1.0,
+      "p3_ws_best_sampled_ratio": 1.0,
+      "p3_opt_p_optimal": 0.11159999999999999,
+      "p3_opt_p_optimal_over_uniform": 10235.100403809523
+    }
+  }
+}

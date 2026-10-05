@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite it as below."
+title: "qcpa: Quantum Computing — Practical Applications (38 laptop-scale experiments with honest classical baselines)"
+authors:
+  - name: "p10node"
+type: software
+license: Apache-2.0
+repository-code: "https://github.com/p10node/qcpa"
+date-released: "2026-10-04"
+version: "0.1.0"

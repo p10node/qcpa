@@ -1,0 +1,153 @@
+n_q=4 n_o=2 n_r=7 mm=0 seed=0 A q=2 M=1 k_opt=1 theory=1.000 T/iter=0 cswap=0 depth=6 | aer P(k_opt)=1.000 dev=6e-17 (0.0s) | dd P=1.000 (0.008s)
+n_q=4 n_o=2 n_r=7 mm=0 seed=0 B q=22 M=1 k_opt=1 theory=1.000 T/iter=420 cswap=48 depth=48 | aer P(k_opt)=1.000 dev=2e-16 (0.7s) | dd P=1.000 (0.004s)
+n_q=4 n_o=2 n_r=7 mm=1 seed=0 A q=2 M=1 k_opt=1 theory=1.000 T/iter=0 cswap=0 depth=6 | aer P(k_opt)=1.000 dev=6e-17 (0.0s) | dd P=1.000 (0.001s)
+n_q=4 n_o=2 n_r=7 mm=1 seed=0 B q=22 M=1 k_opt=1 theory=1.000 T/iter=532 cswap=48 depth=71 | aer P(k_opt)=1.000 dev=2e-16 (0.8s) | dd P=1.000 (0.002s)
+n_q=4 n_o=2 n_r=7 mm=0 seed=1 A q=2 M=1 k_opt=1 theory=1.000 T/iter=0 cswap=0 depth=8 | aer P(k_opt)=1.000 dev=5e-16 (0.0s) | dd P=1.000 (0.001s)
+n_q=4 n_o=2 n_r=7 mm=0 seed=1 B q=22 M=1 k_opt=1 theory=1.000 T/iter=420 cswap=48 depth=48 | aer P(k_opt)=1.000 dev=4e-16 (0.6s) | dd P=1.000 (0.002s)
+n_q=4 n_o=2 n_r=7 mm=1 seed=1 A q=2 M=1 k_opt=1 theory=1.000 T/iter=0 cswap=0 depth=8 | aer P(k_opt)=1.000 dev=5e-16 (0.0s) | dd P=1.000 (0.001s)
+n_q=4 n_o=2 n_r=7 mm=1 seed=1 B q=22 M=1 k_opt=1 theory=1.000 T/iter=532 cswap=48 depth=71 | aer P(k_opt)=1.000 dev=4e-16 (0.8s) | dd P=1.000 (0.002s)
+n_q=4 n_o=2 n_r=7 mm=0 seed=2 A q=2 M=1 k_opt=1 theory=1.000 T/iter=0 cswap=0 depth=8 | aer P(k_opt)=1.000 dev=3e-16 (0.0s) | dd P=1.000 (0.001s)
+n_q=4 n_o=2 n_r=7 mm=0 seed=2 B q=22 M=1 k_opt=1 theory=1.000 T/iter=420 cswap=48 depth=48 | aer P(k_opt)=1.000 dev=3e-16 (0.7s) | dd P=1.000 (0.002s)
+n_q=4 n_o=2 n_r=7 mm=1 seed=2 A q=2 M=1 k_opt=1 theory=1.000 T/iter=0 cswap=0 depth=8 | aer P(k_opt)=1.000 dev=3e-16 (0.0s) | dd P=1.000 (0.001s)
+n_q=4 n_o=2 n_r=7 mm=1 seed=2 B q=22 M=1 k_opt=1 theory=1.000 T/iter=532 cswap=48 depth=71 | aer P(k_opt)=1.000 dev=3e-16 (0.7s) | dd P=1.000 (0.002s)
+n_q=4 n_o=3 n_r=11 mm=0 seed=0 A q=4 M=1 k_opt=2 theory=0.945 T/iter=28 cswap=0 depth=12 | aer P(k_opt)=0.945 dev=2e-16 (0.0s) | dd P=0.941 (0.001s)
+n_q=4 n_o=3 n_r=11 mm=0 seed=0 B q=31 M=1 k_opt=2 theory=0.945 T/iter=938 cswap=120 depth=94 | aer - | dd P=0.941 (0.004s)
+n_q=4 n_o=3 n_r=11 mm=1 seed=0 A q=4 M=2 k_opt=1 theory=1.000 T/iter=42 cswap=0 depth=17 | aer P(k_opt)=1.000 dev=5e-16 (0.0s) | dd P=1.000 (0.001s)
+n_q=4 n_o=3 n_r=11 mm=1 seed=0 B q=31 M=2 k_opt=1 theory=1.000 T/iter=1050 cswap=120 depth=118 | aer - | dd P=1.000 (0.004s)
+n_q=4 n_o=3 n_r=11 mm=0 seed=1 A q=4 M=1 k_opt=2 theory=0.945 T/iter=28 cswap=0 depth=10 | aer P(k_opt)=0.945 dev=4e-16 (0.0s) | dd P=0.950 (0.001s)
+n_q=4 n_o=3 n_r=11 mm=0 seed=1 B q=31 M=1 k_opt=2 theory=0.945 T/iter=938 cswap=120 depth=97 | aer - | dd P=0.942 (0.004s)
+n_q=4 n_o=3 n_r=11 mm=1 seed=1 A q=4 M=3 k_opt=1 theory=0.844 T/iter=56 cswap=0 depth=20 | aer P(k_opt)=0.844 dev=4e-16 (0.0s) | dd P=0.844 (0.001s)
+n_q=4 n_o=3 n_r=11 mm=1 seed=1 B q=31 M=3 k_opt=1 theory=0.844 T/iter=1050 cswap=120 depth=120 | aer - | dd P=0.830 (0.004s)
+n_q=4 n_o=3 n_r=11 mm=0 seed=2 A q=4 M=1 k_opt=2 theory=0.945 T/iter=28 cswap=0 depth=12 | aer P(k_opt)=0.945 dev=7e-16 (0.0s) | dd P=0.946 (0.001s)
+n_q=4 n_o=3 n_r=11 mm=0 seed=2 B q=31 M=1 k_opt=2 theory=0.945 T/iter=938 cswap=120 depth=94 | aer - | dd P=0.942 (0.004s)
+n_q=4 n_o=3 n_r=11 mm=1 seed=2 A q=4 M=1 k_opt=2 theory=0.945 T/iter=28 cswap=0 depth=12 | aer P(k_opt)=0.945 dev=7e-16 (0.0s) | dd P=0.946 (0.001s)
+n_q=4 n_o=3 n_r=11 mm=1 seed=2 B q=31 M=1 k_opt=2 theory=0.945 T/iter=1050 cswap=120 depth=118 | aer - | dd P=0.942 (0.007s)
+n_q=6 n_o=2 n_r=9 mm=0 seed=0 A q=2 M=1 k_opt=1 theory=1.000 T/iter=0 cswap=0 depth=8 | aer P(k_opt)=1.000 dev=3e-16 (0.0s) | dd P=1.000 (0.001s)
+n_q=6 n_o=2 n_r=9 mm=0 seed=0 B q=30 M=1 k_opt=1 theory=1.000 T/iter=588 cswap=64 depth=58 | aer - | dd P=1.000 (0.003s)
+n_q=6 n_o=2 n_r=9 mm=1 seed=0 A q=2 M=1 k_opt=1 theory=1.000 T/iter=0 cswap=0 depth=8 | aer P(k_opt)=1.000 dev=3e-16 (0.0s) | dd P=1.000 (0.001s)
+n_q=6 n_o=2 n_r=9 mm=1 seed=0 B q=30 M=1 k_opt=1 theory=1.000 T/iter=924 cswap=64 depth=116 | aer - | dd P=1.000 (0.004s)
+n_q=6 n_o=2 n_r=9 mm=0 seed=1 A q=2 M=1 k_opt=1 theory=1.000 T/iter=0 cswap=0 depth=8 | aer P(k_opt)=1.000 dev=5e-16 (0.0s) | dd P=1.000 (0.001s)
+n_q=6 n_o=2 n_r=9 mm=0 seed=1 B q=30 M=1 k_opt=1 theory=1.000 T/iter=588 cswap=64 depth=61 | aer - | dd P=1.000 (0.003s)
+n_q=6 n_o=2 n_r=9 mm=1 seed=1 A q=2 M=1 k_opt=1 theory=1.000 T/iter=0 cswap=0 depth=8 | aer P(k_opt)=1.000 dev=5e-16 (0.0s) | dd P=1.000 (0.001s)
+n_q=6 n_o=2 n_r=9 mm=1 seed=1 B q=30 M=1 k_opt=1 theory=1.000 T/iter=924 cswap=64 depth=118 | aer - | dd P=1.000 (0.003s)
+n_q=6 n_o=2 n_r=9 mm=0 seed=2 A q=2 M=1 k_opt=1 theory=1.000 T/iter=0 cswap=0 depth=8 | aer P(k_opt)=1.000 dev=8e-16 (0.0s) | dd P=1.000 (0.001s)
+n_q=6 n_o=2 n_r=9 mm=0 seed=2 B q=30 M=1 k_opt=1 theory=1.000 T/iter=588 cswap=64 depth=58 | aer - | dd P=1.000 (0.003s)
+n_q=6 n_o=2 n_r=9 mm=1 seed=2 A q=2 M=1 k_opt=1 theory=1.000 T/iter=0 cswap=0 depth=8 | aer P(k_opt)=1.000 dev=8e-16 (0.0s) | dd P=1.000 (0.001s)
+n_q=6 n_o=2 n_r=9 mm=1 seed=2 B q=30 M=1 k_opt=1 theory=1.000 T/iter=924 cswap=64 depth=116 | aer - | dd P=1.000 (0.003s)
+n_q=6 n_o=3 n_r=13 mm=0 seed=0 A q=4 M=1 k_opt=2 theory=0.945 T/iter=28 cswap=0 depth=10 | aer P(k_opt)=0.945 dev=4e-16 (0.0s) | dd P=0.943 (0.001s)
+n_q=6 n_o=3 n_r=13 mm=0 seed=0 B q=39 M=1 k_opt=2 theory=0.945 T/iter=1162 cswap=144 depth=114 | aer - | dd P=0.945 (0.006s)
+n_q=6 n_o=3 n_r=13 mm=1 seed=0 A q=4 M=1 k_opt=2 theory=0.945 T/iter=28 cswap=0 depth=10 | aer P(k_opt)=0.945 dev=4e-16 (0.0s) | dd P=0.943 (0.001s)
+n_q=6 n_o=3 n_r=13 mm=1 seed=0 B q=39 M=1 k_opt=2 theory=0.945 T/iter=1498 cswap=144 depth=171 | aer - | dd P=0.945 (0.006s)
+n_q=6 n_o=3 n_r=13 mm=0 seed=1 A q=4 M=1 k_opt=2 theory=0.945 T/iter=28 cswap=0 depth=12 | aer P(k_opt)=0.945 dev=7e-16 (0.0s) | dd P=0.946 (0.001s)
+n_q=6 n_o=3 n_r=13 mm=0 seed=1 B q=39 M=1 k_opt=2 theory=0.945 T/iter=1162 cswap=144 depth=116 | aer - | dd P=0.947 (0.005s)
+n_q=6 n_o=3 n_r=13 mm=1 seed=1 A q=4 M=1 k_opt=2 theory=0.945 T/iter=28 cswap=0 depth=12 | aer P(k_opt)=0.945 dev=7e-16 (0.0s) | dd P=0.946 (0.001s)
+n_q=6 n_o=3 n_r=13 mm=1 seed=1 B q=39 M=1 k_opt=2 theory=0.945 T/iter=1498 cswap=144 depth=173 | aer - | dd P=0.947 (0.006s)
+n_q=6 n_o=3 n_r=13 mm=0 seed=2 A q=4 M=1 k_opt=2 theory=0.945 T/iter=28 cswap=0 depth=12 | aer P(k_opt)=0.945 dev=2e-16 (0.0s) | dd P=0.941 (0.001s)
+n_q=6 n_o=3 n_r=13 mm=0 seed=2 B q=39 M=1 k_opt=2 theory=0.945 T/iter=1162 cswap=144 depth=114 | aer - | dd P=0.943 (0.006s)
+n_q=6 n_o=3 n_r=13 mm=1 seed=2 A q=4 M=1 k_opt=2 theory=0.945 T/iter=28 cswap=0 depth=12 | aer P(k_opt)=0.945 dev=2e-16 (0.0s) | dd P=0.941 (0.001s)
+n_q=6 n_o=3 n_r=13 mm=1 seed=2 B q=39 M=1 k_opt=2 theory=0.945 T/iter=1498 cswap=144 depth=171 | aer - | dd P=0.943 (0.006s)
+n_q=8 n_o=2 n_r=11 mm=0 seed=0 A q=2 M=1 k_opt=1 theory=1.000 T/iter=0 cswap=0 depth=6 | aer P(k_opt)=1.000 dev=6e-17 (0.0s) | dd P=1.000 (0.001s)
+n_q=8 n_o=2 n_r=11 mm=0 seed=0 B q=38 M=1 k_opt=1 theory=1.000 T/iter=756 cswap=80 depth=71 | aer - | dd P=1.000 (0.003s)
+n_q=8 n_o=2 n_r=11 mm=1 seed=0 A q=2 M=1 k_opt=1 theory=1.000 T/iter=0 cswap=0 depth=6 | aer P(k_opt)=1.000 dev=6e-17 (0.0s) | dd P=1.000 (0.001s)
+n_q=8 n_o=2 n_r=11 mm=1 seed=0 B q=38 M=1 k_opt=1 theory=1.000 T/iter=1428 cswap=80 depth=178 | aer - | dd P=1.000 (0.003s)
+n_q=8 n_o=2 n_r=11 mm=0 seed=1 A q=2 M=1 k_opt=1 theory=1.000 T/iter=0 cswap=0 depth=8 | aer P(k_opt)=1.000 dev=8e-16 (0.0s) | dd P=1.000 (0.001s)
+n_q=8 n_o=2 n_r=11 mm=0 seed=1 B q=38 M=1 k_opt=1 theory=1.000 T/iter=756 cswap=80 depth=73 | aer - | dd P=1.000 (0.003s)
+n_q=8 n_o=2 n_r=11 mm=1 seed=1 A q=2 M=1 k_opt=1 theory=1.000 T/iter=0 cswap=0 depth=8 | aer P(k_opt)=1.000 dev=8e-16 (0.0s) | dd P=1.000 (0.001s)
+n_q=8 n_o=2 n_r=11 mm=1 seed=1 B q=38 M=1 k_opt=1 theory=1.000 T/iter=1428 cswap=80 depth=180 | aer - | dd P=1.000 (0.003s)
+n_q=8 n_o=2 n_r=11 mm=0 seed=2 A q=2 M=1 k_opt=1 theory=1.000 T/iter=0 cswap=0 depth=8 | aer P(k_opt)=1.000 dev=3e-16 (0.0s) | dd P=1.000 (0.001s)
+n_q=8 n_o=2 n_r=11 mm=0 seed=2 B q=38 M=1 k_opt=1 theory=1.000 T/iter=756 cswap=80 depth=73 | aer - | dd P=1.000 (0.003s)
+n_q=8 n_o=2 n_r=11 mm=1 seed=2 A q=2 M=1 k_opt=1 theory=1.000 T/iter=0 cswap=0 depth=8 | aer P(k_opt)=1.000 dev=3e-16 (0.0s) | dd P=1.000 (0.001s)
+n_q=8 n_o=2 n_r=11 mm=1 seed=2 B q=38 M=1 k_opt=1 theory=1.000 T/iter=1428 cswap=80 depth=180 | aer - | dd P=1.000 (0.003s)
+n_q=8 n_o=3 n_r=15 mm=0 seed=0 A q=4 M=1 k_opt=2 theory=0.945 T/iter=28 cswap=0 depth=12 | aer P(k_opt)=0.945 dev=7e-16 (0.0s) | dd P=0.946 (0.001s)
+n_q=8 n_o=3 n_r=15 mm=0 seed=0 B q=47 M=1 k_opt=2 theory=0.945 T/iter=1386 cswap=168 depth=130 | aer - | dd P=0.947 (0.007s)
+n_q=8 n_o=3 n_r=15 mm=1 seed=0 A q=4 M=1 k_opt=2 theory=0.945 T/iter=28 cswap=0 depth=12 | aer P(k_opt)=0.945 dev=7e-16 (0.0s) | dd P=0.946 (0.001s)
+n_q=8 n_o=3 n_r=15 mm=1 seed=0 B q=47 M=1 k_opt=2 theory=0.945 T/iter=2058 cswap=168 depth=237 | aer - | dd P=0.947 (0.008s)
+n_q=8 n_o=3 n_r=15 mm=0 seed=1 A q=4 M=1 k_opt=2 theory=0.945 T/iter=28 cswap=0 depth=12 | aer P(k_opt)=0.945 dev=6e-16 (0.0s) | dd P=0.938 (0.001s)
+n_q=8 n_o=3 n_r=15 mm=0 seed=1 B q=47 M=1 k_opt=2 theory=0.945 T/iter=1386 cswap=168 depth=132 | aer - | dd P=0.944 (0.007s)
+n_q=8 n_o=3 n_r=15 mm=1 seed=1 A q=4 M=1 k_opt=2 theory=0.945 T/iter=28 cswap=0 depth=12 | aer P(k_opt)=0.945 dev=6e-16 (0.0s) | dd P=0.938 (0.001s)
+n_q=8 n_o=3 n_r=15 mm=1 seed=1 B q=47 M=1 k_opt=2 theory=0.945 T/iter=2058 cswap=168 depth=239 | aer - | dd P=0.944 (0.008s)
+n_q=8 n_o=3 n_r=15 mm=0 seed=2 A q=4 M=1 k_opt=2 theory=0.945 T/iter=28 cswap=0 depth=12 | aer P(k_opt)=0.945 dev=3e-16 (0.0s) | dd P=0.949 (0.001s)
+n_q=8 n_o=3 n_r=15 mm=0 seed=2 B q=47 M=1 k_opt=2 theory=0.945 T/iter=1386 cswap=168 depth=132 | aer - | dd P=0.949 (0.007s)
+n_q=8 n_o=3 n_r=15 mm=1 seed=2 A q=4 M=1 k_opt=2 theory=0.945 T/iter=28 cswap=0 depth=12 | aer P(k_opt)=0.945 dev=3e-16 (0.0s) | dd P=0.949 (0.001s)
+n_q=8 n_o=3 n_r=15 mm=1 seed=2 B q=47 M=1 k_opt=2 theory=0.945 T/iter=2058 cswap=168 depth=239 | aer - | dd P=0.949 (0.007s)
+n_q=8 n_o=4 n_r=23 mm=0 seed=0 A q=6 M=1 k_opt=3 theory=0.961 T/iter=56 cswap=0 depth=16 | aer P(k_opt)=0.961 dev=9e-16 (0.0s) | dd P=0.964 (0.001s)
+n_q=8 n_o=4 n_r=23 mm=0 seed=0 B q=64 M=1 k_opt=3 theory=0.961 T/iter=2688 cswap=352 depth=238 | aer - | dd P=0.961 (0.027s)
+n_q=8 n_o=4 n_r=23 mm=1 seed=0 A q=6 M=1 k_opt=3 theory=0.961 T/iter=56 cswap=0 depth=16 | aer P(k_opt)=0.961 dev=9e-16 (0.0s) | dd P=0.964 (0.001s)
+n_q=8 n_o=4 n_r=23 mm=1 seed=0 B q=64 M=1 k_opt=3 theory=0.961 T/iter=3360 cswap=352 depth=346 | aer - | dd P=0.961 (0.028s)
+n_q=8 n_o=4 n_r=23 mm=0 seed=1 A q=6 M=1 k_opt=3 theory=0.961 T/iter=56 cswap=0 depth=14 | aer P(k_opt)=0.961 dev=9e-16 (0.0s) | dd P=0.961 (0.001s)
+n_q=8 n_o=4 n_r=23 mm=0 seed=1 B q=64 M=1 k_opt=3 theory=0.961 T/iter=2688 cswap=352 depth=241 | aer - | dd P=0.962 (0.027s)
+n_q=8 n_o=4 n_r=23 mm=1 seed=1 A q=6 M=1 k_opt=3 theory=0.961 T/iter=56 cswap=0 depth=14 | aer P(k_opt)=0.961 dev=9e-16 (0.0s) | dd P=0.961 (0.001s)
+n_q=8 n_o=4 n_r=23 mm=1 seed=1 B q=64 M=1 k_opt=3 theory=0.961 T/iter=3360 cswap=352 depth=348 | aer - | dd P=0.962 (0.032s)
+n_q=8 n_o=4 n_r=23 mm=0 seed=2 A q=6 M=1 k_opt=3 theory=0.961 T/iter=56 cswap=0 depth=16 | aer P(k_opt)=0.961 dev=1e-15 (0.0s) | dd P=0.968 (0.001s)
+n_q=8 n_o=4 n_r=23 mm=0 seed=2 B q=64 M=1 k_opt=3 theory=0.961 T/iter=2688 cswap=352 depth=241 | aer - | dd P=0.963 (0.027s)
+n_q=8 n_o=4 n_r=23 mm=1 seed=2 A q=6 M=1 k_opt=3 theory=0.961 T/iter=56 cswap=0 depth=16 | aer P(k_opt)=0.961 dev=1e-15 (0.0s) | dd P=0.968 (0.001s)
+n_q=8 n_o=4 n_r=23 mm=1 seed=2 B q=64 M=1 k_opt=3 theory=0.961 T/iter=3360 cswap=352 depth=348 | aer - | dd P=0.963 (0.028s)
+n_q=12 n_o=3 n_r=19 mm=0 seed=0 A q=4 M=1 k_opt=2 theory=0.945 T/iter=28 cswap=0 depth=12 | aer P(k_opt)=0.945 dev=3e-16 (0.0s) | dd P=0.949 (0.001s)
+n_q=12 n_o=3 n_r=19 mm=0 seed=0 B q=63 M=1 k_opt=2 theory=0.945 T/iter=1834 cswap=216 depth=166 | aer - | dd P=0.945 (0.009s)
+n_q=12 n_o=3 n_r=19 mm=1 seed=0 A q=4 M=1 k_opt=2 theory=0.945 T/iter=28 cswap=0 depth=12 | aer P(k_opt)=0.945 dev=3e-16 (0.0s) | dd P=0.949 (0.001s)
+n_q=12 n_o=3 n_r=19 mm=1 seed=0 B q=63 M=1 k_opt=2 theory=0.945 T/iter=3514 cswap=216 depth=421 | aer - | dd P=0.945 (0.011s)
+n_q=12 n_o=3 n_r=19 mm=0 seed=1 A q=4 M=1 k_opt=2 theory=0.945 T/iter=28 cswap=0 depth=10 | aer P(k_opt)=0.945 dev=4e-16 (0.0s) | dd P=0.950 (0.001s)
+n_q=12 n_o=3 n_r=19 mm=0 seed=1 B q=63 M=1 k_opt=2 theory=0.945 T/iter=1834 cswap=216 depth=166 | aer - | dd P=0.945 (0.009s)
+n_q=12 n_o=3 n_r=19 mm=1 seed=1 A q=4 M=1 k_opt=2 theory=0.945 T/iter=28 cswap=0 depth=10 | aer P(k_opt)=0.945 dev=4e-16 (0.0s) | dd P=0.950 (0.001s)
+n_q=12 n_o=3 n_r=19 mm=1 seed=1 B q=63 M=1 k_opt=2 theory=0.945 T/iter=3514 cswap=216 depth=421 | aer - | dd P=0.945 (0.011s)
+n_q=12 n_o=3 n_r=19 mm=0 seed=2 A q=4 M=1 k_opt=2 theory=0.945 T/iter=28 cswap=0 depth=12 | aer P(k_opt)=0.945 dev=2e-16 (0.0s) | dd P=0.941 (0.001s)
+n_q=12 n_o=3 n_r=19 mm=0 seed=2 B q=63 M=1 k_opt=2 theory=0.945 T/iter=1834 cswap=216 depth=168 | aer - | dd P=0.939 (0.010s)
+n_q=12 n_o=3 n_r=19 mm=1 seed=2 A q=4 M=1 k_opt=2 theory=0.945 T/iter=28 cswap=0 depth=12 | aer P(k_opt)=0.945 dev=2e-16 (0.0s) | dd P=0.941 (0.001s)
+n_q=12 n_o=3 n_r=19 mm=1 seed=2 B q=63 M=1 k_opt=2 theory=0.945 T/iter=3514 cswap=216 depth=423 | aer - | dd P=0.939 (0.012s)
+n_q=16 n_o=3 n_r=23 mm=0 seed=0 A q=4 M=1 k_opt=2 theory=0.945 T/iter=28 cswap=0 depth=10 | aer P(k_opt)=0.945 dev=4e-16 (0.0s) | dd P=0.950 (0.001s)
+n_q=16 n_o=3 n_r=23 mm=0 seed=0 B q=79 M=1 k_opt=2 theory=0.945 T/iter=2282 cswap=264 depth=202 | aer - | dd P=0.942 (0.017s)
+n_q=16 n_o=3 n_r=23 mm=1 seed=0 A q=4 M=1 k_opt=2 theory=0.945 T/iter=28 cswap=0 depth=10 | aer P(k_opt)=0.945 dev=4e-16 (0.0s) | dd P=0.950 (0.001s)
+n_q=16 n_o=3 n_r=23 mm=1 seed=0 B q=79 M=1 k_opt=2 theory=0.945 T/iter=5418 cswap=264 depth=669 | aer - | dd P=0.942 (0.020s)
+n_q=16 n_o=3 n_r=23 mm=0 seed=1 A q=4 M=1 k_opt=2 theory=0.945 T/iter=28 cswap=0 depth=12 | aer P(k_opt)=0.945 dev=3e-16 (0.0s) | dd P=0.947 (0.001s)
+n_q=16 n_o=3 n_r=23 mm=0 seed=1 B q=79 M=1 k_opt=2 theory=0.945 T/iter=2282 cswap=264 depth=204 | aer - | dd P=0.944 (0.015s)
+n_q=16 n_o=3 n_r=23 mm=1 seed=1 A q=4 M=1 k_opt=2 theory=0.945 T/iter=28 cswap=0 depth=12 | aer P(k_opt)=0.945 dev=3e-16 (0.0s) | dd P=0.947 (0.001s)
+n_q=16 n_o=3 n_r=23 mm=1 seed=1 B q=79 M=1 k_opt=2 theory=0.945 T/iter=5418 cswap=264 depth=671 | aer - | dd P=0.944 (0.019s)
+n_q=16 n_o=3 n_r=23 mm=0 seed=2 A q=4 M=1 k_opt=2 theory=0.945 T/iter=28 cswap=0 depth=12 | aer P(k_opt)=0.945 dev=3e-16 (0.0s) | dd P=0.949 (0.001s)
+n_q=16 n_o=3 n_r=23 mm=0 seed=2 B q=79 M=1 k_opt=2 theory=0.945 T/iter=2282 cswap=264 depth=202 | aer - | dd P=0.940 (0.015s)
+n_q=16 n_o=3 n_r=23 mm=1 seed=2 A q=4 M=1 k_opt=2 theory=0.945 T/iter=28 cswap=0 depth=12 | aer P(k_opt)=0.945 dev=3e-16 (0.0s) | dd P=0.949 (0.001s)
+n_q=16 n_o=3 n_r=23 mm=1 seed=2 B q=79 M=1 k_opt=2 theory=0.945 T/iter=5418 cswap=264 depth=669 | aer - | dd P=0.940 (0.021s)
+{
+  "n_rows": 108,
+  "aer_max_abs_dev": 1.3322676295501878e-15,
+  "ddsim_max_abs_dev": 0.013671875000000222,
+  "ddsim_max_qubits": 79,
+  "ddsim_max_time_s": 0.03189008300250862,
+  "dd_budget_left_s": 119.44808416794694,
+  "classical": {
+    "n_r7_n_q4": {
+      "n_reads": 20000,
+      "str_find_s_per_read": 3.718540028785355e-08,
+      "numpy_scan_le1_s_per_read": 1.1967289974563754e-07,
+      "illumina_1e8_reads_find_s": 3.7185400287853554,
+      "illumina_1e8_reads_scan_s": 11.967289974563753
+    },
+    "n_r9_n_q6": {
+      "n_reads": 20000,
+      "str_find_s_per_read": 4.940419967169873e-08,
+      "numpy_scan_le1_s_per_read": 1.0422919949633069e-07,
+      "illumina_1e8_reads_find_s": 4.940419967169873,
+      "illumina_1e8_reads_scan_s": 10.42291994963307
+    },
+    "n_r11_n_q8": {
+      "n_reads": 20000,
+      "str_find_s_per_read": 4.4814599823439496e-08,
+      "numpy_scan_le1_s_per_read": 7.485210007871502e-08,
+      "illumina_1e8_reads_find_s": 4.481459982343949,
+      "illumina_1e8_reads_scan_s": 7.485210007871502
+    },
+    "n_r23_n_q8": {
+      "n_reads": 20000,
+      "str_find_s_per_read": 6.65749998006504e-08,
+      "numpy_scan_le1_s_per_read": 2.5805209952523e-07,
+      "illumina_1e8_reads_find_s": 6.657499980065039,
+      "illumina_1e8_reads_scan_s": 25.805209952523
+    },
+    "n_r23_n_q16": {
+      "n_reads": 20000,
+      "str_find_s_per_read": 6.873335005366243e-08,
+      "numpy_scan_le1_s_per_read": 1.5968749939929695e-07,
+      "illumina_1e8_reads_find_s": 6.873335005366243,
+      "illumina_1e8_reads_scan_s": 15.968749939929694
+    }
+  }
+}

@@ -1,0 +1,26 @@
+[project]
+name = "qrc-ops-timeseries"
+version = "0.1.0"
+description = "Gate-based quantum reservoir computing for DevOps telemetry: forecasting, anomaly detection, simulability audit"
+requires-python = ">=3.12,<3.15"
+dependencies = [
+    "qcore[aer]",
+    "matplotlib>=3.9",
+    "scikit-learn>=1.5",
+]
+
+[tool.uv.sources]
+qcore = { path = "../../qcore", editable = true }
+
+[dependency-groups]
+dev = ["pytest>=8"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/qrc_ops"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

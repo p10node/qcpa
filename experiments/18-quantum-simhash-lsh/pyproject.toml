@@ -1,0 +1,28 @@
+[project]
+name = "quantum-simhash-lsh"
+version = "0.1.0"
+description = "Quantum-inspired SimHash: LSH from the signs of random Pauli expectations of a quantum feature map -- collision probabilities, ANN recall and an honest comparison with random-hyperplane SimHash"
+requires-python = ">=3.12,<3.15"
+dependencies = [
+    "qcore[aer]",
+    "numpy>=1.26",
+    "scipy>=1.13",
+    "scikit-learn>=1.5",
+    "matplotlib>=3.9",
+]
+
+[tool.uv.sources]
+qcore = { path = "../../qcore", editable = true }
+
+[dependency-groups]
+dev = ["pytest>=8"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/qsimhash"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
