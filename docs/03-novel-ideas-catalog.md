@@ -2,53 +2,73 @@
 
 Research date: 2026-09-21. Sources: arXiv quant-ph / cs.ET / cs.LG / cs.SE / cs.DB (2025–2026), unitaryHACK 2026, QHack 2026, IBM/Qiskit hackathons 2026, Q2B 2025/2026, Quantum Game Jam, PennyLane/Xanadu blogs.
 
-## Status (2026-09-24): 31 / 31 implemented; four follow-ups (32–35 below) added 2026-09-25 as experiments 34–37, a fifth (36 below) on 2026-10-04 as experiment 38
+## Status (2026-09-24): 31 / 31 implemented; four follow-ups (32–35 below) added 2026-09-25 as experiments 34–37, a fifth (36 below) on 2026-10-04 as experiment 38; eleven hardware-only proposals (37–47 below) catalogued 2026-10-07, not implemented
 
-| # | Idea | Experiment | One-line outcome |
-|---|---|---|---|
-| 1 | compiler phase ordering as permutation QUBO | 28 | pairwise surrogate argmin optimal 12/12 but random search at 20 evaluations is 0.991; one consensus order within 1 % of per-program optimum |
-| 2 | register allocation colouring | 26 | real graphs chordal; Chaitin–Briggs within 1–3 % of exact at ≤ 0.5 ms; equality QUBO faithful, samplers 100–600× slower |
-| 3 | fuzz corpus minimisation | 27 | set-cover reductions solve half the corpora; afl-cmin 1.3× on count, 4 % on bytes; nothing to fair-sample |
-| 4 | flakiness-aware test selection | 02 | squared coverage penalty infeasible on 19/20 suites; greedy wins after repair |
-| 5 | CI/CD DAG scheduling | 04 | HEFT optimal on 94 % of pipelines; discretisation costs 6–22 %; horizon from HEFT prunes 61–90 % |
-| 6 | code-clone quantum-walk kernels | 20 | classical kernels AUC 1.00; quantum walk 0.97, 10–500× slower |
-| 7 | Grover on dependency SAT | 05 | 1.5–3.3× DPLL's clause evaluations; 739 logical qubits for 200 variables |
-| 8 | join ordering QUBO | 03 | the encoding decides everything (ρ 0.4 → 0.97); DP exact in 0.2 ms |
-| 9 | transaction commit ordering | 29 | objective = feedback vertex set; greedy within 0.4 aborts; FVS encoding exact, linear-ordering proxy not |
-| 10 | Wi-Fi channel assignment | 30 | spectrum QUBO exact; SA on it 0.5–0.8 vs local search 0.97–1.0 |
-| 11 | Szegedy PageRank | 15 | lifts automorphism ties; 62× slower, less stable |
-| 12 | projected quantum kernel anomaly detection | 07 | kNN on raw features AUC 1.00; median-RBF artefact found |
-| 13 | Grover hash resources | 10 | 2⁸⁰ T gates for a 128-bit target under depth caps |
-| 14 | quantum-inspired SimHash | 18 | worse-conditioned SimHash, 10³–10⁴× slower |
-| 15 | QRC level generation | 32 | Markov-2 beats the 8-qubit reservoir; reservoir novelty is illegal transitions |
-| 16 | Clifford QCA textures | 16 | a different object (quantised masks), not a better noise |
-| 17 | Born machine rhythms | 17 | MMD² win survives 3 seeds, NLL win does not |
-| 18 | DisCoCat on commit messages | 33 | TF-IDF 0.749; best reader 0.664 = 3-d linear control; cups alone uses order |
-| 19 | DD sequence alignment | 25 | decision diagrams validate 79-qubit oracles in ms; N ≤ 16 so √N is irrelevant |
-| 20 | penalty-free HP folding QAOA | 19 | penalty-free minimiser correct where λ = 2 is wrong; QAOA P(opt) ≤ 1.5 % |
-| 21 | QRC on telemetry | 08 | tie with equal-size random features; AR(10) best |
-| 22 | cold-start item-set QUBO | 31 | greedy optimal 12/12; QUBO = truncated inclusion–exclusion; EVT estimates unusable with few valid restarts |
-| 23 | QFL gradient inversion | 24 | privacy = Jacobian rank min(d, 2L−1) + non-convexity; full-rank B = 1 inverted exactly |
-| 24 | MPO weight compression | 13 | beats SVD after healing at tight budgets; random-MPO control at chance |
-| 25 | simulated bifurcation communities | 14 | = brute force at k = 2; Louvain wins at k > 2 |
-| 26 | TN #SAT product lines | 12 | exact on low-treewidth models; DPLL faster |
-| 27 | MPS log anomaly detection | 23 | GMM 0.894 vs best MPS 0.826; χ > 2 adds nothing |
-| 28 | bias-corrected IQAE CVaR | 09 | quadratic scaling confirmed; MC 2–5× more accurate at equal budget |
-| 29 | VQLS Poisson in a CFD loop | 22 | no error accumulation; Θ(N) Pauli terms; fails on a random RHS |
-| 30 | quantum Betti numbers for cycles | 21 | QPE floor = spectral gap; Chebyshev filter better at 6× fewer ops |
-| 31 | QEC decoding as tabular benchmark | 11 | MWPM 9–65× better; ML never sees the threshold |
+| #  | Idea                                        | Experiment | One-line outcome                                                                                                                            |
+|----|---------------------------------------------|------------|---------------------------------------------------------------------------------------------------------------------------------------------|
+| 1  | compiler phase ordering as permutation QUBO | 28         | pairwise surrogate argmin optimal 12/12 but random search at 20 evaluations is 0.991; one consensus order within 1 % of per-program optimum |
+| 2  | register allocation colouring               | 26         | real graphs chordal; Chaitin–Briggs within 1–3 % of exact at ≤ 0.5 ms; equality QUBO faithful, samplers 100–600× slower                     |
+| 3  | fuzz corpus minimisation                    | 27         | set-cover reductions solve half the corpora; afl-cmin 1.3× on count, 4 % on bytes; nothing to fair-sample                                   |
+| 4  | flakiness-aware test selection              | 02         | squared coverage penalty infeasible on 19/20 suites; greedy wins after repair                                                               |
+| 5  | CI/CD DAG scheduling                        | 04         | HEFT optimal on 94 % of pipelines; discretisation costs 6–22 %; horizon from HEFT prunes 61–90 %                                            |
+| 6  | code-clone quantum-walk kernels             | 20         | classical kernels AUC 1.00; quantum walk 0.97, 10–500× slower                                                                               |
+| 7  | Grover on dependency SAT                    | 05         | 1.5–3.3× DPLL's clause evaluations; 739 logical qubits for 200 variables                                                                    |
+| 8  | join ordering QUBO                          | 03         | the encoding decides everything (ρ 0.4 → 0.97); DP exact in 0.2 ms                                                                          |
+| 9  | transaction commit ordering                 | 29         | objective = feedback vertex set; greedy within 0.4 aborts; FVS encoding exact, linear-ordering proxy not                                    |
+| 10 | Wi-Fi channel assignment                    | 30         | spectrum QUBO exact; SA on it 0.5–0.8 vs local search 0.97–1.0                                                                              |
+| 11 | Szegedy PageRank                            | 15         | lifts automorphism ties; 62× slower, less stable                                                                                            |
+| 12 | projected quantum kernel anomaly detection  | 07         | kNN on raw features AUC 1.00; median-RBF artefact found                                                                                     |
+| 13 | Grover hash resources                       | 10         | 2⁸⁰ T gates for a 128-bit target under depth caps                                                                                           |
+| 14 | quantum-inspired SimHash                    | 18         | worse-conditioned SimHash, 10³–10⁴× slower                                                                                                  |
+| 15 | QRC level generation                        | 32         | Markov-2 beats the 8-qubit reservoir; reservoir novelty is illegal transitions                                                              |
+| 16 | Clifford QCA textures                       | 16         | a different object (quantised masks), not a better noise                                                                                    |
+| 17 | Born machine rhythms                        | 17         | MMD² win survives 3 seeds, NLL win does not                                                                                                 |
+| 18 | DisCoCat on commit messages                 | 33         | TF-IDF 0.749; best reader 0.664 = 3-d linear control; cups alone uses order                                                                 |
+| 19 | DD sequence alignment                       | 25         | decision diagrams validate 79-qubit oracles in ms; N ≤ 16 so √N is irrelevant                                                               |
+| 20 | penalty-free HP folding QAOA                | 19         | penalty-free minimiser correct where λ = 2 is wrong; QAOA P(opt) ≤ 1.5 %                                                                    |
+| 21 | QRC on telemetry                            | 08         | tie with equal-size random features; AR(10) best                                                                                            |
+| 22 | cold-start item-set QUBO                    | 31         | greedy optimal 12/12; QUBO = truncated inclusion–exclusion; EVT estimates unusable with few valid restarts                                  |
+| 23 | QFL gradient inversion                      | 24         | privacy = Jacobian rank min(d, 2L−1) + non-convexity; full-rank B = 1 inverted exactly                                                      |
+| 24 | MPO weight compression                      | 13         | beats SVD after healing at tight budgets; random-MPO control at chance                                                                      |
+| 25 | simulated bifurcation communities           | 14         | = brute force at k = 2; Louvain wins at k > 2                                                                                               |
+| 26 | TN #SAT product lines                       | 12         | exact on low-treewidth models; DPLL faster                                                                                                  |
+| 27 | MPS log anomaly detection                   | 23         | GMM 0.894 vs best MPS 0.826; χ > 2 adds nothing                                                                                             |
+| 28 | bias-corrected IQAE CVaR                    | 09         | quadratic scaling confirmed; MC 2–5× more accurate at equal budget                                                                          |
+| 29 | VQLS Poisson in a CFD loop                  | 22         | no error accumulation; Θ(N) Pauli terms; fails on a random RHS                                                                              |
+| 30 | quantum Betti numbers for cycles            | 21         | QPE floor = spectral gap; Chebyshev filter better at 6× fewer ops                                                                           |
+| 31 | QEC decoding as tabular benchmark           | 11         | MWPM 9–65× better; ML never sees the threshold                                                                                              |
 
 ### Added after the catalog (2026-09-25)
 
 Follow-ups that the cross-experiment synthesis (docs/04 §6) asked for rather than new application targets (36 added 2026-10-04).
 
-| # | Idea | Experiment | One-line outcome |
-|---|---|---|---|
-| 32 | noise budget for warm-started QAOA (docs/04 §6 item 1 without hardware) | 34 | WS-QAOA's edge over its own warm start vanishes after ≈ 1 depolarising event per circuit (p1 ≈ 0.004–0.006); ZNE + readout inversion move the crossing 1.6–2.2× but do not improve samples |
-| 33 | simulated quantum annealing (PIMC) as the missing "quantum annealing" arm on the penalty landscapes of 26/27/30 | 35 | SQA = SA after repair (+0.018 [−0.040, +0.073]); loses to its temperature-annealed control and to local search on the objective; fixed T cannot resolve set-cover's small coefficients |
-| 34 | random-circuit sampling / linear XEB at laptop scale: TN-vs-statevector crossover, MPS χ vs depth, XEB spoofability | 36 | TNs win in FLOPs at depth ≤ 12–16 but lose in wall-clock up to n = 24; shallow circuits are spoofed outright (XEB 7–66, patch sampler beats the noiseless device); at depth 12 on the grid the noisy device beats a χ = 64 MPS only below p1 ≈ 1.2·10⁻³ |
-| 35 | real QEC decoders against each other (MWPM, correlated MWPM, BP, BP+OSD, exact ILP) on surface, repetition and bivariate-bicycle codes | 37 | correlated MWPM = BP+OSD-CS on the surface code at 690–2 900× lower cost; BP alone has no threshold; BP+OSD-CS is the only usable decoder on the BB codes; the exact ILP wins only at low p at 10⁴–10⁵× the cost |
-| 36 | Hamiltonian simulation at exactly-checkable size: Trotter error vs exp(−iHT), entanglement vs MPS cost, the kicked-Ising utility circuit on a heavy-hex patch against MPS, sparse Pauli dynamics and a noisy device with ZNE | 38 | first-order Trotter is O(dt²) in Z observables (time-reversal symmetry); k* ≈ 1 expected error event; at 21 qubits / 20 kicks / θ_h = 0.8 the p2 = 10⁻² device (0.13) beats MPS χ = 64 (0.16) but loses to SPD (0.03, 30 ms); p2 = 10⁻³ edges SPD by 1.5 σ |
+| #  | Idea                                                                                                                                                                                                                         | Experiment | One-line outcome                                                                                                                                                                                                                                           |
+|----|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| 32 | noise budget for warm-started QAOA (docs/04 §6 item 1 without hardware)                                                                                                                                                      | 34         | WS-QAOA's edge over its own warm start vanishes after ≈ 1 depolarising event per circuit (p1 ≈ 0.004–0.006); ZNE + readout inversion move the crossing 1.6–2.2× but do not improve samples                                                                 |
+| 33 | simulated quantum annealing (PIMC) as the missing "quantum annealing" arm on the penalty landscapes of 26/27/30                                                                                                              | 35         | SQA = SA after repair (+0.018 [−0.040, +0.073]); loses to its temperature-annealed control and to local search on the objective; fixed T cannot resolve set-cover's small coefficients                                                                     |
+| 34 | random-circuit sampling / linear XEB at laptop scale: TN-vs-statevector crossover, MPS χ vs depth, XEB spoofability                                                                                                          | 36         | TNs win in FLOPs at depth ≤ 12–16 but lose in wall-clock up to n = 24; shallow circuits are spoofed outright (XEB 7–66, patch sampler beats the noiseless device); at depth 12 on the grid the noisy device beats a χ = 64 MPS only below p1 ≈ 1.2·10⁻³    |
+| 35 | real QEC decoders against each other (MWPM, correlated MWPM, BP, BP+OSD, exact ILP) on surface, repetition and bivariate-bicycle codes                                                                                       | 37         | correlated MWPM = BP+OSD-CS on the surface code at 690–2 900× lower cost; BP alone has no threshold; BP+OSD-CS is the only usable decoder on the BB codes; the exact ILP wins only at low p at 10⁴–10⁵× the cost                                           |
+| 36 | Hamiltonian simulation at exactly-checkable size: Trotter error vs exp(−iHT), entanglement vs MPS cost, the kicked-Ising utility circuit on a heavy-hex patch against MPS, sparse Pauli dynamics and a noisy device with ZNE | 38         | first-order Trotter is O(dt²) in Z observables (time-reversal symmetry); k* ≈ 1 expected error event; at 21 qubits / 20 kicks / θ_h = 0.8 the p2 = 10⁻² device (0.13) beats MPS χ = 64 (0.16) but loses to SPD (0.03, 30 ms); p2 = 10⁻³ edges SPD by 1.5 σ |
+
+### Proposed next: hardware-only experiments (2026-10-07, none implemented)
+
+Ideas where the QPU is the only way to get the number (beyond simulation, physical noise, feed-forward at 100+ qubits, or
+real wall-clock), each with a classical referee. Budgets, platform limits, harness prerequisites and the suggested order
+are in `docs/05` §5.
+
+| #  | Idea                                                                                                                  | Experiment    | Why only hardware                            | Classical referee                                                              |
+|----|-----------------------------------------------------------------------------------------------------------------------|---------------|----------------------------------------------|--------------------------------------------------------------------------------|
+| 37 | kicked-Ising on the full 156-qubit heavy-hex (20 steps, θ_h sweep, weight-1/10/17 observables)                        | 39 (proposed) | 156 non-Clifford qubits past MPS reach       | Clifford angles via Stim, light-cone-exact shallow depths, 38's SPD/MPS bounds |
+| 38 | long-range entanglement (GHZ / W / toric code) in constant depth with measurement + feed-forward, n ≤ 156             | 40 (proposed) | real feed-forward latency at 100+ qubits     | stabiliser states exact in Stim                                                |
+| 39 | multi-round QEC memory: repetition d ≤ 25 × 25 rounds, heavy-hex surface code d = 3, Pauli-frame vs active correction | 41 (proposed) | thousands of mid-circuit measurements/resets | Stim + PyMatching, Λ per round                                                 |
+| 40 | holographic / qubit-reuse MPS circuits: L = 200 TFIM on 10–20 physical qubits                                         | 42 (proposed) | reset-error accumulation                     | 1D DMRG                                                                        |
+| 41 | chip noise census + 28-day drift (simultaneous RB, layer fidelity, correlated readout, one job a day)                 | 43 (proposed) | device statistics; how wrong is `fake:fez`   | IBM calibration snapshot                                                       |
+| 42 | sample-based quantum diagonalisation chemistry at 32–52 qubits (LUCJ, N₂ / small Fe–S)                                | 44 (proposed) | 52-qubit LUCJ not simulable                  | SHCI / DMRG / CCSD(T)                                                          |
+| 43 | Krylov quantum diagonalisation of TFIM / Heisenberg ground energy at 50–100 qubits                                    | 45 (proposed) | 100 qubits + ancilla control                 | DMRG, small-2D MPS                                                             |
+| 44 | random-circuit sampling at 50–156 qubits with verifiable sub-structure (mirror, patch XEB, Clifford core)             | 46 (proposed) | full XEB uncomputable                        | extrapolation from 36's per-cycle fidelity                                     |
+| 45 | QAOA on the native heavy-hex graph at 100–156 qubits, fractional RZZ vs CZ decomposition                              | 47 (proposed) | p ≥ 3 beyond simulation                      | light-cone exact p ≤ 2, Gurobi exact                                           |
+| 46 | error-mitigation showdown at scale: PEA vs ZNE vs TREX vs raw at 50–100 qubits                                        | 48 (proposed) | PEA overhead only measurable on real noise   | Clifford points + SPD                                                          |
+| 47 | measurement-induced dynamics on a Clifford chain, thousands of mid-circuit measurements                               | 49 (proposed) | measurement back-action and reset error      | Stim exact; no advantage claim                                                 |
 
 ## Landscape notes (saturated vs. open)
 
