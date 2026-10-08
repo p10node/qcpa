@@ -1,0 +1,1159 @@
+{
+ "name": "exp48-mitigation",
+ "timestamp": "2026-10-08T00:42:04.523159+00:00",
+ "backend": "fake_fez",
+ "fake": true,
+ "mode": "estimator",
+ "fractional": false,
+ "shots": 1000,
+ "opt_level": 3,
+ "dd": false,
+ "twirl": false,
+ "resilience": 1,
+ "zne_factors": null,
+ "pea": false,
+ "args": {
+  "backend": "fake:fez",
+  "shots": 1000,
+  "opt_level": 3,
+  "seed": 0,
+  "dd": false,
+  "twirl": false,
+  "fractional": false,
+  "resilience": 1,
+  "zne_factors": null,
+  "pea": false,
+  "allow_swaps": false,
+  "submit": true,
+  "no_wait": false,
+  "job": null,
+  "out": "/Users/pierreneter/WD/workplace--pierreneter/oss/qcpa/experiments/48-error-mitigation-showdown/results/hardware/trex",
+  "arm": "trex",
+  "lattices": [
+   12
+  ],
+  "small": false,
+  "full": false,
+  "thetas": null,
+  "steps": [
+   5
+  ],
+  "fold_scales": [
+   1,
+   3
+  ],
+  "aer_method": null,
+  "mps": false,
+  "hw_backend": "<qiskit_ibm_runtime.fake_provider.backends.fez.fake_fez.FakeFez object at 0x10fedaba0>",
+  "hw_fake": true
+ },
+ "estimated_qpu_s": 0.7,
+ "calibration": {
+  "n_qubits": 12,
+  "readout_error_median": 0.013671875,
+  "readout_error_max": 0.10595703125,
+  "t1_median_us": 143.37190278308466,
+  "t2_median_us": 74.24583187457259,
+  "qubits_missing_t1_t2": 0,
+  "two_qubit_error_median": 0.003777319076551433,
+  "two_qubit_error_max": 0.005607477683633899,
+  "two_qubit_pairs": 24,
+  "last_update": "2025-02-26 15:16:25-05:00"
+ },
+ "usage_before": null,
+ "items": [
+  {
+   "label": "heavyhex12_th0.80_k05-trex",
+   "meta": {
+    "lattice": "heavyhex12",
+    "n": 12,
+    "signature": "d320bdff",
+    "bulk": 0,
+    "path10": [
+     7,
+     5,
+     3,
+     1,
+     0,
+     2,
+     4,
+     6,
+     8,
+     10
+    ],
+    "phys": [
+     132,
+     131,
+     133,
+     130,
+     119,
+     129,
+     113,
+     118,
+     112,
+     109,
+     111,
+     110
+    ],
+    "n_edges": 12,
+    "kind": "patch",
+    "lattice_dict": {
+     "name": "heavyhex12",
+     "n": 12,
+     "kind": "patch",
+     "edges": [
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       3
+      ],
+      [
+       2,
+       4
+      ],
+      [
+       3,
+       5
+      ],
+      [
+       4,
+       6
+      ],
+      [
+       5,
+       7
+      ],
+      [
+       6,
+       8
+      ],
+      [
+       7,
+       9
+      ],
+      [
+       8,
+       10
+      ],
+      [
+       9,
+       11
+      ],
+      [
+       10,
+       11
+      ]
+     ],
+     "colours": [
+      [
+       [
+        0,
+        1
+       ],
+       [
+        2,
+        4
+       ],
+       [
+        3,
+        5
+       ],
+       [
+        6,
+        8
+       ],
+       [
+        7,
+        9
+       ],
+       [
+        10,
+        11
+       ]
+      ],
+      [
+       [
+        0,
+        2
+       ],
+       [
+        1,
+        3
+       ],
+       [
+        4,
+        6
+       ],
+       [
+        5,
+        7
+       ],
+       [
+        8,
+        10
+       ],
+       [
+        9,
+        11
+       ]
+      ],
+      []
+     ],
+     "bulk": 0,
+     "path10": [
+      7,
+      5,
+      3,
+      1,
+      0,
+      2,
+      4,
+      6,
+      8,
+      10
+     ],
+     "phys": [
+      132,
+      131,
+      133,
+      130,
+      119,
+      129,
+      113,
+      118,
+      112,
+      109,
+      111,
+      110
+     ],
+     "bandwidth": 2,
+     "signature": "d320bdff",
+     "info": {
+      "m": 1,
+      "k": 1,
+      "n_vertex_qubits": 6,
+      "source": "experiment 38 lattices.heavy_hex",
+      "centre_phys": 132,
+      "root_distance_from_centre": 1,
+      "embedding_cost": 0.4622167800541507,
+      "matches_scored": 2,
+      "roots_tried": [
+       {
+        "root": 133,
+        "cost": 0.4915136550541507
+       },
+       {
+        "root": 119,
+        "cost": 0.5696386550541507
+       },
+       {
+        "root": 132,
+        "cost": 0.4622167800541507
+       },
+       {
+        "root": 113,
+        "cost": 1.3875097488041508
+       }
+      ]
+     }
+    },
+    "arm": "trex",
+    "theta": 0.8,
+    "k": 5,
+    "obs_names": [
+     "z0",
+     "z1",
+     "z2",
+     "z3",
+     "z4",
+     "z5",
+     "z6",
+     "z7",
+     "z8",
+     "z9",
+     "z10",
+     "z11",
+     "w10"
+    ],
+    "stab": null,
+    "cost_factor": 1.0,
+    "n_2q_logical": 60,
+    "edges_used": [
+     [
+      109,
+      110
+     ],
+     [
+      109,
+      118
+     ],
+     [
+      110,
+      111
+     ],
+     [
+      111,
+      112
+     ],
+     [
+      112,
+      113
+     ],
+     [
+      113,
+      119
+     ],
+     [
+      118,
+      129
+     ],
+     [
+      119,
+      133
+     ],
+     [
+      129,
+      130
+     ],
+     [
+      130,
+      131
+     ],
+     [
+      131,
+      132
+     ],
+     [
+      132,
+      133
+     ]
+    ]
+   },
+   "exact": null,
+   "ops": {
+    "x": 24,
+    "cz": 60,
+    "rz": 106,
+    "sx": 120
+   },
+   "n_2q": 60,
+   "depth_2q": 10,
+   "swaps": 0,
+   "physical_qubits": [
+    109,
+    110,
+    111,
+    112,
+    113,
+    118,
+    119,
+    129,
+    130,
+    131,
+    132,
+    133
+   ],
+   "duration_s": 1.1999999999999993e-06,
+   "shots": 1001,
+   "counts": null,
+   "observables": [
+    "IIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIZIIIIIIIIIIIIIIIIIIIIIII",
+    "IIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIZIIIIIIIIIIIIIIIIIIIIIIII",
+    "IIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIZIIIIIIIIIIIIIIIIIIIIII",
+    "IIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIZIIIIIIIIIIIIIIIIIIIIIIIII",
+    "IIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIZIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIII",
+    "IIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIZIIIIIIIIIIIIIIIIIIIIIIIIII",
+    "IIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIZIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIII",
+    "IIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIZIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIII",
+    "IIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIZIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIII",
+    "IIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIZIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIII",
+    "IIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIZIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIII",
+    "IIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIZIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIII",
+    "IIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIZZZIIIIZZIIIIIIIIIZZZZZIIIIIIIIIIIIIIIIIIIIII"
+   ],
+   "evs": [
+    0.4485514485514486,
+    0.3926073926073926,
+    0.4325674325674326,
+    0.4565434565434565,
+    0.41058941058941056,
+    0.4325674325674326,
+    0.33266733266733267,
+    0.44255744255744256,
+    0.41858141858141856,
+    0.44455544455544455,
+    0.4965034965034965,
+    0.4925074925074925,
+    0.09490509490509491
+   ],
+   "stds": [
+    0.028248957403911198,
+    0.029069131752585516,
+    0.028496900584784313,
+    0.02812076270289198,
+    0.02881988463130411,
+    0.028496900584784313,
+    0.029806777782481416,
+    0.02834324558808587,
+    0.028704801521487293,
+    0.028311991943843914,
+    0.02743595353570546,
+    0.02750781143845959,
+    0.03146431343508251
+   ]
+  },
+  {
+   "label": "heavyhex12_th1.57_k05-trex",
+   "meta": {
+    "lattice": "heavyhex12",
+    "n": 12,
+    "signature": "d320bdff",
+    "bulk": 0,
+    "path10": [
+     7,
+     5,
+     3,
+     1,
+     0,
+     2,
+     4,
+     6,
+     8,
+     10
+    ],
+    "phys": [
+     132,
+     131,
+     133,
+     130,
+     119,
+     129,
+     113,
+     118,
+     112,
+     109,
+     111,
+     110
+    ],
+    "n_edges": 12,
+    "kind": "patch",
+    "lattice_dict": {
+     "name": "heavyhex12",
+     "n": 12,
+     "kind": "patch",
+     "edges": [
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       3
+      ],
+      [
+       2,
+       4
+      ],
+      [
+       3,
+       5
+      ],
+      [
+       4,
+       6
+      ],
+      [
+       5,
+       7
+      ],
+      [
+       6,
+       8
+      ],
+      [
+       7,
+       9
+      ],
+      [
+       8,
+       10
+      ],
+      [
+       9,
+       11
+      ],
+      [
+       10,
+       11
+      ]
+     ],
+     "colours": [
+      [
+       [
+        0,
+        1
+       ],
+       [
+        2,
+        4
+       ],
+       [
+        3,
+        5
+       ],
+       [
+        6,
+        8
+       ],
+       [
+        7,
+        9
+       ],
+       [
+        10,
+        11
+       ]
+      ],
+      [
+       [
+        0,
+        2
+       ],
+       [
+        1,
+        3
+       ],
+       [
+        4,
+        6
+       ],
+       [
+        5,
+        7
+       ],
+       [
+        8,
+        10
+       ],
+       [
+        9,
+        11
+       ]
+      ],
+      []
+     ],
+     "bulk": 0,
+     "path10": [
+      7,
+      5,
+      3,
+      1,
+      0,
+      2,
+      4,
+      6,
+      8,
+      10
+     ],
+     "phys": [
+      132,
+      131,
+      133,
+      130,
+      119,
+      129,
+      113,
+      118,
+      112,
+      109,
+      111,
+      110
+     ],
+     "bandwidth": 2,
+     "signature": "d320bdff",
+     "info": {
+      "m": 1,
+      "k": 1,
+      "n_vertex_qubits": 6,
+      "source": "experiment 38 lattices.heavy_hex",
+      "centre_phys": 132,
+      "root_distance_from_centre": 1,
+      "embedding_cost": 0.4622167800541507,
+      "matches_scored": 2,
+      "roots_tried": [
+       {
+        "root": 133,
+        "cost": 0.4915136550541507
+       },
+       {
+        "root": 119,
+        "cost": 0.5696386550541507
+       },
+       {
+        "root": 132,
+        "cost": 0.4622167800541507
+       },
+       {
+        "root": 113,
+        "cost": 1.3875097488041508
+       }
+      ]
+     }
+    },
+    "arm": "trex",
+    "theta": 1.5707963267948966,
+    "k": 5,
+    "obs_names": [
+     "z0",
+     "z1",
+     "z2",
+     "z3",
+     "z4",
+     "z5",
+     "z6",
+     "z7",
+     "z8",
+     "z9",
+     "z10",
+     "z11",
+     "w10"
+    ],
+    "stab": null,
+    "cost_factor": 1.0,
+    "n_2q_logical": 60,
+    "edges_used": [
+     [
+      109,
+      110
+     ],
+     [
+      109,
+      118
+     ],
+     [
+      110,
+      111
+     ],
+     [
+      111,
+      112
+     ],
+     [
+      112,
+      113
+     ],
+     [
+      113,
+      119
+     ],
+     [
+      118,
+      129
+     ],
+     [
+      119,
+      133
+     ],
+     [
+      129,
+      130
+     ],
+     [
+      130,
+      131
+     ],
+     [
+      131,
+      132
+     ],
+     [
+      132,
+      133
+     ]
+    ]
+   },
+   "exact": null,
+   "ops": {
+    "cz": 60,
+    "x": 40,
+    "sx": 60,
+    "rz": 80
+   },
+   "n_2q": 60,
+   "depth_2q": 10,
+   "swaps": 0,
+   "physical_qubits": [
+    109,
+    110,
+    111,
+    112,
+    113,
+    118,
+    119,
+    129,
+    130,
+    131,
+    132,
+    133
+   ],
+   "duration_s": 1.0799999999999996e-06,
+   "shots": 1001,
+   "counts": null,
+   "observables": [
+    "IIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIZIIIIIIIIIIIIIIIIIIIIIII",
+    "IIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIZIIIIIIIIIIIIIIIIIIIIIIII",
+    "IIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIZIIIIIIIIIIIIIIIIIIIIII",
+    "IIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIZIIIIIIIIIIIIIIIIIIIIIIIII",
+    "IIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIZIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIII",
+    "IIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIZIIIIIIIIIIIIIIIIIIIIIIIIII",
+    "IIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIZIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIII",
+    "IIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIZIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIII",
+    "IIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIZIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIII",
+    "IIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIZIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIII",
+    "IIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIZIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIII",
+    "IIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIZIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIII",
+    "IIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIZZZIIIIZZIIIIIIIIIZZZZZIIIIIIIIIIIIIIIIIIIIII"
+   ],
+   "evs": [
+    0.026973026973026972,
+    -0.006993006993006993,
+    0.06293706293706294,
+    -0.022977022977022976,
+    -0.04895104895104895,
+    -0.024975024975024976,
+    0.002997002997002997,
+    -0.05094905094905095,
+    -0.04695304695304695,
+    -0.000999000999000999,
+    0.06493506493506493,
+    0.054945054945054944,
+    -0.004995004995004995
+   ],
+   "stds": [
+    0.03159547723384279,
+    0.03160620422808611,
+    0.031544316163559946,
+    0.03159863261016655,
+    0.031569085948423864,
+    0.03159711806885621,
+    0.03160683511437184,
+    0.03156592761857269,
+    0.03157211764784009,
+    0.03160696129011786,
+    0.03154027026981832,
+    0.03155923091396879,
+    0.03160658276136869
+   ]
+  }
+ ],
+ "job_id": "local",
+ "wall_s": 18.858565000002272,
+ "quantum_seconds": 0.0,
+ "usage_after": null,
+ "metrics": {
+  "arm": "trex",
+  "arm_flags": [
+   "--resilience",
+   "1"
+  ],
+  "rows": [
+   {
+    "lattice": "heavyhex12",
+    "n": 12,
+    "theta": 0.8,
+    "k": 5,
+    "obs": "zb",
+    "arm": "trex",
+    "value": 0.4485514485514486,
+    "se": 0.028248957403911198,
+    "referee": 0.4847896177620923,
+    "referee_class": "exact",
+    "certified": true,
+    "bias": -0.03623816921064371,
+    "z": -1.2828143953244224,
+    "referee_bracket_spread": null,
+    "prediction_laptop_model": null
+   },
+   {
+    "lattice": "heavyhex12",
+    "n": 12,
+    "theta": 0.8,
+    "k": 5,
+    "obs": "m",
+    "arm": "trex",
+    "value": 0.4333999333999334,
+    "se": 0.00821383363655386,
+    "referee": 0.48478961776209206,
+    "referee_class": "exact",
+    "certified": true,
+    "bias": -0.05138968436215868,
+    "z": -6.256479816374682,
+    "referee_bracket_spread": null,
+    "prediction_laptop_model": null,
+    "se_upper_correlated": 0.02844692662252708
+   },
+   {
+    "lattice": "heavyhex12",
+    "n": 12,
+    "theta": 0.8,
+    "k": 5,
+    "obs": "w10",
+    "arm": "trex",
+    "value": 0.09490509490509491,
+    "se": 0.03146431343508251,
+    "referee": 0.19025289540925022,
+    "referee_class": "exact",
+    "certified": true,
+    "bias": -0.09534780050415531,
+    "z": -3.0303474029674238,
+    "referee_bracket_spread": null,
+    "prediction_laptop_model": null
+   },
+   {
+    "lattice": "heavyhex12",
+    "n": 12,
+    "theta": 1.5707963267948966,
+    "k": 5,
+    "obs": "zb",
+    "arm": "trex",
+    "value": 0.026973026973026972,
+    "se": 0.03159547723384279,
+    "referee": 0.0,
+    "referee_class": "clifford",
+    "certified": true,
+    "bias": 0.026973026973026972,
+    "z": 0.8536989890481989,
+    "referee_bracket_spread": null,
+    "prediction_laptop_model": null
+   },
+   {
+    "lattice": "heavyhex12",
+    "n": 12,
+    "theta": 1.5707963267948966,
+    "k": 5,
+    "obs": "m",
+    "arm": "trex",
+    "value": 0.0008325008325008343,
+    "se": 0.009116415666099642,
+    "referee": 0.0,
+    "referee_class": "clifford",
+    "certified": true,
+    "bias": 0.0008325008325008343,
+    "z": 0.09131887607939784,
+    "referee_bracket_spread": null,
+    "prediction_laptop_model": null,
+    "se_upper_correlated": 0.03158018142563542
+   },
+   {
+    "lattice": "heavyhex12",
+    "n": 12,
+    "theta": 1.5707963267948966,
+    "k": 5,
+    "obs": "w10",
+    "arm": "trex",
+    "value": -0.004995004995004995,
+    "se": 0.03160658276136869,
+    "referee": 0.0,
+    "referee_class": "clifford",
+    "certified": true,
+    "bias": -0.004995004995004995,
+    "z": -0.15803685683825858,
+    "referee_bracket_spread": null,
+    "prediction_laptop_model": null
+   }
+  ],
+  "certified_summary": {
+   "n12_k5": {
+    "n_points": 6,
+    "mean_abs_bias": 0.035962697812915084,
+    "max_abs_bias": 0.09534780050415531,
+    "frac_within_0.02": 0.3333333333333333,
+    "frac_within_2se": 0.6666666666666666
+   }
+  },
+  "device_lattices": {
+   "heavyhex12": {
+    "name": "heavyhex12",
+    "n": 12,
+    "kind": "patch",
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      2,
+      4
+     ],
+     [
+      3,
+      5
+     ],
+     [
+      4,
+      6
+     ],
+     [
+      5,
+      7
+     ],
+     [
+      6,
+      8
+     ],
+     [
+      7,
+      9
+     ],
+     [
+      8,
+      10
+     ],
+     [
+      9,
+      11
+     ],
+     [
+      10,
+      11
+     ]
+    ],
+    "colours": [
+     [
+      [
+       0,
+       1
+      ],
+      [
+       2,
+       4
+      ],
+      [
+       3,
+       5
+      ],
+      [
+       6,
+       8
+      ],
+      [
+       7,
+       9
+      ],
+      [
+       10,
+       11
+      ]
+     ],
+     [
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       3
+      ],
+      [
+       4,
+       6
+      ],
+      [
+       5,
+       7
+      ],
+      [
+       8,
+       10
+      ],
+      [
+       9,
+       11
+      ]
+     ],
+     []
+    ],
+    "bulk": 0,
+    "path10": [
+     7,
+     5,
+     3,
+     1,
+     0,
+     2,
+     4,
+     6,
+     8,
+     10
+    ],
+    "phys": [
+     132,
+     131,
+     133,
+     130,
+     119,
+     129,
+     113,
+     118,
+     112,
+     109,
+     111,
+     110
+    ],
+    "bandwidth": 2,
+    "signature": "d320bdff",
+    "info": {
+     "m": 1,
+     "k": 1,
+     "n_vertex_qubits": 6,
+     "source": "experiment 38 lattices.heavy_hex",
+     "centre_phys": 132,
+     "root_distance_from_centre": 1,
+     "embedding_cost": 0.4622167800541507,
+     "matches_scored": 2,
+     "roots_tried": [
+      {
+       "root": 133,
+       "cost": 0.4915136550541507
+      },
+      {
+       "root": 119,
+       "cost": 0.5696386550541507
+      },
+      {
+       "root": 132,
+       "cost": 0.4622167800541507
+      },
+      {
+       "root": 113,
+       "cost": 1.3875097488041508
+      }
+     ]
+    }
+   }
+  },
+  "outlier_rule_and_dropped": {
+   "backend": "fake_fez",
+   "n_device_qubits": 156,
+   "n_kept": 151,
+   "rule": {
+    "coupler_cut": 0.025,
+    "readout_cut": 0.25,
+    "sx_cut": 0.01,
+    "cz_median": 0.0039033828523107883,
+    "readout_median": 0.007568359375,
+    "sx_median": 0.00022868757107977525
+   },
+   "dropped": {
+    "couplers": [
+     {
+      "edge": [
+       27,
+       28
+      ],
+      "error": 1.0
+     },
+     {
+      "edge": [
+       31,
+       32
+      ],
+      "error": 1.0
+     },
+     {
+      "edge": [
+       32,
+       33
+      ],
+      "error": 1.0
+     },
+     {
+      "edge": [
+       63,
+       64
+      ],
+      "error": 0.03325821922205768
+     },
+     {
+      "edge": [
+       68,
+       69
+      ],
+      "error": 1.0
+     },
+     {
+      "edge": [
+       71,
+       72
+      ],
+      "error": 0.039803117388588716
+     },
+     {
+      "edge": [
+       72,
+       73
+      ],
+      "error": 0.027903006224195892
+     },
+     {
+      "edge": [
+       80,
+       81
+      ],
+      "error": 1.0
+     },
+     {
+      "edge": [
+       106,
+       107
+      ],
+      "error": 1.0
+     },
+     {
+      "edge": [
+       139,
+       155
+      ],
+      "error": 1.0
+     },
+     {
+      "edge": [
+       153,
+       154
+      ],
+      "error": 0.0500489382618447
+     }
+    ],
+    "qubits": [],
+    "outside_largest_component": [
+     32,
+     72,
+     80,
+     154,
+     155
+    ]
+   }
+  },
+  "pea_learning_estimate": null,
+  "local_mode_note": "fake backend: resilience/ZNE/PEA/twirling were ignored by the local primitive \u2014 values are raw noisy estimates"
+ }
+}

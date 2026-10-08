@@ -1,0 +1,84 @@
+[exp40-dynamic-ghz] backend fake_fez; building the default hardware job
+[exp40-dynamic-ghz] path 107 qubits (dropped 4 qubits / 8 couplers), sizes [8, 16, 32, 64, 100], 30 circuits, swaps 0, estimate 49 QPU s
+  unitary_n008_Z@1094 CZ    7  CZ depth   4  mid   0  if_else   0  dur 2.016 µs  ×1.0
+  dynamic_n008_Z@1094 CZ   10  CZ depth   3  mid   3  if_else   3  dur None µs  ×1.25
+  deferred_n008_Z@1094 CZ   10  CZ depth   3  mid   3  if_else   0  dur 5.076 µs  ×1.25
+  unitary_n016_Z@d7c1 CZ   15  CZ depth   8  mid   0  if_else   0  dur 2.448 µs  ×1.0
+  dynamic_n016_Z@d7c1 CZ   22  CZ depth   3  mid   7  if_else   7  dur None µs  ×1.25
+  deferred_n016_Z@d7c1 CZ   22  CZ depth   3  mid   7  if_else   0  dur 5.076 µs  ×1.25
+  unitary_n032_Z@4d21 CZ   31  CZ depth  16  mid   0  if_else   0  dur 3.312 µs  ×1.0
+  dynamic_n032_Z@4d21 CZ   46  CZ depth   3  mid  15  if_else  15  dur None µs  ×1.25
+  deferred_n032_Z@4d21 CZ   46  CZ depth   3  mid  15  if_else   0  dur 5.076 µs  ×1.25
+  unitary_n064_Z@1370 CZ   63  CZ depth  32  mid   0  if_else   0  dur 5.04 µs  ×1.0
+  dynamic_n064_Z@1370 CZ   94  CZ depth   3  mid  31  if_else  31  dur None µs  ×1.25
+  deferred_n064_Z@1370 CZ   94  CZ depth   3  mid  31  if_else   0  dur 5.076 µs  ×1.25
+  unitary_n100_Z@6f61 CZ   99  CZ depth  50  mid   0  if_else   0  dur 7.024 µs  ×1.0
+  dynamic_n100_Z@6f61 CZ  148  CZ depth   3  mid  49  if_else  49  dur None µs  ×1.25
+  deferred_n100_Z@6f61 CZ  148  CZ depth   3  mid  49  if_else   0  dur 5.096 µs  ×1.25
+[exp40-dynamic-ghz] exact referee (Stim)
+  all stabilizer checks pass: True; referee cost [{'n': 128, 'unitary_ok': True, 'unitary_s': 0.041, 'dynamic_ok': True, 'dynamic_s': 0.0244}, {'n': 1024, 'unitary_ok': True, 'unitary_s': 0.3944, 'dynamic_ok': True, 'dynamic_s': 1.5236}, {'n': 4096, 'unitary_ok': True, 'unitary_s': 5.2279, 'dynamic_ok': True, 'dynamic_s': 62.61}]
+[exp40-dynamic-ghz] Stim noise-model predictions (20000 shots per circuit, t_ff = 1.0 µs)
+  A unitary   n=  8: F_TG   0.766  F_pop  0.829 ± 0.003  <ZZ> 0.957  P_Z 0.912  <X^n>  0.833  | mitigated F_pop  0.941  | state F 0.957  | exact-model F_TG   0.765  (0.38 s)
+  B dynamic   n=  8: F_TG   0.524  F_pop  0.657 ± 0.004  <ZZ> 0.906  P_Z 0.804  <X^n>  0.707  | mitigated F_pop  0.753  | state F 0.803  | exact-model F_TG   0.521  (1.23 s)
+  C deferred  n=  8: F_TG   0.581  F_pop  0.696 ± 0.004  <ZZ> 0.918  P_Z 0.827  <X^n>  0.740  | mitigated F_pop  0.796  | state F 0.839  | exact-model F_TG   0.584  (0.94 s)
+  A unitary   n= 16: F_TG   0.407  F_pop  0.584 ± 0.004  <ZZ> 0.947  P_Z 0.780  <X^n>  0.609  | mitigated F_pop  0.813  | state F 0.870  | exact-model F_TG   0.403  (1.0 s)
+  B dynamic   n= 16: F_TG  -0.082  F_pop  0.319 ± 0.005  <ZZ> 0.894  P_Z 0.605  <X^n>  0.426  | mitigated F_pop  0.487  | state F 0.603  | exact-model F_TG  -0.095  (3.7 s)
+  C deferred  n= 16: F_TG   0.031  F_pop  0.372 ± 0.005  <ZZ> 0.906  P_Z 0.635  <X^n>  0.474  | mitigated F_pop  0.554  | state F 0.659  | exact-model F_TG   0.026  (2.76 s)
+  A unitary   n= 32: F_TG  -0.490  F_pop  0.148 ± 0.005  <ZZ> 0.928  P_Z 0.527  <X^n>  0.242  | mitigated F_pop  0.548  | state F 0.657  | exact-model F_TG  -0.503  (1.95 s)
+  B dynamic   n= 32: F_TG  -1.302  F_pop -0.142 ± 0.005  <ZZ> 0.881  P_Z 0.320  <X^n>  0.076  | mitigated F_pop  0.056  | state F 0.313  | exact-model F_TG  -1.313  (4.89 s)
+  C deferred  n= 32: F_TG  -1.076  F_pop -0.066 ± 0.005  <ZZ> 0.894  P_Z 0.365  <X^n>  0.138  | mitigated F_pop  0.192  | state F 0.401  | exact-model F_TG  -1.079  (2.81 s)
+  A unitary   n= 64: F_TG  -2.454  F_pop -0.310 ± 0.005  <ZZ> 0.906  P_Z 0.191  <X^n> -0.003  | mitigated F_pop -0.046  | state F 0.266  | exact-model F_TG  -2.456  (2.41 s)
+  B dynamic   n= 64: F_TG  -3.467  F_pop -0.411 ± 0.004  <ZZ> 0.874  P_Z 0.092  <X^n> -0.005  | mitigated F_pop -0.293  | state F 0.123  | exact-model F_TG  -3.465  (9.76 s)
+  C deferred  n= 64: F_TG  -3.022  F_pop -0.374 ± 0.004  <ZZ> 0.888  P_Z 0.121  <X^n>  0.010  | mitigated F_pop -0.175  | state F 0.179  | exact-model F_TG  -3.023  (4.73 s)
+  A unitary   n=100: F_TG  -4.748  F_pop -0.456 ± 0.004  <ZZ> 0.894  P_Z 0.056  <X^n> -0.024  | mitigated F_pop -0.468  | state F 0.095  | exact-model F_TG  -4.750  (3.67 s)
+  B dynamic   n=100: F_TG  -5.676  F_pop -0.473 ± 0.004  <ZZ> 0.875  P_Z 0.026  <X^n>  0.002  | mitigated F_pop -0.390  | state F 0.051  | exact-model F_TG  -5.641  (18.51 s)
+  C deferred  n=100: F_TG  -4.914  F_pop -0.455 ± 0.004  <ZZ> 0.891  P_Z 0.040  <X^n>  0.011  | mitigated F_pop -0.275  | state F 0.077  | exact-model F_TG  -4.938  (7.09 s)
+  unitary_n8     1 − F_TG = 0.235: readout 0.168, gate 0.064, idle 0.008
+  dynamic_n8     1 − F_TG = 0.479: readout 0.192, gate 0.088, idle 0.179, feed-forward (C − B) +0.063
+  deferred_n8    1 − F_TG = 0.416: readout 0.192, gate 0.082, idle 0.114
+  unitary_n16    1 − F_TG = 0.597: readout 0.396, gate 0.174, idle 0.058
+  dynamic_n16    1 − F_TG = 1.095: readout 0.448, gate 0.260, idle 0.400, feed-forward (C − B) +0.122
+  deferred_n16   1 − F_TG = 0.974: readout 0.448, gate 0.250, idle 0.260
+  unitary_n32    1 − F_TG = 1.503: readout 1.028, gate 0.305, idle 0.358
+  dynamic_n32    1 − F_TG = 2.313: readout 1.137, gate 0.465, idle 0.905, feed-forward (C − B) +0.235
+  deferred_n32   1 − F_TG = 2.079: readout 1.137, gate 0.440, idle 0.616
+  unitary_n64    1 − F_TG = 3.456: readout 2.103, gate 0.609, idle 1.390
+  dynamic_n64    1 − F_TG = 4.465: readout 2.310, gate 0.920, idle 1.632, feed-forward (C − B) +0.442
+  deferred_n64   1 − F_TG = 4.023: readout 2.310, gate 0.876, idle 1.115
+  unitary_n100   1 − F_TG = 5.750: readout 3.021, gate 0.902, idle 2.748
+  dynamic_n100   1 − F_TG = 6.641: readout 3.338, gate 1.371, idle 2.367, feed-forward (C − B) +0.703
+  deferred_n100  1 − F_TG = 5.938: readout 3.338, gate 1.308, idle 1.622
+[exp40-dynamic-ghz] ablations (exact model) at n = [16, 64, 100]
+  n=16: unitary_baseline X=0.616, unitary_dd_ceiling X=0.637, dynamic_baseline X=0.423, dynamic_dd_ceiling X=0.533, deferred_baseline X=0.487, deferred_dd_ceiling X=0.564, unitary_end_ladder X=0.575
+  n=64: unitary_baseline X=0.012, unitary_dd_ceiling X=0.061, dynamic_baseline X=0.007, dynamic_dd_ceiling X=0.042, deferred_baseline X=0.019, deferred_dd_ceiling X=0.055, unitary_end_ladder X=0.002
+  n=100: unitary_baseline X=0.000, unitary_dd_ceiling X=0.010, dynamic_baseline X=0.000, dynamic_dd_ceiling X=0.008, deferred_baseline X=0.002, deferred_dd_ceiling X=0.013, unitary_end_ladder X=0.000
+[exp40-dynamic-ghz] homogeneous-chain extrapolation to n = 512
+  fez_median: crossovers dynamic_vs_unitary_log_x_all=96, deferred_vs_unitary_log_x_all=64, dynamic_vs_unitary_zz_mean=192, deferred_vs_unitary_zz_mean=128, dynamic_vs_unitary_F_TG=192, deferred_vs_unitary_F_TG=128
+  dd_ceiling: crossovers dynamic_vs_unitary_log_x_all=128, deferred_vs_unitary_log_x_all=96, dynamic_vs_unitary_zz_mean=192, deferred_vs_unitary_zz_mean=128, dynamic_vs_unitary_F_TG=192, deferred_vs_unitary_F_TG=128
+[exp40-dynamic-ghz] dry-run record: results/hardware/exp40-dynamic-ghz_dry_run.json
+[exp40-dynamic-ghz] rehearsal: /Users/pierreneter/WD/workplace--pierreneter/oss/qcpa/experiments/40-dynamic-circuit-long-range-entanglement/scripts/hardware_run_ibm.py --backend fake:fez --submit --shots 300 --seed 0 --out results/hardware --sizes 8 16 32 64 100 --n-boot 300 --stim-shots 10000
+[exp40-dynamic-ghz] rehearsal finished in 246 s (exit 0)
+[exp40-dynamic-ghz] rehearsal vs Stim model on the same qubits (exp40-dynamic-ghz_fake_fez_local.json):
+  unitary_n8     F_pop  0.870 ± 0.020  model  0.835  (z +1.8);  <X^n>  0.840 vs  0.841;  <ZZ> 0.975 vs 0.959
+  dynamic_n8     F_pop  0.720 ± 0.028  model  0.693  (z +0.9);  <X^n>  0.760 vs  0.736;  <ZZ> 0.927 vs 0.917
+  deferred_n8    F_pop  0.690 ± 0.029  model  0.699  (z -0.3);  <X^n>  0.753 vs  0.744;  <ZZ> 0.916 vs 0.918
+  unitary_n16    F_pop  0.573 ± 0.033  model  0.579  (z -0.2);  <X^n>  0.567 vs  0.611;  <ZZ> 0.952 vs 0.944
+  dynamic_n16    F_pop  0.383 ± 0.038  model  0.364  (z +0.5);  <X^n>  0.447 vs  0.483;  <ZZ> 0.917 vs 0.902
+  deferred_n16   F_pop  0.417 ± 0.036  model  0.359  (z +1.6);  <X^n>  0.540 vs  0.467;  <ZZ> 0.920 vs 0.903
+  unitary_n32    F_pop  0.133 ± 0.043  model  0.153  (z -0.4);  <X^n>  0.187 vs  0.243;  <ZZ> 0.931 vs 0.929
+  dynamic_n32    F_pop -0.033 ± 0.043  model -0.081  (z +1.1);  <X^n>  0.187 vs  0.128;  <ZZ> 0.900 vs 0.893
+  deferred_n32   F_pop  0.020 ± 0.041  model -0.064  (z +2.1);  <X^n>  0.093 vs  0.148;  <ZZ> 0.914 vs 0.894
+  unitary_n64    F_pop -0.273 ± 0.037  model -0.310  (z +1.0);  <X^n>  0.000 vs  0.021;  <ZZ> 0.910 vs 0.905
+  dynamic_n64    F_pop -0.330 ± 0.034  model -0.374  (z +1.3);  <X^n>  0.060 vs  0.009;  <ZZ> 0.896 vs 0.887
+  deferred_n64   F_pop -0.353 ± 0.037  model -0.364  (z +0.3);  <X^n> -0.020 vs  0.024;  <ZZ> 0.899 vs 0.888
+  unitary_n100   F_pop -0.403 ± 0.034  model -0.450  (z +1.3);  <X^n> -0.013 vs -0.006;  <ZZ> 0.900 vs 0.894
+  dynamic_n100   F_pop -0.470 ± 0.031  model -0.462  (z -0.2);  <X^n> -0.073 vs -0.000;  <ZZ> 0.903 vs 0.889
+  deferred_n100  F_pop -0.503 ± 0.031  model -0.456  (z -1.5);  <X^n> -0.067 vs  0.004;  <ZZ> 0.900 vs 0.890
+[exp40-dynamic-ghz] rehearsal: /Users/pierreneter/WD/workplace--pierreneter/oss/qcpa/experiments/40-dynamic-circuit-long-range-entanglement/scripts/hardware_run_ibm.py --backend fake:fez --submit --shots 1000 --seed 0 --out results/hardware/full_n8 --sizes 8 --n-boot 300 --stim-shots 10000 --full
+[exp40-dynamic-ghz] rehearsal finished in 26 s (exit 0)
+  --full rehearsal unitary_n8: parity-oscillation C = 0.828 ± 0.010, F_po = 0.878 ± 0.007 vs F_pop 0.852
+  --full rehearsal dynamic_n8: parity-oscillation C = 0.728 ± 0.012, F_po = 0.775 ± 0.008 vs F_pop 0.698
+[exp40-dynamic-ghz] wrote results/results.json (780 s)
+real 781.07
+user 1295.72
+sys 11.95

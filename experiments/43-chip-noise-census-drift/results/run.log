@@ -1,0 +1,42 @@
+[exp43] circuit set on fake:fez (Stim targets) …
+    32 circuits {'rb': 8, 'mirror': 9, 'mirror_all': 2, 'readout': 6, 't1': 3, 't2': 3, 'witness': 1}; 156 qubits, 169 CZ edges in colours [64, 59, 46]; Stim targets 0.49 s; ≈ 11.2 QPU s/day
+[exp43] dry run on fake:fez …
+    [exp43-noise-census] census of 156 qubits / 169 CZ edges (colours [64, 59, 46], 7 edges excluded), witness patch [101, 116, 102, 121, 103, 122, 104, 123, 105, 136, 124, 117, 143, 125, 144, 126, 145, 127, 146, 137, 147] (bulk 123); 32 circuits × 1000 shots ≈ 11
+    [exp43-noise-census] sampler: 32 circuits × 1000 shots ≈ 11 QPU s; 156 distinct physical qubits; calibration {"n_qubits": 156, "readout_error_median": 0.007568359375, "readout_error_max": 0.10595703125, "t1_median_us": 144.85526609546147, "t2_median_us": 87.95
+    [exp43-noise-census] dry run written to /Users/pierreneter/WD/workplace--pierreneter/oss/qcpa/experiments/43-chip-noise-census-drift/results/hardware/exp43-noise-census_dry_run.json; add --submit to run
+[exp43] pseudo-day 1: fake:fez twin, 200 shots …
+    [exp43-noise-census] census of 156 qubits / 169 CZ edges (colours [64, 59, 46], 7 edges excluded), witness patch [101, 116, 102, 121, 103, 122, 104, 123, 105, 136, 124, 117, 143, 125, 144, 126, 145, 127, 146, 137, 147] (bulk 123); 32 circuits × 200 shots ≈ 2.2
+    [exp43-noise-census] sampler: 32 circuits × 200 shots ≈ 2 QPU s; 156 distinct physical qubits; calibration {"n_qubits": 156, "readout_error_median": 0.007568359375, "readout_error_max": 0.10595703125, "t1_median_us": 144.85526609546147, "t2_median_us": 87.9506
+    [exp43-noise-census] written /Users/pierreneter/WD/workplace--pierreneter/oss/qcpa/experiments/43-chip-noise-census-drift/results/hardware/exp43-noise-census_fake_fez_local.json
+[exp43] pseudo-day 2: fake:marrakesh twin, 200 shots …
+    [exp43-noise-census] census of 156 qubits / 163 CZ edges (colours [63, 57, 43], 13 edges excluded), witness patch [7, 8, 17, 9, 27, 10, 28, 11, 29, 12, 18, 30, 13, 31, 14, 32, 15, 33, 19, 34, 35] (bulk 11); 32 circuits × 200 shots ≈ 2.2 QPU s/day, ≈ 63 QPU s p
+    [exp43-noise-census] sampler: 32 circuits × 200 shots ≈ 2 QPU s; 156 distinct physical qubits; calibration {"n_qubits": 156, "readout_error_median": 0.009521484375, "readout_error_max": 0.473876953125, "t1_median_us": 197.35837603822844, "t2_median_us": 118.42
+    [exp43-noise-census] written /Users/pierreneter/WD/workplace--pierreneter/oss/qcpa/experiments/43-chip-noise-census-drift/results/hardware/exp43-noise-census_fake_marrakesh_local.json
+[exp43] pseudo-day 3: fake:kingston twin, 200 shots …
+    [exp43-noise-census] census of 156 qubits / 164 CZ edges (colours [62, 57, 45], 12 edges excluded), witness patch [67, 68, 66, 69, 65, 78, 77, 89, 85, 90, 88, 86, 91, 87, 98, 97, 111, 107, 110, 108, 109] (bulk 89); 32 circuits × 200 shots ≈ 2.2 QPU s/day, ≈ 63
+    [exp43-noise-census] sampler: 32 circuits × 200 shots ≈ 2 QPU s; 156 distinct physical qubits; calibration {"unavailable": "BackendPropertyError(\"Couldn't find the property 'T1' for qubit 146.\")"}
+    [exp43-noise-census] written /Users/pierreneter/WD/workplace--pierreneter/oss/qcpa/experiments/43-chip-noise-census-drift/results/hardware/exp43-noise-census_fake_kingston_local.json
+[exp43] pseudo-day 4: fake:torino twin, 200 shots …
+    [exp43-noise-census] census of 133 qubits / 139 CZ edges (colours [52, 49, 38], 11 edges excluded), witness patch [31, 30, 32, 29, 33, 36, 37, 48, 52, 47, 49, 51, 46, 50, 55, 56, 65, 69, 66, 68, 67] (bulk 48); 32 circuits × 200 shots ≈ 2.2 QPU s/day, ≈ 63 QPU 
+    [exp43-noise-census] sampler: 32 circuits × 200 shots ≈ 2 QPU s; 133 distinct physical qubits; calibration {"n_qubits": 133, "readout_error_median": 0.02294921875, "readout_error_max": 0.565185546875, "t1_median_us": 184.9874260203931, "t2_median_us": 140.9389
+    [exp43-noise-census] written /Users/pierreneter/WD/workplace--pierreneter/oss/qcpa/experiments/43-chip-noise-census-drift/results/hardware/exp43-noise-census_fake_torino_local.json
+[exp43] twin witness, census patch on fake_fez: 10 exact-expectation trajectories …
+    twin ⟨Z_b⟩ = +0.094 ± 0.061 (3.9 Pauli errors/trajectory); 0 coupler(s) broken in the twin
+[exp43] twin witness, experiment 38 patch of ibm_fez: 10 exact-expectation trajectories …
+    twin ⟨Z_b⟩ = +0.159 ± 0.042 (22.9 Pauli errors/trajectory); device +0.211 ± 0.015; 1 coupler(s) broken in the twin
+[exp43] twin witness, experiment 38 patch of ibm_fez (DD run): 10 exact-expectation trajectories …
+    twin ⟨Z_b⟩ = +0.130 ± 0.029 (3.8 Pauli errors/trajectory); device +0.162 ± 0.016; 0 coupler(s) broken in the twin
+[exp43] twin witness, experiment 38 patch of ibm_marrakesh: 10 exact-expectation trajectories …
+    twin ⟨Z_b⟩ = +0.133 ± 0.055 (2.3 Pauli errors/trajectory); device +0.193 ± 0.016; 0 coupler(s) broken in the twin
+[exp43] aggregating every record in /Users/pierreneter/WD/workplace--pierreneter/oss/qcpa/experiments/43-chip-noise-census-drift/results/hardware
+/Users/pierreneter/WD/workplace--pierreneter/oss/qcpa/experiments/43-chip-noise-census-drift/.venv/lib/python3.13/site-packages/numpy/lib/_nanfunctions_impl.py:1997: RuntimeWarning: Degrees of freedom <= 0 for slice.
+  var = nanvar(a, axis=axis, dtype=dtype, out=out, ddof=ddof,
+[exp43] wrote /Users/pierreneter/WD/workplace--pierreneter/oss/qcpa/experiments/43-chip-noise-census-drift/results/results.json in 872 s
+    pseudo-day-1 (fake_fez): RB EPC 2.12e-04 (×1.02 cal), mirror layer 5.58e-03 (×1.02 cal), readout e01/e10 0.005/0.013, T1 ×1.01, T2* ×1.02, witness +0.230 (exact 0.248)
+    pseudo-day-2 (fake_marrakesh): RB EPC 2.53e-04 (×1.11 cal), mirror layer 4.83e-03 (×1.03 cal), readout e01/e10 0.005/0.015, T1 ×1.02, T2* ×1.01, witness +0.120 (exact 0.248)
+    pseudo-day-3 (fake_kingston): RB EPC 1.96e-04 (×1.01 cal), mirror layer 3.03e-03 (×1.00 cal), readout e01/e10 0.009/0.013, T1 ×39.19, T2* ×37.26, witness +0.190 (exact 0.248)
+    pseudo-day-4 (fake_torino): RB EPC 2.48e-04 (×0.96 cal), mirror layer 6.00e-03 (×0.97 cal), readout e01/e10 0.020/0.023, T1 ×0.99, T2* ×1.04, witness +0.090 (exact 0.248)
+real 872.82
+user 650.11
+sys 35.27
+EXIT 0

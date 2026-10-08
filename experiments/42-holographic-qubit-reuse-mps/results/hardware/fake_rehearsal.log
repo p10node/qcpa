@@ -1,0 +1,62 @@
+[exp42-holographic-mps] backend fake_fez (156 q) (fake, local)
+[exp42-holographic-mps] star p = 2, bonds [1, 3] (outlier level 0); bond idle per reuse 3.14 µs → delay 785 dt
+[exp42-holographic-mps] unitary-baseline path of 101 qubits (longest clean path 101): [4, 5, 6, 7, 17, 27, 26, 25, 24, 23, 22, 21, 36, 41, 42, 43, 56, 63, 62, 61, 76, 81, 82, 83, 84, 85, 77, 65, 66, 67, 57, 47, 48, 49, 38, 29, 30, 31, 18, 11, 12, 13, 14, 15, 19, 35, 34, 33, 39, 53, 54, 55, 59, 75, 74, 73, 72, 71, 70, 69, 78, 89, 90, 91, 98, 111, 110, 109, 118, 129, 128, 127, 126, 125, 117, 105, 104, 103, 102, 101, 116, 121, 122, 123, 136, 143, 144, 145, 146, 147, 148, 149, 150, 151, 138, 131, 132, 133, 134, 135, 139]
+[exp42-holographic-mps] unitary baseline: 456 ns per site (ISA estimate); idle delays = 0.9 × remaining sites × that
+[exp42-holographic-mps] fake rehearsal: noise model pruned to 104 qubits, T2 ≤ 2 T1, method matrix_product_state
+  holo_ghz_z_L025                          2q    25 (logical 25, depth   25) perfect qubits   2 dur 80 µs
+  holo_ghz_z_L050                          2q    50 (logical 50, depth   50) perfect qubits   2 dur 162 µs ×1.25
+  holo_ghz_z_L100                          2q   100 (logical 100, depth  100) perfect qubits   2 dur 326 µs ×2.5
+  holo_ghz_z_L200                          2q   200 (logical 200, depth  200) perfect qubits   2 dur 654 µs ×5
+  holo_ghz_x_L025                          2q    25 (logical 25, depth   25) perfect qubits   2 dur 80 µs
+  holo_ghz_x_L050                          2q    50 (logical 50, depth   50) perfect qubits   2 dur 162 µs ×1.25
+  holo_ghz_x_L100                          2q   100 (logical 100, depth  100) perfect qubits   2 dur 326 µs ×2.5
+  holo_ghz_x_L200                          2q   200 (logical 200, depth  200) perfect qubits   2 dur 654 µs ×5
+  holo_xi5_z_L025                          2q    25 (logical 25, depth   25) perfect qubits   2 dur 80 µs
+  holo_xi5_z_L050                          2q    50 (logical 50, depth   50) perfect qubits   2 dur 162 µs ×1.25
+  holo_xi5_z_L100                          2q   100 (logical 100, depth  100) perfect qubits   2 dur 326 µs ×2.5
+  holo_xi5_z_L200                          2q   200 (logical 200, depth  200) perfect qubits   2 dur 654 µs ×5
+  holo_tfim4_L025                          2q   100 (logical 100, depth  100) perfect qubits   3 dur 91 µs
+  holo_tfim4_L050                          2q   200 (logical 200, depth  200) perfect qubits   3 dur 184 µs ×1.25
+  holo_tfim4_L100                          2q   400 (logical 400, depth  400) perfect qubits   3 dur 370 µs ×2.5
+  holo_tfim4_L200                          2q   800 (logical 800, depth  800) perfect qubits   3 dur 742 µs ×5
+  unit_xi5_z_L025                          2q    50 (logical 50, depth   50) perfect qubits  26 dur 12 µs
+  unit_xi5_z_L050                          2q   100 (logical 100, depth  100) perfect qubits  51 dur 22 µs
+  unit_xi5_z_L100                          2q   200 (logical 200, depth  200) perfect qubits 101 dur 42 µs
+[exp42-holographic-mps] sampler: 19 circuits × 2000 shots ≈ 29 QPU s; 104 distinct physical qubits; calibration {"n_qubits": 104, "readout_error_median": 0.0078125, "readout_error_max": 0.076904296875, "t1_median_us": 145.53571487694174, "t2_median_us": 92.740641950966, "qubits_missing_t1_t2": 0, "two_qubit_err
+[exp42-holographic-mps] per family (decay ratio = λ_device/λ_exact on the same r range; 1 − ratio = error per reuse)
+  holo_ghz_z
+    L= 25  ratio 0.9831 ± 0.0005 (model 0.9833)  ξ_dev 58.62  TVD3 0.079 (model 0.087, sampled 0.092, ideal-sampler 0.004)  F3 0.9620  late |bias| 0.179 (model 0.199)  χ²/site z vs model 0.75 vs exact 40.2  late slope z -0.9
+    L= 50  ratio 0.9839 ± 0.0008 (model 0.9833)  ξ_dev 61.72  TVD3 0.128 (model 0.137, sampled 0.157, ideal-sampler 0.008)  F3 0.9524  late |bias| 0.321 (model 0.347)  χ²/site z vs model 1.16 vs exact 139.5  late slope z +0.3
+    L=100  ratio 0.9833 ± 0.0009 (model 0.9833)  ξ_dev 59.35  TVD3 0.199 (model 0.207, sampled 0.214, ideal-sampler 0.008)  F3 0.9255  late |bias| 0.513 (model 0.529)  χ²/site z vs model 1.05 vs exact 443.5  late slope z +1.0
+    L=200  ratio 0.9834 ± 0.0007 (model 0.9833)  ξ_dev 59.92  TVD3 0.272 (model 0.278, sampled 0.277, ideal-sampler 0.011)  F3 0.8865  late |bias| 0.665 (model 0.678)  χ²/site z vs model 0.94 vs exact 1031.6  late slope z +0.3
+  holo_ghz_x
+    L= 25  ratio 0.9845 ± 0.0009 (model 0.9844)  ξ_dev 64.19  TVD3 0.036 (model 0.033, sampled 0.034, ideal-sampler 0.004)  F3 0.9638  late |bias| 0.027 (model 0.014)  χ²/site z vs model 0.64 vs exact 1.7  late slope z +1.2
+    L= 50  ratio 0.9838 ± 0.0009 (model 0.9844)  ξ_dev 61.22  TVD3 0.038 (model 0.033, sampled 0.044, ideal-sampler 0.008)  F3 0.9641  late |bias| 0.040 (model 0.019)  χ²/site z vs model 0.83 vs exact 2.5  late slope z -1.3
+    L=100  ratio 0.9841 ± 0.0007 (model 0.9844)  ξ_dev 62.26  TVD3 0.039 (model 0.033, sampled 0.038, ideal-sampler 0.008)  F3 0.9637  late |bias| 0.032 (model 0.025)  χ²/site z vs model 0.74 vs exact 2.5  late slope z -0.9
+    L=200  ratio 0.9844 ± 0.0003 (model 0.9844)  ξ_dev 63.47  TVD3 0.042 (model 0.033, sampled 0.040, ideal-sampler 0.011)  F3 0.9645  late |bias| 0.052 (model 0.031)  χ²/site z vs model 1.03 vs exact 4.2  late slope z +0.6
+  holo_xi5_z
+    L= 25  ratio 0.9775 ± 0.0080 (model 0.9825)  ξ_dev 4.49  TVD3 0.042 (model 0.046, sampled 0.046, ideal-sampler 0.026)  F3 0.9962  late |bias| 0.044 (model 0.063)  χ²/site z vs model 0.98 vs exact 5.4  late slope z +0.7
+    L= 50  ratio 0.9925 ± 0.0034 (model 0.9825)  ξ_dev 4.82  TVD3 0.042 (model 0.045, sampled 0.045, ideal-sampler 0.017)  F3 0.9960  late |bias| 0.047 (model 0.060)  χ²/site z vs model 1.03 vs exact 5.2  late slope z +0.8
+    L=100  ratio 0.9836 ± 0.0040 (model 0.9825)  ξ_dev 4.62  TVD3 0.046 (model 0.044, sampled 0.048, ideal-sampler 0.021)  F3 0.9959  late |bias| 0.070 (model 0.060)  χ²/site z vs model 1.10 vs exact 8.0  late slope z +1.0
+    L=200  ratio 0.9836 ± 0.0025 (model 0.9825)  ξ_dev 4.62  TVD3 0.043 (model 0.044, sampled 0.045, ideal-sampler 0.019)  F3 0.9962  late |bias| 0.053 (model 0.060)  χ²/site z vs model 1.02 vs exact 7.2  late slope z -0.3
+  holo_tfim4
+    L= 25  ratio 0.9844 ± 0.0216 (model 0.9797)  ξ_dev 2.90  TVD3 0.031 (model 0.023, sampled 0.031, ideal-sampler 0.026)  F3 0.9984  late |bias| 0.016 (model 0.020)  χ²/site z vs model 0.94 vs exact 1.4  late slope z -0.6
+    L= 50  ratio 0.9996 ± 0.0135 (model 0.9821)  ξ_dev 3.20  TVD3 0.029 (model 0.021, sampled 0.028, ideal-sampler 0.020)  F3 0.9985  late |bias| 0.028 (model 0.022)  χ²/site z vs model 1.25 vs exact 2.0  late slope z -2.7
+    L=100  ratio 0.9893 ± 0.0117 (model 0.9833)  ξ_dev 3.00  TVD3 0.029 (model 0.021, sampled 0.031, ideal-sampler 0.023)  F3 0.9986  late |bias| 0.021 (model 0.022)  χ²/site z vs model 0.99 vs exact 1.6  late slope z +0.7
+    L=200  ratio 0.9913 ± 0.0125 (model 0.9841)  ξ_dev 3.01  TVD3 0.030 (model 0.021, sampled 0.031, ideal-sampler 0.022)  F3 0.9985  late |bias| 0.025 (model 0.022)  χ²/site z vs model 0.98 vs exact 1.8  late slope z -1.0
+  unit_xi5_z
+    L= 25  ratio 0.9871 ± 0.0100 (model 0.9867)  ξ_dev 4.70  TVD3 0.097 (model 0.091, sampled 0.089, ideal-sampler 0.026)  F3 0.9734  late |bias| 0.025 (model 0.027)  χ²/site z vs model 1.12 vs exact 13.2  late slope z -0.7
+    L= 50  ratio 0.9940 ± 0.0058 (model 0.9878)  ξ_dev 4.85  TVD3 0.131 (model 0.122, sampled 0.120, ideal-sampler 0.017)  F3 0.9552  late |bias| 0.030 (model 0.044)  χ²/site z vs model 0.86 vs exact 19.7  late slope z +1.8
+    L=100  ratio 0.9763 ± 0.0038 (model 0.9886)  ξ_dev 4.46  TVD3 0.179 (model 0.174, sampled 0.175, ideal-sampler 0.021)  F3 0.9227  late |bias| 0.093 (model 0.083)  χ²/site z vs model 1.15 vs exact 61.7  late slope z +0.1
+  noise fit (χ = 2 joint): ε_Z = 0.01172 ± 0.00044 (calibration T1: 0.01220), ε_X = 0.01043 ± 0.00034 (calibration T2: 0.01032), readout e01 0.0008 (cal 0.0015), e10 0.0114 (cal 0.0083), χ²_red 0.63
+    fit params ± SE (shot-batch spread): gamma 0.01160 ± 0.00047, dephase 0.00226 ± 0.00023, depol 0.00012 ± 0.00010, e01 0.00082 ± 0.00195, e10 0.01139 ± 0.00225
+  χ=2 fit → holo_tfim4_L025: χ²/site z 1.00, C̄ 0.67; λ pred 0.7055 vs device 0.7085
+  χ=2 fit → holo_tfim4_L050: χ²/site z 1.33, C̄ 1.12; λ pred 0.7191 vs device 0.7317
+  χ=2 fit → holo_tfim4_L100: χ²/site z 0.99, C̄ 0.55; λ pred 0.7126 vs device 0.7168
+  χ=2 fit → holo_tfim4_L200: χ²/site z 1.03, C̄ 1.27; λ pred 0.7121 vs device 0.7172
+[exp42-holographic-mps] metrics {"per_circuit": {"holo_ghz_z_L025": {"kind": "holo", "family": "ghz_z", "L": 25, "shots": 2000, "fit_device": {"A": 0.9701492376445882, "A_se": 0.002766121224387939, "lambda": 0.983084499469084, "lambda_se": 0.0004547440842555265, "xi": 58.61595402107168, "n_points": 13, "chi2_red": 0.06575434274512695}, "fit_exact_same_r": {"A": 0.9999999999999999, "lambda": 1.0, "xi": Infinity}, "fit_model_same_r": {"A": 0.9701026819200863, "lambda": 0.9832569744409402, "xi": 59.22495461271862}, "decay_ratio": 0.983084499469084, "decay_ratio_se_fit": 0.0004547440842555265, "decay_ratio_se_batch": 0.0005156513091990631, "decay_ratio_se": 0.0005156513091990631, "error_per_reuse_from_decay": 0.01691550053091595, "bias_buildup": {"delta_inf": 3.02240259972581, "mu": 0.9968147244574737, "rate_per_reuse": 0.0031852755425263446, "chi2_red": 0.14399824434061137, "rate_se": 0.00936816362320585, "delta_inf_se": 8.89663120448699, "significant": false}, "late_slope_vs_exact": {"slope_per_site": 0.00840095702734849, "slope_se": 0.0016298142572152771, "z_score": 5.154548740850065, "chi2_red": 0.07055987096990252}, "mean_abs_bias_late": 0.17861538461538462, "late_slope": {"slope_per_site": -0.0007925978753782876, "slope_se": 0.0008815214477222599, "z_score": -0.899124890751394, "method": "batch means"}, "mean_abs_bias_late_model": 0.19941750285845852, "z_chi2_vs_model": 0.745847080028669, "z_chi2_vs_exact": 40.166165316382646, "windowed_decay": [], "marg2": {"tvd_mean": 0.07072916666666665, "tvd_mean_se":
+[exp42-holographic-mps] written results/hardware/exp42-holographic-mps_fake_fez_local.json
+real 729.17
+user 477.16
+sys 12.03
+EXIT 0

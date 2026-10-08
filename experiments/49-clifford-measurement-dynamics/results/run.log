@@ -1,0 +1,122 @@
+[exp49-clifford-mipt] chain of 40 qubits (outlier level 1, 0.126 s): [75, 59, 55, 54, 53, 39, 33, 34, 35, 19, 15, 14, 13, 12, 11, 18, 31, 30, 29, 38, 49, 48, 47, 46, 45, 37, 25, 26, 27, 17, 7, 6, 5, 4, 3, 16, 23, 22, 21, 36]
+[A] 18 circuits on fake:fez, chain [75, 59, 55, 54, 53, 39]… estimate 70.6 QPU s at 4 000 shots (Σ cost factor 50.4)
+    n20_p0.00_T4_r0    2q   38 depth   4 swaps 0 q  20 mid    0 layers  0 ×1.0  S_half  0 det 0.00 n_det  0/ 0
+    n20_p0.00_T8_r0    2q   76 depth   8 swaps 0 q  20 mid    0 layers  0 ×1.0  S_half  2 det 0.00 n_det  0/ 0
+    n20_p0.00_T16_r0   2q  152 depth  16 swaps 0 q  20 mid    0 layers  0 ×1.0  S_half  4 det 0.00 n_det  0/ 0
+    n20_p0.10_T4_r0    2q   38 depth   4 swaps 0 q  20 mid    4 layers  3 ×1.9  S_half  0 det 0.10 n_det  2/ 1
+    n20_p0.10_T8_r0    2q   76 depth   8 swaps 0 q  20 mid   16 layers  7 ×3.1  S_half  0 det 0.35 n_det  7/ 2
+    n20_p0.10_T16_r0   2q  152 depth  16 swaps 0 q  20 mid   33 layers 14 ×5.2  S_half  0 det 0.20 n_det  4/ 2
+    n20_p0.30_T4_r0    2q   38 depth   4 swaps 0 q  20 mid   13 layers  4 ×2.2  S_half  0 det 0.35 n_det  7/ 2
+    n20_p0.30_T8_r0    2q   76 depth   8 swaps 0 q  20 mid   37 layers  8 ×3.4  S_half  0 det 0.60 n_det 12/ 7
+    n20_p0.30_T16_r0   2q  152 depth  16 swaps 0 q  20 mid   96 layers 16 ×5.8  S_half  0 det 0.65 n_det 13/20
+    n40_p0.00_T4_r0    2q   78 depth   4 swaps 0 q  40 mid    0 layers  0 ×1.0  S_half  2 det 0.03 n_det  1/ 0
+    n40_p0.00_T8_r0    2q  156 depth   8 swaps 0 q  40 mid    0 layers  0 ×1.0  S_half  3 det 0.00 n_det  0/ 0
+    n40_p0.00_T16_r0   2q  312 depth  16 swaps 0 q  40 mid    0 layers  0 ×1.0  S_half  5 det 0.00 n_det  0/ 0
+    n40_p0.10_T4_r0    2q   78 depth   4 swaps 0 q  40 mid   15 layers  4 ×2.2  S_half  1 det 0.25 n_det 10/ 3
+    n40_p0.10_T8_r0    2q  156 depth   8 swaps 0 q  40 mid   34 layers  8 ×3.4  S_half  1 det 0.25 n_det 10/ 3
+    n40_p0.10_T16_r0   2q  312 depth  16 swaps 0 q  40 mid   68 layers 16 ×5.8  S_half  1 det 0.33 n_det 13/ 7
+    n40_p0.30_T4_r0    2q   78 depth   4 swaps 0 q  40 mid   50 layers  4 ×2.2  S_half  0 det 0.53 n_det 21/17
+    n40_p0.30_T8_r0    2q  156 depth   8 swaps 0 q  40 mid   96 layers  8 ×3.4  S_half  0 det 0.45 n_det 18/30
+    n40_p0.30_T16_r0   2q  312 depth  16 swaps 0 q  40 mid  182 layers 16 ×5.8  S_half  0 det 0.45 n_det 18/52
+[exp49-clifford-mipt] chain of 40 qubits (outlier level 1, 0.068 s): [75, 59, 55, 54, 53, 39, 33, 34, 35, 19, 15, 14, 13, 12, 11, 18, 31, 30, 29, 38, 49, 48, 47, 46, 45, 37, 25, 26, 27, 17, 7, 6, 5, 4, 3, 16, 23, 22, 21, 36]
+[A] --full plan: 72 circuits ≈ 323.4 QPU s
+[B] transition (periodic chain, T = 2n): I3 crossings [{'n_pair': [16, 32], 'p_c': 0.10666666666666667}, {'n_pair': [32, 64], 'p_c': 0.13}, {'n_pair': [64, 128], 'p_c': 0.12}] (13.54 s)
+    n  16 p 0.00: S_half   7.17 ± 0.13  I3  -5.62 ± 0.22
+    n  16 p 0.02: S_half   6.33 ± 0.19  I3  -3.92 ± 0.25
+    n  16 p 0.04: S_half   5.33 ± 0.24  I3  -2.88 ± 0.31
+    n  16 p 0.06: S_half   4.54 ± 0.26  I3  -1.62 ± 0.25
+    n  16 p 0.08: S_half   3.50 ± 0.26  I3  -0.58 ± 0.20
+    n  16 p 0.10: S_half   2.96 ± 0.27  I3  -0.38 ± 0.10
+    n  16 p 0.12: S_half   2.50 ± 0.29  I3  -0.21 ± 0.15
+    n  16 p 0.14: S_half   2.08 ± 0.22  I3  -0.04 ± 0.04
+    n  16 p 0.16: S_half   2.00 ± 0.23  I3  -0.08 ± 0.10
+    n  16 p 0.20: S_half   1.29 ± 0.18  I3   0.04 ± 0.04
+    n  16 p 0.25: S_half   0.96 ± 0.16  I3   0.00 ± 0.00
+    n  16 p 0.30: S_half   0.67 ± 0.13  I3   0.00 ± 0.00
+    n  32 p 0.00: S_half  15.17 ± 0.14  I3 -13.38 ± 0.23
+    n  32 p 0.02: S_half  11.92 ± 0.19  I3  -8.54 ± 0.28
+    n  32 p 0.04: S_half   9.42 ± 0.32  I3  -5.25 ± 0.39
+    n  32 p 0.06: S_half   7.21 ± 0.34  I3  -2.75 ± 0.35
+    n  32 p 0.08: S_half   5.33 ± 0.29  I3  -1.21 ± 0.23
+    n  32 p 0.10: S_half   4.08 ± 0.23  I3  -0.50 ± 0.15
+    n  32 p 0.12: S_half   2.58 ± 0.25  I3   0.04 ± 0.04
+    n  32 p 0.14: S_half   1.92 ± 0.22  I3  -0.04 ± 0.04
+    n  32 p 0.16: S_half   1.54 ± 0.17  I3   0.00 ± 0.00
+    n  32 p 0.20: S_half   1.00 ± 0.20  I3   0.00 ± 0.00
+    n  32 p 0.25: S_half   0.42 ± 0.12  I3   0.00 ± 0.00
+    n  32 p 0.30: S_half   0.42 ± 0.10  I3   0.00 ± 0.00
+    n  64 p 0.00: S_half  31.08 ± 0.16  I3 -29.00 ± 0.26
+    n  64 p 0.02: S_half  22.38 ± 0.40  I3 -17.17 ± 0.42
+    n  64 p 0.04: S_half  16.75 ± 0.56  I3 -10.29 ± 0.59
+    n  64 p 0.06: S_half  12.25 ± 0.44  I3  -5.92 ± 0.44
+    n  64 p 0.08: S_half   8.17 ± 0.36  I3  -2.42 ± 0.37
+    n  64 p 0.10: S_half   5.12 ± 0.33  I3  -0.54 ± 0.17
+    n  64 p 0.12: S_half   2.83 ± 0.32  I3   0.00 ± 0.00
+    n  64 p 0.14: S_half   2.17 ± 0.27  I3   0.00 ± 0.00
+    n  64 p 0.16: S_half   1.75 ± 0.23  I3   0.00 ± 0.00
+    n  64 p 0.20: S_half   1.25 ± 0.18  I3   0.00 ± 0.00
+    n  64 p 0.25: S_half   0.92 ± 0.18  I3   0.00 ± 0.00
+    n  64 p 0.30: S_half   0.54 ± 0.13  I3   0.00 ± 0.00
+    n 128 p 0.00: S_half  63.00 ± 0.25  I3 -61.50 ± 0.34
+    n 128 p 0.02: S_half  42.33 ± 0.76  I3 -35.50 ± 0.84
+    n 128 p 0.04: S_half  30.58 ± 0.47  I3 -22.50 ± 0.34
+    n 128 p 0.06: S_half  21.00 ± 0.83  I3 -13.67 ± 0.59
+    n 128 p 0.08: S_half  13.33 ± 0.51  I3  -5.25 ± 0.63
+    n 128 p 0.10: S_half   7.58 ± 0.38  I3  -0.92 ± 0.26
+    n 128 p 0.12: S_half   4.08 ± 0.34  I3   0.00 ± 0.00
+    n 128 p 0.14: S_half   2.83 ± 0.42  I3   0.00 ± 0.00
+    n 128 p 0.16: S_half   2.17 ± 0.39  I3   0.00 ± 0.00
+    n 128 p 0.20: S_half   1.25 ± 0.28  I3   0.00 ± 0.00
+    n 128 p 0.25: S_half   1.00 ± 0.25  I3   0.00 ± 0.00
+    n 128 p 0.30: S_half   0.75 ± 0.18  I3   0.00 ± 0.00
+[B] Stim referee cost: {'circuit': 'n40_p0.30_T16_r0', 'M': 222, 'compile_affine_s': 0.0947, 'tableau_replay_ms_per_shot': 0.606, 'tableau_replay_all_shots_s_extrapolated': 2.42, 'vectorised_replay_all_shots_s': 0.0066, 'shots': 4000}
+[C] predicted deterministic-bit accuracy / mid inconsistency under: readout_only, gates_readout, full, meas_x2
+    n20_p0.10_T4_r0    acc 0.9859 0.9830 0.9830 0.9830   inc 0.0020 0.0120 0.0204 0.0288
+    n20_p0.10_T8_r0    acc 0.9816 0.9565 0.9113 0.8757   inc 0.0082 0.0145 0.0187 0.0229
+    n20_p0.10_T16_r0   acc 0.9745 0.9745 0.9745 0.9745   inc 0.0082 0.0145 0.0187 0.0229
+    n20_p0.30_T4_r0    acc 0.9784 0.9707 0.9552 0.9430   inc 0.0237 0.0311 0.0389 0.0468
+    n20_p0.30_T8_r0    acc 0.9718 0.9573 0.9286 0.9053   inc 0.0200 0.0267 0.0343 0.0417
+    n20_p0.30_T16_r0   acc 0.9723 0.9695 0.9459 0.9382   inc 0.0278 0.0374 0.0551 0.0713
+    n40_p0.00_T4_r0    acc 0.9917 0.9840 0.9840 0.9840   inc nan nan nan nan
+    n40_p0.10_T4_r0    acc 0.9734 0.9671 0.9358 0.9115   inc 0.0106 0.0130 0.0130 0.0130
+    n40_p0.10_T8_r0    acc 0.9791 0.9763 0.9721 0.9680   inc 0.0106 0.0130 0.0130 0.0130
+    n40_p0.10_T16_r0   acc 0.9738 0.9517 0.9066 0.9005   inc 0.0164 0.0395 0.1063 0.1312
+    n40_p0.30_T4_r0    acc 0.9725 0.9678 0.9505 0.9362   inc 0.0242 0.0302 0.0509 0.0680
+    n40_p0.30_T8_r0    acc 0.9763 0.9686 0.9319 0.9126   inc 0.0293 0.0398 0.0833 0.1118
+    n40_p0.30_T16_r0   acc 0.9687 0.9537 0.9121 0.8900   inc 0.0308 0.0496 0.1165 0.1543
+[D] rehearsal seed 0: λ = {'gate': 1.015, 'idle': 0.987, 'readout': 0.991} ratio meas/gate 5.421003661396977
+[D] rehearsal seed 1: λ = {'gate': 0.988, 'idle': 1.014, 'readout': 1.01} ratio meas/gate 5.723010431511671
+[D] rehearsal seed 2: λ = {'gate': 1.055, 'idle': 0.981, 'readout': 1.002} ratio meas/gate 5.181930547036787
+[D] rehearsal seed 3: λ = {'gate': 0.956, 'idle': 1.008, 'readout': 1.006} ratio meas/gate 5.87800826764322
+[D] rehearsal seed 4: λ = {'gate': 0.991, 'idle': 1.005, 'readout': 0.993} ratio meas/gate 5.652506589829925
+
+[exp49-clifford-mipt] deterministic final bits and mid-circuit inconsistencies (device or rehearsal vs calibration model)
+  circuit             det     acc  ±shot   model      z  mid inc   model  P(cons) χ²/dof unif (vs readout model)
+  n20_p0.00_T4_r0       0     –      –       –      –        –       –     0.9557   1.57 (0.82)
+  n20_p0.00_T8_r0       0     –      –       –      –        –       –     0.6843   1.99 (1.16)
+  n20_p0.00_T16_r0      0     –      –       –      –        –       –     1.0000   1.08 (0.71)
+  n20_p0.10_T4_r0       2  0.9852 0.0013  0.9830    1.7   0.0198  0.0204   0.8097   1.52 (1.23)
+  n20_p0.10_T8_r0       7  0.9119 0.0018  0.9113    0.3   0.0182  0.0187   0.3175   1.44 (0.84)
+  n20_p0.10_T16_r0      4  0.9734 0.0012  0.9745   -0.8   0.0189  0.0187   0.3922   1.80 (1.20)
+  n20_p0.30_T4_r0       7  0.9547 0.0013  0.9552   -0.4   0.0391  0.0389   0.5325   1.54 (0.82)
+  n20_p0.30_T8_r0      12  0.9296 0.0012  0.9286    0.8   0.0342  0.0343   0.2333   1.61 (1.00)
+  n20_p0.30_T16_r0     13  0.9465 0.0009  0.9459    0.6   0.0549  0.0551   0.1417   1.54 (0.89)
+  n40_p0.00_T4_r0       1  0.9838 0.0020  0.9840   -0.1      –       –     0.9407   1.16 (0.78)
+  n40_p0.00_T8_r0       0     –      –       –      –        –       –     0.6870   1.54 (1.10)
+  n40_p0.00_T16_r0      0     –      –       –      –        –       –     0.3720   1.54 (1.15)
+  n40_p0.10_T4_r0      10  0.9355 0.0012  0.9358   -0.2   0.0142  0.0130   0.3767   2.17 (1.11)
+  n40_p0.10_T8_r0      10  0.9723 0.0008  0.9721    0.3   0.0137  0.0130   0.3325   1.56 (1.06)
+  n40_p0.10_T16_r0     13  0.9083 0.0011  0.9066    1.6   0.1067  0.1063   0.0820   1.55 (0.97)
+  n40_p0.30_T4_r0      21  0.9503 0.0008  0.9505   -0.4   0.0506  0.0509   0.2700   1.52 (1.21)
+  n40_p0.30_T8_r0      18  0.9330 0.0009  0.9319    1.3   0.0819  0.0833   0.0620   1.80 (1.18)
+  n40_p0.30_T16_r0     18  0.9109 0.0010  0.9121   -1.1   0.1156  0.1165   0.0047   1.44 (0.92)
+  p = 0.00: deterministic-bit error vs age [0.0163] at ages [4]
+  p = 0.10: deterministic-bit error vs age [0.0202, 0.0615, 0.0433, 0.0672, 0.144, 0.219, 0.481, 0.4295] at ages [1, 2, 3, 4, 7, 8, 15, 16] → 0.0201 per layer (A = 0.999)
+  p = 0.30: deterministic-bit error vs age [0.0236, 0.0244, 0.0502, 0.1097, 0.0675, 0.2225, 0.4037, 0.2023, 0.2333, 0.4323, 0.3137] at ages [1, 2, 3, 4, 5, 6, 7, 8, 10, 14, 15] → 0.0230 per layer (A = 1.011)
+  DEM fit over 282 detectors / 13 circuits: λ_gate = 1.015 [0.953, 1.091], λ_idle = 0.987 [0.961, 1.008], λ_readout = 0.991 [0.972, 1.009]
+  implied per-qubit error: gate layer 5.24e-03, measurement layer (idle) 0.0284, readout 0.0106; meas/gate ratio 5.42 [4.9641391431153465, 5.82508058182199]
+[D] fit recovery meas_x2: true (1.0, 2.0, 1.0) → λ_gate 1.003 ± 0.089 (CI covers 3/5), λ_idle 2.007 ± 0.023 (CI covers 4/5), λ_readout 0.993 ± 0.015 (CI covers 3/5)
+[D] fit recovery gate_x2: true (2.0, 1.0, 1.0) → λ_gate 2.019 ± 0.030 (CI covers 5/5), λ_idle 0.997 ± 0.013 (CI covers 5/5), λ_readout 0.996 ± 0.012 (CI covers 4/5)
+[D] fit recovery meas_free: true (1.0, 0.0, 1.0) → λ_gate 0.994 ± 0.028 (CI covers 3/5), λ_idle 0.003 ± 0.000 (CI covers 0/5), λ_readout 0.994 ± 0.014 (CI covers 3/5)
+[E] wrote /Users/pierreneter/WD/workplace--pierreneter/oss/qcpa/experiments/49-clifford-measurement-dynamics/results/results.json, predictions.csv, dry_run.csv, transition.csv, device_context.csv; wall 99.1 s
+uv run python -u run.py  100.43s user 2.05s system 101% cpu 1:40.62 total

@@ -1,0 +1,3 @@
+results/cache/
+.venv/
+__pycache__/

@@ -1,0 +1,29 @@
+[project]
+name = "clifford-mipt"
+version = "0.1.0"
+description = "Measurement-induced dynamics on a Clifford chain as a hardware test: random 1q-Clifford + CZ brickwork with mid-circuit Z measurements (no reset), every device shot replayed in Stim to score the bits the recorded outcomes make deterministic"
+requires-python = ">=3.12,<3.15"
+dependencies = [
+    "qcore[ibm,stim]",
+    "stim>=1.14",
+    "numpy>=2.0",
+    "scipy>=1.14",
+    "networkx>=3.3",
+    "matplotlib>=3.9",
+]
+
+[tool.uv.sources]
+qcore = { path = "../../qcore", editable = true }
+
+[dependency-groups]
+dev = ["pytest>=8"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/clifford_mipt"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

@@ -1,5 +1,5 @@
 {
- "timestamp": "2026-10-04T19:24:00.769707+00:00",
+ "timestamp": "2026-10-08T13:36:51.403304+00:00",
  "backend": "ibm_fez",
  "shots": 4000,
  "opt_level": 3,
@@ -28,14 +28,14 @@
   129
  ],
  "calibration": {
-  "readout_error_median": 0.0098876953125,
-  "readout_error_max": 0.06494140625,
-  "t1_median_us": 152.24649113142425,
-  "t2_median_us": 84.98396320250139,
-  "two_qubit_error_median": 0.00240379039396868,
+  "readout_error_median": 0.010009765625,
+  "readout_error_max": 0.0811767578125,
+  "t1_median_us": 138.54839159464782,
+  "t2_median_us": 67.9030161415772,
+  "two_qubit_error_median": 0.002546279866372486,
   "two_qubit_error_max": 1.0,
   "two_qubit_gates_on_patch": 88,
-  "last_update": "2026-10-05 02:01:12+07:00"
+  "last_update": "2026-10-08 19:32:47+07:00"
  },
  "lattice": "heavyhex21",
  "bulk": 7,
@@ -46,16 +46,16 @@
  "usage_before": {
   "instance_id": "crn:v1:bluemix:public:quantum-computing:us-east:a/c313f521b66f48bfa3decde937349b0b:eb23145e-e957-4e85-b738-fb1c93a31570::",
   "plan_id": "850b21a7-71de-4e53-9441-1abdd202f35d",
-  "usage_consumed_seconds": 64,
-  "usage_consumed_ru": 1.0262,
+  "usage_consumed_seconds": 471,
+  "usage_consumed_ru": 7.6468,
   "usage_period": {
-   "start_time": "2026-09-06T19:23:57.434Z",
-   "end_time": "2026-10-04T19:23:57.434Z"
+   "start_time": "2026-09-10T13:36:48.098Z",
+   "end_time": "2026-10-08T13:36:48.098Z"
   },
   "usage_limit_seconds": 600,
   "usage_limit_ru": 10,
   "usage_limit_reached": false,
-  "usage_remaining_seconds": 536
+  "usage_remaining_seconds": 129
  },
  "circuits": [
   {
@@ -63,7 +63,7 @@
    "steps": 5,
    "scale": 1,
    "ops": {
-    "rz": 283,
+    "rz": 282,
     "sx": 210,
     "cz": 110,
     "x": 80,
@@ -102,7 +102,7 @@
    "steps": 10,
    "scale": 1,
    "ops": {
-    "rz": 573,
+    "rz": 572,
     "sx": 420,
     "cz": 220,
     "x": 175,
@@ -141,7 +141,7 @@
    "steps": 20,
    "scale": 1,
    "ops": {
-    "rz": 1153,
+    "rz": 1152,
     "sx": 840,
     "cz": 440,
     "x": 365,
@@ -180,7 +180,7 @@
    "steps": 20,
    "scale": 3,
    "ops": {
-    "rz": 3092,
+    "rz": 3090,
     "sx": 2520,
     "cz": 1320,
     "x": 903,
@@ -220,7 +220,7 @@
    "steps": 5,
    "scale": 1,
    "ops": {
-    "rz": 281,
+    "rz": 280,
     "sx": 210,
     "cz": 110,
     "x": 76,
@@ -259,7 +259,7 @@
    "steps": 10,
    "scale": 1,
    "ops": {
-    "rz": 576,
+    "rz": 575,
     "sx": 420,
     "cz": 220,
     "x": 161,
@@ -298,7 +298,7 @@
    "steps": 20,
    "scale": 1,
    "ops": {
-    "rz": 1166,
+    "rz": 1165,
     "sx": 840,
     "cz": 440,
     "x": 331,
@@ -337,7 +337,7 @@
    "steps": 20,
    "scale": 3,
    "ops": {
-    "rz": 3124,
+    "rz": 3121,
     "sx": 2520,
     "cz": 1320,
     "x": 833,
@@ -374,7 +374,7 @@
   }
  ],
  "job_id": "db1a6o3id5ic73eqs89g",
- "wall_s": 1.738129207999009,
+ "wall_s": 1.4931280830060132,
  "quantum_seconds": null,
  "job_metrics": {
   "caller": "qiskit_ibm_runtime~sampler.py",
@@ -405,16 +405,16 @@
  "usage_after": {
   "instance_id": "crn:v1:bluemix:public:quantum-computing:us-east:a/c313f521b66f48bfa3decde937349b0b:eb23145e-e957-4e85-b738-fb1c93a31570::",
   "plan_id": "850b21a7-71de-4e53-9441-1abdd202f35d",
-  "usage_consumed_seconds": 64,
-  "usage_consumed_ru": 1.0262,
+  "usage_consumed_seconds": 471,
+  "usage_consumed_ru": 7.6468,
   "usage_period": {
-   "start_time": "2026-09-06T19:24:03.350Z",
-   "end_time": "2026-10-04T19:24:03.350Z"
+   "start_time": "2026-09-10T13:36:54.150Z",
+   "end_time": "2026-10-08T13:36:54.150Z"
   },
   "usage_limit_seconds": 600,
   "usage_limit_ru": 10,
   "usage_limit_reached": false,
-  "usage_remaining_seconds": 536
+  "usage_remaining_seconds": 129
  },
  "rows": [
   {

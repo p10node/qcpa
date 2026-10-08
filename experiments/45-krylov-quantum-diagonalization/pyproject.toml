@@ -1,0 +1,28 @@
+[project]
+name = "krylov-qd"
+version = "0.1.0"
+description = "Sample-based Krylov quantum diagonalisation (SKQD) of XXZ and TFIM chains at 12-48 qubits: Trotter-evolved samples span a subspace, H is diagonalised classically; DMRG/Lanczos referee and equal-size classical sampler controls"
+requires-python = ">=3.12,<3.15"
+dependencies = [
+    "qcore[ibm,quimb]",
+    "numpy>=2.0",
+    "scipy>=1.14",
+    "matplotlib>=3.9",
+]
+
+[tool.uv.sources]
+qcore = { path = "../../qcore", editable = true }
+
+[dependency-groups]
+dev = ["pytest>=8"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/krylov_qd"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+filterwarnings = ["ignore:Couldn't import `kahypar`:UserWarning"]

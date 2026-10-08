@@ -1,0 +1,184 @@
+[exp46] fake_fez: chip 151/156 qubits, 163 couplers (colours [63, 58, 42]), patches [20, 13, 11, 22, 2, 20, 20, 23, 20], centre 10
+[exp46-verifiable-rcs] built 59 circuits {'A': 20, 'B': 12, 'C': 24, 'X36': 3}; 30 exact patch / chain distributions
+[exp46] 59 circuits built in 70.5 s, transpiled in 2.7 s (opt level 1); all SWAP-free: True; 2q ISA = logical: True; estimate 82.6 QPU s at 4 000 shots
+[exp46] Clifford twins of the A circuits (Stim, Pauli twin of the calibration): 20 circuits, 4000 shots each
+    T_n20_d02_s0         n= 20 d= 2  P_succ 0.6520  γ 0.5580 ± 0.0100
+    T_n20_d04_s0         n= 20 d= 4  P_succ 0.5600  γ 0.4680 ± 0.0101
+    T_n20_d08_s0         n= 20 d= 8  P_succ 0.3720  γ 0.3109 ± 0.0091
+    T_n20_d16_s0         n= 20 d=16  P_succ 0.1643  γ 0.1362 ± 0.0067
+    T_n20_d08_s1         n= 20 d= 8  P_succ 0.3792  γ 0.3111 ± 0.0092
+    T_n40_d02_s0         n= 44 d= 2  P_succ 0.4120  γ 0.3048 ± 0.0100
+    T_n40_d04_s0         n= 44 d= 4  P_succ 0.2622  γ 0.1861 ± 0.0086
+    T_n40_d08_s0         n= 44 d= 8  P_succ 0.1092  γ 0.0750 ± 0.0059
+    T_n40_d16_s0         n= 44 d=16  P_succ 0.0215  γ 0.0141 ± 0.0028
+    T_n40_d08_s1         n= 44 d= 8  P_succ 0.1092  γ 0.0768 ± 0.0059
+    T_n80_d02_s0         n= 88 d= 2  P_succ 0.1482  γ 0.0777 ± 0.0073
+    T_n80_d04_s0         n= 88 d= 4  P_succ 0.0648  γ 0.0262 ± 0.0053
+    T_n80_d08_s0         n= 88 d= 8  P_succ 0.0112  γ 0.0052 ± 0.0023
+    T_n80_d16_s0         n= 88 d=16  P_succ 0.0000  γ -0.0002 ± 0.0002
+    T_n80_d08_s1         n= 88 d= 8  P_succ 0.0123  γ 0.0052 ± 0.0023
+    T_chip_d02_s0        n=151 d= 2  P_succ 0.0265  γ 0.0054 ± 0.0038
+    T_chip_d04_s0        n=151 d= 4  P_succ 0.0043  γ 0.0022 ± 0.0017
+    T_chip_d08_s0        n=151 d= 8  P_succ 0.0005  γ 0.0001 ± 0.0005
+    T_chip_d16_s0        n=151 d=16  P_succ 0.0000  γ 0.0000 ± 0.0000
+    T_chip_d08_s1        n=151 d= 8  P_succ 0.0005  γ 0.0013 ± 0.0005
+[exp46] rehearsal of the job on the fake_fez Pauli twin (≤ 120 s per circuit): 59 circuits, 400 shots each
+    rehearsal A_n20_d02_s0                   1.0 s  matrix_product_state [13, 2, 2, 2, …]
+    rehearsal A_n20_d04_s0                   2.8 s  matrix_product_state [20]
+    rehearsal A_n20_d08_s0                  12.3 s  matrix_product_state [20]
+    rehearsal A_n20_d16_s0                   1.1 s  SKIPPED: 20-qubit matrix_product_state trajectories: 321 trajectories x 1.06 s ≈ 341 s > budget 120 s
+    rehearsal A_n20_d08_s1                  12.9 s  matrix_product_state [20]
+    rehearsal B_n20_d04_s0                   2.1 s  matrix_product_state [20]
+    rehearsal B_n20_d08_s0                   4.8 s  matrix_product_state [20]
+    rehearsal B_n20_d12_s0                  15.5 s  matrix_product_state [20]
+    rehearsal C_n20_d04_k0_s0                0.2 s  stabilizer [20]
+    rehearsal C_n20_d04_k4_s0               14.1 s  clifford_t [20]
+    rehearsal C_n20_d04_k8_s0               17.5 s  clifford_t [20]
+    rehearsal C_n20_d08_k0_s0                0.3 s  stabilizer [20]
+    rehearsal C_n20_d08_k4_s0               52.2 s  clifford_t [20]
+    rehearsal C_n20_d08_k8_s0               54.1 s  clifford_t [20]
+    rehearsal A_n40_d02_s0                   3.7 s  matrix_product_state [29, 5, 2, 2, …]
+    rehearsal A_n40_d04_s0                  14.5 s  matrix_product_state [44]
+    rehearsal A_n40_d08_s0                   0.1 s  SKIPPED: 44-qubit non-Clifford component, exact-MPS bound 2^14 > 2^10
+    rehearsal A_n40_d16_s0                   0.0 s  SKIPPED: 44-qubit non-Clifford component, exact-MPS bound 2^17 > 2^10
+    rehearsal A_n40_d08_s1                   0.0 s  SKIPPED: 44-qubit non-Clifford component, exact-MPS bound 2^14 > 2^10
+    rehearsal B_n40_d04_s0                   2.5 s  matrix_product_state [11, 20, 13]
+    rehearsal B_n40_d08_s0                   8.9 s  matrix_product_state [11, 20, 13]
+    rehearsal B_n40_d12_s0                  24.7 s  matrix_product_state [11, 20, 13]
+    rehearsal C_n40_d04_k0_s0                0.5 s  stabilizer [44]
+    rehearsal C_n40_d04_k4_s0               88.8 s  clifford_t [44]
+    rehearsal C_n40_d04_k8_s0                0.5 s  SKIPPED: 44-qubit clifford_t: 252 Clifford+T trajectories ≈ 123 s > budget 120 s
+    rehearsal C_n40_d08_k0_s0                1.2 s  stabilizer [44]
+    rehearsal C_n40_d08_k4_s0                0.6 s  SKIPPED: 44-qubit clifford_t: 327 Clifford+T trajectories ≈ 197 s > budget 120 s
+    rehearsal C_n40_d08_k8_s0                0.8 s  SKIPPED: 44-qubit non-Clifford component, exact-MPS bound 2^14 > 2^10
+    rehearsal A_n80_d02_s0                   7.8 s  matrix_product_state [31, 5, 2, 2, …]
+    rehearsal A_n80_d04_s0                   1.1 s  SKIPPED: 88-qubit matrix_product_state trajectories: 356 trajectories x 1.03 s ≈ 365 s > budget 120 s
+    rehearsal A_n80_d08_s0                   0.0 s  SKIPPED: 88-qubit non-Clifford component, exact-MPS bound 2^16 > 2^10
+    rehearsal A_n80_d16_s0                   0.1 s  SKIPPED: 88-qubit non-Clifford component, exact-MPS bound 2^33 > 2^10
+    rehearsal A_n80_d08_s1                   0.0 s  SKIPPED: 88-qubit non-Clifford component, exact-MPS bound 2^16 > 2^10
+    rehearsal B_n80_d04_s0                   4.2 s  matrix_product_state [11, 20, 22, 13, …]
+    rehearsal B_n80_d08_s0                  36.3 s  matrix_product_state [11, 20, 22, 13, …]
+    rehearsal B_n80_d12_s0                  44.8 s  SKIPPED: 20-qubit matrix_product_state trajectories: 145 trajectories x 1.42 s ≈ 206 s > budget 120 s
+    rehearsal C_n80_d04_k0_s0                2.3 s  stabilizer [88]
+    rehearsal C_n80_d04_k4_s0               26.6 s  matrix_product_state [88]
+    rehearsal C_n80_d04_k8_s0               23.6 s  matrix_product_state [88]
+    rehearsal C_n80_d08_k0_s0                4.1 s  stabilizer [88]
+    rehearsal C_n80_d08_k4_s0                1.3 s  SKIPPED: 88-qubit clifford_t: 391 Clifford+T trajectories ≈ 497 s > budget 120 s
+    rehearsal C_n80_d08_k8_s0                1.5 s  SKIPPED: 88-qubit clifford_t: 391 Clifford+T trajectories ≈ 538 s > budget 120 s
+    rehearsal A_chip_d02_s0                 12.6 s  matrix_product_state [34, 5, 2, 2, …]
+    rehearsal A_chip_d04_s0                  0.0 s  SKIPPED: 151-qubit non-Clifford component, exact-MPS bound 2^14 > 2^10
+    rehearsal A_chip_d08_s0                  0.1 s  SKIPPED: 151-qubit non-Clifford component, exact-MPS bound 2^23 > 2^10
+    rehearsal A_chip_d16_s0                  0.1 s  SKIPPED: 151-qubit non-Clifford component, exact-MPS bound 2^44 > 2^10
+    rehearsal A_chip_d08_s1                  0.1 s  SKIPPED: 151-qubit non-Clifford component, exact-MPS bound 2^23 > 2^10
+    rehearsal B_chip_d04_s0                  9.1 s  matrix_product_state [11, 20, 22, 13, …]
+    rehearsal B_chip_d08_s0                 40.8 s  matrix_product_state [11, 20, 22, 13, …]
+    rehearsal B_chip_d12_s0                 29.1 s  SKIPPED: 20-qubit matrix_product_state trajectories: 162 trajectories x 0.96 s ≈ 155 s > budget 120 s
+    rehearsal C_chip_d04_k0_s0               5.3 s  stabilizer [151]
+    rehearsal C_chip_d04_k4_s0               1.0 s  SKIPPED: 151-qubit clifford_t: 384 Clifford+T trajectories ≈ 371 s > budget 120 s
+    rehearsal C_chip_d04_k8_s0               1.1 s  SKIPPED: 151-qubit clifford_t: 384 Clifford+T trajectories ≈ 415 s > budget 120 s
+    rehearsal C_chip_d08_k0_s0               9.0 s  stabilizer [151]
+    rehearsal C_chip_d08_k4_s0               1.5 s  SKIPPED: 151-qubit clifford_t: 400 Clifford+T trajectories ≈ 577 s > budget 120 s
+    rehearsal C_chip_d08_k8_s0               1.8 s  SKIPPED: 151-qubit clifford_t: 400 Clifford+T trajectories ≈ 689 s > budget 120 s
+    rehearsal circuit-132                    1.0 s  matrix_product_state [20]
+    rehearsal circuit-133                    3.7 s  matrix_product_state [20]
+    rehearsal circuit-134                   26.8 s  matrix_product_state [20]
+[exp46] Clifford-twin extrapolation and calibration model:
+[exp46 twin] per-cycle fidelity vs n (A: success-probability fit over 2d cycles; B: patch-product fit over d; cal = digital error model; 36 = experiment 36's f scaled by CZ count)
+    size    n   A: f ± SE          cal  calp    36     ε_CZ(lumped) |  B: f ± SE          cal  calp    36     ε_CZ(lumped)
+    n20     20   0.9530 ± 0.0017  0.959 0.947  0.973  7.07e-03     |    –   ±   –      –     –      –      –  
+    n40     44   0.8970 ± 0.0023  0.913 0.888  0.938  6.80e-03     |    –   ±   –      –     –      –      –  
+    n80     88   0.8101 ± 0.0070  0.840 0.797  0.878  6.48e-03     |    –   ±   –      –     –      –      –  
+    chip   151   0.6328 ± 0.0412  0.728 0.662  0.797  8.03e-03     |    –   ±   –      –     –      –      –  
+    (cal = Π(1−e) with the reported errors, experiment 36's model; calp = the same with process infidelity 1.25 e per CZ / 1.5 e per 1q gate, the Pauli twin's no-error probability)
+[exp46 twin] extrapolation to the chip-scale circuit (n = 151, 54.3 CZ per cycle, depth 8): gate-level fidelity F = (1 − ε)^(c·d)
+    from A   : ε = 6.81e-03 ± 1.3e-04 -> F = 0.051 [0.046, 0.057];  ε linear in n: 6.34e-03 -> F = 0.063 [0.038, 0.106]
+    from A+B : ε = 6.81e-03 ± 1.3e-04 -> F = 0.051 [0.046, 0.057];  ε linear in n: 6.34e-03 -> F = 0.063 [0.038, 0.106]
+    experiment 36's chain value (ε = 4.00e-03 per CZ, lumped): F = 0.175
+    calibration model of the chip-scale circuit itself: F = 0.065 (reported errors) / 0.028 (process infidelity)
+    calibration model, forward circuit U per region: n20 (n=20): f = 0.9581 / 0.9463; n40 (n=44): f = 0.9102 / 0.8848; n80 (n=88): f = 0.8357 / 0.7918; chip (n=151): f = 0.7219 / 0.6547
+[exp46 rehearsal] skipped (no shots): A_n20_d16_s0, A_n40_d08_s0, A_n40_d16_s0, A_n40_d08_s1, C_n40_d04_k8_s0, C_n40_d08_k4_s0, C_n40_d08_k8_s0, A_n80_d04_s0, A_n80_d08_s0, A_n80_d16_s0, A_n80_d08_s1, B_n80_d12_s0, C_n80_d08_k4_s0, C_n80_d08_k8_s0, A_chip_d04_s0, A_chip_d08_s0, A_chip_d16_s0, A_chip_d08_s1, B_chip_d12_s0, C_chip_d04_k4_s0, C_chip_d04_k8_s0, C_chip_d08_k4_s0, C_chip_d08_k8_s0
+[exp46 rehearsal] A mirror circuits: success probability, polarisation γ, calibration prediction
+    label                 n   d  cycles  P_succ [95% CI]          γ ± SE           F_cal / F_cal,proc
+    A_n20_d02_s0          20   2      4  0.627 [0.579, 0.673]   0.5259 ± 0.0323   0.670 / 0.627
+    A_n20_d04_s0          20   4      8  0.527 [0.479, 0.576]   0.4571 ± 0.0307   0.569 / 0.507
+    A_n20_d08_s0          20   8     16  0.375 [0.329, 0.423]   0.3199 ± 0.0284   0.403 / 0.325
+    A_n20_d08_s1          20   8     16  0.390 [0.343, 0.439]   0.3413 ± 0.0282   0.404 / 0.326
+    A_n40_d02_s0          44   2      4  0.420 [0.373, 0.469]   0.2996 ± 0.0321   0.412 / 0.350
+    A_n40_d04_s0          44   4      8  0.225 [0.187, 0.268]   0.1343 ± 0.0265   0.292 / 0.224
+    A_n80_d02_s0          88   2      4  0.135 [0.105, 0.172]   0.0551 ± 0.0227   0.151 / 0.112
+    A_chip_d02_s0        151   2      4  0.007 [0.003, 0.022]   -0.0121 ± 0.0095   0.026 / 0.015
+[exp46 rehearsal] B patch XEB: per-patch ratio XEB/ideal (size) and product
+    B_n20_d04_s0         product 0.719 ± 0.067   [0.72(20)]  cal 0.69
+    B_n20_d08_s0         product 0.798 ± 0.078   [0.80(20)]  cal 0.58
+    B_n20_d12_s0         product 0.656 ± 0.083   [0.66(20)]  cal 0.49
+    B_n40_d04_s0         product 0.831 ± 0.130   [0.91(20) 0.98(13) 0.93(11)]  cal 0.69 0.80 0.83
+    B_n40_d08_s0         product 0.421 ± 0.068   [0.68(20) 0.76(13) 0.81(11)]  cal 0.58 0.72 0.77
+    B_n40_d12_s0         product 0.404 ± 0.072   [0.67(20) 0.79(13) 0.76(11)]  cal 0.49 0.66 0.71
+    B_n80_d04_s0         product 0.434 ± 0.091   [0.89(20) 0.85(13) 0.93(11) 0.76(22) 0.98(2) 0.80(20)]  cal 0.69 0.80 0.83 0.67 0.94 0.64
+    B_n80_d08_s0         product 0.276 ± 0.055   [0.85(20) 0.81(13) 0.78(11) 0.64(22) 0.93(2) 0.80(20)]  cal 0.58 0.72 0.77 0.58 0.93 0.56
+    B_chip_d04_s0        product 0.294 ± 0.090   [0.88(20) 1.02(13) 0.87(11) 0.88(22) 0.97(2) 1.01(20) 0.98(20) 0.59(23) 0.73(20)]  cal 0.69 0.80 0.83 0.67 0.94 0.64 0.77 0.56 0.49
+    B_chip_d08_s0        product 0.091 ± 0.027   [0.81(20) 0.87(13) 0.85(11) 0.84(22) 0.74(2) 0.70(20) 0.75(20) 0.62(23) 0.56(20)]  cal 0.58 0.72 0.77 0.58 0.93 0.56 0.69 0.48 0.40
+[exp46 rehearsal] C Clifford core + k T: normalised XEB of the exact sparse distribution, marginals vs exact
+    label                  k  support  F_xeb ± SE        λ_det   λ_T     |Δz|  (floor)  |Δz| scaled  F_cal
+    C_n20_d04_k0_s0         0      1   0.623 ± 0.024   0.930    –    0.070 (0.000)  0.022       0.595
+    C_n20_d04_k4_s0         4      8   0.607 ± 0.032   0.915  0.930  0.075 (0.009)  0.029       0.595
+    C_n20_d04_k8_s0         8     64   0.575 ± 0.038   0.911  0.892  0.080 (0.011)  0.033       0.595
+    C_n20_d08_k0_s0         0      1   0.372 ± 0.024   0.783    –    0.216 (0.000)  0.064       0.435
+    C_n20_d08_k4_s0         4      8   0.409 ± 0.032   0.777  0.868  0.197 (0.006)  0.056       0.435
+    C_n20_d08_k8_s0         8     64   0.351 ± 0.035   0.797  0.760  0.185 (0.009)  0.050       0.435
+    C_n40_d04_k0_s0         0      1   0.287 ± 0.023   0.914    –    0.086 (0.000)  0.028       0.330
+    C_n40_d04_k4_s0         4      8   0.339 ± 0.029   0.923  0.887  0.077 (0.003)  0.030       0.330
+    C_n40_d08_k0_s0         0      1   0.133 ± 0.016   0.801    –    0.199 (0.000)  0.068       0.170
+    C_n80_d04_k0_s0         0      1   0.077 ± 0.013   0.912    –    0.088 (0.000)  0.029       0.098
+    C_n80_d04_k4_s0         4     16   0.085 ± 0.018   0.919  1.001  0.081 (0.004)  0.037       0.098
+    C_n80_d04_k8_s0         8    256   0.083 ± 0.020   0.919  0.829  0.095 (0.004)  0.050       0.098
+    C_n80_d08_k0_s0         0      1   0.018 ± 0.006   0.795    –    0.205 (0.000)  0.062       0.027
+    C_chip_d04_k0_s0        0      1   0.010 ± 0.005   0.907    –    0.093 (0.000)  0.037       0.011
+    C_chip_d08_k0_s0        0      1   0.000 ± 0.000   0.775    –    0.225 (0.000)  0.073       0.001
+[exp46 rehearsal] B: the same patch circuit inside growing regions (spectator / crosstalk test; Pauli twin has none)
+    patch0_d04_s0    n20 0.719±0.066  n40 0.912±0.111  n80 0.892±0.099  chip 0.884±0.131   z(small − large) -1.1
+    patch0_d08_s0    n20 0.798±0.074  n40 0.684±0.068  n80 0.850±0.071  chip 0.807±0.070   z(small − large) -0.1
+    patch0_d12_s0    n20 0.656±0.079  n40 0.673±0.074   z(small − large) -0.2
+    patch1_d04_s0    n40 0.980±0.067  n80 0.850±0.060  chip 1.023±0.071   z(small − large) -0.4
+    patch2_d04_s0    n40 0.930±0.061  n80 0.934±0.061  chip 0.865±0.059   z(small − large) +0.8
+    patch1_d08_s0    n40 0.761±0.071  n80 0.814±0.071  chip 0.869±0.081   z(small − large) -1.0
+    patch2_d08_s0    n40 0.810±0.062  n80 0.779±0.061  chip 0.854±0.063   z(small − large) -0.5
+    patch3_d04_s0    n80 0.762±0.082  chip 0.878±0.107   z(small − large) -0.9
+    patch5_d04_s0    n80 0.805±0.092  chip 1.012±0.121   z(small − large) -1.4
+    patch3_d08_s0    n80 0.636±0.081  chip 0.844±0.094   z(small − large) -1.7
+    patch5_d08_s0    n80 0.805±0.075  chip 0.697±0.085   z(small − large) +0.9
+[exp46 rehearsal] X36 anchor X36_chain20_d04_s0: XEB ratio 0.826 ± 0.106; experiment 36 on the same circuit: 0.781 ± 0.030 (z = +0.4)
+[exp46 rehearsal] X36 anchor X36_chain20_d08_s0: XEB ratio 0.655 ± 0.075; experiment 36 on the same circuit: 0.679 ± 0.030 (z = -0.3)
+[exp46 rehearsal] X36 anchor X36_chain20_d12_s0: XEB ratio 0.591 ± 0.080; experiment 36 on the same circuit: 0.545 ± 0.022 (z = +0.5)
+[exp46 rehearsal] per-cycle fidelity vs n (A: success-probability fit over 2d cycles; B: patch-product fit over d; cal = digital error model; 36 = experiment 36's f scaled by CZ count)
+    size    n   A: f ± SE          cal  calp    36     ε_CZ(lumped) |  B: f ± SE          cal  calp    36     ε_CZ(lumped)
+    n20     20   0.9597 ± 0.0047  0.959 0.947  0.973  6.04e-03     |  0.9932 ± 0.0230  0.960 0.948  0.974  1.04e-03
+    n40     44   0.8555 ± 0.0235  0.913 0.888  0.938  9.74e-03     |  0.9109 ± 0.0430  0.919 0.896  0.945  6.56e-03
+    n80     88     –   ±   –    0.840 0.797  0.878    –       |  0.8926 ± 0.0645  0.857 0.819  0.894  4.05e-03
+    chip   151     –   ±   –    0.728 0.662  0.797    –       |  0.7463 ± 0.0799  0.764 0.705  0.825  6.07e-03
+    (cal = Π(1−e) with the reported errors, experiment 36's model; calp = the same with process infidelity 1.25 e per CZ / 1.5 e per 1q gate, the Pauli twin's no-error probability)
+[exp46 rehearsal] extrapolation to the chip-scale circuit (n = 151, 54.3 CZ per cycle, depth 8): gate-level fidelity F = (1 − ε)^(c·d)
+    from A   : ε = 6.60e-03 ± 1.3e-03 -> F = 0.056 [0.018, 0.173]
+    from B   : ε = 4.81e-03 ± 1.4e-03 -> F = 0.123 [0.038, 0.395];  ε linear in n: 6.07e-03 -> F = 0.071 [0.012, 0.426]
+    from A+B : ε = 6.26e-03 ± 7.2e-04 -> F = 0.065 [0.035, 0.120];  ε linear in n: 6.30e-03 -> F = 0.064 [0.006, 0.638]
+    experiment 36's chain value (ε = 4.00e-03 per CZ, lumped): F = 0.175
+    calibration model of the chip-scale circuit itself: F = 0.065 (reported errors) / 0.028 (process infidelity)
+    calibration model, forward circuit U per region: n20 (n=20): f = 0.9581 / 0.9463; n40 (n=44): f = 0.9102 / 0.8848; n80 (n=88): f = 0.8357 / 0.7918; chip (n=151): f = 0.7219 / 0.6547
+[exp46] classical cost of the full forward circuit U (statevector / exact-MPS bound / one TN amplitude):
+    n20   n= 20 d= 4  SV 2^20 (1.7e+07 B, 5.1e-02 s)  MPS χ ≤ 2^4  TN W = 2, 10^2.9 madds ≈ 0.007 s/amplitude
+    n20   n= 20 d= 8  SV 2^20 (1.7e+07 B, 9.5e-02 s)  MPS χ ≤ 2^8  TN W = 4, 10^3.4 madds ≈ 0.007 s/amplitude
+    n20   n= 20 d=12  SV 2^20 (1.7e+07 B, 1.4e-01 s)  MPS χ ≤ 2^9  TN W = 6, 10^3.7 madds ≈ 0.007 s/amplitude
+    n40   n= 44 d= 4  SV 2^44 (2.8e+14 B, 1.9e+06 s)  MPS χ ≤ 2^8  TN W = 2, 10^3.3 madds ≈ 0.007 s/amplitude
+    n40   n= 44 d= 8  SV 2^44 (2.8e+14 B, 3.6e+06 s)  MPS χ ≤ 2^14  TN W = 6, 10^4.0 madds ≈ 0.0071 s/amplitude
+    n40   n= 44 d=12  SV 2^44 (2.8e+14 B, 5.2e+06 s)  MPS χ ≤ 2^16  TN W = 9, 10^4.5 madds ≈ 0.0072 s/amplitude
+    n80   n= 88 d= 4  SV 2^88 (5.0e+27 B, 6.9e+19 s)  MPS χ ≤ 2^9  TN W = 4, 10^3.7 madds ≈ 0.007 s/amplitude
+    n80   n= 88 d= 8  SV 2^88 (5.0e+27 B, 1.3e+20 s)  MPS χ ≤ 2^16  TN W = 8, 10^4.5 madds ≈ 0.0071 s/amplitude
+    n80   n= 88 d=12  SV 2^88 (5.0e+27 B, 1.8e+20 s)  MPS χ ≤ 2^24  TN W = 14, 10^5.9 madds ≈ 0.011 s/amplitude
+    chip  n=151 d= 4  SV 2^151 (4.6e+46 B, 1.1e+39 s)  MPS χ ≤ 2^14  TN W = 4, 10^4.0 madds ≈ 0.0071 s/amplitude
+    chip  n=151 d= 8  SV 2^151 (4.6e+46 B, 2.0e+39 s)  MPS χ ≤ 2^23  TN W = 12, 10^5.5 madds ≈ 0.0083 s/amplitude
+    chip  n=151 d=12  SV 2^151 (4.6e+46 B, 3.0e+39 s)  MPS χ ≤ 2^32  TN W = 19, 10^7.8 madds ≈ 0.32 s/amplitude
+[exp46] wrote /Users/pierreneter/WD/workplace--pierreneter/oss/qcpa/experiments/46-verifiable-large-rcs/results/results_full.json (996 s wall)
+real 1000.53
+user 592.99
+sys 12.98
+EXIT 0

@@ -1,12 +1,17 @@
 {
  "name": "exp34-wsqaoa",
- "timestamp": "2026-10-04T19:24:35.856081+00:00",
+ "timestamp": "2026-10-08T13:37:11.834929+00:00",
  "backend": "ibm_fez",
  "fake": false,
+ "mode": "sampler",
+ "fractional": false,
  "shots": 4000,
  "opt_level": 3,
  "dd": false,
  "twirl": false,
+ "resilience": null,
+ "zne_factors": null,
+ "pea": false,
  "args": {
   "backend": "ibm_fez",
   "shots": 4000,
@@ -14,6 +19,11 @@
   "seed": 0,
   "dd": false,
   "twirl": false,
+  "fractional": false,
+  "resilience": 1,
+  "zne_factors": null,
+  "pea": false,
+  "learn_layers": null,
   "allow_swaps": true,
   "submit": false,
   "no_wait": false,
@@ -28,35 +38,36 @@
   "n_assign": 2,
   "maxiter": 100,
   "max_circuits": 24,
-  "params": "results/hardware/exp34-wsqaoa_pending_db1a6sqvog1s73fhs8mg.json",
+  "params": "/Users/pierreneter/WD/workplace--pierreneter/oss/qcpa/experiments/34-noisy-warm-start-qaoa/results/hardware/exp34-wsqaoa_pending_db1a6sqvog1s73fhs8mg.json",
   "hw_backend": "<IBMBackend('ibm_fez')>",
   "hw_fake": false
  },
  "estimated_qpu_s": 33.599999999999994,
  "calibration": {
-  "n_qubits": 21,
-  "readout_error_median": 0.0074462890625,
-  "readout_error_max": 0.058837890625,
-  "t1_median_us": 132.5277894769507,
-  "t2_median_us": 118.04883818815952,
-  "two_qubit_error_median": 0.002245198324004563,
-  "two_qubit_error_max": 0.010117785391242556,
-  "two_qubit_pairs": 84,
-  "last_update": "2026-10-05 02:01:12+07:00"
+  "n_qubits": 37,
+  "readout_error_median": 0.00830078125,
+  "readout_error_max": 0.058349609375,
+  "t1_median_us": 124.92824113980366,
+  "t2_median_us": 95.38364850733583,
+  "qubits_missing_t1_t2": 0,
+  "two_qubit_error_median": 0.002641908878645377,
+  "two_qubit_error_max": 0.006327567432813569,
+  "two_qubit_pairs": 74,
+  "last_update": "2026-10-08 20:21:04+07:00"
  },
  "usage_before": {
   "instance_id": "crn:v1:bluemix:public:quantum-computing:us-east:a/c313f521b66f48bfa3decde937349b0b:eb23145e-e957-4e85-b738-fb1c93a31570::",
   "plan_id": "850b21a7-71de-4e53-9441-1abdd202f35d",
-  "usage_consumed_seconds": 64,
-  "usage_consumed_ru": 1.0262,
+  "usage_consumed_seconds": 471,
+  "usage_consumed_ru": 7.6468,
   "usage_period": {
-   "start_time": "2026-09-06T19:24:31.834Z",
-   "end_time": "2026-10-04T19:24:31.834Z"
+   "start_time": "2026-09-10T13:37:07.717Z",
+   "end_time": "2026-10-08T13:37:07.717Z"
   },
   "usage_limit_seconds": 600,
   "usage_limit_ru": 10,
   "usage_limit_reached": false,
-  "usage_remaining_seconds": 536
+  "usage_remaining_seconds": 129
  },
  "items": [
   {
@@ -90,10 +101,40 @@
     "energy_noiseless": -8.150611500373895,
     "ratio_noiseless_opt": 0.8150611500373894,
     "nfev": 33,
-    "angles_source": "params:results/hardware/exp34-wsqaoa_pending_db1a6sqvog1s73fhs8mg.json",
+    "angles_source": "params:/Users/pierreneter/WD/workplace--pierreneter/oss/qcpa/experiments/34-noisy-warm-start-qaoa/results/hardware/exp34-wsqaoa_pending_db1a6sqvog1s73fhs8mg.json",
     "readme_x_max_abs_diff": 0.0,
     "n_gates_logical": 28,
-    "n_2q_logical": 12
+    "n_2q_logical": 12,
+    "edges_used": [
+     [
+      97,
+      107
+     ],
+     [
+      105,
+      106
+     ],
+     [
+      106,
+      107
+     ],
+     [
+      107,
+      108
+     ],
+     [
+      108,
+      109
+     ],
+     [
+      109,
+      110
+     ],
+     [
+      109,
+      118
+     ]
+    ]
    },
    "exact": {
     "emin": -10.0,
@@ -116,26 +157,25 @@
     }
    },
    "ops": {
-    "sx": 120,
-    "rz": 73,
-    "cz": 63,
-    "measure": 8,
-    "x": 6
+    "rz": 69,
+    "sx": 117,
+    "cz": 60,
+    "measure": 8
    },
-   "n_2q": 63,
-   "depth_2q": 41,
+   "n_2q": 60,
+   "depth_2q": 37,
    "swaps": null,
    "physical_qubits": [
-    124,
-    122,
-    136,
-    123,
-    144,
-    142,
-    143,
-    141
+    118,
+    109,
+    108,
+    110,
+    105,
+    107,
+    97,
+    106
    ],
-   "duration_s": 5.576000000000003e-06,
+   "duration_s": 5.1840000000000015e-06,
    "shots": 4000,
    "counts": {
     "01011010": 13,
@@ -421,10 +461,40 @@
     "energy_noiseless": -9.690266285005347,
     "ratio_noiseless_opt": 0.9690266285005347,
     "nfev": 33,
-    "angles_source": "params:results/hardware/exp34-wsqaoa_pending_db1a6sqvog1s73fhs8mg.json",
+    "angles_source": "params:/Users/pierreneter/WD/workplace--pierreneter/oss/qcpa/experiments/34-noisy-warm-start-qaoa/results/hardware/exp34-wsqaoa_pending_db1a6sqvog1s73fhs8mg.json",
     "readme_x_max_abs_diff": 0.0,
     "n_gates_logical": 44,
-    "n_2q_logical": 12
+    "n_2q_logical": 12,
+    "edges_used": [
+     [
+      97,
+      107
+     ],
+     [
+      105,
+      106
+     ],
+     [
+      106,
+      107
+     ],
+     [
+      107,
+      108
+     ],
+     [
+      108,
+      109
+     ],
+     [
+      109,
+      110
+     ],
+     [
+      109,
+      118
+     ]
+    ]
    },
    "exact": {
     "emin": -10.0,
@@ -447,26 +517,26 @@
     }
    },
    "ops": {
-    "sx": 132,
-    "rz": 95,
-    "cz": 63,
-    "x": 8,
+    "rz": 87,
+    "sx": 129,
+    "cz": 60,
+    "x": 5,
     "measure": 8
    },
-   "n_2q": 63,
-   "depth_2q": 41,
+   "n_2q": 60,
+   "depth_2q": 37,
    "swaps": null,
    "physical_qubits": [
-    124,
-    122,
-    136,
-    123,
-    144,
-    142,
-    143,
-    141
+    118,
+    109,
+    108,
+    110,
+    105,
+    107,
+    97,
+    106
    ],
-   "duration_s": 5.576000000000003e-06,
+   "duration_s": 5.256000000000002e-06,
    "shots": 4000,
    "counts": {
     "10110011": 84,
@@ -648,7 +718,8 @@
     "arm": "ws_product",
     "p": 0,
     "n_gates_logical": 8,
-    "n_2q_logical": 0
+    "n_2q_logical": 0,
+    "edges_used": []
    },
    "exact": {
     "emin": -10.0,
@@ -679,14 +750,14 @@
    "depth_2q": 0,
    "swaps": 0,
    "physical_qubits": [
-    122,
-    123,
-    142,
-    124,
-    136,
-    143,
-    144,
-    141
+    118,
+    109,
+    106,
+    110,
+    108,
+    107,
+    97,
+    105
    ],
    "duration_s": 1.708e-06,
    "shots": 4000,
@@ -842,10 +913,40 @@
     "energy_noiseless": -8.30940094545037,
     "ratio_noiseless_opt": 0.830940094545037,
     "nfev": 34,
-    "angles_source": "params:results/hardware/exp34-wsqaoa_pending_db1a6sqvog1s73fhs8mg.json",
+    "angles_source": "params:/Users/pierreneter/WD/workplace--pierreneter/oss/qcpa/experiments/34-noisy-warm-start-qaoa/results/hardware/exp34-wsqaoa_pending_db1a6sqvog1s73fhs8mg.json",
     "readme_x_max_abs_diff": 0.0,
     "n_gates_logical": 28,
-    "n_2q_logical": 12
+    "n_2q_logical": 12,
+    "edges_used": [
+     [
+      107,
+      108
+     ],
+     [
+      108,
+      109
+     ],
+     [
+      109,
+      110
+     ],
+     [
+      109,
+      118
+     ],
+     [
+      110,
+      111
+     ],
+     [
+      118,
+      129
+     ],
+     [
+      129,
+      130
+     ]
+    ]
    },
    "exact": {
     "emin": -10.0,
@@ -868,26 +969,26 @@
     }
    },
    "ops": {
-    "sx": 135,
-    "rz": 88,
+    "sx": 139,
+    "rz": 87,
     "cz": 71,
-    "measure": 8,
-    "x": 3
+    "x": 2,
+    "measure": 8
    },
    "n_2q": 71,
    "depth_2q": 47,
    "swaps": null,
    "physical_qubits": [
-    145,
-    140,
-    123,
-    141,
-    136,
-    142,
-    144,
-    143
+    111,
+    130,
+    107,
+    129,
+    108,
+    118,
+    110,
+    109
    ],
-   "duration_s": 6.104000000000004e-06,
+   "duration_s": 6.152000000000004e-06,
    "shots": 4000,
    "counts": {
     "00011111": 3,
@@ -1170,10 +1271,40 @@
     "energy_noiseless": -9.696568797902087,
     "ratio_noiseless_opt": 0.9696568797902086,
     "nfev": 34,
-    "angles_source": "params:results/hardware/exp34-wsqaoa_pending_db1a6sqvog1s73fhs8mg.json",
+    "angles_source": "params:/Users/pierreneter/WD/workplace--pierreneter/oss/qcpa/experiments/34-noisy-warm-start-qaoa/results/hardware/exp34-wsqaoa_pending_db1a6sqvog1s73fhs8mg.json",
     "readme_x_max_abs_diff": 0.0,
     "n_gates_logical": 44,
-    "n_2q_logical": 12
+    "n_2q_logical": 12,
+    "edges_used": [
+     [
+      107,
+      108
+     ],
+     [
+      108,
+      109
+     ],
+     [
+      109,
+      110
+     ],
+     [
+      109,
+      118
+     ],
+     [
+      110,
+      111
+     ],
+     [
+      118,
+      129
+     ],
+     [
+      129,
+      130
+     ]
+    ]
    },
    "exact": {
     "emin": -10.0,
@@ -1196,26 +1327,26 @@
     }
    },
    "ops": {
-    "sx": 149,
-    "rz": 98,
+    "sx": 151,
+    "rz": 96,
     "cz": 73,
-    "measure": 8,
-    "x": 2
+    "x": 2,
+    "measure": 8
    },
    "n_2q": 73,
    "depth_2q": 47,
    "swaps": null,
    "physical_qubits": [
-    145,
-    140,
-    123,
-    141,
-    136,
-    142,
-    144,
-    143
+    111,
+    130,
+    107,
+    129,
+    108,
+    118,
+    110,
+    109
    ],
-   "duration_s": 6.176000000000004e-06,
+   "duration_s": 6.2240000000000034e-06,
    "shots": 4000,
    "counts": {
     "10100100": 141,
@@ -1389,7 +1520,8 @@
     "arm": "ws_product",
     "p": 0,
     "n_gates_logical": 8,
-    "n_2q_logical": 0
+    "n_2q_logical": 0,
+    "edges_used": []
    },
    "exact": {
     "emin": -10.0,
@@ -1420,14 +1552,14 @@
    "depth_2q": 0,
    "swaps": 0,
    "physical_qubits": [
-    145,
-    141,
-    123,
-    140,
-    136,
-    142,
-    144,
-    143
+    111,
+    129,
+    107,
+    130,
+    108,
+    118,
+    110,
+    109
    ],
    "duration_s": 1.708e-06,
    "shots": 4000,
@@ -1573,9 +1705,67 @@
     "energy_noiseless": -12.010381743503121,
     "ratio_noiseless_opt": 0.7506488589689451,
     "nfev": 36,
-    "angles_source": "params:results/hardware/exp34-wsqaoa_pending_db1a6sqvog1s73fhs8mg.json",
+    "angles_source": "params:/Users/pierreneter/WD/workplace--pierreneter/oss/qcpa/experiments/34-noisy-warm-start-qaoa/results/hardware/exp34-wsqaoa_pending_db1a6sqvog1s73fhs8mg.json",
     "n_gates_logical": 42,
-    "n_2q_logical": 18
+    "n_2q_logical": 18,
+    "edges_used": [
+     [
+      87,
+      88
+     ],
+     [
+      87,
+      97
+     ],
+     [
+      88,
+      89
+     ],
+     [
+      89,
+      90
+     ],
+     [
+      90,
+      91
+     ],
+     [
+      91,
+      98
+     ],
+     [
+      97,
+      107
+     ],
+     [
+      98,
+      111
+     ],
+     [
+      105,
+      106
+     ],
+     [
+      106,
+      107
+     ],
+     [
+      107,
+      108
+     ],
+     [
+      108,
+      109
+     ],
+     [
+      109,
+      110
+     ],
+     [
+      110,
+      111
+     ]
+    ]
    },
    "exact": {
     "emin": -16.0,
@@ -1594,7 +1784,7 @@
     "greedy_local_search_ratio": 1.0
    },
    "ops": {
-    "sx": 179,
+    "sx": 182,
     "rz": 108,
     "cz": 92,
     "measure": 12
@@ -1603,20 +1793,20 @@
    "depth_2q": 43,
    "swaps": null,
    "physical_qubits": [
-    144,
-    127,
-    146,
-    136,
-    137,
-    141,
-    125,
-    123,
-    124,
-    147,
-    142,
-    143
+    108,
+    91,
+    110,
+    97,
+    98,
+    105,
+    89,
+    87,
+    88,
+    111,
+    106,
+    107
    ],
-   "duration_s": 5.736000000000002e-06,
+   "duration_s": 5.7600000000000024e-06,
    "shots": 4000,
    "counts": {
     "011100011011": 3,
@@ -3259,9 +3449,67 @@
     "energy_noiseless": -15.52546560559339,
     "ratio_noiseless_opt": 0.9703416003495868,
     "nfev": 27,
-    "angles_source": "params:results/hardware/exp34-wsqaoa_pending_db1a6sqvog1s73fhs8mg.json",
+    "angles_source": "params:/Users/pierreneter/WD/workplace--pierreneter/oss/qcpa/experiments/34-noisy-warm-start-qaoa/results/hardware/exp34-wsqaoa_pending_db1a6sqvog1s73fhs8mg.json",
     "n_gates_logical": 66,
-    "n_2q_logical": 18
+    "n_2q_logical": 18,
+    "edges_used": [
+     [
+      87,
+      88
+     ],
+     [
+      87,
+      97
+     ],
+     [
+      88,
+      89
+     ],
+     [
+      89,
+      90
+     ],
+     [
+      90,
+      91
+     ],
+     [
+      91,
+      98
+     ],
+     [
+      97,
+      107
+     ],
+     [
+      98,
+      111
+     ],
+     [
+      105,
+      106
+     ],
+     [
+      106,
+      107
+     ],
+     [
+      107,
+      108
+     ],
+     [
+      108,
+      109
+     ],
+     [
+      109,
+      110
+     ],
+     [
+      110,
+      111
+     ]
+    ]
    },
    "exact": {
     "emin": -16.0,
@@ -3280,30 +3528,30 @@
     "greedy_local_search_ratio": 1.0
    },
    "ops": {
-    "sx": 201,
-    "rz": 124,
+    "sx": 204,
+    "rz": 129,
     "cz": 92,
-    "measure": 12,
-    "x": 10
+    "x": 11,
+    "measure": 12
    },
    "n_2q": 92,
    "depth_2q": 43,
    "swaps": null,
    "physical_qubits": [
-    144,
-    127,
-    146,
-    136,
-    137,
-    141,
-    125,
-    123,
-    124,
-    147,
-    142,
-    143
+    108,
+    91,
+    110,
+    97,
+    98,
+    105,
+    89,
+    87,
+    88,
+    111,
+    106,
+    107
    ],
-   "duration_s": 5.7600000000000024e-06,
+   "duration_s": 5.832000000000003e-06,
    "shots": 4000,
    "counts": {
     "000110110110": 1605,
@@ -3696,7 +3944,8 @@
     "arm": "ws_product",
     "p": 0,
     "n_gates_logical": 12,
-    "n_2q_logical": 0
+    "n_2q_logical": 0,
+    "edges_used": []
    },
    "exact": {
     "emin": -16.0,
@@ -3723,18 +3972,18 @@
    "depth_2q": 0,
    "swaps": 0,
    "physical_qubits": [
-    144,
-    127,
-    146,
-    136,
-    137,
-    141,
-    125,
-    123,
-    124,
-    147,
-    142,
-    143
+    108,
+    91,
+    110,
+    97,
+    98,
+    105,
+    89,
+    87,
+    88,
+    111,
+    106,
+    107
    ],
    "duration_s": 1.708e-06,
    "shots": 4000,
@@ -4141,9 +4390,67 @@
     "energy_noiseless": -12.302719678588936,
     "ratio_noiseless_opt": 0.820181311905929,
     "nfev": 37,
-    "angles_source": "params:results/hardware/exp34-wsqaoa_pending_db1a6sqvog1s73fhs8mg.json",
+    "angles_source": "params:/Users/pierreneter/WD/workplace--pierreneter/oss/qcpa/experiments/34-noisy-warm-start-qaoa/results/hardware/exp34-wsqaoa_pending_db1a6sqvog1s73fhs8mg.json",
     "n_gates_logical": 42,
-    "n_2q_logical": 18
+    "n_2q_logical": 18,
+    "edges_used": [
+     [
+      87,
+      88
+     ],
+     [
+      87,
+      97
+     ],
+     [
+      88,
+      89
+     ],
+     [
+      89,
+      90
+     ],
+     [
+      90,
+      91
+     ],
+     [
+      91,
+      98
+     ],
+     [
+      97,
+      107
+     ],
+     [
+      98,
+      111
+     ],
+     [
+      107,
+      108
+     ],
+     [
+      108,
+      109
+     ],
+     [
+      109,
+      110
+     ],
+     [
+      109,
+      118
+     ],
+     [
+      110,
+      111
+     ],
+     [
+      118,
+      129
+     ]
+    ]
    },
    "exact": {
     "emin": -15.0,
@@ -4162,30 +4469,29 @@
     "greedy_local_search_ratio": 1.0
    },
    "ops": {
-    "sx": 256,
-    "rz": 130,
+    "rz": 125,
+    "sx": 259,
     "cz": 129,
-    "measure": 12,
-    "x": 1
+    "measure": 12
    },
    "n_2q": 129,
    "depth_2q": 54,
    "swaps": null,
    "physical_qubits": [
-    141,
-    142,
-    143,
-    137,
-    127,
-    147,
-    124,
-    144,
-    145,
-    136,
-    123,
-    146
+    129,
+    118,
+    109,
+    88,
+    89,
+    87,
+    98,
+    108,
+    107,
+    110,
+    111,
+    97
    ],
-   "duration_s": 6.920000000000003e-06,
+   "duration_s": 6.820000000000004e-06,
    "shots": 4000,
    "counts": {
     "011011000111": 1,
@@ -5914,9 +6220,67 @@
     "energy_noiseless": -14.504305149458865,
     "ratio_noiseless_opt": 0.9669536766305911,
     "nfev": 38,
-    "angles_source": "params:results/hardware/exp34-wsqaoa_pending_db1a6sqvog1s73fhs8mg.json",
+    "angles_source": "params:/Users/pierreneter/WD/workplace--pierreneter/oss/qcpa/experiments/34-noisy-warm-start-qaoa/results/hardware/exp34-wsqaoa_pending_db1a6sqvog1s73fhs8mg.json",
     "n_gates_logical": 66,
-    "n_2q_logical": 18
+    "n_2q_logical": 18,
+    "edges_used": [
+     [
+      87,
+      88
+     ],
+     [
+      87,
+      97
+     ],
+     [
+      88,
+      89
+     ],
+     [
+      89,
+      90
+     ],
+     [
+      90,
+      91
+     ],
+     [
+      91,
+      98
+     ],
+     [
+      97,
+      107
+     ],
+     [
+      98,
+      111
+     ],
+     [
+      107,
+      108
+     ],
+     [
+      108,
+      109
+     ],
+     [
+      109,
+      110
+     ],
+     [
+      109,
+      118
+     ],
+     [
+      110,
+      111
+     ],
+     [
+      118,
+      129
+     ]
+    ]
    },
    "exact": {
     "emin": -15.0,
@@ -5935,30 +6299,30 @@
     "greedy_local_search_ratio": 1.0
    },
    "ops": {
-    "sx": 268,
-    "rz": 150,
+    "sx": 267,
+    "rz": 146,
     "cz": 129,
-    "measure": 12,
-    "x": 7
+    "x": 6,
+    "measure": 12
    },
    "n_2q": 129,
    "depth_2q": 54,
    "swaps": null,
    "physical_qubits": [
-    141,
-    142,
-    143,
-    137,
-    127,
-    147,
-    124,
-    144,
-    145,
-    136,
-    123,
-    146
+    129,
+    118,
+    109,
+    88,
+    89,
+    87,
+    98,
+    108,
+    107,
+    110,
+    111,
+    97
    ],
-   "duration_s": 6.944000000000003e-06,
+   "duration_s": 6.844000000000004e-06,
    "shots": 4000,
    "counts": {
     "011001111100": 25,
@@ -6517,7 +6881,8 @@
     "arm": "ws_product",
     "p": 0,
     "n_gates_logical": 12,
-    "n_2q_logical": 0
+    "n_2q_logical": 0,
+    "edges_used": []
    },
    "exact": {
     "emin": -15.0,
@@ -6544,18 +6909,18 @@
    "depth_2q": 0,
    "swaps": 0,
    "physical_qubits": [
-    141,
-    142,
-    124,
-    146,
-    137,
-    147,
-    125,
-    145,
-    143,
-    123,
-    136,
-    144
+    129,
+    118,
+    98,
+    97,
+    88,
+    87,
+    91,
+    107,
+    109,
+    111,
+    110,
+    108
    ],
    "duration_s": 1.708e-06,
    "shots": 4000,
@@ -6971,9 +7336,83 @@
     "energy_noiseless": -16.618802129242276,
     "ratio_noiseless_opt": 0.7554000967837399,
     "nfev": 34,
-    "angles_source": "params:results/hardware/exp34-wsqaoa_pending_db1a6sqvog1s73fhs8mg.json",
+    "angles_source": "params:/Users/pierreneter/WD/workplace--pierreneter/oss/qcpa/experiments/34-noisy-warm-start-qaoa/results/hardware/exp34-wsqaoa_pending_db1a6sqvog1s73fhs8mg.json",
     "n_gates_logical": 56,
-    "n_2q_logical": 24
+    "n_2q_logical": 24,
+    "edges_used": [
+     [
+      77,
+      85
+     ],
+     [
+      84,
+      85
+     ],
+     [
+      85,
+      86
+     ],
+     [
+      86,
+      87
+     ],
+     [
+      87,
+      88
+     ],
+     [
+      87,
+      97
+     ],
+     [
+      88,
+      89
+     ],
+     [
+      89,
+      90
+     ],
+     [
+      90,
+      91
+     ],
+     [
+      91,
+      92
+     ],
+     [
+      91,
+      98
+     ],
+     [
+      97,
+      107
+     ],
+     [
+      98,
+      111
+     ],
+     [
+      106,
+      107
+     ],
+     [
+      107,
+      108
+     ],
+     [
+      108,
+      109
+     ],
+     [
+      109,
+      110
+     ],
+     [
+      110,
+      111
+     ]
+    ]
    },
    "exact": {
     "emin": -22.0,
@@ -6992,33 +7431,34 @@
     "greedy_local_search_ratio": 1.0
    },
    "ops": {
-    "sx": 300,
-    "rz": 159,
-    "cz": 152,
+    "sx": 287,
+    "rz": 170,
+    "cz": 147,
+    "x": 3,
     "measure": 16
    },
-   "n_2q": 152,
-   "depth_2q": 58,
+   "n_2q": 147,
+   "depth_2q": 53,
    "swaps": null,
    "physical_qubits": [
-    148,
-    122,
-    117,
-    144,
-    125,
-    147,
-    104,
-    126,
-    124,
-    146,
-    105,
-    143,
-    123,
-    136,
-    145,
-    106
+    92,
+    106,
+    84,
+    110,
+    87,
+    91,
+    77,
+    88,
+    97,
+    98,
+    86,
+    109,
+    107,
+    108,
+    111,
+    85
    ],
-   "duration_s": 7.156000000000005e-06,
+   "duration_s": 6.6560000000000045e-06,
    "shots": 4000,
    "counts": {
     "0100100011000101": 1,
@@ -10375,9 +10815,83 @@
     "energy_noiseless": -21.422265387693358,
     "ratio_noiseless_opt": 0.9737393358042435,
     "nfev": 40,
-    "angles_source": "params:results/hardware/exp34-wsqaoa_pending_db1a6sqvog1s73fhs8mg.json",
+    "angles_source": "params:/Users/pierreneter/WD/workplace--pierreneter/oss/qcpa/experiments/34-noisy-warm-start-qaoa/results/hardware/exp34-wsqaoa_pending_db1a6sqvog1s73fhs8mg.json",
     "n_gates_logical": 88,
-    "n_2q_logical": 24
+    "n_2q_logical": 24,
+    "edges_used": [
+     [
+      77,
+      85
+     ],
+     [
+      84,
+      85
+     ],
+     [
+      85,
+      86
+     ],
+     [
+      86,
+      87
+     ],
+     [
+      87,
+      88
+     ],
+     [
+      87,
+      97
+     ],
+     [
+      88,
+      89
+     ],
+     [
+      89,
+      90
+     ],
+     [
+      90,
+      91
+     ],
+     [
+      91,
+      92
+     ],
+     [
+      91,
+      98
+     ],
+     [
+      97,
+      107
+     ],
+     [
+      98,
+      111
+     ],
+     [
+      106,
+      107
+     ],
+     [
+      107,
+      108
+     ],
+     [
+      108,
+      109
+     ],
+     [
+      109,
+      110
+     ],
+     [
+      110,
+      111
+     ]
+    ]
    },
    "exact": {
     "emin": -22.0,
@@ -10396,34 +10910,34 @@
     "greedy_local_search_ratio": 1.0
    },
    "ops": {
-    "sx": 327,
-    "rz": 195,
-    "cz": 154,
-    "measure": 16,
-    "x": 12
+    "sx": 313,
+    "rz": 201,
+    "cz": 151,
+    "x": 8,
+    "measure": 16
    },
-   "n_2q": 154,
-   "depth_2q": 59,
+   "n_2q": 151,
+   "depth_2q": 54,
    "swaps": null,
    "physical_qubits": [
-    148,
-    122,
-    117,
-    144,
-    125,
-    147,
-    104,
-    126,
-    124,
-    146,
-    105,
-    143,
-    123,
-    136,
-    145,
-    106
+    92,
+    106,
+    84,
+    110,
+    87,
+    91,
+    77,
+    88,
+    97,
+    98,
+    86,
+    109,
+    107,
+    108,
+    111,
+    85
    ],
-   "duration_s": 7.416000000000005e-06,
+   "duration_s": 6.796000000000004e-06,
    "shots": 4000,
    "counts": {
     "0110100100111010": 26,
@@ -11531,7 +12045,8 @@
     "arm": "ws_product",
     "p": 0,
     "n_gates_logical": 16,
-    "n_2q_logical": 0
+    "n_2q_logical": 0,
+    "edges_used": []
    },
    "exact": {
     "emin": -22.0,
@@ -11558,22 +12073,22 @@
    "depth_2q": 0,
    "swaps": 0,
    "physical_qubits": [
-    148,
+    92,
+    77,
+    84,
+    111,
     106,
-    104,
-    145,
-    122,
-    144,
-    125,
-    126,
-    124,
-    147,
-    117,
-    143,
-    123,
-    136,
-    146,
-    105
+    110,
+    87,
+    88,
+    97,
+    91,
+    86,
+    109,
+    107,
+    108,
+    98,
+    85
    ],
    "duration_s": 1.708e-06,
    "shots": 4000,
@@ -12550,9 +13065,75 @@
     "energy_noiseless": -16.301223080475502,
     "ratio_noiseless_opt": 0.7762487181178811,
     "nfev": 34,
-    "angles_source": "params:results/hardware/exp34-wsqaoa_pending_db1a6sqvog1s73fhs8mg.json",
+    "angles_source": "params:/Users/pierreneter/WD/workplace--pierreneter/oss/qcpa/experiments/34-noisy-warm-start-qaoa/results/hardware/exp34-wsqaoa_pending_db1a6sqvog1s73fhs8mg.json",
     "n_gates_logical": 56,
-    "n_2q_logical": 24
+    "n_2q_logical": 24,
+    "edges_used": [
+     [
+      105,
+      117
+     ],
+     [
+      117,
+      125
+     ],
+     [
+      123,
+      124
+     ],
+     [
+      123,
+      136
+     ],
+     [
+      124,
+      125
+     ],
+     [
+      125,
+      126
+     ],
+     [
+      126,
+      127
+     ],
+     [
+      127,
+      137
+     ],
+     [
+      136,
+      143
+     ],
+     [
+      137,
+      147
+     ],
+     [
+      141,
+      142
+     ],
+     [
+      142,
+      143
+     ],
+     [
+      143,
+      144
+     ],
+     [
+      144,
+      145
+     ],
+     [
+      145,
+      146
+     ],
+     [
+      146,
+      147
+     ]
+    ]
    },
    "exact": {
     "emin": -21.0,
@@ -12571,11 +13152,11 @@
     "greedy_local_search_ratio": 1.0
    },
    "ops": {
-    "sx": 269,
     "rz": 157,
+    "sx": 268,
     "cz": 139,
-    "measure": 16,
-    "x": 8
+    "x": 7,
+    "measure": 16
    },
    "n_2q": 139,
    "depth_2q": 68,
@@ -12598,7 +13179,7 @@
     127,
     123
    ],
-   "duration_s": 8.276000000000005e-06,
+   "duration_s": 8.324000000000005e-06,
    "shots": 4000,
    "counts": {
     "1010000001011111": 2,
@@ -16022,9 +16603,75 @@
     "energy_noiseless": -20.366277801652835,
     "ratio_noiseless_opt": 0.9698227524596588,
     "nfev": 37,
-    "angles_source": "params:results/hardware/exp34-wsqaoa_pending_db1a6sqvog1s73fhs8mg.json",
+    "angles_source": "params:/Users/pierreneter/WD/workplace--pierreneter/oss/qcpa/experiments/34-noisy-warm-start-qaoa/results/hardware/exp34-wsqaoa_pending_db1a6sqvog1s73fhs8mg.json",
     "n_gates_logical": 88,
-    "n_2q_logical": 24
+    "n_2q_logical": 24,
+    "edges_used": [
+     [
+      105,
+      117
+     ],
+     [
+      117,
+      125
+     ],
+     [
+      123,
+      124
+     ],
+     [
+      123,
+      136
+     ],
+     [
+      124,
+      125
+     ],
+     [
+      125,
+      126
+     ],
+     [
+      126,
+      127
+     ],
+     [
+      127,
+      137
+     ],
+     [
+      136,
+      143
+     ],
+     [
+      137,
+      147
+     ],
+     [
+      141,
+      142
+     ],
+     [
+      142,
+      143
+     ],
+     [
+      143,
+      144
+     ],
+     [
+      144,
+      145
+     ],
+     [
+      145,
+      146
+     ],
+     [
+      146,
+      147
+     ]
+    ]
    },
    "exact": {
     "emin": -21.0,
@@ -16043,11 +16690,11 @@
     "greedy_local_search_ratio": 1.0
    },
    "ops": {
-    "sx": 290,
-    "rz": 181,
+    "rz": 177,
+    "sx": 287,
     "cz": 139,
-    "measure": 16,
-    "x": 14
+    "x": 12,
+    "measure": 16
    },
    "n_2q": 139,
    "depth_2q": 68,
@@ -16070,7 +16717,7 @@
     127,
     123
    ],
-   "duration_s": 8.372000000000006e-06,
+   "duration_s": 8.324000000000005e-06,
    "shots": 4000,
    "counts": {
     "0011010010110110": 1,
@@ -17012,7 +17659,8 @@
     "arm": "ws_product",
     "p": 0,
     "n_gates_logical": 16,
-    "n_2q_logical": 0
+    "n_2q_logical": 0,
+    "edges_used": []
    },
    "exact": {
     "emin": -21.0,
@@ -17936,10 +18584,44 @@
     "energy_noiseless": 26.377816513106737,
     "ratio_noiseless_opt": 0.9094905389942358,
     "nfev": 36,
-    "angles_source": "params:results/hardware/exp34-wsqaoa_pending_db1a6sqvog1s73fhs8mg.json",
+    "angles_source": "params:/Users/pierreneter/WD/workplace--pierreneter/oss/qcpa/experiments/34-noisy-warm-start-qaoa/results/hardware/exp34-wsqaoa_pending_db1a6sqvog1s73fhs8mg.json",
     "readme_x_max_abs_diff": 0.0,
     "n_gates_logical": 45,
-    "n_2q_logical": 18
+    "n_2q_logical": 18,
+    "edges_used": [
+     [
+      98,
+      111
+     ],
+     [
+      107,
+      108
+     ],
+     [
+      108,
+      109
+     ],
+     [
+      109,
+      110
+     ],
+     [
+      109,
+      118
+     ],
+     [
+      110,
+      111
+     ],
+     [
+      111,
+      112
+     ],
+     [
+      118,
+      129
+     ]
+    ]
    },
    "exact": {
     "emin": 9.0,
@@ -17964,25 +18646,24 @@
     }
    },
    "ops": {
-    "sx": 179,
-    "rz": 111,
+    "sx": 183,
+    "rz": 107,
     "cz": 90,
-    "measure": 9,
-    "x": 1
+    "measure": 9
    },
    "n_2q": 90,
    "depth_2q": 55,
    "swaps": null,
    "physical_qubits": [
-    141,
-    145,
-    124,
-    144,
-    123,
-    122,
-    142,
-    136,
-    143
+    129,
+    107,
+    112,
+    108,
+    111,
+    98,
+    118,
+    110,
+    109
    ],
    "duration_s": 6.936000000000004e-06,
    "shots": 4000,
@@ -18421,10 +19102,44 @@
     "energy_noiseless": 13.450030117341917,
     "ratio_noiseless_opt": 0.9768227598055108,
     "nfev": 31,
-    "angles_source": "params:results/hardware/exp34-wsqaoa_pending_db1a6sqvog1s73fhs8mg.json",
+    "angles_source": "params:/Users/pierreneter/WD/workplace--pierreneter/oss/qcpa/experiments/34-noisy-warm-start-qaoa/results/hardware/exp34-wsqaoa_pending_db1a6sqvog1s73fhs8mg.json",
     "readme_x_max_abs_diff": 0.0,
     "n_gates_logical": 63,
-    "n_2q_logical": 18
+    "n_2q_logical": 18,
+    "edges_used": [
+     [
+      98,
+      111
+     ],
+     [
+      107,
+      108
+     ],
+     [
+      108,
+      109
+     ],
+     [
+      109,
+      110
+     ],
+     [
+      109,
+      118
+     ],
+     [
+      110,
+      111
+     ],
+     [
+      111,
+      112
+     ],
+     [
+      118,
+      129
+     ]
+    ]
    },
    "exact": {
     "emin": 9.0,
@@ -18449,27 +19164,27 @@
     }
    },
    "ops": {
-    "sx": 189,
-    "rz": 127,
+    "sx": 190,
+    "rz": 123,
     "cz": 90,
-    "measure": 9,
-    "x": 3
+    "x": 2,
+    "measure": 9
    },
    "n_2q": 90,
    "depth_2q": 55,
    "swaps": null,
    "physical_qubits": [
-    141,
-    145,
-    124,
-    144,
-    123,
-    122,
-    142,
-    136,
-    143
+    129,
+    107,
+    112,
+    108,
+    111,
+    98,
+    118,
+    110,
+    109
    ],
-   "duration_s": 6.984000000000005e-06,
+   "duration_s": 6.988000000000005e-06,
    "shots": 4000,
    "counts": {
     "001100000": 266,
@@ -18749,7 +19464,8 @@
     "arm": "ws_product",
     "p": 0,
     "n_gates_logical": 9,
-    "n_2q_logical": 0
+    "n_2q_logical": 0,
+    "edges_used": []
    },
    "exact": {
     "emin": 9.0,
@@ -18782,15 +19498,15 @@
    "depth_2q": 0,
    "swaps": 0,
    "physical_qubits": [
-    122,
-    145,
-    141,
-    124,
-    123,
-    136,
-    142,
-    144,
-    143
+    98,
+    107,
+    129,
+    112,
+    111,
+    110,
+    118,
+    108,
+    109
    ],
    "duration_s": 1.708e-06,
    "shots": 4000,
@@ -18990,10 +19706,44 @@
     "energy_noiseless": 30.940105263737177,
     "ratio_noiseless_opt": 0.9060981826738244,
     "nfev": 38,
-    "angles_source": "params:results/hardware/exp34-wsqaoa_pending_db1a6sqvog1s73fhs8mg.json",
+    "angles_source": "params:/Users/pierreneter/WD/workplace--pierreneter/oss/qcpa/experiments/34-noisy-warm-start-qaoa/results/hardware/exp34-wsqaoa_pending_db1a6sqvog1s73fhs8mg.json",
     "readme_x_max_abs_diff": 0.0,
     "n_gates_logical": 45,
-    "n_2q_logical": 18
+    "n_2q_logical": 18,
+    "edges_used": [
+     [
+      98,
+      111
+     ],
+     [
+      107,
+      108
+     ],
+     [
+      108,
+      109
+     ],
+     [
+      109,
+      110
+     ],
+     [
+      109,
+      118
+     ],
+     [
+      110,
+      111
+     ],
+     [
+      111,
+      112
+     ],
+     [
+      118,
+      129
+     ]
+    ]
    },
    "exact": {
     "emin": 10.0,
@@ -19018,25 +19768,25 @@
     }
    },
    "ops": {
-    "sx": 179,
-    "rz": 110,
+    "sx": 183,
+    "rz": 107,
     "cz": 90,
-    "measure": 9,
-    "x": 4
+    "x": 3,
+    "measure": 9
    },
    "n_2q": 90,
    "depth_2q": 55,
    "swaps": null,
    "physical_qubits": [
-    141,
-    145,
-    124,
-    144,
-    123,
-    122,
-    142,
-    136,
-    143
+    129,
+    107,
+    112,
+    108,
+    111,
+    98,
+    118,
+    110,
+    109
    ],
    "duration_s": 6.936000000000004e-06,
    "shots": 4000,
@@ -19475,10 +20225,44 @@
     "energy_noiseless": 16.946409007214232,
     "ratio_noiseless_opt": 0.9688501838241513,
     "nfev": 34,
-    "angles_source": "params:results/hardware/exp34-wsqaoa_pending_db1a6sqvog1s73fhs8mg.json",
+    "angles_source": "params:/Users/pierreneter/WD/workplace--pierreneter/oss/qcpa/experiments/34-noisy-warm-start-qaoa/results/hardware/exp34-wsqaoa_pending_db1a6sqvog1s73fhs8mg.json",
     "readme_x_max_abs_diff": 0.0,
     "n_gates_logical": 63,
-    "n_2q_logical": 18
+    "n_2q_logical": 18,
+    "edges_used": [
+     [
+      98,
+      111
+     ],
+     [
+      107,
+      108
+     ],
+     [
+      108,
+      109
+     ],
+     [
+      109,
+      110
+     ],
+     [
+      109,
+      118
+     ],
+     [
+      110,
+      111
+     ],
+     [
+      111,
+      112
+     ],
+     [
+      118,
+      129
+     ]
+    ]
    },
    "exact": {
     "emin": 10.0,
@@ -19504,26 +20288,26 @@
    },
    "ops": {
     "sx": 190,
-    "rz": 129,
+    "rz": 125,
     "cz": 90,
-    "measure": 9,
-    "x": 3
+    "x": 2,
+    "measure": 9
    },
    "n_2q": 90,
    "depth_2q": 55,
    "swaps": null,
    "physical_qubits": [
-    141,
-    145,
-    124,
-    144,
-    123,
-    122,
-    142,
-    136,
-    143
+    129,
+    107,
+    112,
+    108,
+    111,
+    98,
+    118,
+    110,
+    109
    ],
-   "duration_s": 6.984000000000005e-06,
+   "duration_s": 6.988000000000005e-06,
    "shots": 4000,
    "counts": {
     "110000000": 6,
@@ -19796,7 +20580,8 @@
     "arm": "ws_product",
     "p": 0,
     "n_gates_logical": 9,
-    "n_2q_logical": 0
+    "n_2q_logical": 0,
+    "edges_used": []
    },
    "exact": {
     "emin": 10.0,
@@ -19829,15 +20614,15 @@
    "depth_2q": 0,
    "swaps": 0,
    "physical_qubits": [
-    122,
-    145,
-    141,
-    124,
-    123,
-    136,
-    142,
-    144,
-    143
+    98,
+    107,
+    129,
+    112,
+    111,
+    110,
+    118,
+    108,
+    109
    ],
    "duration_s": 1.708e-06,
    "shots": 4000,
@@ -20006,21 +20791,21 @@
   }
  ],
  "job_id": "db1a6sqvog1s73fhs8mg",
- "wall_s": 1.579481417000352,
+ "wall_s": 1.9258759999938775,
  "quantum_seconds": 27.0,
  "usage_after": {
   "instance_id": "crn:v1:bluemix:public:quantum-computing:us-east:a/c313f521b66f48bfa3decde937349b0b:eb23145e-e957-4e85-b738-fb1c93a31570::",
   "plan_id": "850b21a7-71de-4e53-9441-1abdd202f35d",
-  "usage_consumed_seconds": 64,
-  "usage_consumed_ru": 1.0262,
+  "usage_consumed_seconds": 471,
+  "usage_consumed_ru": 7.6468,
   "usage_period": {
-   "start_time": "2026-09-06T19:24:38.482Z",
-   "end_time": "2026-10-04T19:24:38.482Z"
+   "start_time": "2026-09-10T13:37:14.620Z",
+   "end_time": "2026-10-08T13:37:14.620Z"
   },
   "usage_limit_seconds": 600,
   "usage_limit_ru": 10,
   "usage_limit_reached": false,
-  "usage_remaining_seconds": 536
+  "usage_remaining_seconds": 129
  },
  "metrics": {
   "config": {
@@ -20122,9 +20907,9 @@
      "noiseless_ratio": 0.8230006222912133,
      "noiseless_p_opt": 0.27690493984917847,
      "uniform_p_opt": 0.02734375,
-     "n_2q": 67.0,
+     "n_2q": 65.5,
      "n_2q_logical": 12.0,
-     "lambda_hw": 0.25934437396348664
+     "lambda_hw": 0.30953926428127093
     },
     "wsqaoa_p1": {
      "device_ratio": 0.8885375,
@@ -20132,9 +20917,9 @@
      "noiseless_ratio": 0.9693417541453717,
      "noiseless_p_opt": 0.8031469824275714,
      "uniform_p_opt": 0.02734375,
-     "n_2q": 68.0,
+     "n_2q": 66.5,
      "n_2q_logical": 12.0,
-     "lambda_hw": 0.26983501968042356
+     "lambda_hw": 0.3217095419731753
     },
     "ws_product": {
      "device_ratio": 0.8494625,
@@ -20144,7 +20929,7 @@
      "uniform_p_opt": 0.02734375,
      "n_2q": 0.0,
      "n_2q_logical": 0.0,
-     "lambda_hw": 0.009717684353953336
+     "lambda_hw": 0.010303994860071618
     },
     "ws_minus_product_p_opt": {
      "device_mean": 0.11687500000000003,
@@ -20163,7 +20948,7 @@
      "uniform_p_opt": 0.0009765625,
      "n_2q": 110.5,
      "n_2q_logical": 18.0,
-     "lambda_hw": 0.5477002108431308
+     "lambda_hw": 0.5488620188805355
     },
     "wsqaoa_p1": {
      "device_ratio": 0.8749125000000001,
@@ -20173,7 +20958,7 @@
      "uniform_p_opt": 0.0009765625,
      "n_2q": 110.5,
      "n_2q_logical": 18.0,
-     "lambda_hw": 0.5617431558754283
+     "lambda_hw": 0.5664415833179623
     },
     "ws_product": {
      "device_ratio": 0.843409375,
@@ -20183,7 +20968,7 @@
      "uniform_p_opt": 0.0009765625,
      "n_2q": 0.0,
      "n_2q_logical": 0.0,
-     "lambda_hw": 0.01306328036634409
+     "lambda_hw": 0.016108602340773624
     },
     "ws_minus_product_p_opt": {
      "device_mean": 0.08549999999999999,
@@ -20200,9 +20985,9 @@
      "noiseless_ratio": 0.765824407450811,
      "noiseless_p_opt": 0.009778553065439715,
      "uniform_p_opt": 4.57763671875e-05,
-     "n_2q": 145.5,
+     "n_2q": 143.0,
      "n_2q_logical": 24.0,
-     "lambda_hw": 0.7002349579395655
+     "lambda_hw": 0.7457222170172341
     },
     "wsqaoa_p1": {
      "device_ratio": 0.8488909632034638,
@@ -20210,9 +20995,9 @@
      "noiseless_ratio": 0.9717810441319521,
      "noiseless_p_opt": 0.694734282126077,
      "uniform_p_opt": 4.57763671875e-05,
-     "n_2q": 146.5,
+     "n_2q": 145.0,
      "n_2q_logical": 24.0,
-     "lambda_hw": 0.7224877785513697
+     "lambda_hw": 0.7700259718064042
     },
     "ws_product": {
      "device_ratio": 0.8268501082251078,
@@ -20222,7 +21007,7 @@
      "uniform_p_opt": 4.57763671875e-05,
      "n_2q": 0.0,
      "n_2q_logical": 0.0,
-     "lambda_hw": 0.020800479415622145
+     "lambda_hw": 0.022669469436568782
     },
     "ws_minus_product_p_opt": {
      "device_mean": 0.07712500000000001,
@@ -20243,7 +21028,7 @@
      "uniform_p_opt": 0.0029296875,
      "n_2q": 90.0,
      "n_2q_logical": 18.0,
-     "lambda_hw": 0.3847681668815708
+     "lambda_hw": 0.40527790307246137
     },
     "wsqaoa_p1": {
      "device_ratio": 0.9314775667974589,
@@ -20255,7 +21040,7 @@
      "uniform_p_opt": 0.0029296875,
      "n_2q": 90.0,
      "n_2q_logical": 18.0,
-     "lambda_hw": 0.391248395870605
+     "lambda_hw": 0.40916094424900046
     },
     "ws_product": {
      "device_ratio": 0.9204840626167787,
@@ -20267,7 +21052,7 @@
      "uniform_p_opt": 0.0029296875,
      "n_2q": 0.0,
      "n_2q_logical": 0.0,
-     "lambda_hw": 0.011086091366304493
+     "lambda_hw": 0.010436836164391892
     },
     "ws_minus_product_p_feas": {
      "device_mean": 0.082125,
@@ -20341,9 +21126,9 @@
      }
     },
     "lambda_hw": {
-     "qaoa_p1": 0.2611480330175874,
-     "wsqaoa_p1": 0.27007851629519763,
-     "ws_product": 0.010362048758136955
+     "qaoa_p1": 0.27992108343111777,
+     "wsqaoa_p1": 0.2927298660044172,
+     "ws_product": 0.010553836198172798
     },
     "p_opt_over_uniform_device": {
      "qaoa_p1": 6.858666666666667,
@@ -20413,9 +21198,9 @@
      }
     },
     "lambda_hw": {
-     "qaoa_p1": 0.2575407149093859,
-     "wsqaoa_p1": 0.26959152306564943,
-     "ws_product": 0.009073319949769716
+     "qaoa_p1": 0.3391574451314241,
+     "wsqaoa_p1": 0.3506892179419334,
+     "ws_product": 0.010054153521970437
     },
     "p_opt_over_uniform_device": {
      "qaoa_p1": 7.904,
@@ -20485,9 +21270,9 @@
      }
     },
     "lambda_hw": {
-     "qaoa_p1": 0.4531415437282552,
-     "wsqaoa_p1": 0.4712289493804381,
-     "ws_product": 0.013344875539828667
+     "qaoa_p1": 0.4660396119550604,
+     "wsqaoa_p1": 0.49078880585854057,
+     "ws_product": 0.016261155823464615
     },
     "p_opt_over_uniform_device": {
      "qaoa_p1": 30.208,
@@ -20557,9 +21342,9 @@
      }
     },
     "lambda_hw": {
-     "qaoa_p1": 0.6422588779580065,
-     "wsqaoa_p1": 0.6522573623704186,
-     "ws_product": 0.012781685192859514
+     "qaoa_p1": 0.6316844258060108,
+     "wsqaoa_p1": 0.6420943607773841,
+     "ws_product": 0.01595604885808263
     },
     "p_opt_over_uniform_device": {
      "qaoa_p1": 18.773333333333333,
@@ -20629,9 +21414,9 @@
      }
     },
     "lambda_hw": {
-     "qaoa_p1": 0.7127943431181407,
-     "wsqaoa_p1": 0.7397987683282219,
-     "ws_product": 0.02118010284174293
+     "qaoa_p1": 0.7250217439019209,
+     "wsqaoa_p1": 0.7557369949002967,
+     "ws_product": 0.020441169672979348
     },
     "p_opt_over_uniform_device": {
      "qaoa_p1": 102.4,
@@ -20701,9 +21486,9 @@
      }
     },
     "lambda_hw": {
-     "qaoa_p1": 0.6876755727609903,
-     "wsqaoa_p1": 0.7051767887745174,
-     "ws_product": 0.02042085598950136
+     "qaoa_p1": 0.7664226901325473,
+     "wsqaoa_p1": 0.7843149487125118,
+     "ws_product": 0.024897769200158217
     },
     "p_opt_over_uniform_device": {
      "qaoa_p1": 73.728,
@@ -20802,9 +21587,9 @@
      }
     },
     "lambda_hw": {
-     "qaoa_p1": 0.38386315964309836,
-     "wsqaoa_p1": 0.3909251378704837,
-     "ws_product": 0.011086091366304493
+     "qaoa_p1": 0.4045627567543348,
+     "wsqaoa_p1": 0.40916094424900046,
+     "ws_product": 0.010436836164391892
     },
     "p_opt_over_uniform_device": {
      "qaoa_p1": 6.784,
@@ -20903,9 +21688,9 @@
      }
     },
     "lambda_hw": {
-     "qaoa_p1": 0.38567317412004326,
-     "wsqaoa_p1": 0.39157165387072634,
-     "ws_product": 0.011086091366304493
+     "qaoa_p1": 0.4059930493905879,
+     "wsqaoa_p1": 0.40916094424900046,
+     "ws_product": 0.010436836164391892
     },
     "p_opt_over_uniform_device": {
      "qaoa_p1": 6.656,
@@ -20921,11 +21706,11 @@
     "group": "maxcut_n8",
     "arm": "qaoa_p1",
     "n": 8,
-    "n_2q": 63,
+    "n_2q": 60,
     "n_2q_logical": 12,
-    "depth_2q": 41,
+    "depth_2q": 37,
     "routed": true,
-    "routing_overhead_2q": 39,
+    "routing_overhead_2q": 36,
     "device": {
      "shots": 4000,
      "ratio": 0.76775,
@@ -20957,10 +21742,10 @@
      "p_opt": 0.6582388102661981
     },
     "error_budget": {
-     "sum_err_1q": 0.03861298627315683,
-     "sum_err_2q": 0.13794154535345526,
-     "sum_err_readout": 0.0501708984375,
-     "lambda_hw": 0.2611480330175874
+     "sum_err_1q": 0.04083124186920612,
+     "sum_err_2q": 0.14869394976952915,
+     "sum_err_readout": 0.0582275390625,
+     "lambda_hw": 0.27992108343111777
     },
     "noiseless_vs_readme_max_abs_diff": 1.5543122344752192e-15
    },
@@ -20970,11 +21755,11 @@
     "group": "maxcut_n8",
     "arm": "wsqaoa_p1",
     "n": 8,
-    "n_2q": 63,
+    "n_2q": 60,
     "n_2q_logical": 12,
-    "depth_2q": 41,
+    "depth_2q": 37,
     "routed": true,
-    "routing_overhead_2q": 39,
+    "routing_overhead_2q": 36,
     "device": {
      "shots": 4000,
      "ratio": 0.89115,
@@ -21006,10 +21791,10 @@
      "p_opt": 0.6869404239792573
     },
     "error_budget": {
-     "sum_err_1q": 0.04307822791196199,
-     "sum_err_2q": 0.13794154535345526,
-     "sum_err_readout": 0.0501708984375,
-     "lambda_hw": 0.27007851629519763
+     "sum_err_1q": 0.04723563315585583,
+     "sum_err_2q": 0.14869394976952915,
+     "sum_err_readout": 0.0582275390625,
+     "lambda_hw": 0.2927298660044172
     },
     "noiseless_vs_readme_max_abs_diff": 7.771561172376096e-16
    },
@@ -21055,10 +21840,10 @@
      "p_opt": 0.9710346804445039
     },
     "error_budget": {
-     "sum_err_1q": 0.005181024379068477,
+     "sum_err_1q": 0.005276918099086399,
      "sum_err_2q": 0.0,
-     "sum_err_readout": 0.0501708984375,
-     "lambda_hw": 0.010362048758136955
+     "sum_err_readout": 0.0582275390625,
+     "lambda_hw": 0.010553836198172798
     },
     "noiseless_vs_readme_max_abs_diff": 2.220446049250313e-16
    },
@@ -21104,10 +21889,10 @@
      "p_opt": 0.7426428988349566
     },
     "error_budget": {
-     "sum_err_1q": 0.039670535797466426,
-     "sum_err_2q": 0.13364973248583978,
-     "sum_err_readout": 0.054443359375,
-     "lambda_hw": 0.2575407149093859
+     "sum_err_1q": 0.042708969043047426,
+     "sum_err_2q": 0.1903046302839969,
+     "sum_err_readout": 0.0648193359375,
+     "lambda_hw": 0.3391574451314241
     },
     "noiseless_vs_readme_max_abs_diff": 5.551115123125783e-16
    },
@@ -21153,10 +21938,10 @@
      "p_opt": 0.640956240503814
     },
     "error_budget": {
-     "sum_err_1q": 0.04315843537007305,
-     "sum_err_2q": 0.1374559892441275,
-     "sum_err_readout": 0.054443359375,
-     "lambda_hw": 0.26959152306564943
+     "sum_err_1q": 0.04560547732012933,
+     "sum_err_2q": 0.1946086974762561,
+     "sum_err_readout": 0.0648193359375,
+     "lambda_hw": 0.3506892179419334
     },
     "noiseless_vs_readme_max_abs_diff": 1.1102230246251565e-16
    },
@@ -21202,10 +21987,10 @@
      "p_opt": 0.9537076641606523
     },
     "error_budget": {
-     "sum_err_1q": 0.004536659974884858,
+     "sum_err_1q": 0.0050270767609852185,
      "sum_err_2q": 0.0,
-     "sum_err_readout": 0.054443359375,
-     "lambda_hw": 0.009073319949769716
+     "sum_err_readout": 0.0648193359375,
+     "lambda_hw": 0.010054153521970437
     },
     "noiseless_vs_readme_max_abs_diff": 1.1102230246251565e-16
    },
@@ -21251,10 +22036,10 @@
      "p_opt": 0.7358048773429215
     },
     "error_budget": {
-     "sum_err_1q": 0.05543378635153701,
-     "sum_err_2q": 0.2567054782688859,
-     "sum_err_readout": 0.09423828125,
-     "lambda_hw": 0.4531415437282552
+     "sum_err_1q": 0.06653383316372884,
+     "sum_err_2q": 0.249728959220702,
+     "sum_err_readout": 0.1270751953125,
+     "lambda_hw": 0.4660396119550604
     }
    },
    {
@@ -21299,10 +22084,10 @@
      "p_opt": 0.5391191737737141
     },
     "error_budget": {
-     "sum_err_1q": 0.06447748917762844,
-     "sum_err_2q": 0.2567054782688859,
-     "sum_err_readout": 0.09423828125,
-     "lambda_hw": 0.4712289493804381
+     "sum_err_1q": 0.07890843011546893,
+     "sum_err_2q": 0.249728959220702,
+     "sum_err_readout": 0.1270751953125,
+     "lambda_hw": 0.49078880585854057
     }
    },
    {
@@ -21347,10 +22132,10 @@
      "p_opt": 0.9372935455385845
     },
     "error_budget": {
-     "sum_err_1q": 0.0066724377699143335,
+     "sum_err_1q": 0.008130577911732308,
      "sum_err_2q": 0.0,
-     "sum_err_readout": 0.09423828125,
-     "lambda_hw": 0.013344875539828667
+     "sum_err_readout": 0.1270751953125,
+     "lambda_hw": 0.016261155823464615
     }
    },
    {
@@ -21395,10 +22180,10 @@
      "p_opt": 0.5442574834002419
     },
     "error_budget": {
-     "sum_err_1q": 0.08291156875267044,
-     "sum_err_2q": 0.35732680533949923,
-     "sum_err_readout": 0.0870361328125,
-     "lambda_hw": 0.6422588779580065
+     "sum_err_1q": 0.0897685162186675,
+     "sum_err_2q": 0.33911054502650684,
+     "sum_err_readout": 0.1253662109375,
+     "lambda_hw": 0.6316844258060108
     }
    },
    {
@@ -21443,10 +22228,10 @@
      "p_opt": 0.43813942719560817
     },
     "error_budget": {
-     "sum_err_1q": 0.0879108109588765,
-     "sum_err_2q": 0.35732680533949923,
-     "sum_err_readout": 0.0870361328125,
-     "lambda_hw": 0.6522573623704186
+     "sum_err_1q": 0.09497348370435417,
+     "sum_err_2q": 0.33911054502650684,
+     "sum_err_readout": 0.1253662109375,
+     "lambda_hw": 0.6420943607773841
     }
    },
    {
@@ -21491,10 +22276,10 @@
      "p_opt": 0.9307009174463039
     },
     "error_budget": {
-     "sum_err_1q": 0.006390842596429757,
+     "sum_err_1q": 0.007978024429041315,
      "sum_err_2q": 0.0,
-     "sum_err_readout": 0.091796875,
-     "lambda_hw": 0.012781685192859514
+     "sum_err_readout": 0.132568359375,
+     "lambda_hw": 0.01595604885808263
     }
    },
    {
@@ -21503,11 +22288,11 @@
     "group": "maxcut_n16",
     "arm": "qaoa_p1",
     "n": 16,
-    "n_2q": 152,
+    "n_2q": 147,
     "n_2q_logical": 24,
-    "depth_2q": 58,
+    "depth_2q": 53,
     "routed": true,
-    "routing_overhead_2q": 104,
+    "routing_overhead_2q": 99,
     "device": {
      "shots": 4000,
      "ratio": 0.7037045454545446,
@@ -21539,10 +22324,10 @@
      "p_opt": 0.41463509789668895
     },
     "error_budget": {
-     "sum_err_1q": 0.08822796929655705,
-     "sum_err_2q": 0.4022538033937699,
-     "sum_err_readout": 0.1829833984375,
-     "lambda_hw": 0.7127943431181407
+     "sum_err_1q": 0.09576769953493168,
+     "sum_err_2q": 0.40011475862404317,
+     "sum_err_readout": 0.1575927734375,
+     "lambda_hw": 0.7250217439019209
     }
    },
    {
@@ -21551,11 +22336,11 @@
     "group": "maxcut_n16",
     "arm": "wsqaoa_p1",
     "n": 16,
-    "n_2q": 154,
+    "n_2q": 151,
     "n_2q_logical": 24,
-    "depth_2q": 59,
+    "depth_2q": 54,
     "routed": true,
-    "routing_overhead_2q": 106,
+    "routing_overhead_2q": 103,
     "device": {
      "shots": 4000,
      "ratio": 0.8355795454545455,
@@ -21587,10 +22372,10 @@
      "p_opt": 0.3000619083828594
     },
     "error_budget": {
-     "sum_err_1q": 0.09916859741781582,
-     "sum_err_2q": 0.4060961801194427,
-     "sum_err_readout": 0.1829833984375,
-     "lambda_hw": 0.7397987683282219
+     "sum_err_1q": 0.10411711897165217,
+     "sum_err_2q": 0.41062706771774427,
+     "sum_err_readout": 0.1575927734375,
+     "lambda_hw": 0.7557369949002967
     }
    },
    {
@@ -21635,10 +22420,10 @@
      "p_opt": 0.7662240137836217
     },
     "error_budget": {
-     "sum_err_1q": 0.010590051420871466,
+     "sum_err_1q": 0.010220584836489674,
      "sum_err_2q": 0.0,
-     "sum_err_readout": 0.1829833984375,
-     "lambda_hw": 0.02118010284174293
+     "sum_err_readout": 0.1575927734375,
+     "lambda_hw": 0.020441169672979348
     }
    },
    {
@@ -21683,10 +22468,10 @@
      "p_opt": 0.4889524045229266
     },
     "error_budget": {
-     "sum_err_1q": 0.08642260085866532,
-     "sum_err_2q": 0.38612277828274477,
-     "sum_err_readout": 0.1905517578125,
-     "lambda_hw": 0.6876755727609903
+     "sum_err_1q": 0.09884503465056141,
+     "sum_err_2q": 0.4265494656235683,
+     "sum_err_readout": 0.197265625,
+     "lambda_hw": 0.7664226901325473
     }
    },
    {
@@ -21731,10 +22516,10 @@
      "p_opt": 0.35780681292161476
     },
     "error_budget": {
-     "sum_err_1q": 0.09517320886542886,
-     "sum_err_2q": 0.38612277828274477,
-     "sum_err_readout": 0.1905517578125,
-     "lambda_hw": 0.7051767887745174
+     "sum_err_1q": 0.10779116394054372,
+     "sum_err_2q": 0.4265494656235683,
+     "sum_err_readout": 0.197265625,
+     "lambda_hw": 0.7843149487125118
     }
    },
    {
@@ -21779,10 +22564,10 @@
      "p_opt": 0.8458909293455592
     },
     "error_budget": {
-     "sum_err_1q": 0.01021042799475068,
+     "sum_err_1q": 0.012448884600079108,
      "sum_err_2q": 0.0,
-     "sum_err_readout": 0.1905517578125,
-     "lambda_hw": 0.02042085598950136
+     "sum_err_readout": 0.197265625,
+     "lambda_hw": 0.024897769200158217
     }
    },
    {
@@ -21832,10 +22617,10 @@
      "p_feas": 0.7489374122925992
     },
     "error_budget": {
-     "sum_err_1q": 0.055678145280537564,
-     "sum_err_2q": 0.20438015181151745,
-     "sum_err_readout": 0.0606689453125,
-     "lambda_hw": 0.38386315964309836
+     "sum_err_1q": 0.04946533195279893,
+     "sum_err_2q": 0.2292240696365527,
+     "sum_err_readout": 0.075927734375,
+     "lambda_hw": 0.4045627567543348
     },
     "noiseless_vs_readme_max_abs_diff": 1.1102230246251565e-15
    },
@@ -21886,10 +22671,10 @@
      "p_feas": 0.5487167317454802
     },
     "error_budget": {
-     "sum_err_1q": 0.059209134394230235,
-     "sum_err_2q": 0.20438015181151745,
-     "sum_err_readout": 0.0606689453125,
-     "lambda_hw": 0.3909251378704837
+     "sum_err_1q": 0.05176442570013177,
+     "sum_err_2q": 0.2292240696365527,
+     "sum_err_readout": 0.075927734375,
+     "lambda_hw": 0.40916094424900046
     },
     "noiseless_vs_readme_max_abs_diff": 2.220446049250313e-16
    },
@@ -21940,10 +22725,10 @@
      "p_feas": 0.9232492614724234
     },
     "error_budget": {
-     "sum_err_1q": 0.0055430456831522465,
+     "sum_err_1q": 0.005218418082195946,
      "sum_err_2q": 0.0,
-     "sum_err_readout": 0.0606689453125,
-     "lambda_hw": 0.011086091366304493
+     "sum_err_readout": 0.075927734375,
+     "lambda_hw": 0.010436836164391892
     },
     "noiseless_vs_readme_max_abs_diff": 1.1102230246251565e-16
    },
@@ -21994,10 +22779,10 @@
      "p_feas": 0.738151407969722
     },
     "error_budget": {
-     "sum_err_1q": 0.05658315251900999,
-     "sum_err_2q": 0.20438015181151745,
-     "sum_err_readout": 0.0606689453125,
-     "lambda_hw": 0.38567317412004326
+     "sum_err_1q": 0.05018047827092548,
+     "sum_err_2q": 0.2292240696365527,
+     "sum_err_readout": 0.075927734375,
+     "lambda_hw": 0.4059930493905879
     },
     "noiseless_vs_readme_max_abs_diff": 2.55351295663786e-15
    },
@@ -22048,10 +22833,10 @@
      "p_feas": 0.6048168707291784
     },
     "error_budget": {
-     "sum_err_1q": 0.05953239239435154,
-     "sum_err_2q": 0.20438015181151745,
-     "sum_err_readout": 0.0606689453125,
-     "lambda_hw": 0.39157165387072634
+     "sum_err_1q": 0.05176442570013177,
+     "sum_err_2q": 0.2292240696365527,
+     "sum_err_readout": 0.075927734375,
+     "lambda_hw": 0.40916094424900046
     },
     "noiseless_vs_readme_max_abs_diff": 1.2212453270876722e-15
    },
@@ -22102,10 +22887,10 @@
      "p_feas": 0.9857691574316543
     },
     "error_budget": {
-     "sum_err_1q": 0.0055430456831522465,
+     "sum_err_1q": 0.005218418082195946,
      "sum_err_2q": 0.0,
-     "sum_err_readout": 0.0606689453125,
-     "lambda_hw": 0.011086091366304493
+     "sum_err_readout": 0.075927734375,
+     "lambda_hw": 0.010436836164391892
     },
     "noiseless_vs_readme_max_abs_diff": 2.220446049250313e-16
    }

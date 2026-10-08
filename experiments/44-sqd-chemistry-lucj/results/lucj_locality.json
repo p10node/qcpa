@@ -1,0 +1,147 @@
+{
+ "note": "E - E_FCI in mHa and |<HF|psi>|^2; zig-zag pairs = run.py's device pattern with ab pairs (0,0),(4,4),(8,8)",
+ "systems": {
+  "N2_R1.0977_10o": {
+   "E_FCI": -108.9775270495778,
+   "E_HF_err_mha": 109.76367367010198,
+   "fci_c0_sq": 0.9302956000198527,
+   "rows": [
+    {
+     "ansatz": "UCJ, all pairs",
+     "n_reps": 1,
+     "reps_requested": 1,
+     "error_mha": 43.075126684925635,
+     "p_hf": 0.9822399865897707,
+     "seconds": 0.025576499989256263
+    },
+    {
+     "ansatz": "UCJ, all pairs",
+     "n_reps": 2,
+     "reps_requested": 2,
+     "error_mha": 32.25350352502687,
+     "p_hf": 0.9315706019697643,
+     "seconds": 0.031483667000429705
+    },
+    {
+     "ansatz": "UCJ, all pairs",
+     "n_reps": 50,
+     "reps_requested": null,
+     "error_mha": 3.5339458292895642,
+     "p_hf": 0.9336336070650539,
+     "seconds": 0.25693841598695144
+    },
+    {
+     "ansatz": "LUCJ zig-zag",
+     "n_reps": 1,
+     "reps_requested": 1,
+     "error_mha": 92.48137264427214,
+     "p_hf": 0.9974421216747732,
+     "seconds": 0.02292350001516752
+    },
+    {
+     "ansatz": "LUCJ zig-zag",
+     "n_reps": 2,
+     "reps_requested": 2,
+     "error_mha": 78.48460224350617,
+     "p_hf": 0.9919042027802212,
+     "seconds": 0.02836412499891594
+    },
+    {
+     "ansatz": "LUCJ zig-zag",
+     "n_reps": 50,
+     "reps_requested": null,
+     "error_mha": 77.56163858802267,
+     "p_hf": 0.9938087530837867,
+     "seconds": 0.2596358750015497
+    },
+    {
+     "ansatz": "LUCJ zig-zag, compressed DF (optimize=True)",
+     "n_reps": 1,
+     "reps_requested": 1,
+     "error_mha": 655.4305864257088,
+     "p_hf": 0.2805446164599811,
+     "seconds": 1.3135167919972446
+    },
+    {
+     "ansatz": "LUCJ zig-zag, compressed DF (optimize=True)",
+     "n_reps": 2,
+     "reps_requested": 2,
+     "error_mha": 719.0623520889261,
+     "p_hf": 0.021514595742031586,
+     "seconds": 2.5802538330026437
+    }
+   ]
+  },
+  "N2_R1.5_10o": {
+   "E_FCI": -108.89021256451024,
+   "E_HF_err_mha": 266.0959876553619,
+   "fci_c0_sq": 0.7920349745672869,
+   "rows": [
+    {
+     "ansatz": "UCJ, all pairs",
+     "n_reps": 1,
+     "reps_requested": 1,
+     "error_mha": 90.66932316892462,
+     "p_hf": 0.9411989108919675,
+     "seconds": 0.033073958999011666
+    },
+    {
+     "ansatz": "UCJ, all pairs",
+     "n_reps": 2,
+     "reps_requested": 2,
+     "error_mha": 85.24804747921166,
+     "p_hf": 0.7871520809738506,
+     "seconds": 0.03634924997459166
+    },
+    {
+     "ansatz": "UCJ, all pairs",
+     "n_reps": 50,
+     "reps_requested": null,
+     "error_mha": 25.973763564081764,
+     "p_hf": 0.8137355707571904,
+     "seconds": 0.2876680000044871
+    },
+    {
+     "ansatz": "LUCJ zig-zag",
+     "n_reps": 1,
+     "reps_requested": 1,
+     "error_mha": 221.16774562906016,
+     "p_hf": 0.9918425694326978,
+     "seconds": 0.029122166975867003
+    },
+    {
+     "ansatz": "LUCJ zig-zag",
+     "n_reps": 2,
+     "reps_requested": 2,
+     "error_mha": 184.34064373586523,
+     "p_hf": 0.9738350140722193,
+     "seconds": 0.03150587499840185
+    },
+    {
+     "ansatz": "LUCJ zig-zag",
+     "n_reps": 50,
+     "reps_requested": null,
+     "error_mha": 211.015199692568,
+     "p_hf": 0.9852798503403066,
+     "seconds": 0.2566295000142418
+    },
+    {
+     "ansatz": "LUCJ zig-zag, compressed DF (optimize=True)",
+     "n_reps": 1,
+     "reps_requested": 1,
+     "error_mha": 625.1884871275877,
+     "p_hf": 0.4680825977377316,
+     "seconds": 0.9045058329938911
+    },
+    {
+     "ansatz": "LUCJ zig-zag, compressed DF (optimize=True)",
+     "n_reps": 2,
+     "reps_requested": 2,
+     "error_mha": 2108.9894537888513,
+     "p_hf": 0.0008232017086451583,
+     "seconds": 4.231105042010313
+    }
+   ]
+  }
+ }
+}

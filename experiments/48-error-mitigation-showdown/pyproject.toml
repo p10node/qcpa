@@ -1,0 +1,29 @@
+[project]
+name = "mitigation-showdown"
+version = "0.1.0"
+description = "Error-mitigation showdown on the kicked-Ising utility circuits at 21, 50 and 100 heavy-hex qubits: raw vs TREX vs ZNE (gate folding) vs PEA vs Sampler-side folding + readout inversion, scored against exact, light-cone, Clifford, SPD and MPS referees"
+requires-python = ">=3.12,<3.15"
+dependencies = [
+    "qcore[ibm,stim,quimb]",
+    "numpy>=2.0",
+    "scipy>=1.14",
+    "networkx>=3.3",
+    "matplotlib>=3.9",
+]
+
+[tool.uv.sources]
+qcore = { path = "../../qcore", editable = true }
+
+[dependency-groups]
+dev = ["pytest>=8"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/mitigation_showdown"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+filterwarnings = ["ignore:Couldn't import `kahypar`:UserWarning"]

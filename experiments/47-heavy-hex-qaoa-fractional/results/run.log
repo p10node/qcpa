@@ -1,0 +1,75 @@
+[plan] good graph 144 qubits / 152 edges; sizes {0: 144, 20: 20, 50: 50, 100: 100}; 37 circuits; 132.9 s
+[run] plan identical for both compilations: True
+[classical] pmJ0_n144: E_g -148.000 (ILP 28 ms) | uniform best -42.00 P(gs) 0.0000 | LS best -144.00 P(gs) 0.000 (245 ms) | SA best -146.00 P(gs) 0.00 (12 ms)
+[classical] pmJ0_n020: E_g -18.000 (ILP 4 ms) | uniform best -14.00 P(gs) 0.0000 | LS best -18.00 P(gs) 0.622 (7 ms) | SA best -18.00 P(gs) 0.84 (3 ms)
+[classical] pmJ0_n050: E_g -48.000 (ILP 7 ms) | uniform best -24.00 P(gs) 0.0000 | LS best -48.00 P(gs) 0.091 (33 ms) | SA best -48.00 P(gs) 0.34 (5 ms)
+[classical] pmJ0_n100: E_g -101.000 (ILP 24 ms) | uniform best -35.00 P(gs) 0.0000 | LS best -99.00 P(gs) 0.000 (109 ms) | SA best -101.00 P(gs) 0.01 (8 ms)
+[classical] pmJ1_n144: E_g -146.000 (ILP 115 ms) | uniform best -46.00 P(gs) 0.0000 | LS best -142.00 P(gs) 0.000 (231 ms) | SA best -142.00 P(gs) 0.00 (11 ms)
+[classical] pmJ1_n020: E_g -18.000 (ILP 4 ms) | uniform best -14.00 P(gs) 0.0000 | LS best -18.00 P(gs) 0.617 (7 ms) | SA best -18.00 P(gs) 0.82 (3 ms)
+[classical] pmJ1_n050: E_g -48.000 (ILP 9 ms) | uniform best -22.00 P(gs) 0.0000 | LS best -48.00 P(gs) 0.034 (34 ms) | SA best -48.00 P(gs) 0.15 (5 ms)
+[classical] pmJ1_n100: E_g -101.000 (ILP 20 ms) | uniform best -35.00 P(gs) 0.0000 | LS best -101.00 P(gs) 0.000 (115 ms) | SA best -101.00 P(gs) 0.02 (9 ms)
+[classical] wJ0_n144: E_g -79.803 (ILP 21 ms) | uniform best -26.67 P(gs) 0.0000 | LS best -78.50 P(gs) 0.000 (317 ms) | SA best -78.42 P(gs) 0.00 (11 ms)
+[classical] wJ0_n020: E_g -10.081 (ILP 5 ms) | uniform best -8.48 P(gs) 0.0000 | LS best -10.08 P(gs) 0.284 (9 ms) | SA best -10.08 P(gs) 0.40 (3 ms)
+[classical] wJ0_n050: E_g -25.533 (ILP 4 ms) | uniform best -15.71 P(gs) 0.0000 | LS best -25.53 P(gs) 0.009 (45 ms) | SA best -25.51 P(gs) 0.00 (5 ms)
+[classical] wJ0_n100: E_g -55.854 (ILP 4 ms) | uniform best -21.28 P(gs) 0.0000 | LS best -55.85 P(gs) 0.000 (149 ms) | SA best -54.67 P(gs) 0.00 (9 ms)
+  ideal pmJ0_n144_p1_opt             mps (noiseless,     3.8 s; sampled mean vs exact z = -1.00
+  ideal pmJ0_n144_p2_opt             skipped (noisele    0.0 s; sampled mean vs exact z = +nan
+  ideal pmJ0_n144_p1_x01             mps (noiseless,     3.5 s; sampled mean vs exact z = -0.68
+  ideal pmJ0_n020_p1_opt             statevector         0.3 s; sampled mean vs exact z = +0.33
+  ideal pmJ0_n020_p2_opt             statevector         0.3 s; sampled mean vs exact z = +1.10
+  ideal pmJ0_n050_p1_opt             mps (noiseless,     0.4 s; sampled mean vs exact z = +0.44
+  ideal pmJ0_n050_p2_opt             skipped (noisele    0.0 s; sampled mean vs exact z = +nan
+  ideal pmJ0_n050_p3_opt             skipped (noisele    0.0 s; sampled mean vs exact z = +nan
+  ideal pmJ0_n050_p1_g05b05          mps (noiseless,     0.4 s; sampled mean vs exact z = +0.74
+  ideal pmJ0_n050_p1_g05b10          mps (noiseless,     0.4 s; sampled mean vs exact z = +0.79
+  ideal pmJ0_n050_p1_g05b15          mps (noiseless,     0.4 s; sampled mean vs exact z = +0.47
+  ideal pmJ0_n050_p1_g10b05          mps (noiseless,     0.4 s; sampled mean vs exact z = +1.55
+  ideal pmJ0_n050_p1_g10b15          mps (noiseless,     0.4 s; sampled mean vs exact z = +0.24
+  ideal pmJ0_n050_p1_g15b05          mps (noiseless,     0.5 s; sampled mean vs exact z = +1.27
+  ideal pmJ0_n050_p1_g15b10          mps (noiseless,     0.5 s; sampled mean vs exact z = +1.06
+  ideal pmJ0_n050_p1_g15b15          mps (noiseless,     0.5 s; sampled mean vs exact z = +0.18
+  ideal pmJ0_n050_p1_x01             mps (noiseless,     0.5 s; sampled mean vs exact z = +0.56
+  ideal pmJ0_n100_p1_opt             mps (noiseless,     2.0 s; sampled mean vs exact z = -1.72
+  ideal pmJ0_n100_p2_opt             skipped (noisele    0.0 s; sampled mean vs exact z = +nan
+  ideal pmJ1_n144_p1_opt             mps (noiseless,     3.4 s; sampled mean vs exact z = +0.38
+  ideal pmJ1_n144_p2_opt             skipped (noisele    0.0 s; sampled mean vs exact z = +nan
+  ideal pmJ1_n020_p1_opt             statevector         0.3 s; sampled mean vs exact z = -0.03
+  ideal pmJ1_n020_p2_opt             statevector         0.3 s; sampled mean vs exact z = +1.38
+  ideal pmJ1_n050_p1_opt             mps (noiseless,     0.5 s; sampled mean vs exact z = -1.35
+  ideal pmJ1_n050_p2_opt             skipped (noisele    0.0 s; sampled mean vs exact z = +nan
+  ideal pmJ1_n050_p3_opt             skipped (noisele    0.0 s; sampled mean vs exact z = +nan
+  ideal pmJ1_n100_p1_opt             mps (noiseless,     2.2 s; sampled mean vs exact z = -2.08
+  ideal pmJ1_n100_p2_opt             skipped (noisele    0.0 s; sampled mean vs exact z = +nan
+  ideal wJ0_n144_p1_opt              mps (noiseless,     3.3 s; sampled mean vs exact z = -1.53
+  ideal wJ0_n144_p2_opt              skipped (noisele    0.0 s; sampled mean vs exact z = +nan
+  ideal wJ0_n020_p1_opt              statevector         0.3 s; sampled mean vs exact z = -0.39
+  ideal wJ0_n020_p2_opt              statevector         0.3 s; sampled mean vs exact z = +1.90
+  ideal wJ0_n050_p1_opt              mps (noiseless,     0.6 s; sampled mean vs exact z = -0.88
+  ideal wJ0_n050_p2_opt              skipped (noisele    0.0 s; sampled mean vs exact z = +nan
+  ideal wJ0_n050_p3_opt              skipped (noisele    0.0 s; sampled mean vs exact z = +nan
+  ideal wJ0_n100_p1_opt              mps (noiseless,     2.3 s; sampled mean vs exact z = -1.20
+  ideal wJ0_n100_p2_opt              skipped (noisele    0.0 s; sampled mean vs exact z = +nan
+[ideal] 37 circuits sampled noiselessly in 27.8 s
+[predict] p = 1: λ = 0.00357 per two-qubit gate of the noisy cone (1596 edges, residual rms 0.0231; exact light-cone predictions, p = 1)
+[predict] p = 2: λ = 0.00230 per two-qubit gate of the noisy cone (20 edges, residual rms 0.0342; 4000 noisy MPS shots of pmJ0_n020_p2_opt_cz)
+[predict] p = 3: λ = 0.00230 per two-qubit gate of the noisy cone (20 edges, residual rms 0.0342; 4000 noisy MPS shots of pmJ0_n020_p2_opt_cz (no n ≤ 26 circuit at p = 3; λ of p = 2))
+[cz] λ-model transfer check (fit on pmJ0_n020_p1_opt_cz, applied to 21 exact p = 1 circuits): max |ΔR| = 0.0067
+[cz] transpiled + light-cone noise-model predictions for 37 circuits (0.7 s + 454.5 s); estimate 51.8 QPU s
+  rehearsal pmJ0_n020_p1_opt_cz          matrix_product_state  4000 shots: E   -8.591 ± 0.062 (model   -8.557, exact   -9.320; z -0.55) P(gs) 0.0080, best/E_g 1.000, 19 s
+  rehearsal pmJ0_n020_p2_opt_cz          matrix_product_state  4000 shots: E  -11.234 ± 0.060 (model  -11.234, exact  -12.691; λ_p calibration sample) P(gs) 0.0542, best/E_g 1.000, 0 s
+  rehearsal pmJ0_n050_p1_opt_cz          matrix_product_state  1000 shots: E  -21.782 ± 0.194 (model  -22.058, exact  -24.041; z +1.42) P(gs) 0.0000, best/E_g 0.792, 50 s
+  rehearsal pmJ0_n100_p1_opt_cz          matrix_product_state   200 shots: E  -44.920 ± 0.661 (model  -44.140, exact  -48.833; z -1.18) P(gs) 0.0000, best/E_g 0.683, 329 s
+[predict] p = 1: λ = 0.00347 per two-qubit gate of the noisy cone (1596 edges, residual rms 0.0110; exact light-cone predictions, p = 1)
+[predict] p = 2: λ = 0.00249 per two-qubit gate of the noisy cone (20 edges, residual rms 0.0193; 4000 noisy MPS shots of pmJ0_n020_p2_opt_frac)
+[predict] p = 3: λ = 0.00249 per two-qubit gate of the noisy cone (20 edges, residual rms 0.0193; 4000 noisy MPS shots of pmJ0_n020_p2_opt_frac (no n ≤ 26 circuit at p = 3; λ of p = 2))
+[frac] λ-model transfer check (fit on pmJ0_n020_p1_opt_frac, applied to 21 exact p = 1 circuits): max |ΔR| = 0.0043
+[frac] transpiled + light-cone noise-model predictions for 37 circuits (0.6 s + 199.7 s); estimate 51.8 QPU s
+  rehearsal pmJ0_n020_p1_opt_frac        matrix_product_state  4000 shots: E   -8.652 ± 0.062 (model   -8.698, exact   -9.320; z +0.75) P(gs) 0.0103, best/E_g 1.000, 9 s
+  rehearsal pmJ0_n020_p2_opt_frac        matrix_product_state  4000 shots: E  -11.552 ± 0.059 (model  -11.552, exact  -12.691; λ_p calibration sample) P(gs) 0.0635, best/E_g 1.000, 0 s
+  rehearsal pmJ0_n050_p1_opt_frac        matrix_product_state  1000 shots: E  -22.240 ± 0.195 (model  -22.495, exact  -24.041; z +1.31) P(gs) 0.0000, best/E_g 0.875, 31 s
+  rehearsal pmJ0_n100_p1_opt_frac        matrix_product_state   200 shots: E  -45.170 ± 0.650 (model  -45.018, exact  -48.833; z -0.23) P(gs) 0.0000, best/E_g 0.683, 370 s
+[run] wrote /Users/pierreneter/WD/workplace--pierreneter/oss/qcpa/experiments/47-heavy-hex-qaoa-fractional/results/results.json in 1635 s; predicted η median 0.7776471688904495
+real 1640.26
+user 4125.70
+sys 49.67
+EXIT 0

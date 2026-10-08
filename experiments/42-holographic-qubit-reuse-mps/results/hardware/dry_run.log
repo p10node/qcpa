@@ -1,0 +1,29 @@
+[exp42-holographic-mps] backend fake_fez (156 q) (fake, local)
+[exp42-holographic-mps] star p = 2, bonds [1, 3] (outlier level 0); bond idle per reuse 3.14 µs → delay 785 dt
+[exp42-holographic-mps] unitary-baseline path of 101 qubits (longest clean path 101): [4, 5, 6, 7, 17, 27, 26, 25, 24, 23, 22, 21, 36, 41, 42, 43, 56, 63, 62, 61, 76, 81, 82, 83, 84, 85, 77, 65, 66, 67, 57, 47, 48, 49, 38, 29, 30, 31, 18, 11, 12, 13, 14, 15, 19, 35, 34, 33, 39, 53, 54, 55, 59, 75, 74, 73, 72, 71, 70, 69, 78, 89, 90, 91, 98, 111, 110, 109, 118, 129, 128, 127, 126, 125, 117, 105, 104, 103, 102, 101, 116, 121, 122, 123, 136, 143, 144, 145, 146, 147, 148, 149, 150, 151, 138, 131, 132, 133, 134, 135, 139]
+[exp42-holographic-mps] unitary baseline: 456 ns per site (ISA estimate); idle delays = 0.9 × remaining sites × that
+  holo_ghz_z_L025                          2q    25 (logical 25, depth   25) perfect qubits   2 dur 80 µs
+  holo_ghz_z_L050                          2q    50 (logical 50, depth   50) perfect qubits   2 dur 162 µs ×1.25
+  holo_ghz_z_L100                          2q   100 (logical 100, depth  100) perfect qubits   2 dur 326 µs ×2.5
+  holo_ghz_z_L200                          2q   200 (logical 200, depth  200) perfect qubits   2 dur 654 µs ×5
+  holo_ghz_x_L025                          2q    25 (logical 25, depth   25) perfect qubits   2 dur 80 µs
+  holo_ghz_x_L050                          2q    50 (logical 50, depth   50) perfect qubits   2 dur 162 µs ×1.25
+  holo_ghz_x_L100                          2q   100 (logical 100, depth  100) perfect qubits   2 dur 326 µs ×2.5
+  holo_ghz_x_L200                          2q   200 (logical 200, depth  200) perfect qubits   2 dur 654 µs ×5
+  holo_xi5_z_L025                          2q    25 (logical 25, depth   25) perfect qubits   2 dur 80 µs
+  holo_xi5_z_L050                          2q    50 (logical 50, depth   50) perfect qubits   2 dur 162 µs ×1.25
+  holo_xi5_z_L100                          2q   100 (logical 100, depth  100) perfect qubits   2 dur 326 µs ×2.5
+  holo_xi5_z_L200                          2q   200 (logical 200, depth  200) perfect qubits   2 dur 654 µs ×5
+  holo_tfim4_L025                          2q   100 (logical 100, depth  100) perfect qubits   3 dur 91 µs
+  holo_tfim4_L050                          2q   200 (logical 200, depth  200) perfect qubits   3 dur 184 µs ×1.25
+  holo_tfim4_L100                          2q   400 (logical 400, depth  400) perfect qubits   3 dur 370 µs ×2.5
+  holo_tfim4_L200                          2q   800 (logical 800, depth  800) perfect qubits   3 dur 742 µs ×5
+  unit_xi5_z_L025                          2q    50 (logical 50, depth   50) perfect qubits  26 dur 12 µs
+  unit_xi5_z_L050                          2q   100 (logical 100, depth  100) perfect qubits  51 dur 22 µs
+  unit_xi5_z_L100                          2q   200 (logical 200, depth  200) perfect qubits 101 dur 42 µs
+[exp42-holographic-mps] sampler: 19 circuits × 2000 shots ≈ 29 QPU s; 104 distinct physical qubits; calibration {"n_qubits": 104, "readout_error_median": 0.0078125, "readout_error_max": 0.076904296875, "t1_median_us": 145.53571487694174, "t2_median_us": 92.740641950966, "qubits_missing_t1_t2": 0, "two_qubit_err
+[exp42-holographic-mps] dry run written to results/hardware/exp42-holographic-mps_dry_run.json; add --submit to run
+real 3.47
+user 2.54
+sys 0.52
+EXIT 0

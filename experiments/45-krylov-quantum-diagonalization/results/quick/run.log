@@ -1,0 +1,33 @@
+[exp45] quick=True n=[12] families=['xxz_d1', 'tfim_h1_z'] D=4 shots/circuit=4000 B=4 size cap=4096; fake rehearsal: {'record': 'exp45-krylov-qd_fake_fez_local.json', 'backend': 'fake_fez', 'shots': 4000, 'seed': 0}
+    noise model [default]: e2 = 3.597e-03, e_ro = 6.958e-03 (exp45-krylov-qd_dry_run.json: calibration medians over all job qubits (fake_fez))
+    noise model [12]: e2 = 3.113e-03, e_ro = 5.493e-03 (exp45-krylov-qd_dry_run.json: medians on the n = 12 path (fake_fez target))
+    noise model [24]: e2 = 3.122e-03, e_ro = 5.005e-03 (exp45-krylov-qd_dry_run.json: medians on the n = 24 path (fake_fez target))
+    noise model [48]: e2 = 3.476e-03, e_ro = 7.080e-03 (exp45-krylov-qd_dry_run.json: medians on the n = 48 path (fake_fez target))
+[1] referees
+    referee xxz_D1_chain12: E0 = -20.56836253 (ED (sector Lanczos)) [0.0 s]
+    referee tfim_h1_chain12: E0 = -14.92597111 (ED (sector Lanczos) + free-fermion E0, |E − free fermion| 1.8e-15) [0.0 s]
+[2] dt sweep (noiseless, equal shots)
+  dt sweep xxz_d1: n=12 Trotter infidelity 0.05:2.8e-05 0.1:0.00094 0.2:0.022 0.3:0.2 | chosen {'12': 0.2} | hardware default {'12': 0.2} [0 s]
+  dt sweep tfim_h1_z: n=12 Trotter infidelity 0.05:4.6e-06 0.1:0.00022 0.2:0.0041 0.3:0.026 | chosen {'12': 0.2} | hardware default {'12': 0.2} [0 s]
+[3] arms at equal subspace size
+  xxz_d1 n=12 dt=0.2 D=4
+    Trotter states xxz_d1 n=12 D=4: statevector (qcore aer), ⟨H⟩_j = -11.0000 -10.8725 -10.8048 -10.8293 -10.8313 [0.0 s]
+      arm gs_exact       in-sector 1.000 distinct    469 W 0.997 XEB_gs 0.987  full-pool ΔE 0.0468 (dim 469)  [0.1 s]
+      arm trotter_noiseless in-sector 1.000 distinct    709 W 0.998 XEB_gs 1.105  full-pool ΔE 0.02993 (dim 709)  [0.2 s]
+      arm uniform_sector in-sector 1.000 distinct    924 W 1.000 XEB_gs 0.063  full-pool ΔE 3.197e-14 (dim 924)  [0.3 s]
+      arm noise_model    in-sector 0.787 distinct    833 W 0.997 XEB_gs 0.962  full-pool ΔE 0.03851 (dim 833)  [1.0 s]
+      arm fake_fez       in-sector 0.760 distinct    716 W 0.996 XEB_gs 0.951  full-pool ΔE 0.06261 (dim 716)  [1.0 s]
+      classical orders (CIPSI, BFS, oracle) [0.3 s]
+    [3 s]
+  tfim_h1_z n=12 dt=0.2 D=4
+    Trotter states tfim_h1_z n=12 D=4: statevector (qcore aer), ⟨H⟩_j = -11.0000 -11.1139 -11.3060 -11.3449 -11.2324 [0.0 s]
+      arm gs_exact       in-sector 1.000 distinct   1439 W 0.982 XEB_gs 0.996  full-pool ΔE 0.1689 (dim 1439)  [0.2 s]
+      arm trotter_noiseless in-sector 1.000 distinct   1343 W 0.971 XEB_gs 2.513  full-pool ΔE 0.2299 (dim 1343)  [0.2 s]
+      arm uniform_sector in-sector 1.000 distinct   2047 W 1.000 XEB_gs 0.022  full-pool ΔE 0.003861 (dim 2047)  [0.3 s]
+      arm noise_model    in-sector 1.000 distinct   1837 W 0.992 XEB_gs 2.226  full-pool ΔE 0.09497 (dim 1837)  [0.3 s]
+      arm fake_fez       in-sector 1.000 distinct   1436 W 0.972 XEB_gs 2.320  full-pool ΔE 0.2165 (dim 1436)  [0.2 s]
+      classical orders (CIPSI, BFS, oracle) [0.2 s]
+    [2 s]
+[4] D dependence (noiseless Trotter arm)
+  D sweep xxz_d1 n=12: D=1: 0.0421 (dim 207) D=2: 0.0139 (dim 446) D=4: 0.0021 (dim 699) D=8: 6.17e-05 (dim 870) [0 s]
+  D sweep tfim_h1_z n=12: D=1: 0.0649 (dim 101) D=2: 0.038 (dim 449) D=4: 0.016 (dim 1352) D=8: 0.00675 (dim 1636) [0 s]

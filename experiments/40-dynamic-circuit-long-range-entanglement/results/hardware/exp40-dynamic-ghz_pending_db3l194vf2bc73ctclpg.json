@@ -1,0 +1,10884 @@
+{
+ "name": "exp40-dynamic-ghz",
+ "timestamp": "2026-10-08T08:13:21.708276+00:00",
+ "backend": "ibm_fez",
+ "fake": false,
+ "mode": "sampler",
+ "fractional": false,
+ "shots": 4000,
+ "opt_level": 1,
+ "dd": false,
+ "twirl": false,
+ "resilience": null,
+ "zne_factors": null,
+ "pea": false,
+ "args": {
+  "backend": "ibm_fez",
+  "shots": 4000,
+  "opt_level": 1,
+  "seed": 0,
+  "dd": false,
+  "twirl": false,
+  "fractional": false,
+  "resilience": 1,
+  "zne_factors": null,
+  "pea": false,
+  "learn_layers": null,
+  "allow_swaps": false,
+  "submit": true,
+  "no_wait": true,
+  "job": null,
+  "out": "results/hardware",
+  "sizes": [
+   8,
+   16,
+   32,
+   64,
+   100
+  ],
+  "protocols": [
+   "unitary",
+   "dynamic",
+   "deferred"
+  ],
+  "full": false,
+  "parity_n": null,
+  "readout_cal": false,
+  "reuse": "reset",
+  "ladder": "centre",
+  "t_ff_us": 1.0,
+  "path": null,
+  "max_path": null,
+  "no_outliers": false,
+  "path_budget": 20000,
+  "dyn_cost": 1.25,
+  "n_boot": 500,
+  "stim_shots": 20000,
+  "rehearsal_no_idle": false,
+  "hw_backend": "<IBMBackend('ibm_fez')>",
+  "hw_fake": false,
+  "job_cfg": "JobConfig(sizes=[8, 16, 32, 64, 100], protocols=('unitary', 'dynamic', 'deferred'), reuse='reset', ladder='centre', parity_sizes=[], parity_protocols=('unitary', 'dynamic'), readout_cal=False, extra_sizes=[], outlier={'edge_abs': 0.05, 'edge_rel': 10.0, 'ro_abs': 0.1, 'ro_rel': 10.0, 't_rel': 0.1}, no_outliers=False, pinned_path=None, max_path=None, path_budget=20000, path_restarts=4, dyn_cost=1.25)",
+  "build_info": {
+   "rule": {
+    "edge_abs": 0.05,
+    "edge_rel": 10.0,
+    "ro_abs": 0.1,
+    "ro_rel": 10.0,
+    "t_rel": 0.1
+   },
+   "no_outliers": false,
+   "edge_cut": 0.05,
+   "readout_cut": 0.1,
+   "t1_cut_s": 1.2172654503851417e-05,
+   "t2_cut_s": 8.658928202802206e-06,
+   "dropped_edges": [
+    [
+     27,
+     28
+    ],
+    [
+     32,
+     33
+    ],
+    [
+     63,
+     64
+    ],
+    [
+     71,
+     72
+    ],
+    [
+     72,
+     73
+    ],
+    [
+     102,
+     103
+    ]
+   ],
+   "dropped_qubits": [
+    72,
+    83,
+    102,
+    147,
+    149,
+    150
+   ],
+   "edge_error_median": 0.002717435500849047,
+   "path": [
+    80,
+    81,
+    76,
+    61,
+    62,
+    63,
+    56,
+    43,
+    42,
+    41,
+    36,
+    21,
+    22,
+    23,
+    16,
+    3,
+    4,
+    5,
+    6,
+    7,
+    17,
+    27,
+    26,
+    25,
+    37,
+    45,
+    46,
+    47,
+    57,
+    67,
+    66,
+    65,
+    77,
+    85,
+    86,
+    87,
+    97,
+    107,
+    108,
+    109,
+    110,
+    111,
+    98,
+    91,
+    90,
+    89,
+    78,
+    69,
+    70,
+    71,
+    58,
+    51,
+    50,
+    49,
+    38,
+    29,
+    30,
+    31,
+    18,
+    11,
+    12,
+    13,
+    14,
+    15,
+    19,
+    35,
+    34,
+    33,
+    39,
+    53,
+    54,
+    55,
+    59,
+    75,
+    74,
+    73,
+    79,
+    93,
+    94,
+    95,
+    99,
+    115,
+    114,
+    113,
+    119,
+    133,
+    134,
+    135,
+    139,
+    155,
+    154,
+    153,
+    152,
+    151,
+    138,
+    131,
+    130,
+    129,
+    128,
+    127,
+    126,
+    125,
+    124,
+    123,
+    122,
+    121,
+    116,
+    101,
+    100
+   ],
+   "path_len": 109,
+   "path_len_found": 109,
+   "pinned": false,
+   "search_expansions": 100000,
+   "search_exhausted": false,
+   "search_log": [
+    "run 0: B&B 105 -> local search 105 (0 moves)",
+    "run 1: B&B 107 -> local search 109 (1 moves)",
+    "run 2: B&B 107 -> local search 109 (1 moves)",
+    "run 3: B&B 109 -> local search 109 (0 moves)",
+    "run 4: B&B 109 -> local search 109 (0 moves)"
+   ],
+   "search_s": 1.709,
+   "graph_nodes": 150,
+   "graph_edges": 160,
+   "path_edge_error_max": 0.04177751924092801,
+   "longest_path_full_graph_note": "the full graph (no outlier drop) admits longer paths that cross broken couplers; see README \u00a73.1",
+   "sizes": [
+    8,
+    16,
+    32,
+    64,
+    100
+   ],
+   "window_rule": "min \u03a3 e_cz + \u03a3 e_readout + \u03a3 1.5 \u00b5s / T2 over contiguous windows; oriented so the mid-circuit-measured qubits have the lower \u03a3 e_readout",
+   "windows": {
+    "8": {
+     "start": 11,
+     "qubits": [
+      6,
+      5,
+      4,
+      3,
+      16,
+      23,
+      22,
+      21
+     ],
+     "reversed": true
+    },
+    "16": {
+     "start": 10,
+     "qubits": [
+      36,
+      21,
+      22,
+      23,
+      16,
+      3,
+      4,
+      5,
+      6,
+      7,
+      17,
+      27,
+      26,
+      25,
+      37,
+      45
+     ],
+     "reversed": false
+    },
+    "32": {
+     "start": 44,
+     "qubits": [
+      90,
+      89,
+      78,
+      69,
+      70,
+      71,
+      58,
+      51,
+      50,
+      49,
+      38,
+      29,
+      30,
+      31,
+      18,
+      11,
+      12,
+      13,
+      14,
+      15,
+      19,
+      35,
+      34,
+      33,
+      39,
+      53,
+      54,
+      55,
+      59,
+      75,
+      74,
+      73
+     ],
+     "reversed": false
+    },
+    "64": {
+     "start": 43,
+     "qubits": [
+      116,
+      121,
+      122,
+      123,
+      124,
+      125,
+      126,
+      127,
+      128,
+      129,
+      130,
+      131,
+      138,
+      151,
+      152,
+      153,
+      154,
+      155,
+      139,
+      135,
+      134,
+      133,
+      119,
+      113,
+      114,
+      115,
+      99,
+      95,
+      94,
+      93,
+      79,
+      73,
+      74,
+      75,
+      59,
+      55,
+      54,
+      53,
+      39,
+      33,
+      34,
+      35,
+      19,
+      15,
+      14,
+      13,
+      12,
+      11,
+      18,
+      31,
+      30,
+      29,
+      38,
+      49,
+      50,
+      51,
+      58,
+      71,
+      70,
+      69,
+      78,
+      89,
+      90,
+      91
+     ],
+     "reversed": true
+    },
+    "100": {
+     "start": 6,
+     "qubits": [
+      56,
+      43,
+      42,
+      41,
+      36,
+      21,
+      22,
+      23,
+      16,
+      3,
+      4,
+      5,
+      6,
+      7,
+      17,
+      27,
+      26,
+      25,
+      37,
+      45,
+      46,
+      47,
+      57,
+      67,
+      66,
+      65,
+      77,
+      85,
+      86,
+      87,
+      97,
+      107,
+      108,
+      109,
+      110,
+      111,
+      98,
+      91,
+      90,
+      89,
+      78,
+      69,
+      70,
+      71,
+      58,
+      51,
+      50,
+      49,
+      38,
+      29,
+      30,
+      31,
+      18,
+      11,
+      12,
+      13,
+      14,
+      15,
+      19,
+      35,
+      34,
+      33,
+      39,
+      53,
+      54,
+      55,
+      59,
+      75,
+      74,
+      73,
+      79,
+      93,
+      94,
+      95,
+      99,
+      115,
+      114,
+      113,
+      119,
+      133,
+      134,
+      135,
+      139,
+      155,
+      154,
+      153,
+      152,
+      151,
+      138,
+      131,
+      130,
+      129,
+      128,
+      127,
+      126,
+      125,
+      124,
+      123,
+      122,
+      121
+     ],
+     "reversed": false
+    }
+   },
+   "plans": {
+    "unitary_n8": {
+     "n": 8,
+     "protocol": "unitary",
+     "reuse": null,
+     "ladder": "centre",
+     "n_cx": 7,
+     "depth_cx": 4,
+     "n_mid": 0,
+     "n_if_test": 0,
+     "max_cond_bits": 0,
+     "layers": [
+      "1q",
+      "2q",
+      "2q",
+      "2q",
+      "2q"
+     ]
+    },
+    "dynamic_n8": {
+     "n": 8,
+     "protocol": "dynamic",
+     "reuse": "reset",
+     "ladder": null,
+     "n_cx": 10,
+     "depth_cx": 3,
+     "n_mid": 3,
+     "n_if_test": 3,
+     "max_cond_bits": 2,
+     "layers": [
+      "1q",
+      "2q",
+      "2q",
+      "meas",
+      "reset",
+      "2q",
+      "ff"
+     ]
+    },
+    "deferred_n8": {
+     "n": 8,
+     "protocol": "deferred",
+     "reuse": "reset",
+     "ladder": null,
+     "n_cx": 10,
+     "depth_cx": 3,
+     "n_mid": 3,
+     "n_if_test": 0,
+     "max_cond_bits": 0,
+     "layers": [
+      "1q",
+      "2q",
+      "2q",
+      "meas",
+      "reset",
+      "2q"
+     ]
+    },
+    "unitary_n16": {
+     "n": 16,
+     "protocol": "unitary",
+     "reuse": null,
+     "ladder": "centre",
+     "n_cx": 15,
+     "depth_cx": 8,
+     "n_mid": 0,
+     "n_if_test": 0,
+     "max_cond_bits": 0,
+     "layers": [
+      "1q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q"
+     ]
+    },
+    "dynamic_n16": {
+     "n": 16,
+     "protocol": "dynamic",
+     "reuse": "reset",
+     "ladder": null,
+     "n_cx": 22,
+     "depth_cx": 3,
+     "n_mid": 7,
+     "n_if_test": 7,
+     "max_cond_bits": 4,
+     "layers": [
+      "1q",
+      "2q",
+      "2q",
+      "meas",
+      "reset",
+      "2q",
+      "ff"
+     ]
+    },
+    "deferred_n16": {
+     "n": 16,
+     "protocol": "deferred",
+     "reuse": "reset",
+     "ladder": null,
+     "n_cx": 22,
+     "depth_cx": 3,
+     "n_mid": 7,
+     "n_if_test": 0,
+     "max_cond_bits": 0,
+     "layers": [
+      "1q",
+      "2q",
+      "2q",
+      "meas",
+      "reset",
+      "2q"
+     ]
+    },
+    "unitary_n32": {
+     "n": 32,
+     "protocol": "unitary",
+     "reuse": null,
+     "ladder": "centre",
+     "n_cx": 31,
+     "depth_cx": 16,
+     "n_mid": 0,
+     "n_if_test": 0,
+     "max_cond_bits": 0,
+     "layers": [
+      "1q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q"
+     ]
+    },
+    "dynamic_n32": {
+     "n": 32,
+     "protocol": "dynamic",
+     "reuse": "reset",
+     "ladder": null,
+     "n_cx": 46,
+     "depth_cx": 3,
+     "n_mid": 15,
+     "n_if_test": 15,
+     "max_cond_bits": 8,
+     "layers": [
+      "1q",
+      "2q",
+      "2q",
+      "meas",
+      "reset",
+      "2q",
+      "ff"
+     ]
+    },
+    "deferred_n32": {
+     "n": 32,
+     "protocol": "deferred",
+     "reuse": "reset",
+     "ladder": null,
+     "n_cx": 46,
+     "depth_cx": 3,
+     "n_mid": 15,
+     "n_if_test": 0,
+     "max_cond_bits": 0,
+     "layers": [
+      "1q",
+      "2q",
+      "2q",
+      "meas",
+      "reset",
+      "2q"
+     ]
+    },
+    "unitary_n64": {
+     "n": 64,
+     "protocol": "unitary",
+     "reuse": null,
+     "ladder": "centre",
+     "n_cx": 63,
+     "depth_cx": 32,
+     "n_mid": 0,
+     "n_if_test": 0,
+     "max_cond_bits": 0,
+     "layers": [
+      "1q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q"
+     ]
+    },
+    "dynamic_n64": {
+     "n": 64,
+     "protocol": "dynamic",
+     "reuse": "reset",
+     "ladder": null,
+     "n_cx": 94,
+     "depth_cx": 3,
+     "n_mid": 31,
+     "n_if_test": 31,
+     "max_cond_bits": 16,
+     "layers": [
+      "1q",
+      "2q",
+      "2q",
+      "meas",
+      "reset",
+      "2q",
+      "ff"
+     ]
+    },
+    "deferred_n64": {
+     "n": 64,
+     "protocol": "deferred",
+     "reuse": "reset",
+     "ladder": null,
+     "n_cx": 94,
+     "depth_cx": 3,
+     "n_mid": 31,
+     "n_if_test": 0,
+     "max_cond_bits": 0,
+     "layers": [
+      "1q",
+      "2q",
+      "2q",
+      "meas",
+      "reset",
+      "2q"
+     ]
+    },
+    "unitary_n100": {
+     "n": 100,
+     "protocol": "unitary",
+     "reuse": null,
+     "ladder": "centre",
+     "n_cx": 99,
+     "depth_cx": 50,
+     "n_mid": 0,
+     "n_if_test": 0,
+     "max_cond_bits": 0,
+     "layers": [
+      "1q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q"
+     ]
+    },
+    "dynamic_n100": {
+     "n": 100,
+     "protocol": "dynamic",
+     "reuse": "reset",
+     "ladder": null,
+     "n_cx": 148,
+     "depth_cx": 3,
+     "n_mid": 49,
+     "n_if_test": 49,
+     "max_cond_bits": 25,
+     "layers": [
+      "1q",
+      "2q",
+      "2q",
+      "meas",
+      "reset",
+      "2q",
+      "ff"
+     ]
+    },
+    "deferred_n100": {
+     "n": 100,
+     "protocol": "deferred",
+     "reuse": "reset",
+     "ladder": null,
+     "n_cx": 148,
+     "depth_cx": 3,
+     "n_mid": 49,
+     "n_if_test": 0,
+     "max_cond_bits": 0,
+     "layers": [
+      "1q",
+      "2q",
+      "2q",
+      "meas",
+      "reset",
+      "2q"
+     ]
+    }
+   },
+   "config": {
+    "sizes": [
+     8,
+     16,
+     32,
+     64,
+     100
+    ],
+    "protocols": [
+     "unitary",
+     "dynamic",
+     "deferred"
+    ],
+    "reuse": "reset",
+    "ladder": "centre",
+    "parity_sizes": [],
+    "parity_protocols": [
+     "unitary",
+     "dynamic"
+    ],
+    "readout_cal": false,
+    "extra_sizes": [],
+    "outlier": {
+     "edge_abs": 0.05,
+     "edge_rel": 10.0,
+     "ro_abs": 0.1,
+     "ro_rel": 10.0,
+     "t_rel": 0.1
+    },
+    "no_outliers": false,
+    "pinned_path": null,
+    "max_path": null,
+    "path_budget": 20000,
+    "path_restarts": 4,
+    "dyn_cost": 1.25
+   }
+  }
+ },
+ "estimated_qpu_s": 49.0,
+ "calibration": {
+  "n_qubits": 101,
+  "readout_error_median": 0.0096435546875,
+  "readout_error_max": 0.0999755859375,
+  "t1_median_us": 120.56708798356702,
+  "t2_median_us": 78.30621662915071,
+  "qubits_missing_t1_t2": 0,
+  "two_qubit_error_median": 0.002704962595298399,
+  "two_qubit_error_max": 0.04177751924092801,
+  "two_qubit_pairs": 200,
+  "last_update": "2026-10-08 14:22:11+07:00"
+ },
+ "usage_before": {
+  "instance_id": "crn:v1:bluemix:public:quantum-computing:us-east:a/c313f521b66f48bfa3decde937349b0b:eb23145e-e957-4e85-b738-fb1c93a31570::",
+  "plan_id": "850b21a7-71de-4e53-9441-1abdd202f35d",
+  "usage_consumed_seconds": 117,
+  "usage_consumed_ru": 1.8877,
+  "usage_period": {
+   "start_time": "2026-09-10T08:13:16.618Z",
+   "end_time": "2026-10-08T08:13:16.618Z"
+  },
+  "usage_limit_seconds": 600,
+  "usage_limit_ru": 10,
+  "usage_limit_reached": false,
+  "usage_remaining_seconds": 483
+ },
+ "items": [
+  {
+   "label": "unitary_n008_Z@92ac",
+   "meta": {
+    "final_register": "fin",
+    "layout_group": "n8",
+    "kind": "ghz",
+    "n": 8,
+    "protocol": "unitary",
+    "basis": "Z",
+    "reuse": "reset",
+    "ladder": "centre",
+    "window": [
+     6,
+     5,
+     4,
+     3,
+     16,
+     23,
+     22,
+     21
+    ],
+    "window_start": 11,
+    "n_mid": 0,
+    "plan": {
+     "n": 8,
+     "protocol": "unitary",
+     "reuse": null,
+     "ladder": "centre",
+     "n_cx": 7,
+     "depth_cx": 4,
+     "n_mid": 0,
+     "n_if_test": 0,
+     "max_cond_bits": 0,
+     "layers": [
+      "1q",
+      "2q",
+      "2q",
+      "2q",
+      "2q"
+     ]
+    },
+    "cost_factor": 1.0,
+    "n_2q_logical": 7,
+    "edges_used": [
+     [
+      3,
+      4
+     ],
+     [
+      3,
+      16
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      5,
+      6
+     ],
+     [
+      16,
+      23
+     ],
+     [
+      21,
+      22
+     ],
+     [
+      22,
+      23
+     ]
+    ]
+   },
+   "exact": {
+    "zz_each": 1.0,
+    "x_all": 1.0,
+    "p_z": 1.0,
+    "F": 1.0,
+    "F_TG": 1.0,
+    "F_pop": 1.0
+   },
+   "ops": {
+    "rz": 30,
+    "sx": 15,
+    "cz": 7,
+    "barrier": 1,
+    "measure": 8
+   },
+   "n_2q": 7,
+   "depth_2q": 4,
+   "swaps": 0,
+   "physical_qubits": [
+    3,
+    4,
+    5,
+    6,
+    16,
+    21,
+    22,
+    23
+   ],
+   "duration_s": 2.052e-06,
+   "shots": 0,
+   "counts": null
+  },
+  {
+   "label": "unitary_n008_X@92ac",
+   "meta": {
+    "final_register": "fin",
+    "layout_group": "n8",
+    "kind": "ghz",
+    "n": 8,
+    "protocol": "unitary",
+    "basis": "X",
+    "reuse": "reset",
+    "ladder": "centre",
+    "window": [
+     6,
+     5,
+     4,
+     3,
+     16,
+     23,
+     22,
+     21
+    ],
+    "window_start": 11,
+    "n_mid": 0,
+    "plan": {
+     "n": 8,
+     "protocol": "unitary",
+     "reuse": null,
+     "ladder": "centre",
+     "n_cx": 7,
+     "depth_cx": 4,
+     "n_mid": 0,
+     "n_if_test": 0,
+     "max_cond_bits": 0,
+     "layers": [
+      "1q",
+      "2q",
+      "2q",
+      "2q",
+      "2q"
+     ]
+    },
+    "cost_factor": 1.0,
+    "n_2q_logical": 7,
+    "edges_used": [
+     [
+      3,
+      4
+     ],
+     [
+      3,
+      16
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      5,
+      6
+     ],
+     [
+      16,
+      23
+     ],
+     [
+      21,
+      22
+     ],
+     [
+      22,
+      23
+     ]
+    ]
+   },
+   "exact": {
+    "zz_each": 1.0,
+    "x_all": 1.0,
+    "p_z": 1.0,
+    "F": 1.0,
+    "F_TG": 1.0,
+    "F_pop": 1.0
+   },
+   "ops": {
+    "rz": 38,
+    "sx": 19,
+    "cz": 7,
+    "barrier": 1,
+    "measure": 8
+   },
+   "n_2q": 7,
+   "depth_2q": 4,
+   "swaps": 0,
+   "physical_qubits": [
+    3,
+    4,
+    5,
+    6,
+    16,
+    21,
+    22,
+    23
+   ],
+   "duration_s": 2.052e-06,
+   "shots": 0,
+   "counts": null
+  },
+  {
+   "label": "dynamic_n008_Z@92ac",
+   "meta": {
+    "final_register": "fin",
+    "layout_group": "n8",
+    "kind": "ghz",
+    "n": 8,
+    "protocol": "dynamic",
+    "basis": "Z",
+    "reuse": "reset",
+    "ladder": "centre",
+    "window": [
+     6,
+     5,
+     4,
+     3,
+     16,
+     23,
+     22,
+     21
+    ],
+    "window_start": 11,
+    "n_mid": 3,
+    "plan": {
+     "n": 8,
+     "protocol": "dynamic",
+     "reuse": "reset",
+     "ladder": null,
+     "n_cx": 10,
+     "depth_cx": 3,
+     "n_mid": 3,
+     "n_if_test": 3,
+     "max_cond_bits": 2,
+     "layers": [
+      "1q",
+      "2q",
+      "2q",
+      "meas",
+      "reset",
+      "2q",
+      "ff"
+     ]
+    },
+    "cost_factor": 1.25,
+    "n_2q_logical": 10,
+    "edges_used": [
+     [
+      3,
+      4
+     ],
+     [
+      3,
+      16
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      5,
+      6
+     ],
+     [
+      16,
+      23
+     ],
+     [
+      21,
+      22
+     ],
+     [
+      22,
+      23
+     ]
+    ]
+   },
+   "exact": {
+    "zz_each": 1.0,
+    "x_all": 1.0,
+    "p_z": 1.0,
+    "F": 1.0,
+    "F_TG": 1.0,
+    "F_pop": 1.0
+   },
+   "ops": {
+    "rz": 48,
+    "sx": 24,
+    "cz": 10,
+    "measure": 11,
+    "reset": 3,
+    "if_else": 3,
+    "x": 6,
+    "barrier": 1
+   },
+   "n_2q": 10,
+   "depth_2q": 3,
+   "swaps": 0,
+   "physical_qubits": [
+    3,
+    4,
+    5,
+    6,
+    16,
+    21,
+    22,
+    23
+   ],
+   "duration_s": null,
+   "shots": 0,
+   "counts": null
+  },
+  {
+   "label": "dynamic_n008_X@92ac",
+   "meta": {
+    "final_register": "fin",
+    "layout_group": "n8",
+    "kind": "ghz",
+    "n": 8,
+    "protocol": "dynamic",
+    "basis": "X",
+    "reuse": "reset",
+    "ladder": "centre",
+    "window": [
+     6,
+     5,
+     4,
+     3,
+     16,
+     23,
+     22,
+     21
+    ],
+    "window_start": 11,
+    "n_mid": 3,
+    "plan": {
+     "n": 8,
+     "protocol": "dynamic",
+     "reuse": "reset",
+     "ladder": null,
+     "n_cx": 10,
+     "depth_cx": 3,
+     "n_mid": 3,
+     "n_if_test": 3,
+     "max_cond_bits": 2,
+     "layers": [
+      "1q",
+      "2q",
+      "2q",
+      "meas",
+      "reset",
+      "2q",
+      "ff"
+     ]
+    },
+    "cost_factor": 1.25,
+    "n_2q_logical": 10,
+    "edges_used": [
+     [
+      3,
+      4
+     ],
+     [
+      3,
+      16
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      5,
+      6
+     ],
+     [
+      16,
+      23
+     ],
+     [
+      21,
+      22
+     ],
+     [
+      22,
+      23
+     ]
+    ]
+   },
+   "exact": {
+    "zz_each": 1.0,
+    "x_all": 1.0,
+    "p_z": 1.0,
+    "F": 1.0,
+    "F_TG": 1.0,
+    "F_pop": 1.0
+   },
+   "ops": {
+    "rz": 60,
+    "sx": 30,
+    "cz": 10,
+    "measure": 11,
+    "reset": 3,
+    "if_else": 3,
+    "x": 6,
+    "barrier": 1
+   },
+   "n_2q": 10,
+   "depth_2q": 3,
+   "swaps": 0,
+   "physical_qubits": [
+    3,
+    4,
+    5,
+    6,
+    16,
+    21,
+    22,
+    23
+   ],
+   "duration_s": null,
+   "shots": 0,
+   "counts": null
+  },
+  {
+   "label": "deferred_n008_Z@92ac",
+   "meta": {
+    "final_register": "fin",
+    "layout_group": "n8",
+    "kind": "ghz",
+    "n": 8,
+    "protocol": "deferred",
+    "basis": "Z",
+    "reuse": "reset",
+    "ladder": "centre",
+    "window": [
+     6,
+     5,
+     4,
+     3,
+     16,
+     23,
+     22,
+     21
+    ],
+    "window_start": 11,
+    "n_mid": 3,
+    "plan": {
+     "n": 8,
+     "protocol": "deferred",
+     "reuse": "reset",
+     "ladder": null,
+     "n_cx": 10,
+     "depth_cx": 3,
+     "n_mid": 3,
+     "n_if_test": 0,
+     "max_cond_bits": 0,
+     "layers": [
+      "1q",
+      "2q",
+      "2q",
+      "meas",
+      "reset",
+      "2q"
+     ]
+    },
+    "cost_factor": 1.25,
+    "n_2q_logical": 10,
+    "edges_used": [
+     [
+      3,
+      4
+     ],
+     [
+      3,
+      16
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      5,
+      6
+     ],
+     [
+      16,
+      23
+     ],
+     [
+      21,
+      22
+     ],
+     [
+      22,
+      23
+     ]
+    ]
+   },
+   "exact": {
+    "zz_each": 1.0,
+    "x_all": 1.0,
+    "p_z": 1.0,
+    "F": 1.0,
+    "F_TG": 1.0,
+    "F_pop": 1.0
+   },
+   "ops": {
+    "rz": 48,
+    "sx": 24,
+    "cz": 10,
+    "measure": 11,
+    "reset": 3,
+    "barrier": 1
+   },
+   "n_2q": 10,
+   "depth_2q": 3,
+   "swaps": 0,
+   "physical_qubits": [
+    3,
+    4,
+    5,
+    6,
+    16,
+    21,
+    22,
+    23
+   ],
+   "duration_s": 5.3280000000000005e-06,
+   "shots": 0,
+   "counts": null
+  },
+  {
+   "label": "deferred_n008_X@92ac",
+   "meta": {
+    "final_register": "fin",
+    "layout_group": "n8",
+    "kind": "ghz",
+    "n": 8,
+    "protocol": "deferred",
+    "basis": "X",
+    "reuse": "reset",
+    "ladder": "centre",
+    "window": [
+     6,
+     5,
+     4,
+     3,
+     16,
+     23,
+     22,
+     21
+    ],
+    "window_start": 11,
+    "n_mid": 3,
+    "plan": {
+     "n": 8,
+     "protocol": "deferred",
+     "reuse": "reset",
+     "ladder": null,
+     "n_cx": 10,
+     "depth_cx": 3,
+     "n_mid": 3,
+     "n_if_test": 0,
+     "max_cond_bits": 0,
+     "layers": [
+      "1q",
+      "2q",
+      "2q",
+      "meas",
+      "reset",
+      "2q"
+     ]
+    },
+    "cost_factor": 1.25,
+    "n_2q_logical": 10,
+    "edges_used": [
+     [
+      3,
+      4
+     ],
+     [
+      3,
+      16
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      5,
+      6
+     ],
+     [
+      16,
+      23
+     ],
+     [
+      21,
+      22
+     ],
+     [
+      22,
+      23
+     ]
+    ]
+   },
+   "exact": {
+    "zz_each": 1.0,
+    "x_all": 1.0,
+    "p_z": 1.0,
+    "F": 1.0,
+    "F_TG": 1.0,
+    "F_pop": 1.0
+   },
+   "ops": {
+    "rz": 52,
+    "sx": 26,
+    "cz": 10,
+    "measure": 11,
+    "reset": 3,
+    "barrier": 1
+   },
+   "n_2q": 10,
+   "depth_2q": 3,
+   "swaps": 0,
+   "physical_qubits": [
+    3,
+    4,
+    5,
+    6,
+    16,
+    21,
+    22,
+    23
+   ],
+   "duration_s": 5.3280000000000005e-06,
+   "shots": 0,
+   "counts": null
+  },
+  {
+   "label": "unitary_n016_Z@d7c1",
+   "meta": {
+    "final_register": "fin",
+    "layout_group": "n16",
+    "kind": "ghz",
+    "n": 16,
+    "protocol": "unitary",
+    "basis": "Z",
+    "reuse": "reset",
+    "ladder": "centre",
+    "window": [
+     36,
+     21,
+     22,
+     23,
+     16,
+     3,
+     4,
+     5,
+     6,
+     7,
+     17,
+     27,
+     26,
+     25,
+     37,
+     45
+    ],
+    "window_start": 10,
+    "n_mid": 0,
+    "plan": {
+     "n": 16,
+     "protocol": "unitary",
+     "reuse": null,
+     "ladder": "centre",
+     "n_cx": 15,
+     "depth_cx": 8,
+     "n_mid": 0,
+     "n_if_test": 0,
+     "max_cond_bits": 0,
+     "layers": [
+      "1q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q"
+     ]
+    },
+    "cost_factor": 1.0,
+    "n_2q_logical": 15,
+    "edges_used": [
+     [
+      3,
+      4
+     ],
+     [
+      3,
+      16
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      5,
+      6
+     ],
+     [
+      6,
+      7
+     ],
+     [
+      7,
+      17
+     ],
+     [
+      16,
+      23
+     ],
+     [
+      17,
+      27
+     ],
+     [
+      21,
+      22
+     ],
+     [
+      21,
+      36
+     ],
+     [
+      22,
+      23
+     ],
+     [
+      25,
+      26
+     ],
+     [
+      25,
+      37
+     ],
+     [
+      26,
+      27
+     ],
+     [
+      37,
+      45
+     ]
+    ]
+   },
+   "exact": {
+    "zz_each": 1.0,
+    "x_all": 1.0,
+    "p_z": 1.0,
+    "F": 1.0,
+    "F_TG": 1.0,
+    "F_pop": 1.0
+   },
+   "ops": {
+    "rz": 62,
+    "sx": 31,
+    "cz": 15,
+    "barrier": 1,
+    "measure": 16
+   },
+   "n_2q": 15,
+   "depth_2q": 8,
+   "swaps": 0,
+   "physical_qubits": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    16,
+    17,
+    21,
+    22,
+    23,
+    25,
+    26,
+    27,
+    36,
+    37,
+    45
+   ],
+   "duration_s": 2.42e-06,
+   "shots": 0,
+   "counts": null
+  },
+  {
+   "label": "unitary_n016_X@d7c1",
+   "meta": {
+    "final_register": "fin",
+    "layout_group": "n16",
+    "kind": "ghz",
+    "n": 16,
+    "protocol": "unitary",
+    "basis": "X",
+    "reuse": "reset",
+    "ladder": "centre",
+    "window": [
+     36,
+     21,
+     22,
+     23,
+     16,
+     3,
+     4,
+     5,
+     6,
+     7,
+     17,
+     27,
+     26,
+     25,
+     37,
+     45
+    ],
+    "window_start": 10,
+    "n_mid": 0,
+    "plan": {
+     "n": 16,
+     "protocol": "unitary",
+     "reuse": null,
+     "ladder": "centre",
+     "n_cx": 15,
+     "depth_cx": 8,
+     "n_mid": 0,
+     "n_if_test": 0,
+     "max_cond_bits": 0,
+     "layers": [
+      "1q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q"
+     ]
+    },
+    "cost_factor": 1.0,
+    "n_2q_logical": 15,
+    "edges_used": [
+     [
+      3,
+      4
+     ],
+     [
+      3,
+      16
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      5,
+      6
+     ],
+     [
+      6,
+      7
+     ],
+     [
+      7,
+      17
+     ],
+     [
+      16,
+      23
+     ],
+     [
+      17,
+      27
+     ],
+     [
+      21,
+      22
+     ],
+     [
+      21,
+      36
+     ],
+     [
+      22,
+      23
+     ],
+     [
+      25,
+      26
+     ],
+     [
+      25,
+      37
+     ],
+     [
+      26,
+      27
+     ],
+     [
+      37,
+      45
+     ]
+    ]
+   },
+   "exact": {
+    "zz_each": 1.0,
+    "x_all": 1.0,
+    "p_z": 1.0,
+    "F": 1.0,
+    "F_TG": 1.0,
+    "F_pop": 1.0
+   },
+   "ops": {
+    "rz": 86,
+    "sx": 43,
+    "cz": 15,
+    "barrier": 1,
+    "measure": 16
+   },
+   "n_2q": 15,
+   "depth_2q": 8,
+   "swaps": 0,
+   "physical_qubits": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    16,
+    17,
+    21,
+    22,
+    23,
+    25,
+    26,
+    27,
+    36,
+    37,
+    45
+   ],
+   "duration_s": 2.42e-06,
+   "shots": 0,
+   "counts": null
+  },
+  {
+   "label": "dynamic_n016_Z@d7c1",
+   "meta": {
+    "final_register": "fin",
+    "layout_group": "n16",
+    "kind": "ghz",
+    "n": 16,
+    "protocol": "dynamic",
+    "basis": "Z",
+    "reuse": "reset",
+    "ladder": "centre",
+    "window": [
+     36,
+     21,
+     22,
+     23,
+     16,
+     3,
+     4,
+     5,
+     6,
+     7,
+     17,
+     27,
+     26,
+     25,
+     37,
+     45
+    ],
+    "window_start": 10,
+    "n_mid": 7,
+    "plan": {
+     "n": 16,
+     "protocol": "dynamic",
+     "reuse": "reset",
+     "ladder": null,
+     "n_cx": 22,
+     "depth_cx": 3,
+     "n_mid": 7,
+     "n_if_test": 7,
+     "max_cond_bits": 4,
+     "layers": [
+      "1q",
+      "2q",
+      "2q",
+      "meas",
+      "reset",
+      "2q",
+      "ff"
+     ]
+    },
+    "cost_factor": 1.25,
+    "n_2q_logical": 22,
+    "edges_used": [
+     [
+      3,
+      4
+     ],
+     [
+      3,
+      16
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      5,
+      6
+     ],
+     [
+      6,
+      7
+     ],
+     [
+      7,
+      17
+     ],
+     [
+      16,
+      23
+     ],
+     [
+      17,
+      27
+     ],
+     [
+      21,
+      22
+     ],
+     [
+      21,
+      36
+     ],
+     [
+      22,
+      23
+     ],
+     [
+      25,
+      26
+     ],
+     [
+      25,
+      37
+     ],
+     [
+      26,
+      27
+     ],
+     [
+      37,
+      45
+     ]
+    ]
+   },
+   "exact": {
+    "zz_each": 1.0,
+    "x_all": 1.0,
+    "p_z": 1.0,
+    "F": 1.0,
+    "F_TG": 1.0,
+    "F_pop": 1.0
+   },
+   "ops": {
+    "rz": 104,
+    "sx": 52,
+    "cz": 22,
+    "measure": 23,
+    "reset": 7,
+    "if_else": 7,
+    "x": 14,
+    "barrier": 1
+   },
+   "n_2q": 22,
+   "depth_2q": 3,
+   "swaps": 0,
+   "physical_qubits": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    16,
+    17,
+    21,
+    22,
+    23,
+    25,
+    26,
+    27,
+    36,
+    37,
+    45
+   ],
+   "duration_s": null,
+   "shots": 0,
+   "counts": null
+  },
+  {
+   "label": "dynamic_n016_X@d7c1",
+   "meta": {
+    "final_register": "fin",
+    "layout_group": "n16",
+    "kind": "ghz",
+    "n": 16,
+    "protocol": "dynamic",
+    "basis": "X",
+    "reuse": "reset",
+    "ladder": "centre",
+    "window": [
+     36,
+     21,
+     22,
+     23,
+     16,
+     3,
+     4,
+     5,
+     6,
+     7,
+     17,
+     27,
+     26,
+     25,
+     37,
+     45
+    ],
+    "window_start": 10,
+    "n_mid": 7,
+    "plan": {
+     "n": 16,
+     "protocol": "dynamic",
+     "reuse": "reset",
+     "ladder": null,
+     "n_cx": 22,
+     "depth_cx": 3,
+     "n_mid": 7,
+     "n_if_test": 7,
+     "max_cond_bits": 4,
+     "layers": [
+      "1q",
+      "2q",
+      "2q",
+      "meas",
+      "reset",
+      "2q",
+      "ff"
+     ]
+    },
+    "cost_factor": 1.25,
+    "n_2q_logical": 22,
+    "edges_used": [
+     [
+      3,
+      4
+     ],
+     [
+      3,
+      16
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      5,
+      6
+     ],
+     [
+      6,
+      7
+     ],
+     [
+      7,
+      17
+     ],
+     [
+      16,
+      23
+     ],
+     [
+      17,
+      27
+     ],
+     [
+      21,
+      22
+     ],
+     [
+      21,
+      36
+     ],
+     [
+      22,
+      23
+     ],
+     [
+      25,
+      26
+     ],
+     [
+      25,
+      37
+     ],
+     [
+      26,
+      27
+     ],
+     [
+      37,
+      45
+     ]
+    ]
+   },
+   "exact": {
+    "zz_each": 1.0,
+    "x_all": 1.0,
+    "p_z": 1.0,
+    "F": 1.0,
+    "F_TG": 1.0,
+    "F_pop": 1.0
+   },
+   "ops": {
+    "rz": 132,
+    "sx": 66,
+    "cz": 22,
+    "measure": 23,
+    "reset": 7,
+    "if_else": 7,
+    "x": 14,
+    "barrier": 1
+   },
+   "n_2q": 22,
+   "depth_2q": 3,
+   "swaps": 0,
+   "physical_qubits": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    16,
+    17,
+    21,
+    22,
+    23,
+    25,
+    26,
+    27,
+    36,
+    37,
+    45
+   ],
+   "duration_s": null,
+   "shots": 0,
+   "counts": null
+  },
+  {
+   "label": "deferred_n016_Z@d7c1",
+   "meta": {
+    "final_register": "fin",
+    "layout_group": "n16",
+    "kind": "ghz",
+    "n": 16,
+    "protocol": "deferred",
+    "basis": "Z",
+    "reuse": "reset",
+    "ladder": "centre",
+    "window": [
+     36,
+     21,
+     22,
+     23,
+     16,
+     3,
+     4,
+     5,
+     6,
+     7,
+     17,
+     27,
+     26,
+     25,
+     37,
+     45
+    ],
+    "window_start": 10,
+    "n_mid": 7,
+    "plan": {
+     "n": 16,
+     "protocol": "deferred",
+     "reuse": "reset",
+     "ladder": null,
+     "n_cx": 22,
+     "depth_cx": 3,
+     "n_mid": 7,
+     "n_if_test": 0,
+     "max_cond_bits": 0,
+     "layers": [
+      "1q",
+      "2q",
+      "2q",
+      "meas",
+      "reset",
+      "2q"
+     ]
+    },
+    "cost_factor": 1.25,
+    "n_2q_logical": 22,
+    "edges_used": [
+     [
+      3,
+      4
+     ],
+     [
+      3,
+      16
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      5,
+      6
+     ],
+     [
+      6,
+      7
+     ],
+     [
+      7,
+      17
+     ],
+     [
+      16,
+      23
+     ],
+     [
+      17,
+      27
+     ],
+     [
+      21,
+      22
+     ],
+     [
+      21,
+      36
+     ],
+     [
+      22,
+      23
+     ],
+     [
+      25,
+      26
+     ],
+     [
+      25,
+      37
+     ],
+     [
+      26,
+      27
+     ],
+     [
+      37,
+      45
+     ]
+    ]
+   },
+   "exact": {
+    "zz_each": 1.0,
+    "x_all": 1.0,
+    "p_z": 1.0,
+    "F": 1.0,
+    "F_TG": 1.0,
+    "F_pop": 1.0
+   },
+   "ops": {
+    "rz": 104,
+    "sx": 52,
+    "cz": 22,
+    "measure": 23,
+    "reset": 7,
+    "barrier": 1
+   },
+   "n_2q": 22,
+   "depth_2q": 3,
+   "swaps": 0,
+   "physical_qubits": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    16,
+    17,
+    21,
+    22,
+    23,
+    25,
+    26,
+    27,
+    36,
+    37,
+    45
+   ],
+   "duration_s": 5.3280000000000005e-06,
+   "shots": 0,
+   "counts": null
+  },
+  {
+   "label": "deferred_n016_X@d7c1",
+   "meta": {
+    "final_register": "fin",
+    "layout_group": "n16",
+    "kind": "ghz",
+    "n": 16,
+    "protocol": "deferred",
+    "basis": "X",
+    "reuse": "reset",
+    "ladder": "centre",
+    "window": [
+     36,
+     21,
+     22,
+     23,
+     16,
+     3,
+     4,
+     5,
+     6,
+     7,
+     17,
+     27,
+     26,
+     25,
+     37,
+     45
+    ],
+    "window_start": 10,
+    "n_mid": 7,
+    "plan": {
+     "n": 16,
+     "protocol": "deferred",
+     "reuse": "reset",
+     "ladder": null,
+     "n_cx": 22,
+     "depth_cx": 3,
+     "n_mid": 7,
+     "n_if_test": 0,
+     "max_cond_bits": 0,
+     "layers": [
+      "1q",
+      "2q",
+      "2q",
+      "meas",
+      "reset",
+      "2q"
+     ]
+    },
+    "cost_factor": 1.25,
+    "n_2q_logical": 22,
+    "edges_used": [
+     [
+      3,
+      4
+     ],
+     [
+      3,
+      16
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      5,
+      6
+     ],
+     [
+      6,
+      7
+     ],
+     [
+      7,
+      17
+     ],
+     [
+      16,
+      23
+     ],
+     [
+      17,
+      27
+     ],
+     [
+      21,
+      22
+     ],
+     [
+      21,
+      36
+     ],
+     [
+      22,
+      23
+     ],
+     [
+      25,
+      26
+     ],
+     [
+      25,
+      37
+     ],
+     [
+      26,
+      27
+     ],
+     [
+      37,
+      45
+     ]
+    ]
+   },
+   "exact": {
+    "zz_each": 1.0,
+    "x_all": 1.0,
+    "p_z": 1.0,
+    "F": 1.0,
+    "F_TG": 1.0,
+    "F_pop": 1.0
+   },
+   "ops": {
+    "rz": 108,
+    "sx": 54,
+    "cz": 22,
+    "measure": 23,
+    "reset": 7,
+    "barrier": 1
+   },
+   "n_2q": 22,
+   "depth_2q": 3,
+   "swaps": 0,
+   "physical_qubits": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    16,
+    17,
+    21,
+    22,
+    23,
+    25,
+    26,
+    27,
+    36,
+    37,
+    45
+   ],
+   "duration_s": 5.3280000000000005e-06,
+   "shots": 0,
+   "counts": null
+  },
+  {
+   "label": "unitary_n032_Z@76df",
+   "meta": {
+    "final_register": "fin",
+    "layout_group": "n32",
+    "kind": "ghz",
+    "n": 32,
+    "protocol": "unitary",
+    "basis": "Z",
+    "reuse": "reset",
+    "ladder": "centre",
+    "window": [
+     90,
+     89,
+     78,
+     69,
+     70,
+     71,
+     58,
+     51,
+     50,
+     49,
+     38,
+     29,
+     30,
+     31,
+     18,
+     11,
+     12,
+     13,
+     14,
+     15,
+     19,
+     35,
+     34,
+     33,
+     39,
+     53,
+     54,
+     55,
+     59,
+     75,
+     74,
+     73
+    ],
+    "window_start": 44,
+    "n_mid": 0,
+    "plan": {
+     "n": 32,
+     "protocol": "unitary",
+     "reuse": null,
+     "ladder": "centre",
+     "n_cx": 31,
+     "depth_cx": 16,
+     "n_mid": 0,
+     "n_if_test": 0,
+     "max_cond_bits": 0,
+     "layers": [
+      "1q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q"
+     ]
+    },
+    "cost_factor": 1.0,
+    "n_2q_logical": 31,
+    "edges_used": [
+     [
+      11,
+      12
+     ],
+     [
+      11,
+      18
+     ],
+     [
+      12,
+      13
+     ],
+     [
+      13,
+      14
+     ],
+     [
+      14,
+      15
+     ],
+     [
+      15,
+      19
+     ],
+     [
+      18,
+      31
+     ],
+     [
+      19,
+      35
+     ],
+     [
+      29,
+      30
+     ],
+     [
+      29,
+      38
+     ],
+     [
+      30,
+      31
+     ],
+     [
+      33,
+      34
+     ],
+     [
+      33,
+      39
+     ],
+     [
+      34,
+      35
+     ],
+     [
+      38,
+      49
+     ],
+     [
+      39,
+      53
+     ],
+     [
+      49,
+      50
+     ],
+     [
+      50,
+      51
+     ],
+     [
+      51,
+      58
+     ],
+     [
+      53,
+      54
+     ],
+     [
+      54,
+      55
+     ],
+     [
+      55,
+      59
+     ],
+     [
+      58,
+      71
+     ],
+     [
+      59,
+      75
+     ],
+     [
+      69,
+      70
+     ],
+     [
+      69,
+      78
+     ],
+     [
+      70,
+      71
+     ],
+     [
+      73,
+      74
+     ],
+     [
+      74,
+      75
+     ],
+     [
+      78,
+      89
+     ],
+     [
+      89,
+      90
+     ]
+    ]
+   },
+   "exact": {
+    "zz_each": 1.0,
+    "x_all": 1.0,
+    "p_z": 1.0,
+    "F": 1.0,
+    "F_TG": 1.0,
+    "F_pop": 1.0
+   },
+   "ops": {
+    "rz": 126,
+    "sx": 63,
+    "cz": 31,
+    "barrier": 1,
+    "measure": 32
+   },
+   "n_2q": 31,
+   "depth_2q": 16,
+   "swaps": 0,
+   "physical_qubits": [
+    11,
+    12,
+    13,
+    14,
+    15,
+    18,
+    19,
+    29,
+    30,
+    31,
+    33,
+    34,
+    35,
+    38,
+    39,
+    49,
+    50,
+    51,
+    53,
+    54,
+    55,
+    58,
+    59,
+    69,
+    70,
+    71,
+    73,
+    74,
+    75,
+    78,
+    89,
+    90
+   ],
+   "duration_s": 3.156e-06,
+   "shots": 0,
+   "counts": null
+  },
+  {
+   "label": "unitary_n032_X@76df",
+   "meta": {
+    "final_register": "fin",
+    "layout_group": "n32",
+    "kind": "ghz",
+    "n": 32,
+    "protocol": "unitary",
+    "basis": "X",
+    "reuse": "reset",
+    "ladder": "centre",
+    "window": [
+     90,
+     89,
+     78,
+     69,
+     70,
+     71,
+     58,
+     51,
+     50,
+     49,
+     38,
+     29,
+     30,
+     31,
+     18,
+     11,
+     12,
+     13,
+     14,
+     15,
+     19,
+     35,
+     34,
+     33,
+     39,
+     53,
+     54,
+     55,
+     59,
+     75,
+     74,
+     73
+    ],
+    "window_start": 44,
+    "n_mid": 0,
+    "plan": {
+     "n": 32,
+     "protocol": "unitary",
+     "reuse": null,
+     "ladder": "centre",
+     "n_cx": 31,
+     "depth_cx": 16,
+     "n_mid": 0,
+     "n_if_test": 0,
+     "max_cond_bits": 0,
+     "layers": [
+      "1q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q"
+     ]
+    },
+    "cost_factor": 1.0,
+    "n_2q_logical": 31,
+    "edges_used": [
+     [
+      11,
+      12
+     ],
+     [
+      11,
+      18
+     ],
+     [
+      12,
+      13
+     ],
+     [
+      13,
+      14
+     ],
+     [
+      14,
+      15
+     ],
+     [
+      15,
+      19
+     ],
+     [
+      18,
+      31
+     ],
+     [
+      19,
+      35
+     ],
+     [
+      29,
+      30
+     ],
+     [
+      29,
+      38
+     ],
+     [
+      30,
+      31
+     ],
+     [
+      33,
+      34
+     ],
+     [
+      33,
+      39
+     ],
+     [
+      34,
+      35
+     ],
+     [
+      38,
+      49
+     ],
+     [
+      39,
+      53
+     ],
+     [
+      49,
+      50
+     ],
+     [
+      50,
+      51
+     ],
+     [
+      51,
+      58
+     ],
+     [
+      53,
+      54
+     ],
+     [
+      54,
+      55
+     ],
+     [
+      55,
+      59
+     ],
+     [
+      58,
+      71
+     ],
+     [
+      59,
+      75
+     ],
+     [
+      69,
+      70
+     ],
+     [
+      69,
+      78
+     ],
+     [
+      70,
+      71
+     ],
+     [
+      73,
+      74
+     ],
+     [
+      74,
+      75
+     ],
+     [
+      78,
+      89
+     ],
+     [
+      89,
+      90
+     ]
+    ]
+   },
+   "exact": {
+    "zz_each": 1.0,
+    "x_all": 1.0,
+    "p_z": 1.0,
+    "F": 1.0,
+    "F_TG": 1.0,
+    "F_pop": 1.0
+   },
+   "ops": {
+    "rz": 182,
+    "sx": 91,
+    "cz": 31,
+    "barrier": 1,
+    "measure": 32
+   },
+   "n_2q": 31,
+   "depth_2q": 16,
+   "swaps": 0,
+   "physical_qubits": [
+    11,
+    12,
+    13,
+    14,
+    15,
+    18,
+    19,
+    29,
+    30,
+    31,
+    33,
+    34,
+    35,
+    38,
+    39,
+    49,
+    50,
+    51,
+    53,
+    54,
+    55,
+    58,
+    59,
+    69,
+    70,
+    71,
+    73,
+    74,
+    75,
+    78,
+    89,
+    90
+   ],
+   "duration_s": 3.156e-06,
+   "shots": 0,
+   "counts": null
+  },
+  {
+   "label": "dynamic_n032_Z@76df",
+   "meta": {
+    "final_register": "fin",
+    "layout_group": "n32",
+    "kind": "ghz",
+    "n": 32,
+    "protocol": "dynamic",
+    "basis": "Z",
+    "reuse": "reset",
+    "ladder": "centre",
+    "window": [
+     90,
+     89,
+     78,
+     69,
+     70,
+     71,
+     58,
+     51,
+     50,
+     49,
+     38,
+     29,
+     30,
+     31,
+     18,
+     11,
+     12,
+     13,
+     14,
+     15,
+     19,
+     35,
+     34,
+     33,
+     39,
+     53,
+     54,
+     55,
+     59,
+     75,
+     74,
+     73
+    ],
+    "window_start": 44,
+    "n_mid": 15,
+    "plan": {
+     "n": 32,
+     "protocol": "dynamic",
+     "reuse": "reset",
+     "ladder": null,
+     "n_cx": 46,
+     "depth_cx": 3,
+     "n_mid": 15,
+     "n_if_test": 15,
+     "max_cond_bits": 8,
+     "layers": [
+      "1q",
+      "2q",
+      "2q",
+      "meas",
+      "reset",
+      "2q",
+      "ff"
+     ]
+    },
+    "cost_factor": 1.25,
+    "n_2q_logical": 46,
+    "edges_used": [
+     [
+      11,
+      12
+     ],
+     [
+      11,
+      18
+     ],
+     [
+      12,
+      13
+     ],
+     [
+      13,
+      14
+     ],
+     [
+      14,
+      15
+     ],
+     [
+      15,
+      19
+     ],
+     [
+      18,
+      31
+     ],
+     [
+      19,
+      35
+     ],
+     [
+      29,
+      30
+     ],
+     [
+      29,
+      38
+     ],
+     [
+      30,
+      31
+     ],
+     [
+      33,
+      34
+     ],
+     [
+      33,
+      39
+     ],
+     [
+      34,
+      35
+     ],
+     [
+      38,
+      49
+     ],
+     [
+      39,
+      53
+     ],
+     [
+      49,
+      50
+     ],
+     [
+      50,
+      51
+     ],
+     [
+      51,
+      58
+     ],
+     [
+      53,
+      54
+     ],
+     [
+      54,
+      55
+     ],
+     [
+      55,
+      59
+     ],
+     [
+      58,
+      71
+     ],
+     [
+      59,
+      75
+     ],
+     [
+      69,
+      70
+     ],
+     [
+      69,
+      78
+     ],
+     [
+      70,
+      71
+     ],
+     [
+      73,
+      74
+     ],
+     [
+      74,
+      75
+     ],
+     [
+      78,
+      89
+     ],
+     [
+      89,
+      90
+     ]
+    ]
+   },
+   "exact": {
+    "zz_each": 1.0,
+    "x_all": 1.0,
+    "p_z": 1.0,
+    "F": 1.0,
+    "F_TG": 1.0,
+    "F_pop": 1.0
+   },
+   "ops": {
+    "rz": 216,
+    "sx": 108,
+    "cz": 46,
+    "measure": 47,
+    "reset": 15,
+    "if_else": 15,
+    "x": 30,
+    "barrier": 1
+   },
+   "n_2q": 46,
+   "depth_2q": 3,
+   "swaps": 0,
+   "physical_qubits": [
+    11,
+    12,
+    13,
+    14,
+    15,
+    18,
+    19,
+    29,
+    30,
+    31,
+    33,
+    34,
+    35,
+    38,
+    39,
+    49,
+    50,
+    51,
+    53,
+    54,
+    55,
+    58,
+    59,
+    69,
+    70,
+    71,
+    73,
+    74,
+    75,
+    78,
+    89,
+    90
+   ],
+   "duration_s": null,
+   "shots": 0,
+   "counts": null
+  },
+  {
+   "label": "dynamic_n032_X@76df",
+   "meta": {
+    "final_register": "fin",
+    "layout_group": "n32",
+    "kind": "ghz",
+    "n": 32,
+    "protocol": "dynamic",
+    "basis": "X",
+    "reuse": "reset",
+    "ladder": "centre",
+    "window": [
+     90,
+     89,
+     78,
+     69,
+     70,
+     71,
+     58,
+     51,
+     50,
+     49,
+     38,
+     29,
+     30,
+     31,
+     18,
+     11,
+     12,
+     13,
+     14,
+     15,
+     19,
+     35,
+     34,
+     33,
+     39,
+     53,
+     54,
+     55,
+     59,
+     75,
+     74,
+     73
+    ],
+    "window_start": 44,
+    "n_mid": 15,
+    "plan": {
+     "n": 32,
+     "protocol": "dynamic",
+     "reuse": "reset",
+     "ladder": null,
+     "n_cx": 46,
+     "depth_cx": 3,
+     "n_mid": 15,
+     "n_if_test": 15,
+     "max_cond_bits": 8,
+     "layers": [
+      "1q",
+      "2q",
+      "2q",
+      "meas",
+      "reset",
+      "2q",
+      "ff"
+     ]
+    },
+    "cost_factor": 1.25,
+    "n_2q_logical": 46,
+    "edges_used": [
+     [
+      11,
+      12
+     ],
+     [
+      11,
+      18
+     ],
+     [
+      12,
+      13
+     ],
+     [
+      13,
+      14
+     ],
+     [
+      14,
+      15
+     ],
+     [
+      15,
+      19
+     ],
+     [
+      18,
+      31
+     ],
+     [
+      19,
+      35
+     ],
+     [
+      29,
+      30
+     ],
+     [
+      29,
+      38
+     ],
+     [
+      30,
+      31
+     ],
+     [
+      33,
+      34
+     ],
+     [
+      33,
+      39
+     ],
+     [
+      34,
+      35
+     ],
+     [
+      38,
+      49
+     ],
+     [
+      39,
+      53
+     ],
+     [
+      49,
+      50
+     ],
+     [
+      50,
+      51
+     ],
+     [
+      51,
+      58
+     ],
+     [
+      53,
+      54
+     ],
+     [
+      54,
+      55
+     ],
+     [
+      55,
+      59
+     ],
+     [
+      58,
+      71
+     ],
+     [
+      59,
+      75
+     ],
+     [
+      69,
+      70
+     ],
+     [
+      69,
+      78
+     ],
+     [
+      70,
+      71
+     ],
+     [
+      73,
+      74
+     ],
+     [
+      74,
+      75
+     ],
+     [
+      78,
+      89
+     ],
+     [
+      89,
+      90
+     ]
+    ]
+   },
+   "exact": {
+    "zz_each": 1.0,
+    "x_all": 1.0,
+    "p_z": 1.0,
+    "F": 1.0,
+    "F_TG": 1.0,
+    "F_pop": 1.0
+   },
+   "ops": {
+    "rz": 276,
+    "sx": 138,
+    "cz": 46,
+    "measure": 47,
+    "reset": 15,
+    "if_else": 15,
+    "x": 30,
+    "barrier": 1
+   },
+   "n_2q": 46,
+   "depth_2q": 3,
+   "swaps": 0,
+   "physical_qubits": [
+    11,
+    12,
+    13,
+    14,
+    15,
+    18,
+    19,
+    29,
+    30,
+    31,
+    33,
+    34,
+    35,
+    38,
+    39,
+    49,
+    50,
+    51,
+    53,
+    54,
+    55,
+    58,
+    59,
+    69,
+    70,
+    71,
+    73,
+    74,
+    75,
+    78,
+    89,
+    90
+   ],
+   "duration_s": null,
+   "shots": 0,
+   "counts": null
+  },
+  {
+   "label": "deferred_n032_Z@76df",
+   "meta": {
+    "final_register": "fin",
+    "layout_group": "n32",
+    "kind": "ghz",
+    "n": 32,
+    "protocol": "deferred",
+    "basis": "Z",
+    "reuse": "reset",
+    "ladder": "centre",
+    "window": [
+     90,
+     89,
+     78,
+     69,
+     70,
+     71,
+     58,
+     51,
+     50,
+     49,
+     38,
+     29,
+     30,
+     31,
+     18,
+     11,
+     12,
+     13,
+     14,
+     15,
+     19,
+     35,
+     34,
+     33,
+     39,
+     53,
+     54,
+     55,
+     59,
+     75,
+     74,
+     73
+    ],
+    "window_start": 44,
+    "n_mid": 15,
+    "plan": {
+     "n": 32,
+     "protocol": "deferred",
+     "reuse": "reset",
+     "ladder": null,
+     "n_cx": 46,
+     "depth_cx": 3,
+     "n_mid": 15,
+     "n_if_test": 0,
+     "max_cond_bits": 0,
+     "layers": [
+      "1q",
+      "2q",
+      "2q",
+      "meas",
+      "reset",
+      "2q"
+     ]
+    },
+    "cost_factor": 1.25,
+    "n_2q_logical": 46,
+    "edges_used": [
+     [
+      11,
+      12
+     ],
+     [
+      11,
+      18
+     ],
+     [
+      12,
+      13
+     ],
+     [
+      13,
+      14
+     ],
+     [
+      14,
+      15
+     ],
+     [
+      15,
+      19
+     ],
+     [
+      18,
+      31
+     ],
+     [
+      19,
+      35
+     ],
+     [
+      29,
+      30
+     ],
+     [
+      29,
+      38
+     ],
+     [
+      30,
+      31
+     ],
+     [
+      33,
+      34
+     ],
+     [
+      33,
+      39
+     ],
+     [
+      34,
+      35
+     ],
+     [
+      38,
+      49
+     ],
+     [
+      39,
+      53
+     ],
+     [
+      49,
+      50
+     ],
+     [
+      50,
+      51
+     ],
+     [
+      51,
+      58
+     ],
+     [
+      53,
+      54
+     ],
+     [
+      54,
+      55
+     ],
+     [
+      55,
+      59
+     ],
+     [
+      58,
+      71
+     ],
+     [
+      59,
+      75
+     ],
+     [
+      69,
+      70
+     ],
+     [
+      69,
+      78
+     ],
+     [
+      70,
+      71
+     ],
+     [
+      73,
+      74
+     ],
+     [
+      74,
+      75
+     ],
+     [
+      78,
+      89
+     ],
+     [
+      89,
+      90
+     ]
+    ]
+   },
+   "exact": {
+    "zz_each": 1.0,
+    "x_all": 1.0,
+    "p_z": 1.0,
+    "F": 1.0,
+    "F_TG": 1.0,
+    "F_pop": 1.0
+   },
+   "ops": {
+    "rz": 216,
+    "sx": 108,
+    "cz": 46,
+    "measure": 47,
+    "reset": 15,
+    "barrier": 1
+   },
+   "n_2q": 46,
+   "depth_2q": 3,
+   "swaps": 0,
+   "physical_qubits": [
+    11,
+    12,
+    13,
+    14,
+    15,
+    18,
+    19,
+    29,
+    30,
+    31,
+    33,
+    34,
+    35,
+    38,
+    39,
+    49,
+    50,
+    51,
+    53,
+    54,
+    55,
+    58,
+    59,
+    69,
+    70,
+    71,
+    73,
+    74,
+    75,
+    78,
+    89,
+    90
+   ],
+   "duration_s": 5.3280000000000005e-06,
+   "shots": 0,
+   "counts": null
+  },
+  {
+   "label": "deferred_n032_X@76df",
+   "meta": {
+    "final_register": "fin",
+    "layout_group": "n32",
+    "kind": "ghz",
+    "n": 32,
+    "protocol": "deferred",
+    "basis": "X",
+    "reuse": "reset",
+    "ladder": "centre",
+    "window": [
+     90,
+     89,
+     78,
+     69,
+     70,
+     71,
+     58,
+     51,
+     50,
+     49,
+     38,
+     29,
+     30,
+     31,
+     18,
+     11,
+     12,
+     13,
+     14,
+     15,
+     19,
+     35,
+     34,
+     33,
+     39,
+     53,
+     54,
+     55,
+     59,
+     75,
+     74,
+     73
+    ],
+    "window_start": 44,
+    "n_mid": 15,
+    "plan": {
+     "n": 32,
+     "protocol": "deferred",
+     "reuse": "reset",
+     "ladder": null,
+     "n_cx": 46,
+     "depth_cx": 3,
+     "n_mid": 15,
+     "n_if_test": 0,
+     "max_cond_bits": 0,
+     "layers": [
+      "1q",
+      "2q",
+      "2q",
+      "meas",
+      "reset",
+      "2q"
+     ]
+    },
+    "cost_factor": 1.25,
+    "n_2q_logical": 46,
+    "edges_used": [
+     [
+      11,
+      12
+     ],
+     [
+      11,
+      18
+     ],
+     [
+      12,
+      13
+     ],
+     [
+      13,
+      14
+     ],
+     [
+      14,
+      15
+     ],
+     [
+      15,
+      19
+     ],
+     [
+      18,
+      31
+     ],
+     [
+      19,
+      35
+     ],
+     [
+      29,
+      30
+     ],
+     [
+      29,
+      38
+     ],
+     [
+      30,
+      31
+     ],
+     [
+      33,
+      34
+     ],
+     [
+      33,
+      39
+     ],
+     [
+      34,
+      35
+     ],
+     [
+      38,
+      49
+     ],
+     [
+      39,
+      53
+     ],
+     [
+      49,
+      50
+     ],
+     [
+      50,
+      51
+     ],
+     [
+      51,
+      58
+     ],
+     [
+      53,
+      54
+     ],
+     [
+      54,
+      55
+     ],
+     [
+      55,
+      59
+     ],
+     [
+      58,
+      71
+     ],
+     [
+      59,
+      75
+     ],
+     [
+      69,
+      70
+     ],
+     [
+      69,
+      78
+     ],
+     [
+      70,
+      71
+     ],
+     [
+      73,
+      74
+     ],
+     [
+      74,
+      75
+     ],
+     [
+      78,
+      89
+     ],
+     [
+      89,
+      90
+     ]
+    ]
+   },
+   "exact": {
+    "zz_each": 1.0,
+    "x_all": 1.0,
+    "p_z": 1.0,
+    "F": 1.0,
+    "F_TG": 1.0,
+    "F_pop": 1.0
+   },
+   "ops": {
+    "rz": 220,
+    "sx": 110,
+    "cz": 46,
+    "measure": 47,
+    "reset": 15,
+    "barrier": 1
+   },
+   "n_2q": 46,
+   "depth_2q": 3,
+   "swaps": 0,
+   "physical_qubits": [
+    11,
+    12,
+    13,
+    14,
+    15,
+    18,
+    19,
+    29,
+    30,
+    31,
+    33,
+    34,
+    35,
+    38,
+    39,
+    49,
+    50,
+    51,
+    53,
+    54,
+    55,
+    58,
+    59,
+    69,
+    70,
+    71,
+    73,
+    74,
+    75,
+    78,
+    89,
+    90
+   ],
+   "duration_s": 5.3280000000000005e-06,
+   "shots": 0,
+   "counts": null
+  },
+  {
+   "label": "unitary_n064_Z@f23a",
+   "meta": {
+    "final_register": "fin",
+    "layout_group": "n64",
+    "kind": "ghz",
+    "n": 64,
+    "protocol": "unitary",
+    "basis": "Z",
+    "reuse": "reset",
+    "ladder": "centre",
+    "window": [
+     116,
+     121,
+     122,
+     123,
+     124,
+     125,
+     126,
+     127,
+     128,
+     129,
+     130,
+     131,
+     138,
+     151,
+     152,
+     153,
+     154,
+     155,
+     139,
+     135,
+     134,
+     133,
+     119,
+     113,
+     114,
+     115,
+     99,
+     95,
+     94,
+     93,
+     79,
+     73,
+     74,
+     75,
+     59,
+     55,
+     54,
+     53,
+     39,
+     33,
+     34,
+     35,
+     19,
+     15,
+     14,
+     13,
+     12,
+     11,
+     18,
+     31,
+     30,
+     29,
+     38,
+     49,
+     50,
+     51,
+     58,
+     71,
+     70,
+     69,
+     78,
+     89,
+     90,
+     91
+    ],
+    "window_start": 43,
+    "n_mid": 0,
+    "plan": {
+     "n": 64,
+     "protocol": "unitary",
+     "reuse": null,
+     "ladder": "centre",
+     "n_cx": 63,
+     "depth_cx": 32,
+     "n_mid": 0,
+     "n_if_test": 0,
+     "max_cond_bits": 0,
+     "layers": [
+      "1q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q"
+     ]
+    },
+    "cost_factor": 1.0,
+    "n_2q_logical": 63,
+    "edges_used": [
+     [
+      11,
+      12
+     ],
+     [
+      11,
+      18
+     ],
+     [
+      12,
+      13
+     ],
+     [
+      13,
+      14
+     ],
+     [
+      14,
+      15
+     ],
+     [
+      15,
+      19
+     ],
+     [
+      18,
+      31
+     ],
+     [
+      19,
+      35
+     ],
+     [
+      29,
+      30
+     ],
+     [
+      29,
+      38
+     ],
+     [
+      30,
+      31
+     ],
+     [
+      33,
+      34
+     ],
+     [
+      33,
+      39
+     ],
+     [
+      34,
+      35
+     ],
+     [
+      38,
+      49
+     ],
+     [
+      39,
+      53
+     ],
+     [
+      49,
+      50
+     ],
+     [
+      50,
+      51
+     ],
+     [
+      51,
+      58
+     ],
+     [
+      53,
+      54
+     ],
+     [
+      54,
+      55
+     ],
+     [
+      55,
+      59
+     ],
+     [
+      58,
+      71
+     ],
+     [
+      59,
+      75
+     ],
+     [
+      69,
+      70
+     ],
+     [
+      69,
+      78
+     ],
+     [
+      70,
+      71
+     ],
+     [
+      73,
+      74
+     ],
+     [
+      73,
+      79
+     ],
+     [
+      74,
+      75
+     ],
+     [
+      78,
+      89
+     ],
+     [
+      79,
+      93
+     ],
+     [
+      89,
+      90
+     ],
+     [
+      90,
+      91
+     ],
+     [
+      93,
+      94
+     ],
+     [
+      94,
+      95
+     ],
+     [
+      95,
+      99
+     ],
+     [
+      99,
+      115
+     ],
+     [
+      113,
+      114
+     ],
+     [
+      113,
+      119
+     ],
+     [
+      114,
+      115
+     ],
+     [
+      116,
+      121
+     ],
+     [
+      119,
+      133
+     ],
+     [
+      121,
+      122
+     ],
+     [
+      122,
+      123
+     ],
+     [
+      123,
+      124
+     ],
+     [
+      124,
+      125
+     ],
+     [
+      125,
+      126
+     ],
+     [
+      126,
+      127
+     ],
+     [
+      127,
+      128
+     ],
+     [
+      128,
+      129
+     ],
+     [
+      129,
+      130
+     ],
+     [
+      130,
+      131
+     ],
+     [
+      131,
+      138
+     ],
+     [
+      133,
+      134
+     ],
+     [
+      134,
+      135
+     ],
+     [
+      135,
+      139
+     ],
+     [
+      138,
+      151
+     ],
+     [
+      139,
+      155
+     ],
+     [
+      151,
+      152
+     ],
+     [
+      152,
+      153
+     ],
+     [
+      153,
+      154
+     ],
+     [
+      154,
+      155
+     ]
+    ]
+   },
+   "exact": {
+    "zz_each": 1.0,
+    "x_all": 1.0,
+    "p_z": 1.0,
+    "F": 1.0,
+    "F_TG": 1.0,
+    "F_pop": 1.0
+   },
+   "ops": {
+    "rz": 254,
+    "sx": 127,
+    "cz": 63,
+    "barrier": 1,
+    "measure": 64
+   },
+   "n_2q": 63,
+   "depth_2q": 32,
+   "swaps": 0,
+   "physical_qubits": [
+    11,
+    12,
+    13,
+    14,
+    15,
+    18,
+    19,
+    29,
+    30,
+    31,
+    33,
+    34,
+    35,
+    38,
+    39,
+    49,
+    50,
+    51,
+    53,
+    54,
+    55,
+    58,
+    59,
+    69,
+    70,
+    71,
+    73,
+    74,
+    75,
+    78,
+    79,
+    89,
+    90,
+    91,
+    93,
+    94,
+    95,
+    99,
+    113,
+    114,
+    115,
+    116,
+    119,
+    121,
+    122,
+    123,
+    124,
+    125,
+    126,
+    127,
+    128,
+    129,
+    130,
+    131,
+    133,
+    134,
+    135,
+    138,
+    139,
+    151,
+    152,
+    153,
+    154,
+    155
+   ],
+   "duration_s": 4.628000000000001e-06,
+   "shots": 0,
+   "counts": null
+  },
+  {
+   "label": "unitary_n064_X@f23a",
+   "meta": {
+    "final_register": "fin",
+    "layout_group": "n64",
+    "kind": "ghz",
+    "n": 64,
+    "protocol": "unitary",
+    "basis": "X",
+    "reuse": "reset",
+    "ladder": "centre",
+    "window": [
+     116,
+     121,
+     122,
+     123,
+     124,
+     125,
+     126,
+     127,
+     128,
+     129,
+     130,
+     131,
+     138,
+     151,
+     152,
+     153,
+     154,
+     155,
+     139,
+     135,
+     134,
+     133,
+     119,
+     113,
+     114,
+     115,
+     99,
+     95,
+     94,
+     93,
+     79,
+     73,
+     74,
+     75,
+     59,
+     55,
+     54,
+     53,
+     39,
+     33,
+     34,
+     35,
+     19,
+     15,
+     14,
+     13,
+     12,
+     11,
+     18,
+     31,
+     30,
+     29,
+     38,
+     49,
+     50,
+     51,
+     58,
+     71,
+     70,
+     69,
+     78,
+     89,
+     90,
+     91
+    ],
+    "window_start": 43,
+    "n_mid": 0,
+    "plan": {
+     "n": 64,
+     "protocol": "unitary",
+     "reuse": null,
+     "ladder": "centre",
+     "n_cx": 63,
+     "depth_cx": 32,
+     "n_mid": 0,
+     "n_if_test": 0,
+     "max_cond_bits": 0,
+     "layers": [
+      "1q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q"
+     ]
+    },
+    "cost_factor": 1.0,
+    "n_2q_logical": 63,
+    "edges_used": [
+     [
+      11,
+      12
+     ],
+     [
+      11,
+      18
+     ],
+     [
+      12,
+      13
+     ],
+     [
+      13,
+      14
+     ],
+     [
+      14,
+      15
+     ],
+     [
+      15,
+      19
+     ],
+     [
+      18,
+      31
+     ],
+     [
+      19,
+      35
+     ],
+     [
+      29,
+      30
+     ],
+     [
+      29,
+      38
+     ],
+     [
+      30,
+      31
+     ],
+     [
+      33,
+      34
+     ],
+     [
+      33,
+      39
+     ],
+     [
+      34,
+      35
+     ],
+     [
+      38,
+      49
+     ],
+     [
+      39,
+      53
+     ],
+     [
+      49,
+      50
+     ],
+     [
+      50,
+      51
+     ],
+     [
+      51,
+      58
+     ],
+     [
+      53,
+      54
+     ],
+     [
+      54,
+      55
+     ],
+     [
+      55,
+      59
+     ],
+     [
+      58,
+      71
+     ],
+     [
+      59,
+      75
+     ],
+     [
+      69,
+      70
+     ],
+     [
+      69,
+      78
+     ],
+     [
+      70,
+      71
+     ],
+     [
+      73,
+      74
+     ],
+     [
+      73,
+      79
+     ],
+     [
+      74,
+      75
+     ],
+     [
+      78,
+      89
+     ],
+     [
+      79,
+      93
+     ],
+     [
+      89,
+      90
+     ],
+     [
+      90,
+      91
+     ],
+     [
+      93,
+      94
+     ],
+     [
+      94,
+      95
+     ],
+     [
+      95,
+      99
+     ],
+     [
+      99,
+      115
+     ],
+     [
+      113,
+      114
+     ],
+     [
+      113,
+      119
+     ],
+     [
+      114,
+      115
+     ],
+     [
+      116,
+      121
+     ],
+     [
+      119,
+      133
+     ],
+     [
+      121,
+      122
+     ],
+     [
+      122,
+      123
+     ],
+     [
+      123,
+      124
+     ],
+     [
+      124,
+      125
+     ],
+     [
+      125,
+      126
+     ],
+     [
+      126,
+      127
+     ],
+     [
+      127,
+      128
+     ],
+     [
+      128,
+      129
+     ],
+     [
+      129,
+      130
+     ],
+     [
+      130,
+      131
+     ],
+     [
+      131,
+      138
+     ],
+     [
+      133,
+      134
+     ],
+     [
+      134,
+      135
+     ],
+     [
+      135,
+      139
+     ],
+     [
+      138,
+      151
+     ],
+     [
+      139,
+      155
+     ],
+     [
+      151,
+      152
+     ],
+     [
+      152,
+      153
+     ],
+     [
+      153,
+      154
+     ],
+     [
+      154,
+      155
+     ]
+    ]
+   },
+   "exact": {
+    "zz_each": 1.0,
+    "x_all": 1.0,
+    "p_z": 1.0,
+    "F": 1.0,
+    "F_TG": 1.0,
+    "F_pop": 1.0
+   },
+   "ops": {
+    "rz": 374,
+    "sx": 187,
+    "cz": 63,
+    "barrier": 1,
+    "measure": 64
+   },
+   "n_2q": 63,
+   "depth_2q": 32,
+   "swaps": 0,
+   "physical_qubits": [
+    11,
+    12,
+    13,
+    14,
+    15,
+    18,
+    19,
+    29,
+    30,
+    31,
+    33,
+    34,
+    35,
+    38,
+    39,
+    49,
+    50,
+    51,
+    53,
+    54,
+    55,
+    58,
+    59,
+    69,
+    70,
+    71,
+    73,
+    74,
+    75,
+    78,
+    79,
+    89,
+    90,
+    91,
+    93,
+    94,
+    95,
+    99,
+    113,
+    114,
+    115,
+    116,
+    119,
+    121,
+    122,
+    123,
+    124,
+    125,
+    126,
+    127,
+    128,
+    129,
+    130,
+    131,
+    133,
+    134,
+    135,
+    138,
+    139,
+    151,
+    152,
+    153,
+    154,
+    155
+   ],
+   "duration_s": 4.628000000000001e-06,
+   "shots": 0,
+   "counts": null
+  },
+  {
+   "label": "dynamic_n064_Z@f23a",
+   "meta": {
+    "final_register": "fin",
+    "layout_group": "n64",
+    "kind": "ghz",
+    "n": 64,
+    "protocol": "dynamic",
+    "basis": "Z",
+    "reuse": "reset",
+    "ladder": "centre",
+    "window": [
+     116,
+     121,
+     122,
+     123,
+     124,
+     125,
+     126,
+     127,
+     128,
+     129,
+     130,
+     131,
+     138,
+     151,
+     152,
+     153,
+     154,
+     155,
+     139,
+     135,
+     134,
+     133,
+     119,
+     113,
+     114,
+     115,
+     99,
+     95,
+     94,
+     93,
+     79,
+     73,
+     74,
+     75,
+     59,
+     55,
+     54,
+     53,
+     39,
+     33,
+     34,
+     35,
+     19,
+     15,
+     14,
+     13,
+     12,
+     11,
+     18,
+     31,
+     30,
+     29,
+     38,
+     49,
+     50,
+     51,
+     58,
+     71,
+     70,
+     69,
+     78,
+     89,
+     90,
+     91
+    ],
+    "window_start": 43,
+    "n_mid": 31,
+    "plan": {
+     "n": 64,
+     "protocol": "dynamic",
+     "reuse": "reset",
+     "ladder": null,
+     "n_cx": 94,
+     "depth_cx": 3,
+     "n_mid": 31,
+     "n_if_test": 31,
+     "max_cond_bits": 16,
+     "layers": [
+      "1q",
+      "2q",
+      "2q",
+      "meas",
+      "reset",
+      "2q",
+      "ff"
+     ]
+    },
+    "cost_factor": 1.25,
+    "n_2q_logical": 94,
+    "edges_used": [
+     [
+      11,
+      12
+     ],
+     [
+      11,
+      18
+     ],
+     [
+      12,
+      13
+     ],
+     [
+      13,
+      14
+     ],
+     [
+      14,
+      15
+     ],
+     [
+      15,
+      19
+     ],
+     [
+      18,
+      31
+     ],
+     [
+      19,
+      35
+     ],
+     [
+      29,
+      30
+     ],
+     [
+      29,
+      38
+     ],
+     [
+      30,
+      31
+     ],
+     [
+      33,
+      34
+     ],
+     [
+      33,
+      39
+     ],
+     [
+      34,
+      35
+     ],
+     [
+      38,
+      49
+     ],
+     [
+      39,
+      53
+     ],
+     [
+      49,
+      50
+     ],
+     [
+      50,
+      51
+     ],
+     [
+      51,
+      58
+     ],
+     [
+      53,
+      54
+     ],
+     [
+      54,
+      55
+     ],
+     [
+      55,
+      59
+     ],
+     [
+      58,
+      71
+     ],
+     [
+      59,
+      75
+     ],
+     [
+      69,
+      70
+     ],
+     [
+      69,
+      78
+     ],
+     [
+      70,
+      71
+     ],
+     [
+      73,
+      74
+     ],
+     [
+      73,
+      79
+     ],
+     [
+      74,
+      75
+     ],
+     [
+      78,
+      89
+     ],
+     [
+      79,
+      93
+     ],
+     [
+      89,
+      90
+     ],
+     [
+      90,
+      91
+     ],
+     [
+      93,
+      94
+     ],
+     [
+      94,
+      95
+     ],
+     [
+      95,
+      99
+     ],
+     [
+      99,
+      115
+     ],
+     [
+      113,
+      114
+     ],
+     [
+      113,
+      119
+     ],
+     [
+      114,
+      115
+     ],
+     [
+      116,
+      121
+     ],
+     [
+      119,
+      133
+     ],
+     [
+      121,
+      122
+     ],
+     [
+      122,
+      123
+     ],
+     [
+      123,
+      124
+     ],
+     [
+      124,
+      125
+     ],
+     [
+      125,
+      126
+     ],
+     [
+      126,
+      127
+     ],
+     [
+      127,
+      128
+     ],
+     [
+      128,
+      129
+     ],
+     [
+      129,
+      130
+     ],
+     [
+      130,
+      131
+     ],
+     [
+      131,
+      138
+     ],
+     [
+      133,
+      134
+     ],
+     [
+      134,
+      135
+     ],
+     [
+      135,
+      139
+     ],
+     [
+      138,
+      151
+     ],
+     [
+      139,
+      155
+     ],
+     [
+      151,
+      152
+     ],
+     [
+      152,
+      153
+     ],
+     [
+      153,
+      154
+     ],
+     [
+      154,
+      155
+     ]
+    ]
+   },
+   "exact": {
+    "zz_each": 1.0,
+    "x_all": 1.0,
+    "p_z": 1.0,
+    "F": 1.0,
+    "F_TG": 1.0,
+    "F_pop": 1.0
+   },
+   "ops": {
+    "rz": 440,
+    "sx": 220,
+    "cz": 94,
+    "measure": 95,
+    "reset": 31,
+    "if_else": 31,
+    "x": 62,
+    "barrier": 1
+   },
+   "n_2q": 94,
+   "depth_2q": 3,
+   "swaps": 0,
+   "physical_qubits": [
+    11,
+    12,
+    13,
+    14,
+    15,
+    18,
+    19,
+    29,
+    30,
+    31,
+    33,
+    34,
+    35,
+    38,
+    39,
+    49,
+    50,
+    51,
+    53,
+    54,
+    55,
+    58,
+    59,
+    69,
+    70,
+    71,
+    73,
+    74,
+    75,
+    78,
+    79,
+    89,
+    90,
+    91,
+    93,
+    94,
+    95,
+    99,
+    113,
+    114,
+    115,
+    116,
+    119,
+    121,
+    122,
+    123,
+    124,
+    125,
+    126,
+    127,
+    128,
+    129,
+    130,
+    131,
+    133,
+    134,
+    135,
+    138,
+    139,
+    151,
+    152,
+    153,
+    154,
+    155
+   ],
+   "duration_s": null,
+   "shots": 0,
+   "counts": null
+  },
+  {
+   "label": "dynamic_n064_X@f23a",
+   "meta": {
+    "final_register": "fin",
+    "layout_group": "n64",
+    "kind": "ghz",
+    "n": 64,
+    "protocol": "dynamic",
+    "basis": "X",
+    "reuse": "reset",
+    "ladder": "centre",
+    "window": [
+     116,
+     121,
+     122,
+     123,
+     124,
+     125,
+     126,
+     127,
+     128,
+     129,
+     130,
+     131,
+     138,
+     151,
+     152,
+     153,
+     154,
+     155,
+     139,
+     135,
+     134,
+     133,
+     119,
+     113,
+     114,
+     115,
+     99,
+     95,
+     94,
+     93,
+     79,
+     73,
+     74,
+     75,
+     59,
+     55,
+     54,
+     53,
+     39,
+     33,
+     34,
+     35,
+     19,
+     15,
+     14,
+     13,
+     12,
+     11,
+     18,
+     31,
+     30,
+     29,
+     38,
+     49,
+     50,
+     51,
+     58,
+     71,
+     70,
+     69,
+     78,
+     89,
+     90,
+     91
+    ],
+    "window_start": 43,
+    "n_mid": 31,
+    "plan": {
+     "n": 64,
+     "protocol": "dynamic",
+     "reuse": "reset",
+     "ladder": null,
+     "n_cx": 94,
+     "depth_cx": 3,
+     "n_mid": 31,
+     "n_if_test": 31,
+     "max_cond_bits": 16,
+     "layers": [
+      "1q",
+      "2q",
+      "2q",
+      "meas",
+      "reset",
+      "2q",
+      "ff"
+     ]
+    },
+    "cost_factor": 1.25,
+    "n_2q_logical": 94,
+    "edges_used": [
+     [
+      11,
+      12
+     ],
+     [
+      11,
+      18
+     ],
+     [
+      12,
+      13
+     ],
+     [
+      13,
+      14
+     ],
+     [
+      14,
+      15
+     ],
+     [
+      15,
+      19
+     ],
+     [
+      18,
+      31
+     ],
+     [
+      19,
+      35
+     ],
+     [
+      29,
+      30
+     ],
+     [
+      29,
+      38
+     ],
+     [
+      30,
+      31
+     ],
+     [
+      33,
+      34
+     ],
+     [
+      33,
+      39
+     ],
+     [
+      34,
+      35
+     ],
+     [
+      38,
+      49
+     ],
+     [
+      39,
+      53
+     ],
+     [
+      49,
+      50
+     ],
+     [
+      50,
+      51
+     ],
+     [
+      51,
+      58
+     ],
+     [
+      53,
+      54
+     ],
+     [
+      54,
+      55
+     ],
+     [
+      55,
+      59
+     ],
+     [
+      58,
+      71
+     ],
+     [
+      59,
+      75
+     ],
+     [
+      69,
+      70
+     ],
+     [
+      69,
+      78
+     ],
+     [
+      70,
+      71
+     ],
+     [
+      73,
+      74
+     ],
+     [
+      73,
+      79
+     ],
+     [
+      74,
+      75
+     ],
+     [
+      78,
+      89
+     ],
+     [
+      79,
+      93
+     ],
+     [
+      89,
+      90
+     ],
+     [
+      90,
+      91
+     ],
+     [
+      93,
+      94
+     ],
+     [
+      94,
+      95
+     ],
+     [
+      95,
+      99
+     ],
+     [
+      99,
+      115
+     ],
+     [
+      113,
+      114
+     ],
+     [
+      113,
+      119
+     ],
+     [
+      114,
+      115
+     ],
+     [
+      116,
+      121
+     ],
+     [
+      119,
+      133
+     ],
+     [
+      121,
+      122
+     ],
+     [
+      122,
+      123
+     ],
+     [
+      123,
+      124
+     ],
+     [
+      124,
+      125
+     ],
+     [
+      125,
+      126
+     ],
+     [
+      126,
+      127
+     ],
+     [
+      127,
+      128
+     ],
+     [
+      128,
+      129
+     ],
+     [
+      129,
+      130
+     ],
+     [
+      130,
+      131
+     ],
+     [
+      131,
+      138
+     ],
+     [
+      133,
+      134
+     ],
+     [
+      134,
+      135
+     ],
+     [
+      135,
+      139
+     ],
+     [
+      138,
+      151
+     ],
+     [
+      139,
+      155
+     ],
+     [
+      151,
+      152
+     ],
+     [
+      152,
+      153
+     ],
+     [
+      153,
+      154
+     ],
+     [
+      154,
+      155
+     ]
+    ]
+   },
+   "exact": {
+    "zz_each": 1.0,
+    "x_all": 1.0,
+    "p_z": 1.0,
+    "F": 1.0,
+    "F_TG": 1.0,
+    "F_pop": 1.0
+   },
+   "ops": {
+    "rz": 564,
+    "sx": 282,
+    "cz": 94,
+    "measure": 95,
+    "reset": 31,
+    "if_else": 31,
+    "x": 62,
+    "barrier": 1
+   },
+   "n_2q": 94,
+   "depth_2q": 3,
+   "swaps": 0,
+   "physical_qubits": [
+    11,
+    12,
+    13,
+    14,
+    15,
+    18,
+    19,
+    29,
+    30,
+    31,
+    33,
+    34,
+    35,
+    38,
+    39,
+    49,
+    50,
+    51,
+    53,
+    54,
+    55,
+    58,
+    59,
+    69,
+    70,
+    71,
+    73,
+    74,
+    75,
+    78,
+    79,
+    89,
+    90,
+    91,
+    93,
+    94,
+    95,
+    99,
+    113,
+    114,
+    115,
+    116,
+    119,
+    121,
+    122,
+    123,
+    124,
+    125,
+    126,
+    127,
+    128,
+    129,
+    130,
+    131,
+    133,
+    134,
+    135,
+    138,
+    139,
+    151,
+    152,
+    153,
+    154,
+    155
+   ],
+   "duration_s": null,
+   "shots": 0,
+   "counts": null
+  },
+  {
+   "label": "deferred_n064_Z@f23a",
+   "meta": {
+    "final_register": "fin",
+    "layout_group": "n64",
+    "kind": "ghz",
+    "n": 64,
+    "protocol": "deferred",
+    "basis": "Z",
+    "reuse": "reset",
+    "ladder": "centre",
+    "window": [
+     116,
+     121,
+     122,
+     123,
+     124,
+     125,
+     126,
+     127,
+     128,
+     129,
+     130,
+     131,
+     138,
+     151,
+     152,
+     153,
+     154,
+     155,
+     139,
+     135,
+     134,
+     133,
+     119,
+     113,
+     114,
+     115,
+     99,
+     95,
+     94,
+     93,
+     79,
+     73,
+     74,
+     75,
+     59,
+     55,
+     54,
+     53,
+     39,
+     33,
+     34,
+     35,
+     19,
+     15,
+     14,
+     13,
+     12,
+     11,
+     18,
+     31,
+     30,
+     29,
+     38,
+     49,
+     50,
+     51,
+     58,
+     71,
+     70,
+     69,
+     78,
+     89,
+     90,
+     91
+    ],
+    "window_start": 43,
+    "n_mid": 31,
+    "plan": {
+     "n": 64,
+     "protocol": "deferred",
+     "reuse": "reset",
+     "ladder": null,
+     "n_cx": 94,
+     "depth_cx": 3,
+     "n_mid": 31,
+     "n_if_test": 0,
+     "max_cond_bits": 0,
+     "layers": [
+      "1q",
+      "2q",
+      "2q",
+      "meas",
+      "reset",
+      "2q"
+     ]
+    },
+    "cost_factor": 1.25,
+    "n_2q_logical": 94,
+    "edges_used": [
+     [
+      11,
+      12
+     ],
+     [
+      11,
+      18
+     ],
+     [
+      12,
+      13
+     ],
+     [
+      13,
+      14
+     ],
+     [
+      14,
+      15
+     ],
+     [
+      15,
+      19
+     ],
+     [
+      18,
+      31
+     ],
+     [
+      19,
+      35
+     ],
+     [
+      29,
+      30
+     ],
+     [
+      29,
+      38
+     ],
+     [
+      30,
+      31
+     ],
+     [
+      33,
+      34
+     ],
+     [
+      33,
+      39
+     ],
+     [
+      34,
+      35
+     ],
+     [
+      38,
+      49
+     ],
+     [
+      39,
+      53
+     ],
+     [
+      49,
+      50
+     ],
+     [
+      50,
+      51
+     ],
+     [
+      51,
+      58
+     ],
+     [
+      53,
+      54
+     ],
+     [
+      54,
+      55
+     ],
+     [
+      55,
+      59
+     ],
+     [
+      58,
+      71
+     ],
+     [
+      59,
+      75
+     ],
+     [
+      69,
+      70
+     ],
+     [
+      69,
+      78
+     ],
+     [
+      70,
+      71
+     ],
+     [
+      73,
+      74
+     ],
+     [
+      73,
+      79
+     ],
+     [
+      74,
+      75
+     ],
+     [
+      78,
+      89
+     ],
+     [
+      79,
+      93
+     ],
+     [
+      89,
+      90
+     ],
+     [
+      90,
+      91
+     ],
+     [
+      93,
+      94
+     ],
+     [
+      94,
+      95
+     ],
+     [
+      95,
+      99
+     ],
+     [
+      99,
+      115
+     ],
+     [
+      113,
+      114
+     ],
+     [
+      113,
+      119
+     ],
+     [
+      114,
+      115
+     ],
+     [
+      116,
+      121
+     ],
+     [
+      119,
+      133
+     ],
+     [
+      121,
+      122
+     ],
+     [
+      122,
+      123
+     ],
+     [
+      123,
+      124
+     ],
+     [
+      124,
+      125
+     ],
+     [
+      125,
+      126
+     ],
+     [
+      126,
+      127
+     ],
+     [
+      127,
+      128
+     ],
+     [
+      128,
+      129
+     ],
+     [
+      129,
+      130
+     ],
+     [
+      130,
+      131
+     ],
+     [
+      131,
+      138
+     ],
+     [
+      133,
+      134
+     ],
+     [
+      134,
+      135
+     ],
+     [
+      135,
+      139
+     ],
+     [
+      138,
+      151
+     ],
+     [
+      139,
+      155
+     ],
+     [
+      151,
+      152
+     ],
+     [
+      152,
+      153
+     ],
+     [
+      153,
+      154
+     ],
+     [
+      154,
+      155
+     ]
+    ]
+   },
+   "exact": {
+    "zz_each": 1.0,
+    "x_all": 1.0,
+    "p_z": 1.0,
+    "F": 1.0,
+    "F_TG": 1.0,
+    "F_pop": 1.0
+   },
+   "ops": {
+    "rz": 440,
+    "sx": 220,
+    "cz": 94,
+    "measure": 95,
+    "reset": 31,
+    "barrier": 1
+   },
+   "n_2q": 94,
+   "depth_2q": 3,
+   "swaps": 0,
+   "physical_qubits": [
+    11,
+    12,
+    13,
+    14,
+    15,
+    18,
+    19,
+    29,
+    30,
+    31,
+    33,
+    34,
+    35,
+    38,
+    39,
+    49,
+    50,
+    51,
+    53,
+    54,
+    55,
+    58,
+    59,
+    69,
+    70,
+    71,
+    73,
+    74,
+    75,
+    78,
+    79,
+    89,
+    90,
+    91,
+    93,
+    94,
+    95,
+    99,
+    113,
+    114,
+    115,
+    116,
+    119,
+    121,
+    122,
+    123,
+    124,
+    125,
+    126,
+    127,
+    128,
+    129,
+    130,
+    131,
+    133,
+    134,
+    135,
+    138,
+    139,
+    151,
+    152,
+    153,
+    154,
+    155
+   ],
+   "duration_s": 5.3280000000000005e-06,
+   "shots": 0,
+   "counts": null
+  },
+  {
+   "label": "deferred_n064_X@f23a",
+   "meta": {
+    "final_register": "fin",
+    "layout_group": "n64",
+    "kind": "ghz",
+    "n": 64,
+    "protocol": "deferred",
+    "basis": "X",
+    "reuse": "reset",
+    "ladder": "centre",
+    "window": [
+     116,
+     121,
+     122,
+     123,
+     124,
+     125,
+     126,
+     127,
+     128,
+     129,
+     130,
+     131,
+     138,
+     151,
+     152,
+     153,
+     154,
+     155,
+     139,
+     135,
+     134,
+     133,
+     119,
+     113,
+     114,
+     115,
+     99,
+     95,
+     94,
+     93,
+     79,
+     73,
+     74,
+     75,
+     59,
+     55,
+     54,
+     53,
+     39,
+     33,
+     34,
+     35,
+     19,
+     15,
+     14,
+     13,
+     12,
+     11,
+     18,
+     31,
+     30,
+     29,
+     38,
+     49,
+     50,
+     51,
+     58,
+     71,
+     70,
+     69,
+     78,
+     89,
+     90,
+     91
+    ],
+    "window_start": 43,
+    "n_mid": 31,
+    "plan": {
+     "n": 64,
+     "protocol": "deferred",
+     "reuse": "reset",
+     "ladder": null,
+     "n_cx": 94,
+     "depth_cx": 3,
+     "n_mid": 31,
+     "n_if_test": 0,
+     "max_cond_bits": 0,
+     "layers": [
+      "1q",
+      "2q",
+      "2q",
+      "meas",
+      "reset",
+      "2q"
+     ]
+    },
+    "cost_factor": 1.25,
+    "n_2q_logical": 94,
+    "edges_used": [
+     [
+      11,
+      12
+     ],
+     [
+      11,
+      18
+     ],
+     [
+      12,
+      13
+     ],
+     [
+      13,
+      14
+     ],
+     [
+      14,
+      15
+     ],
+     [
+      15,
+      19
+     ],
+     [
+      18,
+      31
+     ],
+     [
+      19,
+      35
+     ],
+     [
+      29,
+      30
+     ],
+     [
+      29,
+      38
+     ],
+     [
+      30,
+      31
+     ],
+     [
+      33,
+      34
+     ],
+     [
+      33,
+      39
+     ],
+     [
+      34,
+      35
+     ],
+     [
+      38,
+      49
+     ],
+     [
+      39,
+      53
+     ],
+     [
+      49,
+      50
+     ],
+     [
+      50,
+      51
+     ],
+     [
+      51,
+      58
+     ],
+     [
+      53,
+      54
+     ],
+     [
+      54,
+      55
+     ],
+     [
+      55,
+      59
+     ],
+     [
+      58,
+      71
+     ],
+     [
+      59,
+      75
+     ],
+     [
+      69,
+      70
+     ],
+     [
+      69,
+      78
+     ],
+     [
+      70,
+      71
+     ],
+     [
+      73,
+      74
+     ],
+     [
+      73,
+      79
+     ],
+     [
+      74,
+      75
+     ],
+     [
+      78,
+      89
+     ],
+     [
+      79,
+      93
+     ],
+     [
+      89,
+      90
+     ],
+     [
+      90,
+      91
+     ],
+     [
+      93,
+      94
+     ],
+     [
+      94,
+      95
+     ],
+     [
+      95,
+      99
+     ],
+     [
+      99,
+      115
+     ],
+     [
+      113,
+      114
+     ],
+     [
+      113,
+      119
+     ],
+     [
+      114,
+      115
+     ],
+     [
+      116,
+      121
+     ],
+     [
+      119,
+      133
+     ],
+     [
+      121,
+      122
+     ],
+     [
+      122,
+      123
+     ],
+     [
+      123,
+      124
+     ],
+     [
+      124,
+      125
+     ],
+     [
+      125,
+      126
+     ],
+     [
+      126,
+      127
+     ],
+     [
+      127,
+      128
+     ],
+     [
+      128,
+      129
+     ],
+     [
+      129,
+      130
+     ],
+     [
+      130,
+      131
+     ],
+     [
+      131,
+      138
+     ],
+     [
+      133,
+      134
+     ],
+     [
+      134,
+      135
+     ],
+     [
+      135,
+      139
+     ],
+     [
+      138,
+      151
+     ],
+     [
+      139,
+      155
+     ],
+     [
+      151,
+      152
+     ],
+     [
+      152,
+      153
+     ],
+     [
+      153,
+      154
+     ],
+     [
+      154,
+      155
+     ]
+    ]
+   },
+   "exact": {
+    "zz_each": 1.0,
+    "x_all": 1.0,
+    "p_z": 1.0,
+    "F": 1.0,
+    "F_TG": 1.0,
+    "F_pop": 1.0
+   },
+   "ops": {
+    "rz": 444,
+    "sx": 222,
+    "cz": 94,
+    "measure": 95,
+    "reset": 31,
+    "barrier": 1
+   },
+   "n_2q": 94,
+   "depth_2q": 3,
+   "swaps": 0,
+   "physical_qubits": [
+    11,
+    12,
+    13,
+    14,
+    15,
+    18,
+    19,
+    29,
+    30,
+    31,
+    33,
+    34,
+    35,
+    38,
+    39,
+    49,
+    50,
+    51,
+    53,
+    54,
+    55,
+    58,
+    59,
+    69,
+    70,
+    71,
+    73,
+    74,
+    75,
+    78,
+    79,
+    89,
+    90,
+    91,
+    93,
+    94,
+    95,
+    99,
+    113,
+    114,
+    115,
+    116,
+    119,
+    121,
+    122,
+    123,
+    124,
+    125,
+    126,
+    127,
+    128,
+    129,
+    130,
+    131,
+    133,
+    134,
+    135,
+    138,
+    139,
+    151,
+    152,
+    153,
+    154,
+    155
+   ],
+   "duration_s": 5.3280000000000005e-06,
+   "shots": 0,
+   "counts": null
+  },
+  {
+   "label": "unitary_n100_Z@095b",
+   "meta": {
+    "final_register": "fin",
+    "layout_group": "n100",
+    "kind": "ghz",
+    "n": 100,
+    "protocol": "unitary",
+    "basis": "Z",
+    "reuse": "reset",
+    "ladder": "centre",
+    "window": [
+     56,
+     43,
+     42,
+     41,
+     36,
+     21,
+     22,
+     23,
+     16,
+     3,
+     4,
+     5,
+     6,
+     7,
+     17,
+     27,
+     26,
+     25,
+     37,
+     45,
+     46,
+     47,
+     57,
+     67,
+     66,
+     65,
+     77,
+     85,
+     86,
+     87,
+     97,
+     107,
+     108,
+     109,
+     110,
+     111,
+     98,
+     91,
+     90,
+     89,
+     78,
+     69,
+     70,
+     71,
+     58,
+     51,
+     50,
+     49,
+     38,
+     29,
+     30,
+     31,
+     18,
+     11,
+     12,
+     13,
+     14,
+     15,
+     19,
+     35,
+     34,
+     33,
+     39,
+     53,
+     54,
+     55,
+     59,
+     75,
+     74,
+     73,
+     79,
+     93,
+     94,
+     95,
+     99,
+     115,
+     114,
+     113,
+     119,
+     133,
+     134,
+     135,
+     139,
+     155,
+     154,
+     153,
+     152,
+     151,
+     138,
+     131,
+     130,
+     129,
+     128,
+     127,
+     126,
+     125,
+     124,
+     123,
+     122,
+     121
+    ],
+    "window_start": 6,
+    "n_mid": 0,
+    "plan": {
+     "n": 100,
+     "protocol": "unitary",
+     "reuse": null,
+     "ladder": "centre",
+     "n_cx": 99,
+     "depth_cx": 50,
+     "n_mid": 0,
+     "n_if_test": 0,
+     "max_cond_bits": 0,
+     "layers": [
+      "1q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q"
+     ]
+    },
+    "cost_factor": 1.0,
+    "n_2q_logical": 99,
+    "edges_used": [
+     [
+      3,
+      4
+     ],
+     [
+      3,
+      16
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      5,
+      6
+     ],
+     [
+      6,
+      7
+     ],
+     [
+      7,
+      17
+     ],
+     [
+      11,
+      12
+     ],
+     [
+      11,
+      18
+     ],
+     [
+      12,
+      13
+     ],
+     [
+      13,
+      14
+     ],
+     [
+      14,
+      15
+     ],
+     [
+      15,
+      19
+     ],
+     [
+      16,
+      23
+     ],
+     [
+      17,
+      27
+     ],
+     [
+      18,
+      31
+     ],
+     [
+      19,
+      35
+     ],
+     [
+      21,
+      22
+     ],
+     [
+      21,
+      36
+     ],
+     [
+      22,
+      23
+     ],
+     [
+      25,
+      26
+     ],
+     [
+      25,
+      37
+     ],
+     [
+      26,
+      27
+     ],
+     [
+      29,
+      30
+     ],
+     [
+      29,
+      38
+     ],
+     [
+      30,
+      31
+     ],
+     [
+      33,
+      34
+     ],
+     [
+      33,
+      39
+     ],
+     [
+      34,
+      35
+     ],
+     [
+      36,
+      41
+     ],
+     [
+      37,
+      45
+     ],
+     [
+      38,
+      49
+     ],
+     [
+      39,
+      53
+     ],
+     [
+      41,
+      42
+     ],
+     [
+      42,
+      43
+     ],
+     [
+      43,
+      56
+     ],
+     [
+      45,
+      46
+     ],
+     [
+      46,
+      47
+     ],
+     [
+      47,
+      57
+     ],
+     [
+      49,
+      50
+     ],
+     [
+      50,
+      51
+     ],
+     [
+      51,
+      58
+     ],
+     [
+      53,
+      54
+     ],
+     [
+      54,
+      55
+     ],
+     [
+      55,
+      59
+     ],
+     [
+      57,
+      67
+     ],
+     [
+      58,
+      71
+     ],
+     [
+      59,
+      75
+     ],
+     [
+      65,
+      66
+     ],
+     [
+      65,
+      77
+     ],
+     [
+      66,
+      67
+     ],
+     [
+      69,
+      70
+     ],
+     [
+      69,
+      78
+     ],
+     [
+      70,
+      71
+     ],
+     [
+      73,
+      74
+     ],
+     [
+      73,
+      79
+     ],
+     [
+      74,
+      75
+     ],
+     [
+      77,
+      85
+     ],
+     [
+      78,
+      89
+     ],
+     [
+      79,
+      93
+     ],
+     [
+      85,
+      86
+     ],
+     [
+      86,
+      87
+     ],
+     [
+      87,
+      97
+     ],
+     [
+      89,
+      90
+     ],
+     [
+      90,
+      91
+     ],
+     [
+      91,
+      98
+     ],
+     [
+      93,
+      94
+     ],
+     [
+      94,
+      95
+     ],
+     [
+      95,
+      99
+     ],
+     [
+      97,
+      107
+     ],
+     [
+      98,
+      111
+     ],
+     [
+      99,
+      115
+     ],
+     [
+      107,
+      108
+     ],
+     [
+      108,
+      109
+     ],
+     [
+      109,
+      110
+     ],
+     [
+      110,
+      111
+     ],
+     [
+      113,
+      114
+     ],
+     [
+      113,
+      119
+     ],
+     [
+      114,
+      115
+     ],
+     [
+      119,
+      133
+     ],
+     [
+      121,
+      122
+     ],
+     [
+      122,
+      123
+     ],
+     [
+      123,
+      124
+     ],
+     [
+      124,
+      125
+     ],
+     [
+      125,
+      126
+     ],
+     [
+      126,
+      127
+     ],
+     [
+      127,
+      128
+     ],
+     [
+      128,
+      129
+     ],
+     [
+      129,
+      130
+     ],
+     [
+      130,
+      131
+     ],
+     [
+      131,
+      138
+     ],
+     [
+      133,
+      134
+     ],
+     [
+      134,
+      135
+     ],
+     [
+      135,
+      139
+     ],
+     [
+      138,
+      151
+     ],
+     [
+      139,
+      155
+     ],
+     [
+      151,
+      152
+     ],
+     [
+      152,
+      153
+     ],
+     [
+      153,
+      154
+     ],
+     [
+      154,
+      155
+     ]
+    ]
+   },
+   "exact": {
+    "zz_each": 1.0,
+    "x_all": 1.0,
+    "p_z": 1.0,
+    "F": 1.0,
+    "F_TG": 1.0,
+    "F_pop": 1.0
+   },
+   "ops": {
+    "rz": 398,
+    "sx": 199,
+    "cz": 99,
+    "barrier": 1,
+    "measure": 100
+   },
+   "n_2q": 99,
+   "depth_2q": 50,
+   "swaps": 0,
+   "physical_qubits": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    21,
+    22,
+    23,
+    25,
+    26,
+    27,
+    29,
+    30,
+    31,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    41,
+    42,
+    43,
+    45,
+    46,
+    47,
+    49,
+    50,
+    51,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    65,
+    66,
+    67,
+    69,
+    70,
+    71,
+    73,
+    74,
+    75,
+    77,
+    78,
+    79,
+    85,
+    86,
+    87,
+    89,
+    90,
+    91,
+    93,
+    94,
+    95,
+    97,
+    98,
+    99,
+    107,
+    108,
+    109,
+    110,
+    111,
+    113,
+    114,
+    115,
+    119,
+    121,
+    122,
+    123,
+    124,
+    125,
+    126,
+    127,
+    128,
+    129,
+    130,
+    131,
+    133,
+    134,
+    135,
+    138,
+    139,
+    151,
+    152,
+    153,
+    154,
+    155
+   ],
+   "duration_s": 6.284000000000004e-06,
+   "shots": 0,
+   "counts": null
+  },
+  {
+   "label": "unitary_n100_X@095b",
+   "meta": {
+    "final_register": "fin",
+    "layout_group": "n100",
+    "kind": "ghz",
+    "n": 100,
+    "protocol": "unitary",
+    "basis": "X",
+    "reuse": "reset",
+    "ladder": "centre",
+    "window": [
+     56,
+     43,
+     42,
+     41,
+     36,
+     21,
+     22,
+     23,
+     16,
+     3,
+     4,
+     5,
+     6,
+     7,
+     17,
+     27,
+     26,
+     25,
+     37,
+     45,
+     46,
+     47,
+     57,
+     67,
+     66,
+     65,
+     77,
+     85,
+     86,
+     87,
+     97,
+     107,
+     108,
+     109,
+     110,
+     111,
+     98,
+     91,
+     90,
+     89,
+     78,
+     69,
+     70,
+     71,
+     58,
+     51,
+     50,
+     49,
+     38,
+     29,
+     30,
+     31,
+     18,
+     11,
+     12,
+     13,
+     14,
+     15,
+     19,
+     35,
+     34,
+     33,
+     39,
+     53,
+     54,
+     55,
+     59,
+     75,
+     74,
+     73,
+     79,
+     93,
+     94,
+     95,
+     99,
+     115,
+     114,
+     113,
+     119,
+     133,
+     134,
+     135,
+     139,
+     155,
+     154,
+     153,
+     152,
+     151,
+     138,
+     131,
+     130,
+     129,
+     128,
+     127,
+     126,
+     125,
+     124,
+     123,
+     122,
+     121
+    ],
+    "window_start": 6,
+    "n_mid": 0,
+    "plan": {
+     "n": 100,
+     "protocol": "unitary",
+     "reuse": null,
+     "ladder": "centre",
+     "n_cx": 99,
+     "depth_cx": 50,
+     "n_mid": 0,
+     "n_if_test": 0,
+     "max_cond_bits": 0,
+     "layers": [
+      "1q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q",
+      "2q"
+     ]
+    },
+    "cost_factor": 1.0,
+    "n_2q_logical": 99,
+    "edges_used": [
+     [
+      3,
+      4
+     ],
+     [
+      3,
+      16
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      5,
+      6
+     ],
+     [
+      6,
+      7
+     ],
+     [
+      7,
+      17
+     ],
+     [
+      11,
+      12
+     ],
+     [
+      11,
+      18
+     ],
+     [
+      12,
+      13
+     ],
+     [
+      13,
+      14
+     ],
+     [
+      14,
+      15
+     ],
+     [
+      15,
+      19
+     ],
+     [
+      16,
+      23
+     ],
+     [
+      17,
+      27
+     ],
+     [
+      18,
+      31
+     ],
+     [
+      19,
+      35
+     ],
+     [
+      21,
+      22
+     ],
+     [
+      21,
+      36
+     ],
+     [
+      22,
+      23
+     ],
+     [
+      25,
+      26
+     ],
+     [
+      25,
+      37
+     ],
+     [
+      26,
+      27
+     ],
+     [
+      29,
+      30
+     ],
+     [
+      29,
+      38
+     ],
+     [
+      30,
+      31
+     ],
+     [
+      33,
+      34
+     ],
+     [
+      33,
+      39
+     ],
+     [
+      34,
+      35
+     ],
+     [
+      36,
+      41
+     ],
+     [
+      37,
+      45
+     ],
+     [
+      38,
+      49
+     ],
+     [
+      39,
+      53
+     ],
+     [
+      41,
+      42
+     ],
+     [
+      42,
+      43
+     ],
+     [
+      43,
+      56
+     ],
+     [
+      45,
+      46
+     ],
+     [
+      46,
+      47
+     ],
+     [
+      47,
+      57
+     ],
+     [
+      49,
+      50
+     ],
+     [
+      50,
+      51
+     ],
+     [
+      51,
+      58
+     ],
+     [
+      53,
+      54
+     ],
+     [
+      54,
+      55
+     ],
+     [
+      55,
+      59
+     ],
+     [
+      57,
+      67
+     ],
+     [
+      58,
+      71
+     ],
+     [
+      59,
+      75
+     ],
+     [
+      65,
+      66
+     ],
+     [
+      65,
+      77
+     ],
+     [
+      66,
+      67
+     ],
+     [
+      69,
+      70
+     ],
+     [
+      69,
+      78
+     ],
+     [
+      70,
+      71
+     ],
+     [
+      73,
+      74
+     ],
+     [
+      73,
+      79
+     ],
+     [
+      74,
+      75
+     ],
+     [
+      77,
+      85
+     ],
+     [
+      78,
+      89
+     ],
+     [
+      79,
+      93
+     ],
+     [
+      85,
+      86
+     ],
+     [
+      86,
+      87
+     ],
+     [
+      87,
+      97
+     ],
+     [
+      89,
+      90
+     ],
+     [
+      90,
+      91
+     ],
+     [
+      91,
+      98
+     ],
+     [
+      93,
+      94
+     ],
+     [
+      94,
+      95
+     ],
+     [
+      95,
+      99
+     ],
+     [
+      97,
+      107
+     ],
+     [
+      98,
+      111
+     ],
+     [
+      99,
+      115
+     ],
+     [
+      107,
+      108
+     ],
+     [
+      108,
+      109
+     ],
+     [
+      109,
+      110
+     ],
+     [
+      110,
+      111
+     ],
+     [
+      113,
+      114
+     ],
+     [
+      113,
+      119
+     ],
+     [
+      114,
+      115
+     ],
+     [
+      119,
+      133
+     ],
+     [
+      121,
+      122
+     ],
+     [
+      122,
+      123
+     ],
+     [
+      123,
+      124
+     ],
+     [
+      124,
+      125
+     ],
+     [
+      125,
+      126
+     ],
+     [
+      126,
+      127
+     ],
+     [
+      127,
+      128
+     ],
+     [
+      128,
+      129
+     ],
+     [
+      129,
+      130
+     ],
+     [
+      130,
+      131
+     ],
+     [
+      131,
+      138
+     ],
+     [
+      133,
+      134
+     ],
+     [
+      134,
+      135
+     ],
+     [
+      135,
+      139
+     ],
+     [
+      138,
+      151
+     ],
+     [
+      139,
+      155
+     ],
+     [
+      151,
+      152
+     ],
+     [
+      152,
+      153
+     ],
+     [
+      153,
+      154
+     ],
+     [
+      154,
+      155
+     ]
+    ]
+   },
+   "exact": {
+    "zz_each": 1.0,
+    "x_all": 1.0,
+    "p_z": 1.0,
+    "F": 1.0,
+    "F_TG": 1.0,
+    "F_pop": 1.0
+   },
+   "ops": {
+    "rz": 590,
+    "sx": 295,
+    "cz": 99,
+    "barrier": 1,
+    "measure": 100
+   },
+   "n_2q": 99,
+   "depth_2q": 50,
+   "swaps": 0,
+   "physical_qubits": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    21,
+    22,
+    23,
+    25,
+    26,
+    27,
+    29,
+    30,
+    31,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    41,
+    42,
+    43,
+    45,
+    46,
+    47,
+    49,
+    50,
+    51,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    65,
+    66,
+    67,
+    69,
+    70,
+    71,
+    73,
+    74,
+    75,
+    77,
+    78,
+    79,
+    85,
+    86,
+    87,
+    89,
+    90,
+    91,
+    93,
+    94,
+    95,
+    97,
+    98,
+    99,
+    107,
+    108,
+    109,
+    110,
+    111,
+    113,
+    114,
+    115,
+    119,
+    121,
+    122,
+    123,
+    124,
+    125,
+    126,
+    127,
+    128,
+    129,
+    130,
+    131,
+    133,
+    134,
+    135,
+    138,
+    139,
+    151,
+    152,
+    153,
+    154,
+    155
+   ],
+   "duration_s": 6.284000000000004e-06,
+   "shots": 0,
+   "counts": null
+  },
+  {
+   "label": "dynamic_n100_Z@095b",
+   "meta": {
+    "final_register": "fin",
+    "layout_group": "n100",
+    "kind": "ghz",
+    "n": 100,
+    "protocol": "dynamic",
+    "basis": "Z",
+    "reuse": "reset",
+    "ladder": "centre",
+    "window": [
+     56,
+     43,
+     42,
+     41,
+     36,
+     21,
+     22,
+     23,
+     16,
+     3,
+     4,
+     5,
+     6,
+     7,
+     17,
+     27,
+     26,
+     25,
+     37,
+     45,
+     46,
+     47,
+     57,
+     67,
+     66,
+     65,
+     77,
+     85,
+     86,
+     87,
+     97,
+     107,
+     108,
+     109,
+     110,
+     111,
+     98,
+     91,
+     90,
+     89,
+     78,
+     69,
+     70,
+     71,
+     58,
+     51,
+     50,
+     49,
+     38,
+     29,
+     30,
+     31,
+     18,
+     11,
+     12,
+     13,
+     14,
+     15,
+     19,
+     35,
+     34,
+     33,
+     39,
+     53,
+     54,
+     55,
+     59,
+     75,
+     74,
+     73,
+     79,
+     93,
+     94,
+     95,
+     99,
+     115,
+     114,
+     113,
+     119,
+     133,
+     134,
+     135,
+     139,
+     155,
+     154,
+     153,
+     152,
+     151,
+     138,
+     131,
+     130,
+     129,
+     128,
+     127,
+     126,
+     125,
+     124,
+     123,
+     122,
+     121
+    ],
+    "window_start": 6,
+    "n_mid": 49,
+    "plan": {
+     "n": 100,
+     "protocol": "dynamic",
+     "reuse": "reset",
+     "ladder": null,
+     "n_cx": 148,
+     "depth_cx": 3,
+     "n_mid": 49,
+     "n_if_test": 49,
+     "max_cond_bits": 25,
+     "layers": [
+      "1q",
+      "2q",
+      "2q",
+      "meas",
+      "reset",
+      "2q",
+      "ff"
+     ]
+    },
+    "cost_factor": 1.25,
+    "n_2q_logical": 148,
+    "edges_used": [
+     [
+      3,
+      4
+     ],
+     [
+      3,
+      16
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      5,
+      6
+     ],
+     [
+      6,
+      7
+     ],
+     [
+      7,
+      17
+     ],
+     [
+      11,
+      12
+     ],
+     [
+      11,
+      18
+     ],
+     [
+      12,
+      13
+     ],
+     [
+      13,
+      14
+     ],
+     [
+      14,
+      15
+     ],
+     [
+      15,
+      19
+     ],
+     [
+      16,
+      23
+     ],
+     [
+      17,
+      27
+     ],
+     [
+      18,
+      31
+     ],
+     [
+      19,
+      35
+     ],
+     [
+      21,
+      22
+     ],
+     [
+      21,
+      36
+     ],
+     [
+      22,
+      23
+     ],
+     [
+      25,
+      26
+     ],
+     [
+      25,
+      37
+     ],
+     [
+      26,
+      27
+     ],
+     [
+      29,
+      30
+     ],
+     [
+      29,
+      38
+     ],
+     [
+      30,
+      31
+     ],
+     [
+      33,
+      34
+     ],
+     [
+      33,
+      39
+     ],
+     [
+      34,
+      35
+     ],
+     [
+      36,
+      41
+     ],
+     [
+      37,
+      45
+     ],
+     [
+      38,
+      49
+     ],
+     [
+      39,
+      53
+     ],
+     [
+      41,
+      42
+     ],
+     [
+      42,
+      43
+     ],
+     [
+      43,
+      56
+     ],
+     [
+      45,
+      46
+     ],
+     [
+      46,
+      47
+     ],
+     [
+      47,
+      57
+     ],
+     [
+      49,
+      50
+     ],
+     [
+      50,
+      51
+     ],
+     [
+      51,
+      58
+     ],
+     [
+      53,
+      54
+     ],
+     [
+      54,
+      55
+     ],
+     [
+      55,
+      59
+     ],
+     [
+      57,
+      67
+     ],
+     [
+      58,
+      71
+     ],
+     [
+      59,
+      75
+     ],
+     [
+      65,
+      66
+     ],
+     [
+      65,
+      77
+     ],
+     [
+      66,
+      67
+     ],
+     [
+      69,
+      70
+     ],
+     [
+      69,
+      78
+     ],
+     [
+      70,
+      71
+     ],
+     [
+      73,
+      74
+     ],
+     [
+      73,
+      79
+     ],
+     [
+      74,
+      75
+     ],
+     [
+      77,
+      85
+     ],
+     [
+      78,
+      89
+     ],
+     [
+      79,
+      93
+     ],
+     [
+      85,
+      86
+     ],
+     [
+      86,
+      87
+     ],
+     [
+      87,
+      97
+     ],
+     [
+      89,
+      90
+     ],
+     [
+      90,
+      91
+     ],
+     [
+      91,
+      98
+     ],
+     [
+      93,
+      94
+     ],
+     [
+      94,
+      95
+     ],
+     [
+      95,
+      99
+     ],
+     [
+      97,
+      107
+     ],
+     [
+      98,
+      111
+     ],
+     [
+      99,
+      115
+     ],
+     [
+      107,
+      108
+     ],
+     [
+      108,
+      109
+     ],
+     [
+      109,
+      110
+     ],
+     [
+      110,
+      111
+     ],
+     [
+      113,
+      114
+     ],
+     [
+      113,
+      119
+     ],
+     [
+      114,
+      115
+     ],
+     [
+      119,
+      133
+     ],
+     [
+      121,
+      122
+     ],
+     [
+      122,
+      123
+     ],
+     [
+      123,
+      124
+     ],
+     [
+      124,
+      125
+     ],
+     [
+      125,
+      126
+     ],
+     [
+      126,
+      127
+     ],
+     [
+      127,
+      128
+     ],
+     [
+      128,
+      129
+     ],
+     [
+      129,
+      130
+     ],
+     [
+      130,
+      131
+     ],
+     [
+      131,
+      138
+     ],
+     [
+      133,
+      134
+     ],
+     [
+      134,
+      135
+     ],
+     [
+      135,
+      139
+     ],
+     [
+      138,
+      151
+     ],
+     [
+      139,
+      155
+     ],
+     [
+      151,
+      152
+     ],
+     [
+      152,
+      153
+     ],
+     [
+      153,
+      154
+     ],
+     [
+      154,
+      155
+     ]
+    ]
+   },
+   "exact": {
+    "zz_each": 1.0,
+    "x_all": 1.0,
+    "p_z": 1.0,
+    "F": 1.0,
+    "F_TG": 1.0,
+    "F_pop": 1.0
+   },
+   "ops": {
+    "rz": 692,
+    "sx": 346,
+    "cz": 148,
+    "measure": 149,
+    "reset": 49,
+    "if_else": 49,
+    "x": 98,
+    "barrier": 1
+   },
+   "n_2q": 148,
+   "depth_2q": 3,
+   "swaps": 0,
+   "physical_qubits": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    21,
+    22,
+    23,
+    25,
+    26,
+    27,
+    29,
+    30,
+    31,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    41,
+    42,
+    43,
+    45,
+    46,
+    47,
+    49,
+    50,
+    51,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    65,
+    66,
+    67,
+    69,
+    70,
+    71,
+    73,
+    74,
+    75,
+    77,
+    78,
+    79,
+    85,
+    86,
+    87,
+    89,
+    90,
+    91,
+    93,
+    94,
+    95,
+    97,
+    98,
+    99,
+    107,
+    108,
+    109,
+    110,
+    111,
+    113,
+    114,
+    115,
+    119,
+    121,
+    122,
+    123,
+    124,
+    125,
+    126,
+    127,
+    128,
+    129,
+    130,
+    131,
+    133,
+    134,
+    135,
+    138,
+    139,
+    151,
+    152,
+    153,
+    154,
+    155
+   ],
+   "duration_s": null,
+   "shots": 0,
+   "counts": null
+  },
+  {
+   "label": "dynamic_n100_X@095b",
+   "meta": {
+    "final_register": "fin",
+    "layout_group": "n100",
+    "kind": "ghz",
+    "n": 100,
+    "protocol": "dynamic",
+    "basis": "X",
+    "reuse": "reset",
+    "ladder": "centre",
+    "window": [
+     56,
+     43,
+     42,
+     41,
+     36,
+     21,
+     22,
+     23,
+     16,
+     3,
+     4,
+     5,
+     6,
+     7,
+     17,
+     27,
+     26,
+     25,
+     37,
+     45,
+     46,
+     47,
+     57,
+     67,
+     66,
+     65,
+     77,
+     85,
+     86,
+     87,
+     97,
+     107,
+     108,
+     109,
+     110,
+     111,
+     98,
+     91,
+     90,
+     89,
+     78,
+     69,
+     70,
+     71,
+     58,
+     51,
+     50,
+     49,
+     38,
+     29,
+     30,
+     31,
+     18,
+     11,
+     12,
+     13,
+     14,
+     15,
+     19,
+     35,
+     34,
+     33,
+     39,
+     53,
+     54,
+     55,
+     59,
+     75,
+     74,
+     73,
+     79,
+     93,
+     94,
+     95,
+     99,
+     115,
+     114,
+     113,
+     119,
+     133,
+     134,
+     135,
+     139,
+     155,
+     154,
+     153,
+     152,
+     151,
+     138,
+     131,
+     130,
+     129,
+     128,
+     127,
+     126,
+     125,
+     124,
+     123,
+     122,
+     121
+    ],
+    "window_start": 6,
+    "n_mid": 49,
+    "plan": {
+     "n": 100,
+     "protocol": "dynamic",
+     "reuse": "reset",
+     "ladder": null,
+     "n_cx": 148,
+     "depth_cx": 3,
+     "n_mid": 49,
+     "n_if_test": 49,
+     "max_cond_bits": 25,
+     "layers": [
+      "1q",
+      "2q",
+      "2q",
+      "meas",
+      "reset",
+      "2q",
+      "ff"
+     ]
+    },
+    "cost_factor": 1.25,
+    "n_2q_logical": 148,
+    "edges_used": [
+     [
+      3,
+      4
+     ],
+     [
+      3,
+      16
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      5,
+      6
+     ],
+     [
+      6,
+      7
+     ],
+     [
+      7,
+      17
+     ],
+     [
+      11,
+      12
+     ],
+     [
+      11,
+      18
+     ],
+     [
+      12,
+      13
+     ],
+     [
+      13,
+      14
+     ],
+     [
+      14,
+      15
+     ],
+     [
+      15,
+      19
+     ],
+     [
+      16,
+      23
+     ],
+     [
+      17,
+      27
+     ],
+     [
+      18,
+      31
+     ],
+     [
+      19,
+      35
+     ],
+     [
+      21,
+      22
+     ],
+     [
+      21,
+      36
+     ],
+     [
+      22,
+      23
+     ],
+     [
+      25,
+      26
+     ],
+     [
+      25,
+      37
+     ],
+     [
+      26,
+      27
+     ],
+     [
+      29,
+      30
+     ],
+     [
+      29,
+      38
+     ],
+     [
+      30,
+      31
+     ],
+     [
+      33,
+      34
+     ],
+     [
+      33,
+      39
+     ],
+     [
+      34,
+      35
+     ],
+     [
+      36,
+      41
+     ],
+     [
+      37,
+      45
+     ],
+     [
+      38,
+      49
+     ],
+     [
+      39,
+      53
+     ],
+     [
+      41,
+      42
+     ],
+     [
+      42,
+      43
+     ],
+     [
+      43,
+      56
+     ],
+     [
+      45,
+      46
+     ],
+     [
+      46,
+      47
+     ],
+     [
+      47,
+      57
+     ],
+     [
+      49,
+      50
+     ],
+     [
+      50,
+      51
+     ],
+     [
+      51,
+      58
+     ],
+     [
+      53,
+      54
+     ],
+     [
+      54,
+      55
+     ],
+     [
+      55,
+      59
+     ],
+     [
+      57,
+      67
+     ],
+     [
+      58,
+      71
+     ],
+     [
+      59,
+      75
+     ],
+     [
+      65,
+      66
+     ],
+     [
+      65,
+      77
+     ],
+     [
+      66,
+      67
+     ],
+     [
+      69,
+      70
+     ],
+     [
+      69,
+      78
+     ],
+     [
+      70,
+      71
+     ],
+     [
+      73,
+      74
+     ],
+     [
+      73,
+      79
+     ],
+     [
+      74,
+      75
+     ],
+     [
+      77,
+      85
+     ],
+     [
+      78,
+      89
+     ],
+     [
+      79,
+      93
+     ],
+     [
+      85,
+      86
+     ],
+     [
+      86,
+      87
+     ],
+     [
+      87,
+      97
+     ],
+     [
+      89,
+      90
+     ],
+     [
+      90,
+      91
+     ],
+     [
+      91,
+      98
+     ],
+     [
+      93,
+      94
+     ],
+     [
+      94,
+      95
+     ],
+     [
+      95,
+      99
+     ],
+     [
+      97,
+      107
+     ],
+     [
+      98,
+      111
+     ],
+     [
+      99,
+      115
+     ],
+     [
+      107,
+      108
+     ],
+     [
+      108,
+      109
+     ],
+     [
+      109,
+      110
+     ],
+     [
+      110,
+      111
+     ],
+     [
+      113,
+      114
+     ],
+     [
+      113,
+      119
+     ],
+     [
+      114,
+      115
+     ],
+     [
+      119,
+      133
+     ],
+     [
+      121,
+      122
+     ],
+     [
+      122,
+      123
+     ],
+     [
+      123,
+      124
+     ],
+     [
+      124,
+      125
+     ],
+     [
+      125,
+      126
+     ],
+     [
+      126,
+      127
+     ],
+     [
+      127,
+      128
+     ],
+     [
+      128,
+      129
+     ],
+     [
+      129,
+      130
+     ],
+     [
+      130,
+      131
+     ],
+     [
+      131,
+      138
+     ],
+     [
+      133,
+      134
+     ],
+     [
+      134,
+      135
+     ],
+     [
+      135,
+      139
+     ],
+     [
+      138,
+      151
+     ],
+     [
+      139,
+      155
+     ],
+     [
+      151,
+      152
+     ],
+     [
+      152,
+      153
+     ],
+     [
+      153,
+      154
+     ],
+     [
+      154,
+      155
+     ]
+    ]
+   },
+   "exact": {
+    "zz_each": 1.0,
+    "x_all": 1.0,
+    "p_z": 1.0,
+    "F": 1.0,
+    "F_TG": 1.0,
+    "F_pop": 1.0
+   },
+   "ops": {
+    "rz": 888,
+    "sx": 444,
+    "cz": 148,
+    "measure": 149,
+    "reset": 49,
+    "if_else": 49,
+    "x": 98,
+    "barrier": 1
+   },
+   "n_2q": 148,
+   "depth_2q": 3,
+   "swaps": 0,
+   "physical_qubits": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    21,
+    22,
+    23,
+    25,
+    26,
+    27,
+    29,
+    30,
+    31,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    41,
+    42,
+    43,
+    45,
+    46,
+    47,
+    49,
+    50,
+    51,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    65,
+    66,
+    67,
+    69,
+    70,
+    71,
+    73,
+    74,
+    75,
+    77,
+    78,
+    79,
+    85,
+    86,
+    87,
+    89,
+    90,
+    91,
+    93,
+    94,
+    95,
+    97,
+    98,
+    99,
+    107,
+    108,
+    109,
+    110,
+    111,
+    113,
+    114,
+    115,
+    119,
+    121,
+    122,
+    123,
+    124,
+    125,
+    126,
+    127,
+    128,
+    129,
+    130,
+    131,
+    133,
+    134,
+    135,
+    138,
+    139,
+    151,
+    152,
+    153,
+    154,
+    155
+   ],
+   "duration_s": null,
+   "shots": 0,
+   "counts": null
+  },
+  {
+   "label": "deferred_n100_Z@095b",
+   "meta": {
+    "final_register": "fin",
+    "layout_group": "n100",
+    "kind": "ghz",
+    "n": 100,
+    "protocol": "deferred",
+    "basis": "Z",
+    "reuse": "reset",
+    "ladder": "centre",
+    "window": [
+     56,
+     43,
+     42,
+     41,
+     36,
+     21,
+     22,
+     23,
+     16,
+     3,
+     4,
+     5,
+     6,
+     7,
+     17,
+     27,
+     26,
+     25,
+     37,
+     45,
+     46,
+     47,
+     57,
+     67,
+     66,
+     65,
+     77,
+     85,
+     86,
+     87,
+     97,
+     107,
+     108,
+     109,
+     110,
+     111,
+     98,
+     91,
+     90,
+     89,
+     78,
+     69,
+     70,
+     71,
+     58,
+     51,
+     50,
+     49,
+     38,
+     29,
+     30,
+     31,
+     18,
+     11,
+     12,
+     13,
+     14,
+     15,
+     19,
+     35,
+     34,
+     33,
+     39,
+     53,
+     54,
+     55,
+     59,
+     75,
+     74,
+     73,
+     79,
+     93,
+     94,
+     95,
+     99,
+     115,
+     114,
+     113,
+     119,
+     133,
+     134,
+     135,
+     139,
+     155,
+     154,
+     153,
+     152,
+     151,
+     138,
+     131,
+     130,
+     129,
+     128,
+     127,
+     126,
+     125,
+     124,
+     123,
+     122,
+     121
+    ],
+    "window_start": 6,
+    "n_mid": 49,
+    "plan": {
+     "n": 100,
+     "protocol": "deferred",
+     "reuse": "reset",
+     "ladder": null,
+     "n_cx": 148,
+     "depth_cx": 3,
+     "n_mid": 49,
+     "n_if_test": 0,
+     "max_cond_bits": 0,
+     "layers": [
+      "1q",
+      "2q",
+      "2q",
+      "meas",
+      "reset",
+      "2q"
+     ]
+    },
+    "cost_factor": 1.25,
+    "n_2q_logical": 148,
+    "edges_used": [
+     [
+      3,
+      4
+     ],
+     [
+      3,
+      16
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      5,
+      6
+     ],
+     [
+      6,
+      7
+     ],
+     [
+      7,
+      17
+     ],
+     [
+      11,
+      12
+     ],
+     [
+      11,
+      18
+     ],
+     [
+      12,
+      13
+     ],
+     [
+      13,
+      14
+     ],
+     [
+      14,
+      15
+     ],
+     [
+      15,
+      19
+     ],
+     [
+      16,
+      23
+     ],
+     [
+      17,
+      27
+     ],
+     [
+      18,
+      31
+     ],
+     [
+      19,
+      35
+     ],
+     [
+      21,
+      22
+     ],
+     [
+      21,
+      36
+     ],
+     [
+      22,
+      23
+     ],
+     [
+      25,
+      26
+     ],
+     [
+      25,
+      37
+     ],
+     [
+      26,
+      27
+     ],
+     [
+      29,
+      30
+     ],
+     [
+      29,
+      38
+     ],
+     [
+      30,
+      31
+     ],
+     [
+      33,
+      34
+     ],
+     [
+      33,
+      39
+     ],
+     [
+      34,
+      35
+     ],
+     [
+      36,
+      41
+     ],
+     [
+      37,
+      45
+     ],
+     [
+      38,
+      49
+     ],
+     [
+      39,
+      53
+     ],
+     [
+      41,
+      42
+     ],
+     [
+      42,
+      43
+     ],
+     [
+      43,
+      56
+     ],
+     [
+      45,
+      46
+     ],
+     [
+      46,
+      47
+     ],
+     [
+      47,
+      57
+     ],
+     [
+      49,
+      50
+     ],
+     [
+      50,
+      51
+     ],
+     [
+      51,
+      58
+     ],
+     [
+      53,
+      54
+     ],
+     [
+      54,
+      55
+     ],
+     [
+      55,
+      59
+     ],
+     [
+      57,
+      67
+     ],
+     [
+      58,
+      71
+     ],
+     [
+      59,
+      75
+     ],
+     [
+      65,
+      66
+     ],
+     [
+      65,
+      77
+     ],
+     [
+      66,
+      67
+     ],
+     [
+      69,
+      70
+     ],
+     [
+      69,
+      78
+     ],
+     [
+      70,
+      71
+     ],
+     [
+      73,
+      74
+     ],
+     [
+      73,
+      79
+     ],
+     [
+      74,
+      75
+     ],
+     [
+      77,
+      85
+     ],
+     [
+      78,
+      89
+     ],
+     [
+      79,
+      93
+     ],
+     [
+      85,
+      86
+     ],
+     [
+      86,
+      87
+     ],
+     [
+      87,
+      97
+     ],
+     [
+      89,
+      90
+     ],
+     [
+      90,
+      91
+     ],
+     [
+      91,
+      98
+     ],
+     [
+      93,
+      94
+     ],
+     [
+      94,
+      95
+     ],
+     [
+      95,
+      99
+     ],
+     [
+      97,
+      107
+     ],
+     [
+      98,
+      111
+     ],
+     [
+      99,
+      115
+     ],
+     [
+      107,
+      108
+     ],
+     [
+      108,
+      109
+     ],
+     [
+      109,
+      110
+     ],
+     [
+      110,
+      111
+     ],
+     [
+      113,
+      114
+     ],
+     [
+      113,
+      119
+     ],
+     [
+      114,
+      115
+     ],
+     [
+      119,
+      133
+     ],
+     [
+      121,
+      122
+     ],
+     [
+      122,
+      123
+     ],
+     [
+      123,
+      124
+     ],
+     [
+      124,
+      125
+     ],
+     [
+      125,
+      126
+     ],
+     [
+      126,
+      127
+     ],
+     [
+      127,
+      128
+     ],
+     [
+      128,
+      129
+     ],
+     [
+      129,
+      130
+     ],
+     [
+      130,
+      131
+     ],
+     [
+      131,
+      138
+     ],
+     [
+      133,
+      134
+     ],
+     [
+      134,
+      135
+     ],
+     [
+      135,
+      139
+     ],
+     [
+      138,
+      151
+     ],
+     [
+      139,
+      155
+     ],
+     [
+      151,
+      152
+     ],
+     [
+      152,
+      153
+     ],
+     [
+      153,
+      154
+     ],
+     [
+      154,
+      155
+     ]
+    ]
+   },
+   "exact": {
+    "zz_each": 1.0,
+    "x_all": 1.0,
+    "p_z": 1.0,
+    "F": 1.0,
+    "F_TG": 1.0,
+    "F_pop": 1.0
+   },
+   "ops": {
+    "rz": 692,
+    "sx": 346,
+    "cz": 148,
+    "measure": 149,
+    "reset": 49,
+    "barrier": 1
+   },
+   "n_2q": 148,
+   "depth_2q": 3,
+   "swaps": 0,
+   "physical_qubits": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    21,
+    22,
+    23,
+    25,
+    26,
+    27,
+    29,
+    30,
+    31,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    41,
+    42,
+    43,
+    45,
+    46,
+    47,
+    49,
+    50,
+    51,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    65,
+    66,
+    67,
+    69,
+    70,
+    71,
+    73,
+    74,
+    75,
+    77,
+    78,
+    79,
+    85,
+    86,
+    87,
+    89,
+    90,
+    91,
+    93,
+    94,
+    95,
+    97,
+    98,
+    99,
+    107,
+    108,
+    109,
+    110,
+    111,
+    113,
+    114,
+    115,
+    119,
+    121,
+    122,
+    123,
+    124,
+    125,
+    126,
+    127,
+    128,
+    129,
+    130,
+    131,
+    133,
+    134,
+    135,
+    138,
+    139,
+    151,
+    152,
+    153,
+    154,
+    155
+   ],
+   "duration_s": 5.3280000000000005e-06,
+   "shots": 0,
+   "counts": null
+  },
+  {
+   "label": "deferred_n100_X@095b",
+   "meta": {
+    "final_register": "fin",
+    "layout_group": "n100",
+    "kind": "ghz",
+    "n": 100,
+    "protocol": "deferred",
+    "basis": "X",
+    "reuse": "reset",
+    "ladder": "centre",
+    "window": [
+     56,
+     43,
+     42,
+     41,
+     36,
+     21,
+     22,
+     23,
+     16,
+     3,
+     4,
+     5,
+     6,
+     7,
+     17,
+     27,
+     26,
+     25,
+     37,
+     45,
+     46,
+     47,
+     57,
+     67,
+     66,
+     65,
+     77,
+     85,
+     86,
+     87,
+     97,
+     107,
+     108,
+     109,
+     110,
+     111,
+     98,
+     91,
+     90,
+     89,
+     78,
+     69,
+     70,
+     71,
+     58,
+     51,
+     50,
+     49,
+     38,
+     29,
+     30,
+     31,
+     18,
+     11,
+     12,
+     13,
+     14,
+     15,
+     19,
+     35,
+     34,
+     33,
+     39,
+     53,
+     54,
+     55,
+     59,
+     75,
+     74,
+     73,
+     79,
+     93,
+     94,
+     95,
+     99,
+     115,
+     114,
+     113,
+     119,
+     133,
+     134,
+     135,
+     139,
+     155,
+     154,
+     153,
+     152,
+     151,
+     138,
+     131,
+     130,
+     129,
+     128,
+     127,
+     126,
+     125,
+     124,
+     123,
+     122,
+     121
+    ],
+    "window_start": 6,
+    "n_mid": 49,
+    "plan": {
+     "n": 100,
+     "protocol": "deferred",
+     "reuse": "reset",
+     "ladder": null,
+     "n_cx": 148,
+     "depth_cx": 3,
+     "n_mid": 49,
+     "n_if_test": 0,
+     "max_cond_bits": 0,
+     "layers": [
+      "1q",
+      "2q",
+      "2q",
+      "meas",
+      "reset",
+      "2q"
+     ]
+    },
+    "cost_factor": 1.25,
+    "n_2q_logical": 148,
+    "edges_used": [
+     [
+      3,
+      4
+     ],
+     [
+      3,
+      16
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      5,
+      6
+     ],
+     [
+      6,
+      7
+     ],
+     [
+      7,
+      17
+     ],
+     [
+      11,
+      12
+     ],
+     [
+      11,
+      18
+     ],
+     [
+      12,
+      13
+     ],
+     [
+      13,
+      14
+     ],
+     [
+      14,
+      15
+     ],
+     [
+      15,
+      19
+     ],
+     [
+      16,
+      23
+     ],
+     [
+      17,
+      27
+     ],
+     [
+      18,
+      31
+     ],
+     [
+      19,
+      35
+     ],
+     [
+      21,
+      22
+     ],
+     [
+      21,
+      36
+     ],
+     [
+      22,
+      23
+     ],
+     [
+      25,
+      26
+     ],
+     [
+      25,
+      37
+     ],
+     [
+      26,
+      27
+     ],
+     [
+      29,
+      30
+     ],
+     [
+      29,
+      38
+     ],
+     [
+      30,
+      31
+     ],
+     [
+      33,
+      34
+     ],
+     [
+      33,
+      39
+     ],
+     [
+      34,
+      35
+     ],
+     [
+      36,
+      41
+     ],
+     [
+      37,
+      45
+     ],
+     [
+      38,
+      49
+     ],
+     [
+      39,
+      53
+     ],
+     [
+      41,
+      42
+     ],
+     [
+      42,
+      43
+     ],
+     [
+      43,
+      56
+     ],
+     [
+      45,
+      46
+     ],
+     [
+      46,
+      47
+     ],
+     [
+      47,
+      57
+     ],
+     [
+      49,
+      50
+     ],
+     [
+      50,
+      51
+     ],
+     [
+      51,
+      58
+     ],
+     [
+      53,
+      54
+     ],
+     [
+      54,
+      55
+     ],
+     [
+      55,
+      59
+     ],
+     [
+      57,
+      67
+     ],
+     [
+      58,
+      71
+     ],
+     [
+      59,
+      75
+     ],
+     [
+      65,
+      66
+     ],
+     [
+      65,
+      77
+     ],
+     [
+      66,
+      67
+     ],
+     [
+      69,
+      70
+     ],
+     [
+      69,
+      78
+     ],
+     [
+      70,
+      71
+     ],
+     [
+      73,
+      74
+     ],
+     [
+      73,
+      79
+     ],
+     [
+      74,
+      75
+     ],
+     [
+      77,
+      85
+     ],
+     [
+      78,
+      89
+     ],
+     [
+      79,
+      93
+     ],
+     [
+      85,
+      86
+     ],
+     [
+      86,
+      87
+     ],
+     [
+      87,
+      97
+     ],
+     [
+      89,
+      90
+     ],
+     [
+      90,
+      91
+     ],
+     [
+      91,
+      98
+     ],
+     [
+      93,
+      94
+     ],
+     [
+      94,
+      95
+     ],
+     [
+      95,
+      99
+     ],
+     [
+      97,
+      107
+     ],
+     [
+      98,
+      111
+     ],
+     [
+      99,
+      115
+     ],
+     [
+      107,
+      108
+     ],
+     [
+      108,
+      109
+     ],
+     [
+      109,
+      110
+     ],
+     [
+      110,
+      111
+     ],
+     [
+      113,
+      114
+     ],
+     [
+      113,
+      119
+     ],
+     [
+      114,
+      115
+     ],
+     [
+      119,
+      133
+     ],
+     [
+      121,
+      122
+     ],
+     [
+      122,
+      123
+     ],
+     [
+      123,
+      124
+     ],
+     [
+      124,
+      125
+     ],
+     [
+      125,
+      126
+     ],
+     [
+      126,
+      127
+     ],
+     [
+      127,
+      128
+     ],
+     [
+      128,
+      129
+     ],
+     [
+      129,
+      130
+     ],
+     [
+      130,
+      131
+     ],
+     [
+      131,
+      138
+     ],
+     [
+      133,
+      134
+     ],
+     [
+      134,
+      135
+     ],
+     [
+      135,
+      139
+     ],
+     [
+      138,
+      151
+     ],
+     [
+      139,
+      155
+     ],
+     [
+      151,
+      152
+     ],
+     [
+      152,
+      153
+     ],
+     [
+      153,
+      154
+     ],
+     [
+      154,
+      155
+     ]
+    ]
+   },
+   "exact": {
+    "zz_each": 1.0,
+    "x_all": 1.0,
+    "p_z": 1.0,
+    "F": 1.0,
+    "F_TG": 1.0,
+    "F_pop": 1.0
+   },
+   "ops": {
+    "rz": 696,
+    "sx": 348,
+    "cz": 148,
+    "measure": 149,
+    "reset": 49,
+    "barrier": 1
+   },
+   "n_2q": 148,
+   "depth_2q": 3,
+   "swaps": 0,
+   "physical_qubits": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    21,
+    22,
+    23,
+    25,
+    26,
+    27,
+    29,
+    30,
+    31,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    41,
+    42,
+    43,
+    45,
+    46,
+    47,
+    49,
+    50,
+    51,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    65,
+    66,
+    67,
+    69,
+    70,
+    71,
+    73,
+    74,
+    75,
+    77,
+    78,
+    79,
+    85,
+    86,
+    87,
+    89,
+    90,
+    91,
+    93,
+    94,
+    95,
+    97,
+    98,
+    99,
+    107,
+    108,
+    109,
+    110,
+    111,
+    113,
+    114,
+    115,
+    119,
+    121,
+    122,
+    123,
+    124,
+    125,
+    126,
+    127,
+    128,
+    129,
+    130,
+    131,
+    133,
+    134,
+    135,
+    138,
+    139,
+    151,
+    152,
+    153,
+    154,
+    155
+   ],
+   "duration_s": 5.3280000000000005e-06,
+   "shots": 0,
+   "counts": null
+  }
+ ],
+ "job_id": "db3l194vf2bc73ctclpg",
+ "labels": [
+  "unitary_n008_Z@92ac",
+  "unitary_n008_X@92ac",
+  "dynamic_n008_Z@92ac",
+  "dynamic_n008_X@92ac",
+  "deferred_n008_Z@92ac",
+  "deferred_n008_X@92ac",
+  "unitary_n016_Z@d7c1",
+  "unitary_n016_X@d7c1",
+  "dynamic_n016_Z@d7c1",
+  "dynamic_n016_X@d7c1",
+  "deferred_n016_Z@d7c1",
+  "deferred_n016_X@d7c1",
+  "unitary_n032_Z@76df",
+  "unitary_n032_X@76df",
+  "dynamic_n032_Z@76df",
+  "dynamic_n032_X@76df",
+  "deferred_n032_Z@76df",
+  "deferred_n032_X@76df",
+  "unitary_n064_Z@f23a",
+  "unitary_n064_X@f23a",
+  "dynamic_n064_Z@f23a",
+  "dynamic_n064_X@f23a",
+  "deferred_n064_Z@f23a",
+  "deferred_n064_X@f23a",
+  "unitary_n100_Z@095b",
+  "unitary_n100_X@095b",
+  "dynamic_n100_Z@095b",
+  "dynamic_n100_X@095b",
+  "deferred_n100_Z@095b",
+  "deferred_n100_X@095b"
+ ]
+}

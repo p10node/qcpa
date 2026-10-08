@@ -1,0 +1,60 @@
+[exp41-multiround-qec] opt level 3 → 1: keeps the chosen line (VF2Layout at 2/3 re-places the circuits)
+[exp41-multiround-qec] line of 25 qubits (outlier level 0): [71, 70, 69, 78, 89, 90, 91, 98, 111, 110, 109, 118, 129, 128, 127, 126, 125, 124, 123, 136, 143, 144, 145, 146, 147]
+[exp41-multiround-qec] idle delays {'MR': 786, 'M': 390} (dt = 4.00 ns); 29 circuits
+[exp41-multiround-qec] fake rehearsal: noise model pruned to the 25 line qubits, T2 ≤ 2 T1, method matrix_product_state
+[A] converter check: all records match = True (29 circuits)
+[exp41-multiround-qec] opt level 3 → 1: keeps the chosen line (VF2Layout at 2/3 re-places the circuits)
+[exp41-multiround-qec] line of 49 qubits (outlier level 1): [82, 81, 76, 61, 62, 63, 56, 43, 42, 41, 36, 21, 22, 23, 16, 3, 4, 5, 6, 7, 17, 27, 26, 25, 37, 45, 46, 47, 48, 49, 38, 29, 30, 31, 18, 11, 12, 13, 14, 15, 19, 35, 34, 33, 39, 53, 54, 55, 59]
+[exp41-multiround-qec] idle delays {'MR': 786, 'M': 390} (dt = 4.00 ns); 54 circuits
+
+label                            MWPM-cal  MWPM-uni   p_uni  majority    greedy stim MWPM      z   det/round (first, mid, last)
+pas_d03_r01_zero       1.00e-03 [2.6e-03]  5.00e-04  0.0024  5.00e-04  3.75e-03  6.80e-04    0.8 0.008 0.020 0.020
+pas_d03_r02_zero       5.00e-04 [1.8e-03]  7.50e-04  0.0022  7.50e-04  4.75e-03  8.50e-04   -0.8 0.007 0.015 0.022
+pas_d03_r04_zero       7.50e-04 [2.2e-03]  5.00e-04  0.0019  5.00e-04  8.25e-03  7.90e-04   -0.1 0.007 0.016 0.017
+pas_d03_r08_zero       7.50e-04 [2.2e-03]  1.00e-03  0.0020  7.50e-04  1.80e-02  1.72e-03   -1.5 0.008 0.016 0.021
+pas_d05_r01_zero       0.00e+00 [9.6e-04]  0.00e+00  0.0022  0.00e+00  2.25e-03  2.00e-05   -0.3 0.007 0.020 0.020
+pas_d05_r02_zero       5.00e-04 [1.8e-03]  5.00e-04  0.0018  5.00e-04  4.00e-03  3.00e-05    5.4 0.006 0.013 0.018
+pas_d05_r04_zero       0.00e+00 [9.6e-04]  0.00e+00  0.0018  0.00e+00  8.75e-03  3.00e-05   -0.3 0.007 0.013 0.018
+pas_d05_r08_zero       0.00e+00 [9.6e-04]  0.00e+00  0.0017  0.00e+00  2.03e-02  2.00e-05   -0.3 0.007 0.012 0.019
+pas_d07_r01_zero       0.00e+00 [9.6e-04]  0.00e+00  0.0021  0.00e+00  2.00e-03  0.00e+00   -0.1 0.007 0.019 0.019
+pas_d07_r02_zero       0.00e+00 [9.6e-04]  0.00e+00  0.0020  0.00e+00  4.75e-03  0.00e+00   -0.1 0.007 0.014 0.019
+pas_d07_r04_zero       0.00e+00 [9.6e-04]  0.00e+00  0.0020  0.00e+00  8.25e-03  0.00e+00   -0.1 0.007 0.015 0.021
+pas_d07_r08_zero       0.00e+00 [9.6e-04]  0.00e+00  0.0019  0.00e+00  1.92e-02  0.00e+00   -0.1 0.007 0.015 0.020
+pas_d09_r01_zero       0.00e+00 [9.6e-04]  0.00e+00  0.0023  0.00e+00  2.50e-03  0.00e+00   -0.1 0.008 0.020 0.020
+pas_d09_r02_zero       0.00e+00 [9.6e-04]  0.00e+00  0.0020  0.00e+00  4.25e-03  0.00e+00   -0.1 0.007 0.014 0.020
+pas_d09_r04_zero       0.00e+00 [9.6e-04]  0.00e+00  0.0019  0.00e+00  1.25e-02  0.00e+00   -0.1 0.006 0.014 0.020
+pas_d09_r08_zero       0.00e+00 [9.6e-04]  0.00e+00  0.0018  0.00e+00  2.32e-02  0.00e+00   -0.1 0.006 0.013 0.020
+pas_d11_r01_zero       0.00e+00 [9.6e-04]  0.00e+00  0.0028  0.00e+00  3.50e-03  0.00e+00   -0.1 0.010 0.024 0.024
+pas_d11_r02_zero       0.00e+00 [9.6e-04]  0.00e+00  0.0028  0.00e+00  6.00e-03  0.00e+00   -0.1 0.010 0.020 0.026
+pas_d11_r04_zero       0.00e+00 [9.6e-04]  0.00e+00  0.0025  0.00e+00  1.00e-02  0.00e+00   -0.1 0.009 0.020 0.023
+pas_d11_r08_zero       0.00e+00 [9.6e-04]  0.00e+00  0.0025  0.00e+00  1.92e-02  0.00e+00   -0.1 0.010 0.020 0.027
+pas_d13_r01_zero       0.00e+00 [9.6e-04]  0.00e+00  0.0028  0.00e+00  3.50e-03  0.00e+00   -0.1 0.009 0.025 0.025
+pas_d13_r02_zero       0.00e+00 [9.6e-04]  0.00e+00  0.0028  0.00e+00  7.00e-03  0.00e+00   -0.1 0.010 0.021 0.026
+pas_d13_r04_zero       0.00e+00 [9.6e-04]  0.00e+00  0.0026  0.00e+00  1.23e-02  0.00e+00   -0.1 0.011 0.020 0.026
+pas_d13_r08_zero       0.00e+00 [9.6e-04]  0.00e+00  0.0026  0.00e+00  2.78e-02  0.00e+00   -0.1 0.010 0.020 0.027
+pas_d03_r04_one        1.90e-02 [2.4e-02]  2.78e-02  0.0080  4.62e-02  2.45e-02  1.99e-02   -0.4 0.009 0.062 0.090
+pas_d07_r04_one        2.50e-04 [1.4e-03]  1.25e-03  0.0076  6.50e-03  1.98e-02  4.10e-04   -0.5 0.008 0.064 0.081
+pas_d13_r04_one        0.00e+00 [9.6e-04]  0.00e+00  0.0077  5.00e-04  2.72e-02  1.00e-05   -0.2 0.011 0.063 0.083
+act_d03_r04_zero       7.50e-04 [2.2e-03]  5.00e-04  0.0019  7.50e-04  7.25e-03  1.05e-03   -0.6 0.006 0.015 0.017  active direct 7.25e-03
+act_d03_r04_one        2.17e-02 [2.7e-02]  2.40e-02  0.0082  3.90e-02  2.57e-02  1.98e-02    0.9 0.008 0.062 0.094  active direct 2.57e-02
+- zero_mwpm_calib: ε/round d=3: 1.99e-04, d=5: 3.34e-05, d=7: < 3.2e-05, d=9: < 3.2e-05, d=11: < 3.2e-05, d=13: < 3.2e-05; Λ = 8 [2.97, 45.3] (below threshold (Λ > 1 at 95 %))
+- zero_mwpm_uniform: ε/round d=3: 1.83e-04, d=5: 3.34e-05, d=7: < 3.2e-05, d=9: < 3.2e-05, d=11: < 3.2e-05, d=13: < 3.2e-05; Λ = 7.58 [2.79, 42.3] (below threshold (Λ > 1 at 95 %))
+- zero_majority: ε/round d=3: 1.66e-04, d=5: 3.34e-05, d=7: < 3.2e-05, d=9: < 3.2e-05, d=11: < 3.2e-05, d=13: < 3.2e-05; Λ = 7.03 [2.63, 39.5] (below threshold (Λ > 1 at 95 %))
+- one_mwpm_calib: ε/round d=3: 4.85e-03, d=7: 6.29e-05, d=13: < 1.2e-04; Λ = 8.76 [4.2, 36.7] (below threshold (Λ > 1 at 95 %))
+- one_mwpm_uniform: ε/round d=3: 7.06e-03, d=7: 3.12e-04, d=13: < 1.2e-04; Λ = 4.81 [3.3, 8] (below threshold (Λ > 1 at 95 %))
+- one_majority: ε/round d=3: 1.20e-02, d=7: 1.63e-03, d=13: 1.26e-04; Λ = 2.65 [2.26, 3.17] (below threshold (Λ > 1 at 95 %))
+- act_d03_r04_zero: direct 7.250e-03 vs twin greedy 8.250e-03 (Δ -1.00e-03 [-5.0e-03, +2.9e-03])
+- act_d03_r04_one: direct 2.575e-02 vs twin greedy 2.450e-02 (Δ +1.25e-03 [-5.7e-03, +8.2e-03])
+bad qubits [{'qubit': 69, 'role': 'data', 'rate_pas_zero': 0.030625000000000003, 'role_median': 0.014046875}, {'qubit': 78, 'role': 'ancilla', 'rate_pas_zero': 0.045578125, 'role_median': 0.012472656249999999}]; checks {'active_direct_equals_greedy_on_undone_record': True, 'line_respected': True, 'records_match_stim_measurement_count': True}; uniform p joint {'zero': 0.00227, 'one': 0.00767}
+[run] wrote results/results.json in 188.2 s
+[C] zero_mwpm_calib: ε/round d=3: 2.70e-04, d=5: 6.66e-06, d=7: 1.00e-14, d=9: 1.00e-14, d=11: 1.00e-14, d=13: 1.00e-14; Λ = 42.98 [24.35, 84.33]
+[C] zero_majority: ε/round d=3: 5.20e-04, d=5: 5.30e-05, d=7: 8.70e-06, d=9: 1.33e-06, d=11: 6.64e-07, d=13: 1.00e-14; Λ = 8.50 [7.30, 10.19]
+[C] zero_greedy_lut: ε/round d=3: 3.17e-03, d=5: 3.06e-03, d=7: 3.33e-03, d=9: 3.67e-03, d=11: 4.14e-03, d=13: 4.85e-03; Λ = 0.91 [0.91, 0.92]
+[C] one_mwpm_calib: ε/round d=3: 5.03e-03, d=7: 1.02e-04, d=13: 2.49e-06; Λ = 6.82 [5.95, 7.94]
+[C] one_majority: ε/round d=3: 1.16e-02, d=7: 1.36e-03, d=13: 4.99e-05; Λ = 2.94 [2.83, 3.06]
+[C] one_greedy_lut: ε/round d=3: 6.98e-03, d=7: 4.62e-03, d=13: 6.56e-03; Λ = 1.00 [1.00, 1.01]
+[C] uniform p = 0.002: Λ = 43.63 [17.19, 173.18]
+[C] uniform p = 0.005: Λ = 16.42 [13.18, 21.25]
+[C] uniform p = 0.01: Λ = 7.82 [7.30, 8.50]
+[C] uniform p = 0.02: Λ = 3.75 [3.69, 3.84]
+run.py wall 191 s

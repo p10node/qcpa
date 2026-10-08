@@ -1,0 +1,482 @@
+[exp44-analysis] record ibm_fez db3ll2svf2bc73ctdesg, 2026-10-08T13:50:48.655089+00:00, QPU 62.0 s
+[prep] 16o_eq: 75000 shots, right sector 0.0631, flag 0.2083, LUCJ(submitted) 215.3 mHa p_HF 0.9952 (20 s)
+    device           rs 0.0631 HF|rs 0.156 W_det 0.9390 W_topK 0.9943 top100 36
+    device_clean     rs 0.0669 HF|rs 0.166 W_det 0.9365 W_topK 0.9936 top100 33
+    device_flagged   rs 0.0487 HF|rs 0.107 W_det 0.9158 W_topK 0.9915 top100 16
+    uniform          rs 0.0041 HF|rs 0.000 W_det 0.0000 W_topK 0.0011 top100 0
+    uniform_nmatched rs 0.0626 HF|rs 0.000 W_det 0.0000 W_topK 0.9001 top100 0
+    uniform_sector   rs 1.0000 HF|rs 0.000 W_det 0.0002 W_topK 0.0026 top100 0
+    exc_matched      rs 0.0629 HF|rs 0.159 W_det 0.9027 W_topK 0.9864 top100 16
+    hf_flip          rs 0.0316 HF|rs 0.000 W_det 0.0017 W_topK 0.9943 top100 3
+    hf_flip_flat     rs 0.0173 HF|rs 0.000 W_det 0.0010 W_topK 0.9873 top100 1
+    cisd             rs 1.0000 HF|rs 0.922 W_det 0.9918 W_topK 0.9961 top100 99
+    fci_oracle       rs 1.0000 HF|rs 0.894 W_det 0.9949 W_topK 0.9987 top100 100
+    lucj_ideal       rs 1.0000 HF|rs 0.995 W_det 0.9225 W_topK 0.9517 top100 17
+    hf_flip_load     rs 0.0182 HF|rs 0.001 W_det 0.8957 W_topK 0.9863 top100 1
+    hf_flip_ccsd     rs 0.0283 HF|rs 0.000 W_det 0.9033 W_topK 0.9944 top100 5
+    hf_mix           rs 0.0411 HF|rs 0.237 W_det 0.9107 W_topK 0.9951 top100 7
+    hf_mix_ccsd      rs 0.0379 HF|rs 0.259 W_det 0.8973 W_topK 0.9939 top100 6
+[prep] 16o_str: 75000 shots, right sector 0.0650, flag 0.2013, LUCJ(submitted) 324.4 mHa p_HF 0.9832 (17 s)
+    device           rs 0.0650 HF|rs 0.143 W_det 0.9015 W_topK 0.9925 top100 27
+    device_clean     rs 0.0688 HF|rs 0.151 W_det 0.8990 W_topK 0.9924 top100 24
+    device_flagged   rs 0.0498 HF|rs 0.101 W_det 0.7628 W_topK 0.9861 top100 11
+    uniform          rs 0.0045 HF|rs 0.000 W_det 0.0000 W_topK 0.0004 top100 0
+    uniform_nmatched rs 0.0653 HF|rs 0.000 W_det 0.0000 W_topK 0.0003 top100 0
+    uniform_sector   rs 1.0000 HF|rs 0.000 W_det 0.0002 W_topK 0.0059 top100 0
+    exc_matched      rs 0.0659 HF|rs 0.138 W_det 0.7675 W_topK 0.9645 top100 11
+    hf_flip          rs 0.0333 HF|rs 0.000 W_det 0.0085 W_topK 0.9929 top100 8
+    hf_flip_flat     rs 0.0177 HF|rs 0.000 W_det 0.0006 W_topK 0.9625 top100 0
+    cisd             rs 1.0000 HF|rs 0.857 W_det 0.9660 W_topK 0.9868 top100 86
+    fci_oracle       rs 1.0000 HF|rs 0.752 W_det 0.9913 W_topK 0.9981 top100 100
+    lucj_ideal       rs 1.0000 HF|rs 0.983 W_det 0.8123 W_topK 0.8474 top100 16
+    hf_flip_load     rs 0.0153 HF|rs 0.003 W_det 0.7551 W_topK 0.9579 top100 4
+    hf_flip_ccsd     rs 0.0273 HF|rs 0.001 W_det 0.7682 W_topK 0.9921 top100 5
+    hf_mix           rs 0.0426 HF|rs 0.218 W_det 0.7667 W_topK 0.9921 top100 4
+    hf_mix_ccsd      rs 0.0349 HF|rs 0.263 W_det 0.7539 W_topK 0.9921 top100 2
+[prep] 10o_eq: 75000 shots, right sector 0.2247, flag 0.1230, LUCJ(submitted) 92.5 mHa p_HF 0.9974 (2 s)
+    device           rs 0.2247 HF|rs 0.443 W_det 0.9913 W_topK 0.9983 top100 54
+    device_clean     rs 0.2299 HF|rs 0.453 W_det 0.9886 W_topK 0.9983 top100 52
+    device_flagged   rs 0.1877 HF|rs 0.360 W_det 0.9783 W_topK 0.9976 top100 27
+    uniform          rs 0.0594 HF|rs 0.000 W_det 0.0004 W_topK 0.9746 top100 3
+    uniform_nmatched rs 0.2281 HF|rs 0.000 W_det 0.9475 W_topK 0.9337 top100 17
+    uniform_sector   rs 1.0000 HF|rs 0.000 W_det 0.9847 W_topK 0.0174 top100 70
+    exc_matched      rs 0.2261 HF|rs 0.441 W_det 0.9834 W_topK 0.9964 top100 59
+    hf_flip          rs 0.0902 HF|rs 0.052 W_det 0.9963 W_topK 0.9979 top100 71
+    hf_flip_flat     rs 0.0900 HF|rs 0.057 W_det 0.9969 W_topK 0.9900 top100 87
+    cisd             rs 1.0000 HF|rs 0.940 W_det 0.9969 W_topK 0.9988 top100 82
+    fci_oracle       rs 1.0000 HF|rs 0.930 W_det 0.9992 W_topK 0.9997 top100 98
+    lucj_ideal       rs 1.0000 HF|rs 0.997 W_det 0.9643 W_topK 0.9826 top100 11
+    hf_flip_load     rs 0.0909 HF|rs 0.054 W_det 0.9967 W_topK 0.9973 top100 83
+    hf_flip_ccsd     rs 0.0911 HF|rs 0.056 W_det 0.9951 W_topK 0.9977 top100 81
+    hf_mix           rs 0.1767 HF|rs 0.581 W_det 0.9952 W_topK 0.9983 top100 74
+    hf_mix_ccsd      rs 0.1774 HF|rs 0.576 W_det 0.9968 W_topK 0.9979 top100 75
+[sci] 16o_eq: 0.002: 36481 -> 8.76 mHa (0.6 s), 0.0015: 70756 -> 4.78 mHa (0.9 s), 0.001: 156816 -> 2.75 mHa (1.5 s)
+[sci] 16o_str: 0.002: 82944 -> 9.43 mHa (1.2 s), 0.0015: 122500 -> 6.74 mHa (2.3 s), 0.001: 284089 -> 3.81 mHa (3.1 s)
+[sci] 10o_eq: 0.003: 2401 -> 2.12 mHa (0.0 s), 0.002: 3249 -> 1.65 mHa (0.0 s), 0.001: 8100 -> 0.36 mHa (0.0 s)
+[pool] 842 tasks, 696 cached, 146 to run on 5 workers
+[pool] 10/146 done (33 s); last 16o_eq|disjoint|hf_mix_ccsd|K400|n15000|it5|r2: 14.47 mHa dim 160000
+[pool] 20/146 done (92 s); last 16o_eq|full|hf_mix_ccsd|K400|n75000|it5|r4: 15.08 mHa dim 160000
+[pool] 30/146 done (126 s); last 16o_str|disjoint|hf_mix_ccsd|K400|n15000|it5|r4: 25.2 mHa dim 160000
+[pool] 40/146 done (182 s); last 16o_eq|ktrace|hf_flip_ccsd|K200|n75000|it5|r0: 25.74 mHa dim 40000
+[pool] 50/146 done (211 s); last 16o_str|ktrace|hf_mix|K200|n75000|it5|r0: 37.12 mHa dim 40000
+[pool] 60/146 done (237 s); last 16o_str|ktrace|hf_mix_ccsd|K200|n75000|it5|r2: 47.93 mHa dim 40000
+[pool] 70/146 done (262 s); last 16o_str|ktrace|hf_flip_ccsd|K100|n75000|it5|r1: 91.41 mHa dim 10000
+[pool] 80/146 done (278 s); last 16o_str|ktrace|hf_mix|K100|n75000|it5|r2: 67.35 mHa dim 10000
+[pool] 90/146 done (284 s); last 10o_eq|disjoint|hf_mix|K60|n7500|it5|r1: 5.03 mHa dim 3600
+[pool] 100/146 done (285 s); last 10o_eq|disjoint|hf_mix|K60|n7500|it5|r9: 4.79 mHa dim 3600
+[pool] 110/146 done (288 s); last 10o_eq|disjoint|hf_mix_ccsd|K60|n7500|it5|r8: 5.74 mHa dim 3600
+[pool] 120/146 done (296 s); last 10o_eq|full|hf_mix_ccsd|K60|n75000|it5|r3: 3.58 mHa dim 3600
+[pool] 130/146 done (303 s); last 10o_eq|full|hf_mix_ccsd|K60|n75000|it5|r7: 3.51 mHa dim 3600
+[pool] 140/146 done (309 s); last 10o_eq|ktrace|hf_mix_ccsd|K30|n75000|it5|r2: 10.59 mHa dim 900
+[pool] 146/146 done (311 s); last 10o_eq|ktrace|hf_mix_ccsd|K30|n75000|it5|r4: 8.61 mHa dim 900
+[eqdim] 16o_eq: K matched to {'cisd': 117, 'fci_oracle': 285}
+[eqdim] 16o_str: K matched to {'cisd': 109, 'fci_oracle': 396}
+[eqdim] 10o_eq: K matched to {'cisd': 40}
+[pool] 270 tasks, 180 cached, 90 to run on 5 workers
+[pool] 10/90 done (68 s); last 16o_str|eqdim_fci_oracle|hf_mix_ccsd|K396|n75000|it5|r2: 21.68 mHa dim 156816
+[pool] 20/90 done (117 s); last 16o_eq|eqdim_fci_oracle|hf_mix_ccsd|K285|n75000|it5|r1: 21.44 mHa dim 81225
+[pool] 30/90 done (151 s); last 16o_eq|eqdim_fci_oracle|hf_flip_ccsd|K285|n75000|it5|r4: 17.18 mHa dim 81225
+[pool] 40/90 done (176 s); last 16o_eq|eqdim_cisd|hf_flip_ccsd|K117|n75000|it5|r3: 42.67 mHa dim 13689
+[pool] 50/90 done (196 s); last 16o_str|eqdim_cisd|hf_mix|K109|n75000|it5|r2: 67.86 mHa dim 11881
+[pool] 60/90 done (212 s); last 16o_str|eqdim_cisd|hf_mix_ccsd|K109|n75000|it5|r3: 73.63 mHa dim 11881
+[pool] 70/90 done (217 s); last 10o_eq|eqdim_cisd|hf_flip_ccsd|K40|n75000|it5|r3: 7.93 mHa dim 1600
+[pool] 80/90 done (222 s); last 10o_eq|eqdim_cisd|hf_mix|K40|n75000|it5|r6: 5.3 mHa dim 1600
+[pool] 90/90 done (229 s); last 10o_eq|eqdim_cisd|hf_mix_ccsd|K40|n75000|it5|r9: 6.42 mHa dim 1600
+[exp44-analysis] wrote /Users/pierreneter/WD/workplace--pierreneter/oss/qcpa/experiments/44-sqd-chemistry-lucj/results/hardware/analysis_db3ll2svf2bc73ctdesg.json (594 s)
+== 16o_eq (N2_16o_eq_r1_ab0-4-8-12)  reproduce: {'K': 400, 'seed': 444, 'energy_offline': -109.08790508716407, 'energy_record': -109.08790508716407, 'abs_diff_ha': 0.0}
+   disjoint|cisd|K400                         n= 15000 err   18.19 [  17.16,   19.23] min-max 17.13-19.06 dim 8697.2 it 2.0 W 0.9943350407075883
+   disjoint|device|K400                       n= 15000 err   12.92 [  11.31,   14.53] min-max 10.98-14.59 dim 160000.0 it 5.0 W 0.9957859659242955
+   disjoint|device_clean|K400                 n= 15000 err   13.00 [   9.56,   16.45] min-max 11.49-14.22 dim 160000.0 it 5.0 W 0.9957176543502789
+   disjoint|device_flagged|K400               n= 15000 err   15.24 [    nan,     nan] min-max 15.24-15.24 dim 160000.0 it 5.0 W 0.9946500945101164
+   disjoint|exc_matched|K400                  n= 15000 err   24.00 [  22.09,   25.92] min-max 21.63-25.64 dim 160000.0 it 5.0 W 0.9894686567213284
+   disjoint|fci_oracle|K400                   n= 15000 err   12.18 [  11.72,   12.63] min-max 11.86-12.76 dim 22111.8 it 2.0 W 0.9964630681844107
+   disjoint|hf_flip|K400                      n= 15000 err   13.42 [   9.62,   17.21] min-max 10.34-18.47 dim 160000.0 it 4.4 W 0.9956843578055281
+   disjoint|hf_flip_ccsd|K400                 n= 15000 err   14.56 [  13.21,   15.92] min-max 13.44-15.85 dim 160000.0 it 5.0 W 0.9952900467164092
+   disjoint|hf_flip_flat|K400                 n= 15000 err   20.44 [  16.23,   24.65] min-max 15.46-24.31 dim 160000.0 it 5.0 W 0.9923054527251679
+   disjoint|hf_flip_load|K400                 n= 15000 err   21.41 [  16.31,   26.52] min-max 16.07-26.95 dim 160000.0 it 5.0 W 0.9918273158036313
+   disjoint|hf_mix|K400                       n= 15000 err   14.83 [  13.47,   16.19] min-max 13.41-16.26 dim 160000.0 it 5.0 W 0.9951148328672843
+   disjoint|hf_mix_ccsd|K400                  n= 15000 err   15.16 [  12.89,   17.43] min-max 13.67-18.23 dim 160000.0 it 5.0 W 0.9951148205506026
+   disjoint|uniform|K400                      n= 15000 err   19.85 [  16.98,   22.71] min-max 18.35-23.92 dim 160000.0 it 5.0 W 0.9925451055588208
+   disjoint|uniform_nmatched|K400             n= 15000 err   24.19 [  19.86,   28.53] min-max 20.82-29.80 dim 160000.0 it 5.0 W 0.9913607226250702
+   disjoint|uniform_sector|K400               n= 15000 err  923.53 [ 836.57, 1010.49] min-max 824.49-1020.15 dim 160000.0 it 5.0 W 0.014200226104298797
+   eqdim_cisd|device|K117                     n= 75000 err   30.87 [  27.68,   34.05] min-max 27.13-34.33 dim 13689.0 it 3.4 W 0.9885521996872434
+   eqdim_cisd|exc_matched|K117                n= 75000 err   41.10 [  37.70,   44.49] min-max 36.62-43.39 dim 13689.0 it 3.4 W 0.9823999962092944
+   eqdim_cisd|hf_flip|K117                    n= 75000 err   37.02 [  28.60,   45.44] min-max 31.23-48.03 dim 13689.0 it 3.6 W 0.9867981698863009
+   eqdim_cisd|hf_flip_ccsd|K117               n= 75000 err   41.61 [  33.40,   49.82] min-max 33.16-50.29 dim 13689.0 it 3.2 W 0.9851931441910449
+   eqdim_cisd|hf_flip_flat|K117               n= 75000 err   42.15 [  40.66,   43.64] min-max 40.53-43.78 dim 13689.0 it 3.6 W 0.981249503523195
+   eqdim_cisd|hf_mix|K117                     n= 75000 err   41.67 [  33.65,   49.69] min-max 34.87-51.46 dim 13689.0 it 3.0 W 0.9846747792856135
+   eqdim_cisd|hf_mix_ccsd|K117                n= 75000 err   40.33 [  25.06,   55.60] min-max 28.96-61.01 dim 13689.0 it 3.0 W 0.9857502938885894
+   eqdim_cisd|uniform|K117                    n= 75000 err   59.60 [  15.95,  103.25] min-max 39.08-122.12 dim 13689.0 it 5.0 W 0.9729461324560458
+   eqdim_cisd|uniform_nmatched|K117           n= 75000 err   78.30 [  49.13,  107.47] min-max 57.33-114.29 dim 13689.0 it 5.0 W 0.9664976182908657
+   eqdim_fci_oracle|device|K285               n= 75000 err   17.56 [  16.22,   18.89] min-max 16.49-19.06 dim 81225.0 it 5.0 W 0.9942790882261493
+   eqdim_fci_oracle|exc_matched|K285          n= 75000 err   30.19 [  24.16,   36.22] min-max 24.26-35.94 dim 81225.0 it 4.8 W 0.9873625487957399
+   eqdim_fci_oracle|hf_flip|K285              n= 75000 err   19.60 [  16.69,   22.50] min-max 17.24-22.66 dim 81225.0 it 4.4 W 0.9934765967710533
+   eqdim_fci_oracle|hf_flip_ccsd|K285         n= 75000 err   19.24 [  17.48,   21.01] min-max 17.18-20.70 dim 81225.0 it 4.6 W 0.9936290429872445
+   eqdim_fci_oracle|hf_flip_flat|K285         n= 75000 err   32.23 [  29.89,   34.57] min-max 29.85-34.03 dim 81225.0 it 4.6 W 0.9855520212584634
+   eqdim_fci_oracle|hf_mix|K285               n= 75000 err   19.07 [  17.59,   20.55] min-max 18.08-20.82 dim 81225.0 it 4.2 W 0.9937114655822045
+   eqdim_fci_oracle|hf_mix_ccsd|K285          n= 75000 err   20.01 [  17.90,   22.12] min-max 17.61-21.66 dim 81225.0 it 4.2 W 0.993322772594252
+   eqdim_fci_oracle|uniform|K285              n= 75000 err   27.89 [  19.64,   36.13] min-max 21.77-36.43 dim 81225.0 it 5.0 W 0.9888237676669226
+   eqdim_fci_oracle|uniform_nmatched|K285     n= 75000 err   33.27 [  16.16,   50.38] min-max 21.98-56.89 dim 81225.0 it 5.0 W 0.9881009509646399
+   flag|device_clean|K400                     n= 59379 err   13.77 [  12.91,   14.63] min-max 13.12-14.66 dim 160000.0 it 5.0 W 0.995462403031174
+   flag|device_subset|K400                    n= 59379 err   13.48 [  12.02,   14.93] min-max 12.14-14.58 dim 160000.0 it 5.0 W 0.9955858107266581
+   full|cisd|K400                             n= 75000 err   13.14 [  12.59,   13.69] min-max 12.70-13.75 dim 13601.4 it 2.0 W 0.9960900127694797
+   full|device|K400                           n= 75000 err   14.22 [  13.15,   15.28] min-max 12.83-15.03 dim 160000.0 it 5.0 W 0.9952664580080846
+   full|exc_matched|K400                      n= 75000 err   23.84 [  19.81,   27.88] min-max 18.70-27.00 dim 160000.0 it 5.0 W 0.9892390376106249
+   full|fci_oracle|K400                       n= 75000 err    5.10 [   4.81,    5.39] min-max 4.89-5.47 dim 80369.0 it 2.0 W 0.9987401498287628
+   full|hf_flip|K400                          n= 75000 err   14.71 [  11.25,   18.17] min-max 12.10-18.96 dim 160000.0 it 4.8 W 0.9950890533639349
+   full|hf_flip_ccsd|K400                     n= 75000 err   15.15 [  12.14,   18.15] min-max 12.57-18.11 dim 160000.0 it 4.6 W 0.9951848659795427
+   full|hf_flip_flat|K400                     n= 75000 err   21.51 [  16.90,   26.12] min-max 16.91-26.22 dim 160000.0 it 5.0 W 0.9913257038954997
+   full|hf_flip_load|K400                     n= 75000 err   20.28 [  17.13,   23.43] min-max 15.89-22.43 dim 160000.0 it 4.8 W 0.9925035414138577
+   full|hf_mix|K400                           n= 75000 err   14.39 [  10.82,   17.96] min-max 11.38-19.07 dim 160000.0 it 4.8 W 0.9953581356035592
+   full|hf_mix_ccsd|K400                      n= 75000 err   13.88 [  12.13,   15.64] min-max 11.90-15.08 dim 160000.0 it 5.0 W 0.9957299874891898
+   full|lucj_ideal|K400                       n= 75000 err  119.75 [  87.28,  152.21] min-max 107.96-133.80 dim 982.6666666666666 it 2.0 W 0.945947197090546
+   full|uniform|K400                          n= 75000 err   23.06 [  16.17,   29.95] min-max 17.50-31.01 dim 160000.0 it 5.0 W 0.9908836390634683
+   full|uniform_nmatched|K400                 n= 75000 err   27.22 [  23.41,   31.03] min-max 22.45-30.97 dim 160000.0 it 5.0 W 0.9885717419995323
+   full|uniform_sector|K400                   n= 75000 err 1210.60 [ 481.23, 1939.97] min-max 833.22-2252.75 dim 160000.0 it 5.0 W 0.013740299268086568
+   iter10|device|K400|it10                    n= 75000 err   14.21 [  10.57,   17.85] min-max 12.55-15.32 dim 160000.0 it 6.666666666666667 W 0.9953367957070158
+   iter10|uniform|K400|it10                   n= 75000 err   24.30 [  16.55,   32.05] min-max 22.37-27.90 dim 160000.0 it 7.333333333333333 W 0.9905930643016436
+   iter10|uniform_nmatched|K400|it10          n= 75000 err   23.48 [   8.94,   38.03] min-max 16.73-27.19 dim 160000.0 it 9.333333333333334 W 0.9904626164895426
+   ktrace|device|K100                         n= 75000 err   33.99 [  30.96,   37.02] min-max 32.72-35.15 dim 10000.0 it 3.0 W 0.9871415405365663
+   ktrace|device|K200                         n= 75000 err   23.67 [  17.43,   29.92] min-max 20.78-25.37 dim 40000.0 it 4.333333333333333 W 0.9916182136495467
+   ktrace|exc_matched|K100                    n= 75000 err   42.53 [  41.97,   43.09] min-max 42.27-42.66 dim 10000.0 it 3.0 W 0.98108335870332
+   ktrace|exc_matched|K200                    n= 75000 err   36.71 [  32.88,   40.54] min-max 35.20-38.28 dim 40000.0 it 4.333333333333333 W 0.9836667189375943
+   ktrace|hf_flip|K100                        n= 75000 err   43.47 [  18.58,   68.36] min-max 36.68-54.98 dim 10000.0 it 3.0 W 0.9844037248489012
+   ktrace|hf_flip|K200                        n= 75000 err   24.59 [  22.31,   26.87] min-max 24.02-25.65 dim 40000.0 it 3.3333333333333335 W 0.9915122982369556
+   ktrace|hf_flip_ccsd|K100                   n= 75000 err   57.93 [   4.33,  111.53] min-max 34.91-77.69 dim 10000.0 it 3.0 W 0.979724759059675
+   ktrace|hf_flip_ccsd|K200                   n= 75000 err   25.49 [  23.71,   27.27] min-max 24.68-26.04 dim 40000.0 it 3.6666666666666665 W 0.9913346159349263
+   ktrace|hf_flip_flat|K100                   n= 75000 err   42.46 [  40.78,   44.14] min-max 41.73-43.07 dim 10000.0 it 3.3333333333333335 W 0.9812593349000789
+   ktrace|hf_flip_flat|K200                   n= 75000 err   37.22 [  33.66,   40.79] min-max 35.93-38.77 dim 40000.0 it 4.333333333333333 W 0.9836091645238071
+   ktrace|hf_mix|K100                         n= 75000 err   51.83 [  13.83,   89.82] min-max 37.41-67.87 dim 10000.0 it 3.3333333333333335 W 0.9814458009024944
+   ktrace|hf_mix|K200                         n= 75000 err   25.88 [  18.98,   32.78] min-max 23.72-29.01 dim 40000.0 it 3.6666666666666665 W 0.9909655954885089
+   ktrace|hf_mix_ccsd|K100                    n= 75000 err   52.84 [  37.02,   68.66] min-max 45.98-58.56 dim 10000.0 it 3.6666666666666665 W 0.9825480697028448
+   ktrace|hf_mix_ccsd|K200                    n= 75000 err   26.39 [  17.17,   35.61] min-max 22.25-29.42 dim 40000.0 it 3.3333333333333335 W 0.9906831266141224
+   ktrace|uniform|K100                        n= 75000 err   76.64 [  52.36,  100.93] min-max 66.78-86.33 dim 10000.0 it 5.0 W 0.9695609006396758
+   ktrace|uniform|K200                        n= 75000 err   30.70 [  19.52,   41.89] min-max 27.08-35.75 dim 40000.0 it 5.0 W 0.9888810013340912
+   ktrace|uniform_nmatched|K100               n= 75000 err  111.01 [  26.13,  195.90] min-max 82.95-149.06 dim 10000.0 it 5.0 W 0.953657110393704
+   ktrace|uniform_nmatched|K200               n= 75000 err  290.35 [-807.33, 1388.04] min-max 33.66-800.59 dim 40000.0 it 5.0 W 0.6646340874627895
+   ktrace|uniform_sector|K100                 n= 75000 err 1332.98 [-1831.67, 4497.64] min-max 200.58-2712.31 dim 10000.0 it 4.666666666666667 W 0.30784581409653133
+   ktrace|uniform_sector|K200                 n= 75000 err  942.48 [ 881.96, 1003.00] min-max 914.42-958.22 dim 40000.0 it 5.0 W 0.005947281021018914
+   reproduce|device|K400                      n= 75000 err   15.02 [    nan,     nan] min-max 15.02-15.02 dim 160000.0 it 5.0 W 0.9949365521755886
+   disjoint: device - uniform                           {'delta': -6.9255799999999965, 'ci95': [-9.786770759215134, -4.064389240784858], 'welch_df': 6.289366682821544, 'p_perm': 0.007936507936507936, 'separated': True}
+   disjoint: device - uniform_nmatched                  {'delta': -11.274340000000002, 'ci95': [-15.534141623663, -7.014538376337005], 'welch_df': 5.077630854730518, 'p_perm': 0.007936507936507936, 'separated': True}
+   disjoint: device - uniform_sector                    {'delta': -910.6078600000001, 'ci95': [-997.557400296318, -823.6583197036822], 'welch_df': 4.002727618823214, 'p_perm': 0.007936507936507936, 'separated': True}
+   disjoint: device - exc_matched                       {'delta': -11.084840000000003, 'ci95': [-13.172237541806282, -8.997442458193724], 'welch_df': 7.762557594556804, 'p_perm': 0.007936507936507936, 'separated': True}
+   disjoint: device - hf_flip                           {'delta': -0.49608000000000274, 'ci95': [-4.230545402880698, 3.2383854028806924], 'welch_df': 5.387367319370293, 'p_perm': 0.8253968253968254, 'separated': False}
+   disjoint: device - hf_flip_flat                      {'delta': -7.521000000000001, 'ci95': [-11.65487367756252, -3.3871263224374815], 'welch_df': 5.141702171026375, 'p_perm': 0.007936507936507936, 'separated': True}
+   disjoint: device - cisd                              {'delta': -5.274600000000003, 'ci95': [-6.908567392354374, -3.6406326076456326], 'welch_df': 6.819748888268798, 'p_perm': 0.007936507936507936, 'separated': True}
+   disjoint: device - fci_oracle                        {'delta': 0.7424399999999984, 'ci95': [-0.8398227292923612, 2.3247027292923583], 'welch_df': 4.630258778236655, 'p_perm': 0.2619047619047619, 'separated': False}
+   disjoint: device - hf_flip_load                      {'delta': -8.493079999999999, 'ci95': [-13.517438222906778, -3.4687217770932204], 'welch_df': 4.783315539750956, 'p_perm': 0.007936507936507936, 'separated': True}
+   disjoint: device - hf_flip_ccsd                      {'delta': -1.64546, 'ci95': [-3.397776048067992, 0.10685604806799232], 'welch_df': 7.77486996311642, 'p_perm': 0.047619047619047616, 'separated': False}
+   disjoint: device - hf_mix                            {'delta': -1.9118800000000018, 'ci95': [-3.666443610375787, -0.15731638962421668], 'welch_df': 7.783720071260021, 'p_perm': 0.031746031746031744, 'separated': False}
+   disjoint: device - hf_mix_ccsd                       {'delta': -2.243260000000001, 'ci95': [-4.598512704070149, 0.11199270407014694], 'welch_df': 7.200143886346919, 'p_perm': 0.03968253968253968, 'separated': False}
+   full: device - uniform                               {'delta': -8.841220000000003, 'ci95': [-15.68811486825628, -1.994325131743727], 'welch_df': 4.190252384689219, 'p_perm': 0.007936507936507936, 'separated': True}
+   full: device - uniform_nmatched                      {'delta': -13.000780000000002, 'ci95': [-16.756074654791846, -9.24548534520816], 'welch_df': 4.618423299411902, 'p_perm': 0.007936507936507936, 'separated': True}
+   full: device - uniform_sector                        {'delta': -1196.3826199999999, 'ci95': [-1925.7525931375226, -467.01264686247714], 'welch_df': 4.000016979512424, 'p_perm': 0.007936507936507936, 'separated': True}
+   full: device - exc_matched                           {'delta': -9.626940000000001, 'ci95': [-13.605051339977594, -5.648828660022408], 'welch_df': 4.552748760672557, 'p_perm': 0.007936507936507936, 'separated': True}
+   full: device - hf_flip                               {'delta': -0.49120000000000097, 'ci95': [-3.898533940694147, 2.916133940694145], 'welch_df': 4.747023699443792, 'p_perm': 0.7619047619047619, 'separated': False}
+   full: device - hf_flip_flat                          {'delta': -7.296520000000001, 'ci95': [-11.852317798961334, -2.740722201038669], 'welch_df': 4.424120976719093, 'p_perm': 0.007936507936507936, 'separated': True}
+   full: device - cisd                                  {'delta': 1.0786399999999983, 'ci95': [0.023915199713437252, 2.133364800286559], 'welch_df': 6.010362399474821, 'p_perm': 0.047619047619047616, 'separated': False}
+   full: device - fci_oracle                            {'delta': 9.114579999999998, 'ci95': [8.066874694938177, 10.16228530506182], 'welch_df': 4.585445611639328, 'p_perm': 0.007936507936507936, 'separated': True}
+   full: device - hf_flip_load                          {'delta': -6.063679999999998, 'ci95': [-9.161040342800975, -2.9663196571990214], 'welch_df': 4.898576209761708, 'p_perm': 0.007936507936507936, 'separated': True}
+   full: device - hf_flip_ccsd                          {'delta': -0.9304600000000001, 'ci95': [-3.886222690392754, 2.025302690392754], 'welch_df': 4.9835793688672565, 'p_perm': 0.4365079365079365, 'separated': False}
+   full: device - hf_mix                                {'delta': -0.1739800000000038, 'ci95': [-3.685375995539161, 3.3374159955391534], 'welch_df': 4.704656944458074, 'p_perm': 0.9285714285714286, 'separated': False}
+   full: device - hf_mix_ccsd                           {'delta': 0.3314400000000006, 'ci95': [-1.43852838732519, 2.101408387325191], 'welch_df': 6.584998564128472, 'p_perm': 0.7301587301587301, 'separated': False}
+   full: device - lucj_ideal                            {'delta': -105.53235999999998, 'ci95': [-137.87888979055214, -73.18583020944783], 'welch_df': 2.0102982590524574, 'p_perm': 0.017857142857142856, 'separated': True}
+   disjoint: device_clean - device                      {'delta': 0.08389999999999986, 'ci95': [-2.6378700515441564, 2.805670051544156], 'welch_df': 4.07687378348214, 'p_perm': 0.9107142857142857, 'separated': False}
+   disjoint: device_flagged - device                    {'delta': 2.319600000000001}
+   flag: clean - random subset of same size             {'delta': 0.29273999999999667, 'ci95': [-1.1721748867729802, 1.7576548867729735], 'welch_df': 6.496021873427635, 'p_perm': 0.6349206349206349, 'separated': False}
+   eqdim_cisd K117: device - exc_matched                {'delta': -10.22862, 'ci95': [-14.09814454545607, -6.35909545454393], 'welch_df': 7.967155864053222, 'p_perm': 0.007936507936507936, 'separated': True}
+   eqdim_cisd K117: device - hf_flip                    {'delta': -6.156379999999999, 'ci95': [-14.430562014905714, 2.117802014905717], 'welch_df': 5.121776720122506, 'p_perm': 0.05555555555555555, 'separated': False}
+   eqdim_cisd K117: device - hf_flip_ccsd               {'delta': -10.742180000000005, 'ci95': [-18.814488535589348, -2.6698714644106616], 'welch_df': 5.1763464714274665, 'p_perm': 0.015873015873015872, 'separated': False}
+   eqdim_cisd K117: device - hf_flip_flat               {'delta': -11.28452, 'ci95': [-14.427447993952107, -8.141592006047894], 'welch_df': 5.677258972512413, 'p_perm': 0.007936507936507936, 'separated': True}
+   eqdim_cisd K117: device - hf_mix                     {'delta': -10.803240000000002, 'ci95': [-18.689614508391685, -2.91686549160832], 'welch_df': 5.2301926757571175, 'p_perm': 0.007936507936507936, 'separated': True}
+   eqdim_cisd K117: device - hf_mix_ccsd                {'delta': -9.462699999999998, 'ci95': [-24.581089950193242, 5.655689950193246], 'welch_df': 4.347324419170439, 'p_perm': 0.07142857142857142, 'separated': False}
+   eqdim_cisd K117: device - uniform                    {'delta': -28.731620000000007, 'ci95': [-72.31586217789001, 14.852622177890005], 'welch_df': 4.042581442437141, 'p_perm': 0.007936507936507936, 'separated': True}
+   eqdim_cisd K117: device - uniform_nmatched           {'delta': -47.43396, 'ci95': [-76.51184310116696, -18.356076898833035], 'welch_df': 4.095322585649773, 'p_perm': 0.007936507936507936, 'separated': True}
+   eqdim_fci_oracle K285: device - exc_matched          {'delta': -12.638739999999999, 'ci95': [-18.60398311495909, -6.673496885040909], 'welch_df': 4.392943476273749, 'p_perm': 0.007936507936507936, 'separated': True}
+   eqdim_fci_oracle K285: device - hf_flip              {'delta': -2.041479999999993, 'ci95': [-4.909160641807821, 0.8262006418078349], 'welch_df': 5.621478143609966, 'p_perm': 0.11904761904761904, 'separated': False}
+   eqdim_fci_oracle K285: device - hf_flip_ccsd         {'delta': -1.6863599999999934, 'ci95': [-3.5503357296789355, 0.17761572967894845], 'welch_df': 7.454436732812914, 'p_perm': 0.06349206349206349, 'separated': False}
+   eqdim_fci_oracle K285: device - hf_flip_flat         {'delta': -14.673839999999991, 'ci95': [-17.017048466791245, -12.330631533208738], 'welch_df': 6.363268789065028, 'p_perm': 0.007936507936507936, 'separated': True}
+   eqdim_fci_oracle K285: device - hf_mix               {'delta': -1.5123799999999967, 'ci95': [-3.171202722996556, 0.14644272299656236], 'welch_df': 7.922131761578595, 'p_perm': 0.07142857142857142, 'separated': False}
+   eqdim_fci_oracle K285: device - hf_mix_ccsd          {'delta': -2.453140000000001, 'ci95': [-4.5947266530678625, -0.3115533469321403], 'welch_df': 6.772043176902858, 'p_perm': 0.03968253968253968, 'separated': False}
+   eqdim_fci_oracle K285: device - uniform              {'delta': -10.329939999999997, 'ci95': [-18.524436151800675, -2.135443848199319], 'welch_df': 4.210380614140355, 'p_perm': 0.007936507936507936, 'separated': True}
+   eqdim_fci_oracle K285: device - uniform_nmatched     {'delta': -15.712780000000002, 'ci95': [-32.79144864141084, 1.3658886414108338], 'welch_df': 4.048941455622453, 'p_perm': 0.007936507936507936, 'separated': True}
+   iter10 K400 it10: device - uniform                   {'delta': -10.091999999999997, 'ci95': [-16.632346441322987, -3.5516535586770086], 'welch_df': 2.8395040504624145, 'p_perm': 0.1, 'separated': True}
+   iter10 K400 it10: device - uniform_nmatched          {'delta': -9.273366666666666, 'ci95': [-22.784773465798914, 4.238040132465581], 'welch_df': 2.2489361870356004, 'p_perm': 0.1, 'separated': True}
+   ktrace K100: device - exc_matched                    {'delta': -8.539500000000004, 'ci95': [-11.442829402857836, -5.636170597142172], 'welch_df': 2.1359705681482324, 'p_perm': 0.1, 'separated': True}
+   ktrace K200: device - exc_matched                    {'delta': -13.035366666666668, 'ci95': [-18.17559561078439, -7.895137722548945], 'welch_df': 3.3148488755663967, 'p_perm': 0.1, 'separated': True}
+   ktrace K100: device - hf_flip                        {'delta': -9.479900000000008, 'ci95': [-33.877843011286245, 14.918043011286226], 'welch_df': 2.0593579167309963, 'p_perm': 0.1, 'separated': True}
+   ktrace K200: device - hf_flip                        {'delta': -0.9158000000000008, 'ci95': [-6.405860159447932, 4.57426015944793], 'welch_df': 2.5239454810277615, 'p_perm': 0.8, 'separated': False}
+   ktrace K100: device - hf_flip_ccsd                   {'delta': -23.940033333333346, 'ci95': [-77.29578912184967, 29.415722455182973], 'welch_df': 2.012808354887264, 'p_perm': 0.2, 'separated': False}
+   ktrace K200: device - hf_flip_ccsd                   {'delta': -1.8132666666666637, 'ci95': [-7.518018133094659, 3.891484799761332], 'welch_df': 2.323225085707861, 'p_perm': 0.3, 'separated': False}
+   ktrace K100: device - hf_flip_flat                   {'delta': -8.472400000000007, 'ci95': [-10.980799127943346, -5.964000872056669], 'welch_df': 3.124819849611922, 'p_perm': 0.1, 'separated': True}
+   ktrace K200: device - hf_flip_flat                   {'delta': -13.548000000000002, 'ci95': [-18.70558141277635, -8.390418587223653], 'welch_df': 3.1781889468045903, 'p_perm': 0.1, 'separated': True}
+   ktrace K100: device - hf_mix                         {'delta': -17.837500000000006, 'ci95': [-55.500134390021806, 19.825134390021795], 'welch_df': 2.025481883200636, 'p_perm': 0.1, 'separated': True}
+   ktrace K200: device - hf_mix                         {'delta': -2.206666666666667, 'ci95': [-8.235228155413395, 3.8218948220800613], 'welch_df': 3.9617963215315832, 'p_perm': 0.5, 'separated': False}
+   ktrace K100: device - hf_mix_ccsd                    {'delta': -18.848266666666674, 'ci95': [-33.94330082670942, -3.7532325066239345], 'welch_df': 2.1468511600246445, 'p_perm': 0.1, 'separated': True}
+   ktrace K200: device - hf_mix_ccsd                    {'delta': -2.714600000000001, 'ci95': [-10.305708540393734, 4.876508540393733], 'welch_df': 3.518138447693765, 'p_perm': 0.4, 'separated': False}
+   ktrace K100: device - uniform                        {'delta': -42.65226666666667, 'ci95': [-66.42944646769814, -18.8750868656352], 'welch_df': 2.0623743574425393, 'p_perm': 0.1, 'separated': True}
+   ktrace K200: device - uniform                        {'delta': -7.0298333333333325, 'ci95': [-16.277247122235416, 2.2175804555687524], 'welch_df': 3.1375121071035346, 'p_perm': 0.1, 'separated': True}
+   ktrace K100: device - uniform_nmatched               {'delta': -77.02260000000001, 'ci95': [-161.75302445661302, 7.707824456612997], 'welch_df': 2.00510644776869, 'p_perm': 0.1, 'separated': True}
+   ktrace K200: device - uniform_nmatched               {'delta': -266.67993333333334, 'ci95': [-1364.3159207837355, 830.9560541170688], 'welch_df': 2.000129657924102, 'p_perm': 0.1, 'separated': True}
+   ktrace K100: device - uniform_sector                 {'delta': -1298.9917333333333, 'ci95': [-4463.642631088075, 1865.6591644214086], 'welch_df': 2.00000367375746, 'p_perm': 0.1, 'separated': True}
+   ktrace K200: device - uniform_sector                 {'delta': -918.8078, 'ci95': [-978.4499705936705, -859.1656294063296], 'welch_df': 2.042646689214995, 'p_perm': 0.1, 'separated': True}
+== 16o_str (N2_16o_str_r1_ab0-4-8-12)  reproduce: {'K': 400, 'seed': 445, 'energy_offline': -108.96154568681425, 'energy_record': -108.96154568681425, 'abs_diff_ha': 0.0}
+   disjoint|cisd|K400                         n= 15000 err   37.03 [  33.74,   40.32] min-max 34.77-40.04 dim 7829.2 it 2.0 W 0.9839621188044054
+   disjoint|device|K400                       n= 15000 err   20.53 [  17.71,   23.35] min-max 18.09-23.02 dim 160000.0 it 5.0 W 0.9926475457680726
+   disjoint|device_clean|K400                 n= 15000 err   20.58 [  13.31,   27.85] min-max 18.30-23.88 dim 160000.0 it 5.0 W 0.9925860438648573
+   disjoint|device_flagged|K400               n= 15000 err   20.27 [    nan,     nan] min-max 20.27-20.27 dim 160000.0 it 5.0 W 0.9928022185068579
+   disjoint|exc_matched|K400                  n= 15000 err   45.16 [  34.34,   55.98] min-max 34.74-54.76 dim 160000.0 it 5.0 W 0.976876287605769
+   disjoint|fci_oracle|K400                   n= 15000 err   15.00 [  13.90,   16.09] min-max 13.90-15.95 dim 44940.6 it 2.0 W 0.9948416414128533
+   disjoint|hf_flip|K400                      n= 15000 err   21.28 [  16.88,   25.68] min-max 18.79-27.46 dim 160000.0 it 5.0 W 0.9914828593777033
+   disjoint|hf_flip_ccsd|K400                 n= 15000 err   25.04 [  17.75,   32.33] min-max 17.15-33.52 dim 160000.0 it 4.4 W 0.9895244243847072
+   disjoint|hf_flip_flat|K400                 n= 15000 err   41.14 [  30.75,   51.53] min-max 33.63-55.08 dim 160000.0 it 5.0 W 0.9785805140389596
+   disjoint|hf_flip_load|K400                 n= 15000 err   35.61 [  23.91,   47.31] min-max 24.52-48.71 dim 160000.0 it 5.0 W 0.9826894877338734
+   disjoint|hf_mix|K400                       n= 15000 err   23.11 [  17.55,   28.67] min-max 17.58-27.78 dim 160000.0 it 4.6 W 0.9909242981849988
+   disjoint|hf_mix_ccsd|K400                  n= 15000 err   23.79 [  21.47,   26.10] min-max 20.99-25.75 dim 160000.0 it 4.8 W 0.9906144718868075
+   disjoint|uniform|K400                      n= 15000 err   34.23 [  25.59,   42.86] min-max 26.24-44.67 dim 160000.0 it 5.0 W 0.984342535999418
+   disjoint|uniform_nmatched|K400             n= 15000 err   48.86 [  39.27,   58.45] min-max 36.35-54.58 dim 160000.0 it 5.0 W 0.9749438438286511
+   disjoint|uniform_sector|K400               n= 15000 err  701.71 [ 347.31, 1056.11] min-max 470.11-1032.38 dim 160000.0 it 5.0 W 0.011181741190817922
+   eqdim_cisd|device|K109                     n= 75000 err   40.95 [  39.36,   42.54] min-max 39.29-41.96 dim 11881.0 it 3.4 W 0.9832212661749317
+   eqdim_cisd|exc_matched|K109                n= 75000 err   78.02 [  75.10,   80.94] min-max 73.87-79.72 dim 11881.0 it 4.0 W 0.9580122427777894
+   eqdim_cisd|hf_flip|K109                    n= 75000 err   63.50 [  54.49,   72.51] min-max 51.80-70.90 dim 11881.0 it 3.0 W 0.9739692040100923
+   eqdim_cisd|hf_flip_ccsd|K109               n= 75000 err   83.27 [  73.81,   92.73] min-max 73.09-93.01 dim 11881.0 it 2.6 W 0.9623299941322736
+   eqdim_cisd|hf_flip_flat|K109               n= 75000 err   77.53 [  75.74,   79.31] min-max 75.40-78.77 dim 11881.0 it 3.2 W 0.9577733881612515
+   eqdim_cisd|hf_mix|K109                     n= 75000 err   75.48 [  68.95,   82.01] min-max 67.86-80.45 dim 11881.0 it 2.4 W 0.9670973460531084
+   eqdim_cisd|hf_mix_ccsd|K109                n= 75000 err   83.01 [  63.40,  102.62] min-max 59.85-97.52 dim 11881.0 it 2.8 W 0.9626307029734864
+   eqdim_cisd|uniform|K109                    n= 75000 err  145.25 [  87.39,  203.11] min-max 77.37-203.42 dim 11881.0 it 4.6 W 0.8862104122633332
+   eqdim_cisd|uniform_nmatched|K109           n= 75000 err  200.88 [  42.26,  359.51] min-max 118.43-425.51 dim 11881.0 it 5.0 W 0.7414473900716246
+   eqdim_fci_oracle|device|K396               n= 75000 err   18.78 [  18.05,   19.52] min-max 18.24-19.57 dim 156816.0 it 5.0 W 0.9933246257480555
+   eqdim_fci_oracle|exc_matched|K396          n= 75000 err   48.75 [  37.97,   59.53] min-max 34.83-56.58 dim 156816.0 it 5.0 W 0.9738636513842366
+   eqdim_fci_oracle|hf_flip|K396              n= 75000 err   20.79 [  18.78,   22.81] min-max 18.72-23.14 dim 156816.0 it 4.2 W 0.9924292632948569
+   eqdim_fci_oracle|hf_flip_ccsd|K396         n= 75000 err   20.74 [  18.08,   23.41] min-max 18.45-23.36 dim 156816.0 it 4.8 W 0.9921483817264963
+   eqdim_fci_oracle|hf_flip_flat|K396         n= 75000 err   38.67 [  29.22,   48.11] min-max 30.84-49.44 dim 156816.0 it 4.8 W 0.9811916884534201
+   eqdim_fci_oracle|hf_mix|K396               n= 75000 err   22.03 [  19.86,   24.20] min-max 19.83-23.93 dim 156816.0 it 4.0 W 0.9916683224169243
+   eqdim_fci_oracle|hf_mix_ccsd|K396          n= 75000 err   20.01 [  18.47,   21.55] min-max 18.62-21.68 dim 156816.0 it 4.2 W 0.9926023093731006
+   eqdim_fci_oracle|uniform|K396              n= 75000 err   32.16 [  27.70,   36.62] min-max 28.05-37.16 dim 156816.0 it 5.0 W 0.9864345569056084
+   eqdim_fci_oracle|uniform_nmatched|K396     n= 75000 err   49.38 [  40.04,   58.71] min-max 36.76-56.25 dim 156816.0 it 5.0 W 0.9729568006142877
+   flag|device_clean|K400                     n= 59904 err   17.92 [  16.77,   19.07] min-max 16.45-18.96 dim 160000.0 it 5.0 W 0.9936545501897707
+   flag|device_subset|K400                    n= 59904 err   19.35 [  18.82,   19.89] min-max 18.99-19.93 dim 160000.0 it 5.0 W 0.9930839613569056
+   full|cisd|K400                             n= 75000 err   30.41 [  28.77,   32.05] min-max 29.39-32.00 dim 11798.2 it 2.0 W 0.9864115544139042
+   full|device|K400                           n= 75000 err   18.18 [  17.42,   18.93] min-max 17.63-19.15 dim 160000.0 it 5.0 W 0.9934957531903734
+   full|exc_matched|K400                      n= 75000 err   47.54 [  36.20,   58.88] min-max 33.80-55.62 dim 160000.0 it 5.0 W 0.974242890802221
+   full|fci_oracle|K400                       n= 75000 err    6.43 [   6.20,    6.66] min-max 6.28-6.73 dim 157142.8 it 2.0 W 0.9980520062562388
+   full|hf_flip|K400                          n= 75000 err   20.42 [  15.97,   24.88] min-max 17.41-25.23 dim 160000.0 it 4.4 W 0.9922717505341655
+   full|hf_flip_ccsd|K400                     n= 75000 err   21.17 [  16.82,   25.52] min-max 17.90-26.29 dim 160000.0 it 4.4 W 0.9924052199816387
+   full|hf_flip_flat|K400                     n= 75000 err   43.09 [  29.90,   56.27] min-max 32.86-56.03 dim 160000.0 it 4.6 W 0.9781633915611303
+   full|hf_flip_load|K400                     n= 75000 err   35.36 [  25.17,   45.56] min-max 27.94-49.10 dim 160000.0 it 4.4 W 0.9831906928770497
+   full|hf_mix|K400                           n= 75000 err   17.62 [  16.18,   19.07] min-max 15.85-18.74 dim 160000.0 it 4.4 W 0.9939263508172219
+   full|hf_mix_ccsd|K400                      n= 75000 err   18.62 [  16.05,   21.19] min-max 16.90-22.00 dim 160000.0 it 4.4 W 0.9932269834438433
+   full|lucj_ideal|K400                       n= 75000 err  161.08 [ 125.22,  196.94] min-max 145.40-173.81 dim 864.6666666666666 it 2.0 W 0.8720896540648174
+   full|uniform|K400                          n= 75000 err   28.31 [  21.15,   35.46] min-max 22.84-38.04 dim 160000.0 it 5.0 W 0.9883036439395296
+   full|uniform_nmatched|K400                 n= 75000 err   55.36 [  44.29,   66.43] min-max 43.45-63.89 dim 160000.0 it 5.0 W 0.9707754776590101
+   full|uniform_sector|K400                   n= 75000 err  575.89 [ 327.26,  824.52] min-max 317.30-867.89 dim 160000.0 it 5.0 W 0.15490719538145595
+   iter10|device|K400|it10                    n= 75000 err   18.08 [  15.26,   20.90] min-max 16.78-18.88 dim 160000.0 it 5.666666666666667 W 0.9935707837553212
+   iter10|uniform|K400|it10                   n= 75000 err   34.73 [  25.77,   43.70] min-max 30.89-38.05 dim 160000.0 it 7.0 W 0.9840037902763578
+   iter10|uniform_nmatched|K400|it10          n= 75000 err   36.74 [  26.22,   47.26] min-max 32.47-40.94 dim 160000.0 it 8.333333333333334 W 0.9829661306769625
+   ktrace|device|K100                         n= 75000 err   42.64 [  35.75,   49.52] min-max 40.39-45.73 dim 10000.0 it 3.3333333333333335 W 0.9833698905270921
+   ktrace|device|K200                         n= 75000 err   27.68 [  24.24,   31.11] min-max 26.58-29.23 dim 40000.0 it 4.666666666666667 W 0.9898733498464569
+   ktrace|exc_matched|K100                    n= 75000 err   79.48 [  78.90,   80.06] min-max 79.21-79.64 dim 10000.0 it 4.0 W 0.9571141637666137
+   ktrace|exc_matched|K200                    n= 75000 err   66.02 [  45.75,   86.30] min-max 59.13-75.03 dim 40000.0 it 4.333333333333333 W 0.965423576562678
+   ktrace|hf_flip|K100                        n= 75000 err   79.25 [  55.12,  103.39] min-max 71.59-90.18 dim 10000.0 it 2.3333333333333335 W 0.9663942291203435
+   ktrace|hf_flip|K200                        n= 75000 err   36.09 [  31.44,   40.73] min-max 34.69-38.21 dim 40000.0 it 3.0 W 0.9857381857345144
+   ktrace|hf_flip_ccsd|K100                   n= 75000 err  109.06 [  66.35,  151.78] min-max 91.41-125.76 dim 10000.0 it 2.6666666666666665 W 0.9467850937086902
+   ktrace|hf_flip_ccsd|K200                   n= 75000 err   38.81 [  28.18,   49.44] min-max 36.20-43.75 dim 40000.0 it 3.3333333333333335 W 0.9849752664865944
+   ktrace|hf_flip_flat|K100                   n= 75000 err   79.31 [  78.22,   80.40] min-max 78.88-79.76 dim 10000.0 it 3.0 W 0.9569896433842303
+   ktrace|hf_flip_flat|K200                   n= 75000 err   68.67 [  62.25,   75.08] min-max 66.14-71.30 dim 40000.0 it 4.333333333333333 W 0.9624522582136873
+   ktrace|hf_mix|K100                         n= 75000 err   76.27 [  35.12,  117.42] min-max 66.07-95.38 dim 10000.0 it 3.3333333333333335 W 0.9681971255006369
+   ktrace|hf_mix|K200                         n= 75000 err   35.23 [  25.02,   45.45] min-max 30.52-38.06 dim 40000.0 it 3.0 W 0.9860897112261827
+   ktrace|hf_mix_ccsd|K100                    n= 75000 err   91.19 [  56.64,  125.74] min-max 75.65-102.49 dim 10000.0 it 3.0 W 0.9587031540795486
+   ktrace|hf_mix_ccsd|K200                    n= 75000 err   43.99 [  34.14,   53.84] min-max 40.00-47.93 dim 40000.0 it 3.3333333333333335 W 0.979699820482919
+   ktrace|uniform|K100                        n= 75000 err   95.11 [  55.59,  134.63] min-max 82.67-113.04 dim 10000.0 it 5.0 W 0.9524642760195708
+   ktrace|uniform|K200                        n= 75000 err   59.20 [  38.76,   79.63] min-max 50.67-67.08 dim 40000.0 it 5.0 W 0.9686948449617891
+   ktrace|uniform_nmatched|K100               n= 75000 err  146.06 [ -22.15,  314.27] min-max 96.54-223.22 dim 10000.0 it 5.0 W 0.9102807871371771
+   ktrace|uniform_nmatched|K200               n= 75000 err   68.38 [  28.31,  108.45] min-max 50.18-80.92 dim 40000.0 it 5.0 W 0.9651019168528633
+   ktrace|uniform_sector|K100                 n= 75000 err 1242.30 [ -63.65, 2548.26] min-max 688.66-1734.74 dim 10000.0 it 5.0 W 0.002090640789284209
+   ktrace|uniform_sector|K200                 n= 75000 err  579.02 [  62.02, 1096.03] min-max 341.26-728.19 dim 40000.0 it 5.0 W 0.2671055836378932
+   reproduce|device|K400                      n= 75000 err   18.14 [    nan,     nan] min-max 18.14-18.14 dim 160000.0 it 5.0 W 0.9936812766686884
+   disjoint: device - uniform                           {'delta': -13.694620000000011, 'ci95': [-22.184094669401887, -5.205145330598137], 'welch_df': 4.8441249193766485, 'p_perm': 0.007936507936507936, 'separated': True}
+   disjoint: device - uniform_nmatched                  {'delta': -28.331660000000003, 'ci95': [-37.77470499057919, -18.888615009420818], 'welch_df': 4.686684931117594, 'p_perm': 0.007936507936507936, 'separated': True}
+   disjoint: device - uniform_sector                    {'delta': -681.18132, 'ci95': [-1035.5744806231364, -326.7881593768636], 'welch_df': 4.000506460110919, 'p_perm': 0.007936507936507936, 'separated': True}
+   disjoint: device - exc_matched                       {'delta': -24.63218, 'ci95': [-35.30753546520156, -13.956824534798445], 'welch_df': 4.54084207778463, 'p_perm': 0.007936507936507936, 'separated': True}
+   disjoint: device - hf_flip                           {'delta': -0.7524000000000015, 'ci95': [-5.229001840292253, 3.72420184029225], 'welch_df': 6.8107629203932625, 'p_perm': 0.746031746031746, 'separated': False}
+   disjoint: device - hf_flip_flat                      {'delta': -20.606520000000007, 'ci95': [-30.8531608679626, -10.359879132037413], 'welch_df': 4.585818863780601, 'p_perm': 0.007936507936507936, 'separated': True}
+   disjoint: device - cisd                              {'delta': -16.50012, 'ci95': [-20.115708229368003, -12.884531770631996], 'welch_df': 7.814989490109958, 'p_perm': 0.007936507936507936, 'separated': True}
+   disjoint: device - fci_oracle                        {'delta': 5.534699999999999, 'ci95': [2.7629209344631653, 8.306479065536832], 'welch_df': 5.187491430649012, 'p_perm': 0.007936507936507936, 'separated': True}
+   disjoint: device - hf_flip_load                      {'delta': -15.079000000000004, 'ci95': [-26.63287136406943, -3.5251286359305762], 'welch_df': 4.463457975139729, 'p_perm': 0.007936507936507936, 'separated': True}
+   disjoint: device - hf_flip_ccsd                      {'delta': -4.506980000000002, 'ci95': [-11.674625040349731, 2.660665040349726], 'welch_df': 5.170075477590893, 'p_perm': 0.14285714285714285, 'separated': False}
+   disjoint: device - hf_mix                            {'delta': -2.5762800000000006, 'ci95': [-8.08498809219871, 2.932428092198708], 'welch_df': 5.9308657758526495, 'p_perm': 0.2619047619047619, 'separated': False}
+   disjoint: device - hf_mix_ccsd                       {'delta': -3.2551000000000023, 'ci95': [-6.304753640353546, -0.20544635964645863], 'welch_df': 7.705910560988715, 'p_perm': 0.03968253968253968, 'separated': False}
+   full: device - uniform                               {'delta': -10.1295, 'ci95': [-17.265251097697295, -2.9937489023027073], 'welch_df': 4.088879608465771, 'p_perm': 0.007936507936507936, 'separated': True}
+   full: device - uniform_nmatched                      {'delta': -37.184960000000004, 'ci95': [-48.2386044628356, -26.131315537164404], 'welch_df': 4.037171130677855, 'p_perm': 0.007936507936507936, 'separated': True}
+   full: device - uniform_sector                        {'delta': -557.71558, 'ci95': [-806.3432464411667, -309.0879135588334], 'welch_df': 4.0000736651791255, 'p_perm': 0.007936507936507936, 'separated': True}
+   full: device - exc_matched                           {'delta': -29.364420000000003, 'ci95': [-40.69323879078894, -18.03560120921107], 'welch_df': 4.035391710253162, 'p_perm': 0.007936507936507936, 'separated': True}
+   full: device - hf_flip                               {'delta': -2.2475400000000008, 'ci95': [-6.6712864706823, 2.176206470682298], 'welch_df': 4.2292214464318585, 'p_perm': 0.31746031746031744, 'separated': False}
+   full: device - hf_flip_flat                          {'delta': -24.9099, 'ci95': [-38.08119248678969, -11.738607513210312], 'welch_df': 4.026199595725353, 'p_perm': 0.007936507936507936, 'separated': True}
+   full: device - cisd                                  {'delta': -12.238399999999999, 'ci95': [-13.855289343081125, -10.621510656918872], 'welch_df': 5.621397868756593, 'p_perm': 0.007936507936507936, 'separated': True}
+   full: device - fci_oracle                            {'delta': 11.74522, 'ci95': [11.002576106818447, 12.487863893181553], 'welch_df': 4.73315541451167, 'p_perm': 0.007936507936507936, 'separated': True}
+   full: device - hf_flip_load                          {'delta': -17.18862, 'ci95': [-27.363940153369228, -7.0132998466307725], 'welch_df': 4.0438448505023965, 'p_perm': 0.007936507936507936, 'separated': True}
+   full: device - hf_flip_ccsd                          {'delta': -2.994100000000003, 'ci95': [-7.308625124499308, 1.3204251244993017], 'welch_df': 4.240808317169827, 'p_perm': 0.10317460317460317, 'separated': False}
+   full: device - hf_mix                                {'delta': 0.55274, 'ci95': [-0.8814415999928114, 1.9869215999928114], 'welch_df': 6.031886743171436, 'p_perm': 0.42063492063492064, 'separated': False}
+   full: device - hf_mix_ccsd                           {'delta': -0.4403999999999968, 'ci95': [-2.970714350559916, 2.0899143505599223], 'welch_df': 4.684701748076641, 'p_perm': 0.753968253968254, 'separated': False}
+   full: device - lucj_ideal                            {'delta': -142.90654000000004, 'ci95': [-178.71147187185932, -107.10160812814077], 'welch_df': 2.0042535632847645, 'p_perm': 0.017857142857142856, 'separated': True}
+   disjoint: device_clean - device                      {'delta': 0.049626666666668484, 'ci95': [-5.761931353732337, 5.861184687065674], 'welch_df': 3.479500768242351, 'p_perm': 1.0, 'separated': False}
+   disjoint: device_flagged - device                    {'delta': -0.25723999999999947}
+   flag: clean - random subset of same size             {'delta': -1.432380000000002, 'ci95': [-2.5667146402239016, -0.29804535977610236], 'welch_df': 5.654608334738614, 'p_perm': 0.007936507936507936, 'separated': True}
+   eqdim_cisd K109: device - exc_matched                {'delta': -37.068259999999995, 'ci95': [-39.979524544284814, -34.156995455715176], 'welch_df': 6.188854586311905, 'p_perm': 0.007936507936507936, 'separated': True}
+   eqdim_cisd K109: device - hf_flip                    {'delta': -22.549539999999993, 'ci95': [-31.489190733480182, -13.609889266519804], 'welch_df': 4.250326107415154, 'p_perm': 0.007936507936507936, 'separated': True}
+   eqdim_cisd K109: device - hf_flip_ccsd               {'delta': -42.32158, 'ci95': [-51.7184573882259, -32.924702611774094], 'welch_df': 4.226872599951464, 'p_perm': 0.007936507936507936, 'separated': True}
+   eqdim_cisd K109: device - hf_flip_flat               {'delta': -36.57614000000001, 'ci95': [-38.56651319958469, -34.58576680041533], 'welch_df': 7.902604020155776, 'p_perm': 0.007936507936507936, 'separated': True}
+   eqdim_cisd K109: device - hf_mix                     {'delta': -34.5321, 'ci95': [-40.98367815337148, -28.08052184662852], 'welch_df': 4.4748669188766454, 'p_perm': 0.007936507936507936, 'separated': True}
+   eqdim_cisd K109: device - hf_mix_ccsd                {'delta': -42.063500000000005, 'ci95': [-61.638867693984984, -22.488132306015025], 'welch_df': 4.052865989482754, 'p_perm': 0.007936507936507936, 'separated': True}
+   eqdim_cisd K109: device - uniform                    {'delta': -104.29970000000002, 'ci95': [-162.15149535050128, -46.447904649498746], 'welch_df': 4.006072850116582, 'p_perm': 0.007936507936507936, 'separated': True}
+   eqdim_cisd K109: device - uniform_nmatched           {'delta': -159.93380000000002, 'ci95': [-318.556453058394, -1.3111469416060402], 'welch_df': 4.000808091223308, 'p_perm': 0.007936507936507936, 'separated': True}
+   eqdim_fci_oracle K396: device - exc_matched          {'delta': -29.97132, 'ci95': [-40.735970535910916, -19.20666946408908], 'welch_df': 4.037269950893045, 'p_perm': 0.007936507936507936, 'separated': True}
+   eqdim_fci_oracle K396: device - hf_flip              {'delta': -2.0123999999999995, 'ci95': [-3.990059599888659, -0.03474040011134005], 'welch_df': 5.050678219452774, 'p_perm': 0.031746031746031744, 'separated': False}
+   eqdim_fci_oracle K396: device - hf_flip_ccsd         {'delta': -1.9619999999999962, 'ci95': [-4.589887496103488, 0.6658874961034953], 'welch_df': 4.605752503563763, 'p_perm': 0.10317460317460317, 'separated': False}
+   eqdim_fci_oracle K396: device - hf_flip_flat         {'delta': -19.88868, 'ci95': [-29.31734054378348, -10.460019456216521], 'welch_df': 4.048542061681545, 'p_perm': 0.007936507936507936, 'separated': True}
+   eqdim_fci_oracle K396: device - hf_mix               {'delta': -3.250979999999995, 'ci95': [-5.38716787368957, -1.1147921263104195], 'welch_df': 4.905384563854878, 'p_perm': 0.007936507936507936, 'separated': True}
+   eqdim_fci_oracle K396: device - hf_mix_ccsd          {'delta': -1.230360000000001, 'ci95': [-2.751806846748887, 0.2910868467488852], 'welch_df': 5.734764381078471, 'p_perm': 0.0873015873015873, 'separated': False}
+   eqdim_fci_oracle K396: device - uniform              {'delta': -13.381899999999995, 'ci95': [-17.811841187845772, -8.951958812154217], 'welch_df': 4.217514822653556, 'p_perm': 0.007936507936507936, 'separated': True}
+   eqdim_fci_oracle K396: device - uniform_nmatched     {'delta': -30.59438, 'ci95': [-39.91128895217071, -21.27747104782929], 'welch_df': 4.049709505353749, 'p_perm': 0.007936507936507936, 'separated': True}
+   iter10 K400 it10: device - uniform                   {'delta': -16.651999999999997, 'ci95': [-24.72045296614529, -8.583547033854703], 'welch_df': 2.391337663413688, 'p_perm': 0.1, 'separated': True}
+   iter10 K400 it10: device - uniform_nmatched          {'delta': -18.65803333333334, 'ci95': [-28.346080023209595, -8.969986643457082], 'welch_df': 2.285455735278905, 'p_perm': 0.1, 'separated': True}
+   ktrace K100: device - exc_matched                    {'delta': -36.8418, 'ci95': [-43.6565330599958, -30.027066940004197], 'welch_df': 2.028329957302804, 'p_perm': 0.1, 'separated': True}
+   ktrace K200: device - exc_matched                    {'delta': -38.34343333333334, 'ci95': [-57.87511942327801, -18.811747243388666], 'welch_df': 2.1147852280885187, 'p_perm': 0.1, 'separated': True}
+   ktrace K100: device - hf_flip                        {'delta': -36.61643333333334, 'ci95': [-58.6500668565382, -14.582799810128481], 'welch_df': 2.323050612950905, 'p_perm': 0.1, 'separated': True}
+   ktrace K200: device - hf_flip                        {'delta': -8.409033333333337, 'ci95': [-12.268717592139158, -4.549349074527515], 'welch_df': 3.6834237031417603, 'p_perm': 0.1, 'separated': True}
+   ktrace K100: device - hf_flip_ccsd                   {'delta': -66.42466666666667, 'ci95': [-107.70755953518417, -25.141773798149167], 'welch_df': 2.103766763957953, 'p_perm': 0.1, 'separated': True}
+   ktrace K200: device - hf_flip_ccsd                   {'delta': -11.128400000000003, 'ci95': [-20.653267604422133, -1.6035323955778704], 'welch_df': 2.4133837199243424, 'p_perm': 0.1, 'separated': True}
+   ktrace K100: device - hf_flip_flat                   {'delta': -36.67353333333333, 'ci95': [-43.331054629757205, -30.01601203690946], 'welch_df': 2.100767096915982, 'p_perm': 0.1, 'separated': True}
+   ktrace K200: device - hf_flip_flat                   {'delta': -40.988600000000005, 'ci95': [-46.31375583293852, -35.66344416706149], 'welch_df': 3.059743565105235, 'p_perm': 0.1, 'separated': True}
+   ktrace K100: device - hf_mix                         {'delta': -33.633133333333326, 'ci95': [-73.30977655093213, 6.043509884265468], 'welch_df': 2.111783221224549, 'p_perm': 0.1, 'separated': True}
+   ktrace K200: device - hf_mix                         {'delta': -7.554566666666677, 'ci95': [-16.64734090145135, 1.5382075681179952], 'welch_df': 2.4470420122327354, 'p_perm': 0.1, 'separated': True}
+   ktrace K100: device - hf_mix_ccsd                    {'delta': -48.55293333333335, 'ci95': [-81.4184624657328, -15.687404200933905], 'welch_df': 2.1584338418320987, 'p_perm': 0.1, 'separated': True}
+   ktrace K200: device - hf_mix_ccsd                    {'delta': -16.312166666666673, 'ci95': [-25.03190858763361, -7.592424745699736], 'welch_df': 2.479530492174565, 'p_perm': 0.1, 'separated': True}
+   ktrace K100: device - uniform                        {'delta': -52.47433333333334, 'ci95': [-90.4736490759056, -14.475017590761084], 'welch_df': 2.1211716883239955, 'p_perm': 0.1, 'separated': True}
+   ktrace K200: device - uniform                        {'delta': -31.517300000000002, 'ci95': [-51.21090637391839, -11.823693626081617], 'welch_df': 2.1130273032335194, 'p_perm': 0.1, 'separated': True}
+   ktrace K100: device - uniform_nmatched               {'delta': -103.42356666666666, 'ci95': [-271.2377725326935, 64.39063919936021], 'welch_df': 2.006695519320889, 'p_perm': 0.1, 'separated': True}
+   ktrace K200: device - uniform_nmatched               {'delta': -40.70060000000001, 'ci95': [-80.36136524054301, -1.0398347594570083], 'welch_df': 2.0294178438754185, 'p_perm': 0.1, 'separated': True}
+   ktrace K100: device - uniform_sector                 {'delta': -1199.6671666666666, 'ci95': [-2505.5733248407496, 106.23899150741613], 'welch_df': 2.000111079584845, 'p_perm': 0.1, 'separated': True}
+   ktrace K200: device - uniform_sector                 {'delta': -551.3464333333334, 'ci95': [-1068.3214840709286, -34.37138259573817], 'welch_df': 2.0001766925911983, 'p_perm': 0.1, 'separated': True}
+== 10o_eq (N2_10o_eq_r1_ab0-4-8)  reproduce: {'K': 60, 'seed': 106, 'energy_offline': -108.9736740089781, 'energy_record': -108.9736740089781, 'abs_diff_ha': 0.0}
+   disjoint|cisd|K60                          n=  7500 err    5.13 [   4.70,    5.56] min-max 3.87-5.87 dim 1071.9 it 2.0 W 0.9978887124151928
+   disjoint|device|K60                        n=  7500 err    5.85 [   4.91,    6.80] min-max 4.18-7.78 dim 3600.0 it 3.0 W 0.9972360175090504
+   disjoint|device_clean|K60                  n=  7500 err    5.66 [   4.47,    6.86] min-max 3.72-7.73 dim 3600.0 it 2.875 W 0.9973399543693761
+   disjoint|device_flagged|K60                n=  7500 err    6.49 [    nan,     nan] min-max 6.49-6.49 dim 3600.0 it 3.0 W 0.9968810134796796
+   disjoint|exc_matched|K60                   n=  7500 err    9.99 [   7.44,   12.55] min-max 6.09-13.91 dim 3600.0 it 3.1 W 0.9933368037618351
+   disjoint|fci_oracle|K60                    n=  7500 err    4.51 [   3.96,    5.06] min-max 3.18-5.69 dim 1541.1 it 2.0 W 0.9980771346786369
+   disjoint|hf_flip|K60                       n=  7500 err    4.78 [   4.01,    5.55] min-max 3.15-6.52 dim 3600.0 it 2.4 W 0.9976781109131642
+   disjoint|hf_flip_ccsd|K60                  n=  7500 err    5.55 [   4.56,    6.54] min-max 3.66-7.60 dim 3600.0 it 3.0 W 0.9973680684359321
+   disjoint|hf_flip_flat|K60                  n=  7500 err   10.86 [   8.59,   13.14] min-max 5.99-13.79 dim 3600.0 it 2.7 W 0.9924966552482045
+   disjoint|hf_flip_load|K60                  n=  7500 err    5.74 [   5.01,    6.46] min-max 4.70-7.28 dim 3600.0 it 2.7 W 0.9973359068392
+   disjoint|hf_mix|K60                        n=  7500 err    4.88 [   4.26,    5.50] min-max 3.11-6.35 dim 3600.0 it 2.6 W 0.9977354521833212
+   disjoint|hf_mix_ccsd|K60                   n=  7500 err    5.32 [   4.47,    6.16] min-max 3.59-7.10 dim 3600.0 it 2.8 W 0.9974651089237954
+   disjoint|uniform|K60                       n=  7500 err   12.67 [   5.63,   19.71] min-max 4.30-39.05 dim 3600.0 it 4.1 W 0.9918714827246703
+   disjoint|uniform_nmatched|K60              n=  7500 err   24.79 [  10.82,   38.76] min-max 7.04-61.73 dim 3600.0 it 4.3 W 0.9826920630789026
+   disjoint|uniform_sector|K60                n=  7500 err  324.98 [  61.59,  588.38] min-max 19.05-840.77 dim 3600.0 it 5.0 W 0.5929310925869464
+   eqdim_cisd|device|K40                      n= 75000 err    8.62 [   7.55,    9.69] min-max 5.82-10.67 dim 1600.0 it 2.1 W 0.9958341392621757
+   eqdim_cisd|exc_matched|K40                 n= 75000 err   13.33 [  11.17,   15.50] min-max 7.20-15.66 dim 1600.0 it 2.7 W 0.9905335413847167
+   eqdim_cisd|hf_flip|K40                     n= 75000 err    8.39 [   7.34,    9.43] min-max 6.09-10.27 dim 1600.0 it 2.0 W 0.9959441469052399
+   eqdim_cisd|hf_flip_ccsd|K40                n= 75000 err    7.81 [   7.59,    8.03] min-max 7.18-8.09 dim 1600.0 it 2.0 W 0.9962420312980067
+   eqdim_cisd|hf_flip_flat|K40                n= 75000 err   13.57 [  11.08,   16.05] min-max 6.76-15.59 dim 1600.0 it 2.4 W 0.990405004701645
+   eqdim_cisd|hf_mix|K40                      n= 75000 err    8.35 [   7.40,    9.30] min-max 5.30-9.75 dim 1600.0 it 2.1 W 0.9960392021244221
+   eqdim_cisd|hf_mix_ccsd|K40                 n= 75000 err    7.75 [   7.20,    8.31] min-max 6.39-8.84 dim 1600.0 it 2.1 W 0.996244317614923
+   eqdim_cisd|uniform|K40                     n= 75000 err   42.92 [  27.05,   58.80] min-max 14.80-71.87 dim 1600.0 it 4.0 W 0.970155781888044
+   eqdim_cisd|uniform_nmatched|K40            n= 75000 err   42.11 [  22.80,   61.41] min-max 14.20-93.26 dim 1600.0 it 4.1 W 0.9702465748831115
+   flag|device_clean|K60                      n= 65777 err    4.72 [   3.87,    5.56] min-max 3.39-7.65 dim 3600.0 it 3.0 W 0.9977282315599082
+   flag|device_subset|K60                     n= 65777 err    4.35 [   3.72,    4.98] min-max 3.43-5.97 dim 3600.0 it 2.6 W 0.9978253439725403
+   full|cisd|K60                              n= 75000 err    3.25 [   3.23,    3.26] min-max 3.22-3.27 dim 1560.5 it 2.0 W 0.9987499837073079
+   full|device|K60                            n= 75000 err    4.39 [   4.01,    4.77] min-max 3.38-5.30 dim 3600.0 it 3.0 W 0.9978934244416287
+   full|exc_matched|K60                       n= 75000 err   11.72 [   9.71,   13.73] min-max 5.80-14.60 dim 3600.0 it 2.9 W 0.9913456404613818
+   full|fci_oracle|K60                        n= 75000 err    1.32 [   1.19,    1.44] min-max 1.07-1.67 dim 3600.0 it 2.0 W 0.9995613705606109
+   full|hf_flip|K60                           n= 75000 err    4.48 [   3.84,    5.12] min-max 3.24-5.80 dim 3600.0 it 2.6 W 0.9978562556819484
+   full|hf_flip_ccsd|K60                      n= 75000 err    4.80 [   4.09,    5.52] min-max 2.91-6.34 dim 3600.0 it 2.5 W 0.9977499390003853
+   full|hf_flip_flat|K60                      n= 75000 err   10.72 [   7.97,   13.47] min-max 5.45-15.06 dim 3600.0 it 2.8 W 0.9925831885962214
+   full|hf_flip_load|K60                      n= 75000 err    5.36 [   4.78,    5.93] min-max 4.14-6.69 dim 3600.0 it 2.3 W 0.9975980531167657
+   full|hf_mix|K60                            n= 75000 err    4.27 [   3.56,    4.99] min-max 3.11-6.02 dim 3600.0 it 2.7 W 0.9980820793711663
+   full|hf_mix_ccsd|K60                       n= 75000 err    4.04 [   3.53,    4.55] min-max 2.73-5.01 dim 3600.0 it 2.8 W 0.9981965109909249
+   full|lucj_ideal|K60                        n= 75000 err   30.16 [  27.64,   32.68] min-max 28.99-30.80 dim 144.66666666666666 it 2.0 W 0.9829156141925166
+   full|uniform|K60                           n= 75000 err   12.96 [   9.95,   15.97] min-max 7.73-19.05 dim 3600.0 it 4.2 W 0.9929867143347252
+   full|uniform_nmatched|K60                  n= 75000 err   22.04 [  12.32,   31.75] min-max 9.69-52.38 dim 3600.0 it 4.5 W 0.9844694555752194
+   full|uniform_sector|K60                    n= 75000 err  379.33 [ 134.56,  624.10] min-max 30.20-788.95 dim 3600.0 it 4.9 W 0.4875092770077975
+   iter10|device|K60|it10                     n= 75000 err    5.31 [   3.11,    7.50] min-max 3.31-7.23 dim 3600.0 it 2.8 W 0.9974309336472142
+   iter10|uniform|K60|it10                    n= 75000 err   17.15 [  -2.18,   36.48] min-max 6.99-44.28 dim 3600.0 it 4.2 W 0.9880703600638483
+   iter10|uniform_nmatched|K60|it10           n= 75000 err   32.75 [   3.34,   62.17] min-max 12.56-59.21 dim 3600.0 it 4.0 W 0.9770388376759749
+   ktrace|device|K120                         n= 75000 err    1.17 [   0.74,    1.60] min-max 0.78-1.70 dim 14400.0 it 4.0 W 0.9995140836413038
+   ktrace|device|K30                          n= 75000 err   11.47 [  10.59,   12.35] min-max 10.27-12.07 dim 900.0 it 2.0 W 0.9942434207770481
+   ktrace|exc_matched|K120                    n= 75000 err    5.04 [   0.56,    9.52] min-max 1.73-9.00 dim 14400.0 it 3.8 W 0.9961720706965626
+   ktrace|exc_matched|K30                     n= 75000 err   15.48 [  15.11,   15.84] min-max 15.02-15.78 dim 900.0 it 2.2 W 0.9887367804290618
+   ktrace|hf_flip|K120                        n= 75000 err    1.01 [   0.72,    1.31] min-max 0.80-1.42 dim 14400.0 it 3.0 W 0.9996375470060478
+   ktrace|hf_flip|K30                         n= 75000 err   11.20 [  10.41,   11.99] min-max 10.46-12.10 dim 900.0 it 2.0 W 0.9946370952749206
+   ktrace|hf_flip_ccsd|K120                   n= 75000 err    0.90 [   0.57,    1.23] min-max 0.47-1.19 dim 14400.0 it 3.6 W 0.9996822260691015
+   ktrace|hf_flip_ccsd|K30                    n= 75000 err   10.43 [   6.63,   14.23] min-max 7.88-15.67 dim 900.0 it 2.0 W 0.9942314721452057
+   ktrace|hf_flip_flat|K120                   n= 75000 err    1.83 [   1.02,    2.65] min-max 1.11-2.58 dim 14400.0 it 3.2 W 0.9991880490166922
+   ktrace|hf_flip_flat|K30                    n= 75000 err   15.47 [  15.16,   15.78] min-max 15.21-15.80 dim 900.0 it 2.2 W 0.9887276691223196
+   ktrace|hf_mix|K120                         n= 75000 err    1.12 [   0.88,    1.37] min-max 0.96-1.41 dim 14400.0 it 3.4 W 0.9996010919017067
+   ktrace|hf_mix|K30                          n= 75000 err   10.46 [   9.14,   11.77] min-max 9.29-11.53 dim 900.0 it 2.0 W 0.9950413277728082
+   ktrace|hf_mix_ccsd|K120                    n= 75000 err    1.03 [   0.82,    1.24] min-max 0.85-1.28 dim 14400.0 it 3.0 W 0.9996282497697745
+   ktrace|hf_mix_ccsd|K30                     n= 75000 err   11.17 [   8.29,   14.05] min-max 8.61-14.97 dim 900.0 it 2.0 W 0.9947011121530389
+   ktrace|uniform|K120                        n= 75000 err    2.94 [   1.63,    4.24] min-max 1.15-3.78 dim 14400.0 it 4.4 W 0.9985433181001312
+   ktrace|uniform|K30                         n= 75000 err  197.23 [-219.85,  614.31] min-max 24.64-797.12 dim 900.0 it 4.2 W 0.7745495513443009
+   ktrace|uniform_nmatched|K120               n= 75000 err    3.72 [  -1.17,    8.60] min-max 1.18-10.67 dim 14400.0 it 4.6 W 0.9975998304101352
+   ktrace|uniform_nmatched|K30                n= 75000 err   49.64 [  19.10,   80.19] min-max 20.20-72.66 dim 900.0 it 3.6 W 0.9637891263920857
+   ktrace|uniform_sector|K120                 n= 75000 err  152.75 [-220.97,  526.46] min-max 13.97-691.04 dim 14400.0 it 5.0 W 0.8021920256644528
+   ktrace|uniform_sector|K30                  n= 75000 err  821.87 [ 154.08, 1489.66] min-max 102.59-1599.34 dim 900.0 it 5.0 W 0.19324225029681058
+   reproduce|device|K60                       n= 75000 err    3.85 [    nan,     nan] min-max 3.85-3.85 dim 3600.0 it 4.0 W 0.9982456976200266
+   disjoint: device - uniform                           {'delta': -6.81643, 'ci95': [-13.88193102895274, 0.24907102895273958], 'welch_df': 9.32371095225035, 'p_perm': 0.00255, 'separated': False}
+   disjoint: device - uniform_nmatched                  {'delta': -18.93911, 'ci95': [-32.91869962395309, -4.95952037604691], 'welch_df': 9.082264341569976, 'p_perm': 0.00015, 'separated': False}
+   disjoint: device - uniform_sector                    {'delta': -319.13326, 'ci95': [-582.5286477309965, -55.73787226900356], 'welch_df': 9.00023132025411, 'p_perm': 0.0001, 'separated': True}
+   disjoint: device - exc_matched                       {'delta': -4.14343, 'ci95': [-6.783953680643433, -1.5029063193565682], 'welch_df': 11.409643047710924, 'p_perm': 0.00385, 'separated': False}
+   disjoint: device - hf_flip                           {'delta': 1.0711299999999992, 'ci95': [-0.06323787725764629, 2.2054978772576446], 'welch_df': 17.292502840238225, 'p_perm': 0.06365, 'separated': False}
+   disjoint: device - hf_flip_flat                      {'delta': -5.012310000000001, 'ci95': [-7.386230079291794, -2.638389920708208], 'welch_df': 12.006752252839327, 'p_perm': 0.0005, 'separated': False}
+   disjoint: device - cisd                              {'delta': 0.7211599999999985, 'ci95': [-0.27319980836852253, 1.7155198083685195], 'welch_df': 12.586547131629782, 'p_perm': 0.133, 'separated': False}
+   disjoint: device - fci_oracle                        {'delta': 1.3427899999999982, 'ci95': [0.30997764188403787, 2.3756023581159584], 'welch_df': 14.475255336780476, 'p_perm': 0.0154, 'separated': False}
+   disjoint: device - hf_flip_load                      {'delta': 0.11525999999999925, 'ci95': [-0.9959742544334151, 1.2264942544334136], 'welch_df': 16.881296906971382, 'p_perm': 0.8226, 'separated': False}
+   disjoint: device - hf_flip_ccsd                      {'delta': 0.298589999999999, 'ci95': [-0.9708604461663966, 1.5680404461663946], 'welch_df': 17.963099132946578, 'p_perm': 0.6176, 'separated': False}
+   disjoint: device - hf_mix                            {'delta': 0.9716799999999992, 'ci95': [-0.0907159983743766, 2.034075998374375], 'welch_df': 15.587874393049887, 'p_perm': 0.0714, 'separated': False}
+   disjoint: device - hf_mix_ccsd                       {'delta': 0.532589999999999, 'ci95': [-0.6446170820070543, 1.7097970820070523], 'welch_df': 17.777731323480086, 'p_perm': 0.3521, 'separated': False}
+   full: device - uniform                               {'delta': -8.56983, 'ci95': [-11.589779226037262, -5.549880773962737], 'welch_df': 9.286154430250601, 'p_perm': 0.0001, 'separated': True}
+   full: device - uniform_nmatched                      {'delta': -17.647779999999997, 'ci95': [-27.36698324277237, -7.928576757227626], 'welch_df': 9.027474362643831, 'p_perm': 0.0001, 'separated': True}
+   full: device - uniform_sector                        {'delta': -374.94356999999997, 'ci95': [-619.7145375797866, -130.17260242021342], 'welch_df': 9.00004329234072, 'p_perm': 0.0001, 'separated': True}
+   full: device - exc_matched                           {'delta': -7.32822, 'ci95': [-9.351298013089627, -5.305141986910373], 'welch_df': 9.642412058710871, 'p_perm': 0.0001, 'separated': True}
+   full: device - hf_flip                               {'delta': -0.09255999999999975, 'ci95': [-0.7942404709080899, 0.6091204709080904], 'welch_df': 14.650168327801614, 'p_perm': 0.7812, 'separated': False}
+   full: device - hf_flip_flat                          {'delta': -6.331290000000001, 'ci95': [-9.09048552259657, -3.572094477403432], 'welch_df': 9.343210344132553, 'p_perm': 0.0001, 'separated': True}
+   full: device - cisd                                  {'delta': 1.1435299999999993, 'ci95': [0.7637803025674128, 1.5232796974325857], 'welch_df': 9.035637884330969, 'p_perm': 0.0001, 'separated': True}
+   full: device - fci_oracle                            {'delta': 3.0737899999999994, 'ci95': [2.6842724057361504, 3.4633075942638483], 'welch_df': 10.992281274392512, 'p_perm': 0.0001, 'separated': True}
+   full: device - hf_flip_load                          {'delta': -0.9695800000000006, 'ci95': [-1.6165869667856603, -0.32257303321434083], 'welch_df': 15.593495965071849, 'p_perm': 0.00445, 'separated': False}
+   full: device - hf_flip_ccsd                          {'delta': -0.41307000000000027, 'ci95': [-1.1830456192654348, 0.3569056192654343], 'welch_df': 13.689269745726907, 'p_perm': 0.263, 'separated': False}
+   full: device - hf_mix                                {'delta': 0.11439999999999984, 'ci95': [-0.6549664295012216, 0.8837664295012213], 'welch_df': 13.6968467463894, 'p_perm': 0.7521, 'separated': False}
+   full: device - hf_mix_ccsd                           {'delta': 0.3508099999999992, 'ci95': [-0.2404796768151889, 0.9420996768151872], 'welch_df': 16.683546640619742, 'p_perm': 0.22395, 'separated': False}
+   full: device - lucj_ideal                            {'delta': -25.768169999999998, 'ci95': [-28.05977970153766, -23.476560298462335], 'welch_df': 2.3377669139005897, 'p_perm': 0.0034965034965034965, 'separated': True}
+   disjoint: device_clean - device                      {'delta': -0.18815249999999928, 'ci95': [-1.5900720748455157, 1.2137670748455172], 'welch_df': 14.534627919530699, 'p_perm': 0.7695, 'separated': False}
+   disjoint: device_flagged - device                    {'delta': 0.6365600000000011}
+   flag: clean - random subset of same size             {'delta': 0.36735000000000007, 'ci95': [-0.6159982488423127, 1.350698248842313], 'welch_df': 16.609707726422744, 'p_perm': 0.46845, 'separated': False}
+   eqdim_cisd K40: device - exc_matched                 {'delta': -4.712260000000001, 'ci95': [-7.017239864072659, -2.407280135927342], 'welch_df': 13.137273691161624, 'p_perm': 0.00075, 'separated': False}
+   eqdim_cisd K40: device - hf_flip                     {'delta': 0.23299000000000092, 'ci95': [-1.1540076537492785, 1.6199876537492803], 'welch_df': 17.988693116621217, 'p_perm': 0.7266, 'separated': False}
+   eqdim_cisd K40: device - hf_flip_ccsd                {'delta': 0.8106800000000014, 'ci95': [-0.2682780352260765, 1.8896380352260793], 'welch_df': 9.779947340532829, 'p_perm': 0.1121, 'separated': False}
+   eqdim_cisd K40: device - hf_flip_flat                {'delta': -4.946809999999999, 'ci95': [-7.546633845864552, -2.3469861541354473], 'welch_df': 12.22276338636265, 'p_perm': 0.00185, 'separated': False}
+   eqdim_cisd K40: device - hf_mix                      {'delta': 0.2710000000000008, 'ci95': [-1.0608702261834455, 1.602870226183447], 'welch_df': 17.770489761464475, 'p_perm': 0.67485, 'separated': False}
+   eqdim_cisd K40: device - hf_mix_ccsd                 {'delta': 0.8673299999999999, 'ci95': [-0.27849313570453216, 2.013153135704532], 'welch_df': 13.518862555749001, 'p_perm': 0.1223, 'separated': False}
+   eqdim_cisd K40: device - uniform                     {'delta': -34.30437, 'ci95': [-50.195950176936456, -18.41278982306354], 'welch_df': 9.081614410920837, 'p_perm': 0.0001, 'separated': True}
+   eqdim_cisd K40: device - uniform_nmatched            {'delta': -33.485510000000005, 'ci95': [-52.800921145614296, -14.170098854385717], 'welch_df': 9.055213535472852, 'p_perm': 0.0001, 'separated': True}
+   iter10 K60 it10: device - uniform                    {'delta': -11.84428, 'ci95': [-31.103508952515803, 7.414948952515806], 'welch_df': 4.102771307090996, 'p_perm': 0.023809523809523808, 'separated': False}
+   iter10 K60 it10: device - uniform_nmatched           {'delta': -27.44798, 'ci95': [-56.817796250217384, 1.9218362502173783], 'welch_df': 4.044367577980367, 'p_perm': 0.007936507936507936, 'separated': True}
+   ktrace K120: device - exc_matched                    {'delta': -3.870119999999999, 'ci95': [-8.34026314173503, 0.6000231417350319], 'welch_df': 4.073275871164073, 'p_perm': 0.007936507936507936, 'separated': True}
+   ktrace K30: device - exc_matched                     {'delta': -4.006620000000002, 'ci95': [-4.873433978666552, -3.1398060213334515], 'welch_df': 5.326128979335313, 'p_perm': 0.007936507936507936, 'separated': True}
+   ktrace K120: device - hf_flip                        {'delta': 0.15598, 'ci95': [-0.28617640245406184, 0.5981364024540619], 'welch_df': 7.091112293241411, 'p_perm': 0.4444444444444444, 'separated': False}
+   ktrace K30: device - hf_flip                         {'delta': 0.2687999999999988, 'ci95': [-0.7142566064023141, 1.2518566064023118], 'welch_df': 7.897570817197876, 'p_perm': 0.5476190476190477, 'separated': False}
+   ktrace K120: device - hf_flip_ccsd                   {'delta': 0.26760000000000017, 'ci95': [-0.1865601961227185, 0.7217601961227189], 'welch_df': 7.493588990594715, 'p_perm': 0.24603174603174602, 'separated': False}
+   ktrace K30: device - hf_flip_ccsd                    {'delta': 1.0401399999999992, 'ci95': [-2.719295950855806, 4.799575950855804], 'welch_df': 4.4283612476473495, 'p_perm': 0.5317460317460317, 'separated': False}
+   ktrace K120: device - hf_flip_flat                   {'delta': -0.66404, 'ci95': [-1.474611998783145, 0.14653199878314493], 'welch_df': 6.054164527005724, 'p_perm': 0.07936507936507936, 'separated': False}
+   ktrace K30: device - hf_flip_flat                    {'delta': -4.000820000000001, 'ci95': [-4.8670911242522825, -3.1345488757477193], 'welch_df': 4.984037151503501, 'p_perm': 0.007936507936507936, 'separated': True}
+   ktrace K120: device - hf_mix                         {'delta': 0.04270000000000018, 'ci95': [-0.3871982223343811, 0.4725982223343815], 'welch_df': 6.3955225020597135, 'p_perm': 0.8095238095238095, 'separated': False}
+   ktrace K30: device - hf_mix                          {'delta': 1.0117599999999989, 'ci95': [-0.3369854871599238, 2.3605054871599216], 'welch_df': 6.989568134971508, 'p_perm': 0.1349206349206349, 'separated': False}
+   ktrace K120: device - hf_mix_ccsd                    {'delta': 0.13837999999999995, 'ci95': [-0.28609007448211277, 0.5628500744821127], 'welch_df': 5.854290323201339, 'p_perm': 0.49206349206349204, 'separated': False}
+   ktrace K30: device - hf_mix_ccsd                     {'delta': 0.2997199999999989, 'ci95': [-2.535106016828159, 3.134546016828157], 'welch_df': 4.742545420382177, 'p_perm': 0.7857142857142857, 'separated': False}
+   ktrace K120: device - uniform                        {'delta': -1.7682, 'ci95': [-3.0508148938254935, -0.48558510617450623], 'welch_df': 4.8552322102025025, 'p_perm': 0.023809523809523808, 'separated': False}
+   ktrace K30: device - uniform                         {'delta': -185.76101999999997, 'ci95': [-602.8380739467907, 231.3160339467908], 'welch_df': 4.000035720619208, 'p_perm': 0.007936507936507936, 'separated': True}
+   ktrace K120: device - uniform_nmatched               {'delta': -2.5477800000000004, 'ci95': [-7.424780477025539, 2.3292204770255385], 'welch_df': 4.061608878817991, 'p_perm': 0.023809523809523808, 'separated': False}
+   ktrace K30: device - uniform_nmatched                {'delta': -38.1717, 'ci95': [-68.70957335281852, -7.633826647181472], 'welch_df': 4.006659887930627, 'p_perm': 0.007936507936507936, 'separated': True}
+   ktrace K120: device - uniform_sector                 {'delta': -151.5804, 'ci95': [-525.297383305886, 222.136583305886], 'welch_df': 4.000010537647241, 'p_perm': 0.007936507936507936, 'separated': True}
+   ktrace K30: device - uniform_sector                  {'delta': -810.40242, 'ci95': [-1478.195445290206, -142.60939470979406], 'welch_df': 4.000013933765542, 'p_perm': 0.007936507936507936, 'separated': True}

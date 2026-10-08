@@ -1,0 +1,23 @@
+[exp49-clifford-mipt] backend fake_fez (156 q) (fake, local)
+[exp49-clifford-mipt] chain of 40 qubits (outlier level 1, 0.072 s): [75, 59, 55, 54, 53, 39, 33, 34, 35, 19, 15, 14, 13, 12, 11, 18, 31, 30, 29, 38, 49, 48, 47, 46, 45, 37, 25, 26, 27, 17, 7, 6, 5, 4, 3, 16, 23, 22, 21, 36]
+  n20_p0.00_T4_r0                          2q    38 (logical 38, depth    4) perfect qubits  20 dur 2 µs
+  n20_p0.00_T8_r0                          2q    76 (logical 76, depth    8) perfect qubits  20 dur 2 µs
+  n20_p0.00_T16_r0                         2q   152 (logical 152, depth   16) perfect qubits  20 dur 3 µs
+  n20_p0.10_T4_r0                          2q    38 (logical 38, depth    4) perfect qubits  20 dur 7 µs ×1.9
+  n20_p0.10_T8_r0                          2q    76 (logical 76, depth    8) perfect qubits  20 dur 13 µs ×3.1
+  n20_p0.10_T16_r0                         2q   152 (logical 152, depth   16) perfect qubits  20 dur 25 µs ×5.2
+  n20_p0.30_T4_r0                          2q    38 (logical 38, depth    4) perfect qubits  20 dur 8 µs ×2.2
+  n20_p0.30_T8_r0                          2q    76 (logical 76, depth    8) perfect qubits  20 dur 15 µs ×3.4
+  n20_p0.30_T16_r0                         2q   152 (logical 152, depth   16) perfect qubits  20 dur 29 µs ×5.8
+  n40_p0.00_T4_r0                          2q    78 (logical 78, depth    4) perfect qubits  40 dur 2 µs
+  n40_p0.00_T8_r0                          2q   156 (logical 156, depth    8) perfect qubits  40 dur 2 µs
+  n40_p0.00_T16_r0                         2q   312 (logical 312, depth   16) perfect qubits  40 dur 3 µs
+  n40_p0.10_T4_r0                          2q    78 (logical 78, depth    4) perfect qubits  40 dur 8 µs ×2.2
+  n40_p0.10_T8_r0                          2q   156 (logical 156, depth    8) perfect qubits  40 dur 15 µs ×3.4
+  n40_p0.10_T16_r0                         2q   312 (logical 312, depth   16) perfect qubits  40 dur 29 µs ×5.8
+  n40_p0.30_T4_r0                          2q    78 (logical 78, depth    4) perfect qubits  40 dur 8 µs ×2.2
+  n40_p0.30_T8_r0                          2q   156 (logical 156, depth    8) perfect qubits  40 dur 15 µs ×3.4
+  n40_p0.30_T16_r0                         2q   312 (logical 312, depth   16) perfect qubits  40 dur 29 µs ×5.8
+[exp49-clifford-mipt] sampler: 18 circuits × 4000 shots ≈ 71 QPU s; 40 distinct physical qubits; calibration {"n_qubits": 40, "readout_error_median": 0.00732421875, "readout_error_max": 0.032958984375, "t1_median_us": 156.61271044659273, "t2_median_us": 112.07547017859673, "qubits_missing_t1_t2": 0, "two_qub
+[exp49-clifford-mipt] dry run written to results/hardware/exp49-clifford-mipt_dry_run.json; add --submit to run
+uv run python scripts/hardware_run_ibm.py --backend fake:fez  2.03s user 0.60s system 102% cpu 2.548 total

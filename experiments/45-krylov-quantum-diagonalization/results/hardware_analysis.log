@@ -1,0 +1,17 @@
+[exp45 --hardware] exp45-krylov-qd_ibm_fez_db3ll7imb58s73880ej0.json: job db3ll7imb58s73880ej0 on ibm_fez, 30 circuits x 4000 shots, 33.0 QPU s; pending record: yes
+[1] re-check: the script's analyse() re-run on the stored counts
+  recheck xxz_d1 n=12: 502 numbers, max |diff| 1.10e-03 at /classical/oracle_topK/err[3], missing keys 0 [7 s]
+  recheck tfim_h1_z n=12: 409 numbers, max |diff| 1.47e-13 at /arms/trotter_noiseless/quality/gs_xeb, missing keys 0 [4 s]
+  recheck xxz_d1 n=24: 632 numbers, max |diff| 1.63e-12 at /arms/device+rec/occupation_spread, missing keys 0 [18 s]
+  recheck tfim_h1_z n=24: 476 numbers, max |diff| 4.49e-14 at /arms/trotter_noiseless/curve/hi[7], missing keys 0 [10 s]
+  recheck xxz_d1 n=48: 644 numbers, max |diff| 1.42e-13 at /classical/cipsi/err[6], missing keys 0 [22 s]
+  recheck tfim_h1_z n=48: 485 numbers, max |diff| 8.88e-14 at /arms/noise_model/curve/hi[6], missing keys 0 [11 s]
+[2] readout from the j = 0 product states, sector leakage, per-site excess
+[3] extended CIs (fresh draws, device re-orderings, stratified bootstrap) and K-dependence
+  extended xxz_d1 n=12: K_common 445, K_boot 422 [32 s]
+  extended tfim_h1_z n=12: K_common 1275, K_boot 1051 [14 s]
+  extended xxz_d1 n=24: K_common 2116, K_boot 1402 [48 s]
+  extended tfim_h1_z n=24: K_common 6269, K_boot 4193 [72 s]
+  extended xxz_d1 n=48: K_common 2219, K_boot 1377 [200 s]
+  extended tfim_h1_z n=48: K_common 8139, K_boot 5318 [246 s]
+[exp45 --hardware] done in 698 s -> /Users/pierreneter/WD/workplace--pierreneter/oss/qcpa/experiments/45-krylov-quantum-diagonalization/results/hardware_analysis.json

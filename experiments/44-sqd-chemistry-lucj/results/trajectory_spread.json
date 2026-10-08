@@ -1,0 +1,54 @@
+{
+ "N2_10o_eq_r1_ab0-4-8": {
+  "per_trajectory": [
+   0.2145,
+   0.0335,
+   0.102,
+   0.7895,
+   0.059,
+   0.3175
+  ],
+  "mean": 0.25266666666666665,
+  "se_between_trajectories": 0.11577151827822095,
+  "ancilla_flag_per_trajectory": [
+   0.0175,
+   0.013,
+   0.015,
+   0.0175,
+   0.013,
+   0.012
+  ],
+  "label": "N2_10o_eq_r1_ab0-4-8",
+  "method": "statevector",
+  "n_traj": 6,
+  "shots_per_traj": 2000,
+  "seconds": 49.78523733300972,
+  "seed": 0
+ },
+ "N2_16o_eq_r1_ab0-4-8": {
+  "per_trajectory": [
+   0.0375,
+   0.019,
+   0.032,
+   0.056,
+   0.1715,
+   0.057
+  ],
+  "mean": 0.06216666666666667,
+  "se_between_trajectories": 0.0226571058267477,
+  "ancilla_flag_per_trajectory": [
+   0.994,
+   0.014,
+   0.0125,
+   0.0085,
+   0.509,
+   0.503
+  ],
+  "label": "N2_16o_eq_r1_ab0-4-8",
+  "method": "matrix_product_state chi 64",
+  "n_traj": 6,
+  "shots_per_traj": 2000,
+  "seconds": 1143.5935289580084,
+  "seed": 0
+ }
+}

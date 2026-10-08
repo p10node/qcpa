@@ -1,0 +1,30 @@
+[project]
+name = "kicked-ising-156"
+version = "0.1.0"
+description = "Full-chip kicked-Ising (the 2023 utility circuit) on all usable qubits of a 156-qubit Heron, with Clifford/Stim, light-cone, sparse-Pauli-dynamics and MPS referees for every hardware point"
+requires-python = ">=3.12,<3.15"
+dependencies = [
+    "qcore[ibm,aer,stim,quimb]",
+    "stim>=1.14",
+    "numpy>=2.0",
+    "scipy>=1.14",
+    "networkx>=3.3",
+    "matplotlib>=3.9",
+]
+
+[tool.uv.sources]
+qcore = { path = "../../qcore", editable = true }
+
+[dependency-groups]
+dev = ["pytest>=8"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/kicked_ising_156"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+filterwarnings = ["ignore:Couldn't import `kahypar`:UserWarning"]

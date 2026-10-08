@@ -1,0 +1,49 @@
+[exp44] backend fake_fez; systems ['16o_eq', '16o_str', '10o_eq', '10o_str']; shots 75000; bootstrap 4; trajectories 24 (20 q), 4 (32 q, MPS chi 64)
+  16o_eq r1: N2_16o_eq_r1_ab0-4-8 ISA 2q 700 depth 64 qubits 35 F_cal 0.035; LUCJ E-E_FCI 215.4 mHa, p_HF 0.9952; ffsim routed 2q 708
+  16o_eq r2: N2_16o_eq_r2_ab0-4-8 ISA 2q 1220 depth 104 qubits 35 F_cal 0.004; LUCJ E-E_FCI 197.0 mHa, p_HF 0.9898; ffsim routed 2q 1236
+    lucj_ideal       right-sector 1.0000  K100:  115.01 (dim 1024)  K200:  115.01 (dim 1024)  K400:  115.01 (dim 1024)  boot@K400: 132.95 [124.87, 146.10] mHa  (3 s)
+    device_model     right-sector 0.0264  K100:   42.59 (dim 10000)  K200:   34.57 (dim 40000)  K400:   18.90 (dim 160000)  boot@K400: 21.40 [20.31, 22.88] mHa  (136 s)
+    fake_fez_aer     right-sector 0.1566  K100:   59.27 (dim 10000)  K200:   34.28 (dim 40000)  K400:   15.09 (dim 160000)  boot@K400: 15.16 [14.28, 15.88] mHa  (66 s)
+    cisd             right-sector 1.0000  K100:   20.23 (dim 10000)  K200:   12.72 (dim 13924)  K400:   12.72 (dim 13924)  boot@K400: 14.08 [13.72, 14.66] mHa  (6 s)
+    uniform          right-sector 0.0044  K100:  143.14 (dim 10000)  K200:   32.09 (dim 40000)  K400:   16.87 (dim 160000)  boot@K400: 21.81 [18.91, 24.96] mHa  (156 s)
+    fci_oracle       right-sector 1.0000  K100:   16.88 (dim 10000)  K200:    8.95 (dim 40000)  K400:    5.65 (dim 68121)  boot@K400: 7.57 [7.12, 8.08] mHa  (10 s)
+    lucj_ideal_r2    right-sector 1.0000  K400:  103.25 (dim 1681)  boot@K400: 116.83 [105.12, 138.77] mHa  (2 s)
+    device_model_r2  right-sector 0.0068  K400:   15.19 (dim 160000)  boot@K400: 24.02 [19.15, 28.56] mHa  (95 s)
+    shot sweep @K400: device_model 100:109.4 1000:25.0 10000:20.5 30000:24.0; fake_fez_aer 100:107.4 1000:21.2 10000:16.6 30000:15.0; cisd 100:149.5 1000:54.3 10000:21.6 30000:15.3; uniform 100:309.1 1000:25.8 10000:19.0 30000:27.2; fci_oracle 100:138.1 1000:49.2 10000:14.8 30000:8.4
+  16o_eq: HF 235.16  CCSD 9.38  CCSD(T) 1.83  CISD 24.89 mHa vs FCI -109.102926; SCI 27.28 @ 5476, 10.72 @ 21609, 2.75 @ 156816  (1833 s)
+  16o_str r1: N2_16o_str_r1_ab0-4-8 ISA 2q 700 depth 64 qubits 35 F_cal 0.035; LUCJ E-E_FCI 324.5 mHa, p_HF 0.9832; ffsim routed 2q 708
+  16o_str r2: N2_16o_str_r2_ab0-4-8 ISA 2q 1220 depth 104 qubits 35 F_cal 0.004; LUCJ E-E_FCI 287.0 mHa, p_HF 0.9676; ffsim routed 2q 1236
+    lucj_ideal       right-sector 1.0000  K100:  166.96 (dim 1156)  K200:  166.96 (dim 1156)  K400:  166.96 (dim 1156)  boot@K400: 176.79 [169.92, 180.68] mHa  (3 s)
+    device_model     right-sector 0.0269  K100:   71.32 (dim 10000)  K200:   75.05 (dim 40000)  K400:   35.75 (dim 160000)  boot@K400: 33.46 [30.18, 37.61] mHa  (147 s)
+    cisd             right-sector 1.0000  K100:   35.49 (dim 10000)  K200:   32.21 (dim 11236)  K400:   32.21 (dim 11236)  boot@K400: 34.03 [32.62, 35.52] mHa  (6 s)
+    uniform          right-sector 0.0046  K100:   86.13 (dim 10000)  K200:   63.71 (dim 40000)  K400:   27.50 (dim 160000)  boot@K400: 34.60 [30.89, 40.11] mHa  (167 s)
+    fci_oracle       right-sector 1.0000  K100:   27.60 (dim 10000)  K200:   13.94 (dim 40000)  K400:    6.47 (dim 153664)  boot@K400: 8.87 [8.37, 9.45] mHa  (22 s)
+    lucj_ideal_r2    right-sector 1.0000  K400:  121.63 (dim 1849)  boot@K400: 139.24 [127.59, 160.71] mHa  (3 s)
+    device_model_r2  right-sector 0.0068  K400:   34.52 (dim 160000)  boot@K400: 34.35 [28.13, 39.14] mHa  (120 s)
+    shot sweep @K400: device_model 100:148.9 1000:49.8 10000:32.5 30000:34.9; cisd 100:158.1 1000:76.5 10000:40.8 30000:34.7; uniform 100:123.1 1000:40.5 10000:44.4 30000:29.9; fci_oracle 100:142.6 1000:56.3 10000:18.2 30000:9.5
+  16o_str: HF 355.57  CCSD 27.98  CCSD(T) 5.19  CISD 68.21 mHa vs FCI -108.979685; SCI 43.77 @ 5041, 14.73 @ 37636, 3.81 @ 284089  (771 s)
+  10o_eq r1: N2_10o_eq_r1_ab0-4-8 ISA 2q 260 depth 40 qubits 23 F_cal 0.279; LUCJ E-E_FCI 92.5 mHa, p_HF 0.9974; ffsim routed 2q 268
+  10o_eq r2: N2_10o_eq_r2_ab0-4-8 ISA 2q 472 depth 68 qubits 23 F_cal 0.100; LUCJ E-E_FCI 78.5 mHa, p_HF 0.9919; ffsim routed 2q 488
+    lucj_ideal       right-sector 1.0000  K30:   31.18 (dim 144)  K60:   31.18 (dim 144)  K120:   31.18 (dim 144)  boot@K60: 31.25 [31.19, 31.27] mHa  (2 s)
+    device_model     right-sector 0.2621  K30:   17.67 (dim 900)  K60:   11.47 (dim 3600)  K120:   10.38 (dim 14400)  boot@K60: 12.95 [12.10, 14.06] mHa  (36 s)
+    fake_fez_aer     right-sector 0.2706  K30:   20.49 (dim 900)  K60:   11.51 (dim 3600)  K120:    1.31 (dim 14400)  boot@K60: 7.88 [5.20, 9.15] mHa  (5 s)
+    cisd             right-sector 1.0000  K30:    7.87 (dim 900)  K60:    3.27 (dim 1521)  K120:    3.27 (dim 1521)  boot@K60: 3.42 [3.27, 3.71] mHa  (2 s)
+    uniform          right-sector 0.0589  K30:   26.51 (dim 900)  K60:   11.99 (dim 3600)  K120:    3.14 (dim 14400)  boot@K60: 14.02 [12.76, 16.37] mHa  (69 s)
+    fci_oracle       right-sector 1.0000  K30:    7.13 (dim 900)  K60:    1.18 (dim 3600)  K120:    0.69 (dim 5184)  boot@K60: 1.22 [1.12, 1.42] mHa  (2 s)
+    lucj_ideal_r2    right-sector 1.0000  K60:   29.46 (dim 169)  boot@K60: 31.05 [29.60, 32.12] mHa  (2 s)
+    device_model_r2  right-sector 0.1315  K60:    5.87 (dim 3600)  boot@K60: 7.17 [5.55, 8.00] mHa  (37 s)
+    shot sweep @K60: device_model 100:14.9 1000:10.0 10000:11.0 30000:10.6; fake_fez_aer 100:12.6 1000:5.7 10000:8.0 30000:9.0; cisd 100:34.3 1000:19.3 10000:4.9 30000:3.3; uniform 100:21.8 1000:10.2 10000:25.2 30000:12.7; fci_oracle 100:35.3 1000:13.9 10000:3.1 30000:1.1
+  10o_eq: HF 109.76  CCSD 2.54  CCSD(T) 1.04  CISD 7.00 mHa vs FCI -108.977527; SCI 22.85 @ 81, 6.74 @ 841, 2.12 @ 2401  (332 s)
+  10o_str r1: N2_10o_str_r1_ab0-4-8 ISA 2q 278 depth 45 qubits 23 F_cal 0.259; LUCJ E-E_FCI 221.2 mHa, p_HF 0.9918; ffsim routed 2q 290
+  10o_str r2: N2_10o_str_r2_ab0-4-8 ISA 2q 506 depth 73 qubits 23 F_cal 0.087; LUCJ E-E_FCI 184.3 mHa, p_HF 0.9738; ffsim routed 2q 530
+    lucj_ideal       right-sector 1.0000  K30:   72.35 (dim 400)  K60:   72.35 (dim 400)  K120:   72.35 (dim 400)  boot@K60: 76.85 [72.68, 83.47] mHa  (2 s)
+    device_model     right-sector 0.2459  K30:  120.63 (dim 900)  K60:   45.62 (dim 3600)  K120:   10.02 (dim 14400)  boot@K60: 62.77 [38.47, 107.93] mHa  (44 s)
+    fake_fez_aer     right-sector 0.3801  K30:   93.45 (dim 900)  K60:   33.45 (dim 3600)  K120:   16.98 (dim 14400)  boot@K60: 47.87 [32.17, 60.89] mHa  (6 s)
+    cisd             right-sector 1.0000  K30:   22.03 (dim 900)  K60:   12.50 (dim 1681)  K120:   12.50 (dim 1681)  boot@K60: 14.25 [12.64, 16.82] mHa  (2 s)
+    uniform          right-sector 0.0601  K30:  135.47 (dim 900)  K60:   75.03 (dim 3600)  K120:   13.79 (dim 14400)  boot@K60: 53.86 [34.85, 70.71] mHa  (55 s)
+    fci_oracle       right-sector 1.0000  K30:   19.84 (dim 900)  K60:    4.57 (dim 3600)  K120:    1.01 (dim 13689)  boot@K60: 4.94 [4.64, 5.35] mHa  (2 s)
+    lucj_ideal_r2    right-sector 1.0000  K60:   66.62 (dim 1089)  boot@K60: 73.15 [69.17, 79.87] mHa  (1 s)
+    device_model_r2  right-sector 0.1249  K60:   36.92 (dim 3600)  boot@K60: 37.40 [27.69, 47.61] mHa  (28 s)
+    shot sweep @K60: device_model 100:71.0 1000:46.6 10000:37.2 30000:42.0; fake_fez_aer 100:59.5 1000:30.7 10000:50.6 30000:44.6; cisd 100:78.3 1000:40.5 10000:16.3 30000:14.2; uniform 100:93.1 1000:49.9 10000:61.1 30000:60.6; fci_oracle 100:72.4 1000:20.9 10000:5.8 30000:5.3
+  10o_str: HF 266.10  CCSD 12.81  CCSD(T) 9.54  CISD 44.92 mHa vs FCI -108.890213; SCI 30.58 @ 256, 14.46 @ 1024, 3.35 @ 5476  (307 s)
+[exp44] done in 3244 s -> /Users/pierreneter/WD/workplace--pierreneter/oss/qcpa/experiments/44-sqd-chemistry-lucj/results/results.json

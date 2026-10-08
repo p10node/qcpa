@@ -1,0 +1,3 @@
+N2_R1.0977_16o: E_FCI = -109.10292639 Ha  (39 s; c0^2 = 0.8954; nonzero 2388488)
+N2_R1.5_16o: E_FCI = -108.97968481 Ha  (54 s; c0^2 = 0.7527; nonzero 2388508)
+written /Users/pierreneter/WD/workplace--pierreneter/oss/qcpa/experiments/44-sqd-chemistry-lucj/results/fci_reference.json

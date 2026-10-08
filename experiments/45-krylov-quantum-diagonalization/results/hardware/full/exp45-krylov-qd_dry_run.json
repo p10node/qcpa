@@ -1,0 +1,15157 @@
+{
+ "name": "exp45-krylov-qd",
+ "timestamp": "2026-10-08T00:13:16.398286+00:00",
+ "backend": "fake_fez",
+ "fake": true,
+ "mode": "sampler",
+ "fractional": false,
+ "shots": 4000,
+ "opt_level": 3,
+ "dd": false,
+ "twirl": false,
+ "resilience": null,
+ "zne_factors": null,
+ "pea": false,
+ "args": {
+  "backend": "fake:fez",
+  "shots": 4000,
+  "opt_level": 3,
+  "seed": 0,
+  "dd": false,
+  "twirl": false,
+  "fractional": false,
+  "resilience": 1,
+  "zne_factors": null,
+  "pea": false,
+  "allow_swaps": false,
+  "submit": false,
+  "no_wait": false,
+  "job": null,
+  "out": "results/hardware/full",
+  "families": null,
+  "n": [
+   12,
+   24,
+   48
+  ],
+  "D": 4,
+  "full": true,
+  "heavy_hex": 0,
+  "estimator": false,
+  "boot": 8,
+  "size_cap": 16384,
+  "hw_backend": "<qiskit_ibm_runtime.fake_provider.backends.fez.fake_fez.FakeFez object at 0x1122ea660>",
+  "hw_fake": true
+ },
+ "estimated_qpu_s": 98.0,
+ "calibration": {
+  "n_qubits": 71,
+  "readout_error_median": 0.007080078125,
+  "readout_error_max": 0.05224609375,
+  "t1_median_us": 143.35730192029936,
+  "t2_median_us": 87.33165466541844,
+  "qubits_missing_t1_t2": 0,
+  "two_qubit_error_median": 0.0035518602267111538,
+  "two_qubit_error_max": 1.0,
+  "two_qubit_pairs": 288,
+  "last_update": "2025-02-26 15:16:25-05:00"
+ },
+ "usage_before": null,
+ "items": [
+  {
+   "label": "xxz_d1_chain12_j0",
+   "meta": {
+    "family": "xxz_d1",
+    "n": 12,
+    "j": 0,
+    "dt": 0.2,
+    "D": 4,
+    "graph": "chain",
+    "layout_group": "chain12",
+    "path": [
+     141,
+     142,
+     143,
+     136,
+     123,
+     124,
+     125,
+     126,
+     127,
+     137,
+     147,
+     146
+    ],
+    "psi0": "neel",
+    "n_cz_expected": 0,
+    "n_2q_logical": 0,
+    "edges_used": []
+   },
+   "exact": {
+    "E0": -20.568362531362137,
+    "E0_method": "ED (sector Lanczos)",
+    "energy_noiseless": -11.0,
+    "in_sector_noiseless": 1.0,
+    "source": "results/results.json"
+   },
+   "ops": {
+    "x": 6,
+    "measure": 12
+   },
+   "n_2q": 0,
+   "depth_2q": 0,
+   "swaps": 0,
+   "physical_qubits": [
+    123,
+    124,
+    125,
+    126,
+    127,
+    136,
+    137,
+    141,
+    142,
+    143,
+    146,
+    147
+   ],
+   "duration_s": 1.584e-06,
+   "shots": 0,
+   "counts": null
+  },
+  {
+   "label": "xxz_d1_chain12_j1",
+   "meta": {
+    "family": "xxz_d1",
+    "n": 12,
+    "j": 1,
+    "dt": 0.2,
+    "D": 4,
+    "graph": "chain",
+    "layout_group": "chain12",
+    "path": [
+     141,
+     142,
+     143,
+     136,
+     123,
+     124,
+     125,
+     126,
+     127,
+     137,
+     147,
+     146
+    ],
+    "psi0": "neel",
+    "n_cz_expected": 51,
+    "n_2q_logical": 51,
+    "edges_used": [
+     [
+      123,
+      124
+     ],
+     [
+      123,
+      136
+     ],
+     [
+      124,
+      125
+     ],
+     [
+      125,
+      126
+     ],
+     [
+      126,
+      127
+     ],
+     [
+      127,
+      137
+     ],
+     [
+      136,
+      143
+     ],
+     [
+      137,
+      147
+     ],
+     [
+      141,
+      142
+     ],
+     [
+      142,
+      143
+     ],
+     [
+      146,
+      147
+     ]
+    ]
+   },
+   "exact": {
+    "E0": -20.568362531362137,
+    "E0_method": "ED (sector Lanczos)",
+    "energy_noiseless": -10.872548604551216,
+    "in_sector_noiseless": 1.0,
+    "source": "results/results.json"
+   },
+   "ops": {
+    "rz": 121,
+    "sx": 142,
+    "cz": 45,
+    "measure": 12
+   },
+   "n_2q": 45,
+   "depth_2q": 8,
+   "swaps": 0,
+   "physical_qubits": [
+    123,
+    124,
+    125,
+    126,
+    127,
+    136,
+    137,
+    141,
+    142,
+    143,
+    146,
+    147
+   ],
+   "duration_s": 2.6679999999999997e-06,
+   "shots": 0,
+   "counts": null
+  },
+  {
+   "label": "xxz_d1_chain12_j2",
+   "meta": {
+    "family": "xxz_d1",
+    "n": 12,
+    "j": 2,
+    "dt": 0.2,
+    "D": 4,
+    "graph": "chain",
+    "layout_group": "chain12",
+    "path": [
+     141,
+     142,
+     143,
+     136,
+     123,
+     124,
+     125,
+     126,
+     127,
+     137,
+     147,
+     146
+    ],
+    "psi0": "neel",
+    "n_cz_expected": 84,
+    "n_2q_logical": 84,
+    "edges_used": [
+     [
+      123,
+      124
+     ],
+     [
+      123,
+      136
+     ],
+     [
+      124,
+      125
+     ],
+     [
+      125,
+      126
+     ],
+     [
+      126,
+      127
+     ],
+     [
+      127,
+      137
+     ],
+     [
+      136,
+      143
+     ],
+     [
+      137,
+      147
+     ],
+     [
+      141,
+      142
+     ],
+     [
+      142,
+      143
+     ],
+     [
+      146,
+      147
+     ]
+    ]
+   },
+   "exact": {
+    "E0": -20.568362531362137,
+    "E0_method": "ED (sector Lanczos)",
+    "energy_noiseless": -10.804808832404202,
+    "in_sector_noiseless": 1.0,
+    "source": "results/results.json"
+   },
+   "ops": {
+    "rz": 177,
+    "sx": 229,
+    "cz": 78,
+    "measure": 12
+   },
+   "n_2q": 78,
+   "depth_2q": 14,
+   "swaps": 0,
+   "physical_qubits": [
+    123,
+    124,
+    125,
+    126,
+    127,
+    136,
+    137,
+    141,
+    142,
+    143,
+    146,
+    147
+   ],
+   "duration_s": 3.4719999999999983e-06,
+   "shots": 0,
+   "counts": null
+  },
+  {
+   "label": "xxz_d1_chain12_j3",
+   "meta": {
+    "family": "xxz_d1",
+    "n": 12,
+    "j": 3,
+    "dt": 0.2,
+    "D": 4,
+    "graph": "chain",
+    "layout_group": "chain12",
+    "path": [
+     141,
+     142,
+     143,
+     136,
+     123,
+     124,
+     125,
+     126,
+     127,
+     137,
+     147,
+     146
+    ],
+    "psi0": "neel",
+    "n_cz_expected": 117,
+    "n_2q_logical": 117,
+    "edges_used": [
+     [
+      123,
+      124
+     ],
+     [
+      123,
+      136
+     ],
+     [
+      124,
+      125
+     ],
+     [
+      125,
+      126
+     ],
+     [
+      126,
+      127
+     ],
+     [
+      127,
+      137
+     ],
+     [
+      136,
+      143
+     ],
+     [
+      137,
+      147
+     ],
+     [
+      141,
+      142
+     ],
+     [
+      142,
+      143
+     ],
+     [
+      146,
+      147
+     ]
+    ]
+   },
+   "exact": {
+    "E0": -20.568362531362137,
+    "E0_method": "ED (sector Lanczos)",
+    "energy_noiseless": -10.829325996351805,
+    "in_sector_noiseless": 1.0,
+    "source": "results/results.json"
+   },
+   "ops": {
+    "rz": 233,
+    "sx": 316,
+    "cz": 111,
+    "measure": 12
+   },
+   "n_2q": 111,
+   "depth_2q": 20,
+   "swaps": 0,
+   "physical_qubits": [
+    123,
+    124,
+    125,
+    126,
+    127,
+    136,
+    137,
+    141,
+    142,
+    143,
+    146,
+    147
+   ],
+   "duration_s": 4.276e-06,
+   "shots": 0,
+   "counts": null
+  },
+  {
+   "label": "xxz_d1_chain12_j4",
+   "meta": {
+    "family": "xxz_d1",
+    "n": 12,
+    "j": 4,
+    "dt": 0.2,
+    "D": 4,
+    "graph": "chain",
+    "layout_group": "chain12",
+    "path": [
+     141,
+     142,
+     143,
+     136,
+     123,
+     124,
+     125,
+     126,
+     127,
+     137,
+     147,
+     146
+    ],
+    "psi0": "neel",
+    "n_cz_expected": 150,
+    "n_2q_logical": 150,
+    "edges_used": [
+     [
+      123,
+      124
+     ],
+     [
+      123,
+      136
+     ],
+     [
+      124,
+      125
+     ],
+     [
+      125,
+      126
+     ],
+     [
+      126,
+      127
+     ],
+     [
+      127,
+      137
+     ],
+     [
+      136,
+      143
+     ],
+     [
+      137,
+      147
+     ],
+     [
+      141,
+      142
+     ],
+     [
+      142,
+      143
+     ],
+     [
+      146,
+      147
+     ]
+    ]
+   },
+   "exact": {
+    "E0": -20.568362531362137,
+    "E0_method": "ED (sector Lanczos)",
+    "energy_noiseless": -10.831250406130017,
+    "in_sector_noiseless": 1.0,
+    "source": "results/results.json"
+   },
+   "ops": {
+    "rz": 289,
+    "sx": 403,
+    "cz": 144,
+    "measure": 12
+   },
+   "n_2q": 144,
+   "depth_2q": 26,
+   "swaps": 0,
+   "physical_qubits": [
+    123,
+    124,
+    125,
+    126,
+    127,
+    136,
+    137,
+    141,
+    142,
+    143,
+    146,
+    147
+   ],
+   "duration_s": 5.080000000000001e-06,
+   "shots": 0,
+   "counts": null
+  },
+  {
+   "label": "xxz_d0.5_chain12_j0",
+   "meta": {
+    "family": "xxz_d0.5",
+    "n": 12,
+    "j": 0,
+    "dt": 0.3,
+    "D": 4,
+    "graph": "chain",
+    "layout_group": "chain12",
+    "path": [
+     141,
+     142,
+     143,
+     136,
+     123,
+     124,
+     125,
+     126,
+     127,
+     137,
+     147,
+     146
+    ],
+    "psi0": "neel",
+    "n_cz_expected": 0,
+    "n_2q_logical": 0,
+    "edges_used": []
+   },
+   "exact": {
+    "E0": -17.35259332370832,
+    "E0_method": "ED (sector Lanczos)",
+    "energy_noiseless": -5.5,
+    "in_sector_noiseless": 1.0,
+    "source": "results/results.json"
+   },
+   "ops": {
+    "x": 6,
+    "measure": 12
+   },
+   "n_2q": 0,
+   "depth_2q": 0,
+   "swaps": 0,
+   "physical_qubits": [
+    123,
+    124,
+    125,
+    126,
+    127,
+    136,
+    137,
+    141,
+    142,
+    143,
+    146,
+    147
+   ],
+   "duration_s": 1.584e-06,
+   "shots": 0,
+   "counts": null
+  },
+  {
+   "label": "xxz_d0.5_chain12_j1",
+   "meta": {
+    "family": "xxz_d0.5",
+    "n": 12,
+    "j": 1,
+    "dt": 0.3,
+    "D": 4,
+    "graph": "chain",
+    "layout_group": "chain12",
+    "path": [
+     141,
+     142,
+     143,
+     136,
+     123,
+     124,
+     125,
+     126,
+     127,
+     137,
+     147,
+     146
+    ],
+    "psi0": "neel",
+    "n_cz_expected": 51,
+    "n_2q_logical": 51,
+    "edges_used": [
+     [
+      123,
+      124
+     ],
+     [
+      123,
+      136
+     ],
+     [
+      124,
+      125
+     ],
+     [
+      125,
+      126
+     ],
+     [
+      126,
+      127
+     ],
+     [
+      127,
+      137
+     ],
+     [
+      136,
+      143
+     ],
+     [
+      137,
+      147
+     ],
+     [
+      141,
+      142
+     ],
+     [
+      142,
+      143
+     ],
+     [
+      146,
+      147
+     ]
+    ]
+   },
+   "exact": {
+    "E0": -17.35259332370832,
+    "E0_method": "ED (sector Lanczos)",
+    "energy_noiseless": -5.226832798721326,
+    "in_sector_noiseless": 1.0,
+    "source": "results/results.json"
+   },
+   "ops": {
+    "rz": 137,
+    "sx": 147,
+    "cz": 45,
+    "measure": 12
+   },
+   "n_2q": 45,
+   "depth_2q": 8,
+   "swaps": 0,
+   "physical_qubits": [
+    123,
+    124,
+    125,
+    126,
+    127,
+    136,
+    137,
+    141,
+    142,
+    143,
+    146,
+    147
+   ],
+   "duration_s": 2.692e-06,
+   "shots": 0,
+   "counts": null
+  },
+  {
+   "label": "xxz_d0.5_chain12_j2",
+   "meta": {
+    "family": "xxz_d0.5",
+    "n": 12,
+    "j": 2,
+    "dt": 0.3,
+    "D": 4,
+    "graph": "chain",
+    "layout_group": "chain12",
+    "path": [
+     141,
+     142,
+     143,
+     136,
+     123,
+     124,
+     125,
+     126,
+     127,
+     137,
+     147,
+     146
+    ],
+    "psi0": "neel",
+    "n_cz_expected": 84,
+    "n_2q_logical": 84,
+    "edges_used": [
+     [
+      123,
+      124
+     ],
+     [
+      123,
+      136
+     ],
+     [
+      124,
+      125
+     ],
+     [
+      125,
+      126
+     ],
+     [
+      126,
+      127
+     ],
+     [
+      127,
+      137
+     ],
+     [
+      136,
+      143
+     ],
+     [
+      137,
+      147
+     ],
+     [
+      141,
+      142
+     ],
+     [
+      142,
+      143
+     ],
+     [
+      146,
+      147
+     ]
+    ]
+   },
+   "exact": {
+    "E0": -17.35259332370832,
+    "E0_method": "ED (sector Lanczos)",
+    "energy_noiseless": -5.170724607876641,
+    "in_sector_noiseless": 1.0,
+    "source": "results/results.json"
+   },
+   "ops": {
+    "rz": 200,
+    "sx": 238,
+    "cz": 78,
+    "measure": 12
+   },
+   "n_2q": 78,
+   "depth_2q": 14,
+   "swaps": 0,
+   "physical_qubits": [
+    123,
+    124,
+    125,
+    126,
+    127,
+    136,
+    137,
+    141,
+    142,
+    143,
+    146,
+    147
+   ],
+   "duration_s": 3.5199999999999985e-06,
+   "shots": 0,
+   "counts": null
+  },
+  {
+   "label": "xxz_d0.5_chain12_j3",
+   "meta": {
+    "family": "xxz_d0.5",
+    "n": 12,
+    "j": 3,
+    "dt": 0.3,
+    "D": 4,
+    "graph": "chain",
+    "layout_group": "chain12",
+    "path": [
+     141,
+     142,
+     143,
+     136,
+     123,
+     124,
+     125,
+     126,
+     127,
+     137,
+     147,
+     146
+    ],
+    "psi0": "neel",
+    "n_cz_expected": 117,
+    "n_2q_logical": 117,
+    "edges_used": [
+     [
+      123,
+      124
+     ],
+     [
+      123,
+      136
+     ],
+     [
+      124,
+      125
+     ],
+     [
+      125,
+      126
+     ],
+     [
+      126,
+      127
+     ],
+     [
+      127,
+      137
+     ],
+     [
+      136,
+      143
+     ],
+     [
+      137,
+      147
+     ],
+     [
+      141,
+      142
+     ],
+     [
+      142,
+      143
+     ],
+     [
+      146,
+      147
+     ]
+    ]
+   },
+   "exact": {
+    "E0": -17.35259332370832,
+    "E0_method": "ED (sector Lanczos)",
+    "energy_noiseless": -5.222626362928585,
+    "in_sector_noiseless": 1.0,
+    "source": "results/results.json"
+   },
+   "ops": {
+    "rz": 261,
+    "sx": 327,
+    "cz": 111,
+    "measure": 12
+   },
+   "n_2q": 111,
+   "depth_2q": 20,
+   "swaps": 0,
+   "physical_qubits": [
+    123,
+    124,
+    125,
+    126,
+    127,
+    136,
+    137,
+    141,
+    142,
+    143,
+    146,
+    147
+   ],
+   "duration_s": 4.3480000000000006e-06,
+   "shots": 0,
+   "counts": null
+  },
+  {
+   "label": "xxz_d0.5_chain12_j4",
+   "meta": {
+    "family": "xxz_d0.5",
+    "n": 12,
+    "j": 4,
+    "dt": 0.3,
+    "D": 4,
+    "graph": "chain",
+    "layout_group": "chain12",
+    "path": [
+     141,
+     142,
+     143,
+     136,
+     123,
+     124,
+     125,
+     126,
+     127,
+     137,
+     147,
+     146
+    ],
+    "psi0": "neel",
+    "n_cz_expected": 150,
+    "n_2q_logical": 150,
+    "edges_used": [
+     [
+      123,
+      124
+     ],
+     [
+      123,
+      136
+     ],
+     [
+      124,
+      125
+     ],
+     [
+      125,
+      126
+     ],
+     [
+      126,
+      127
+     ],
+     [
+      127,
+      137
+     ],
+     [
+      136,
+      143
+     ],
+     [
+      137,
+      147
+     ],
+     [
+      141,
+      142
+     ],
+     [
+      142,
+      143
+     ],
+     [
+      146,
+      147
+     ]
+    ]
+   },
+   "exact": {
+    "E0": -17.35259332370832,
+    "E0_method": "ED (sector Lanczos)",
+    "energy_noiseless": -5.248598447663527,
+    "in_sector_noiseless": 1.0,
+    "source": "results/results.json"
+   },
+   "ops": {
+    "rz": 322,
+    "sx": 416,
+    "cz": 144,
+    "measure": 12
+   },
+   "n_2q": 144,
+   "depth_2q": 26,
+   "swaps": 0,
+   "physical_qubits": [
+    123,
+    124,
+    125,
+    126,
+    127,
+    136,
+    137,
+    141,
+    142,
+    143,
+    146,
+    147
+   ],
+   "duration_s": 5.176000000000002e-06,
+   "shots": 0,
+   "counts": null
+  },
+  {
+   "label": "tfim_h1_z_chain12_j0",
+   "meta": {
+    "family": "tfim_h1_z",
+    "n": 12,
+    "j": 0,
+    "dt": 0.2,
+    "D": 4,
+    "graph": "chain",
+    "layout_group": "chain12",
+    "path": [
+     141,
+     142,
+     143,
+     136,
+     123,
+     124,
+     125,
+     126,
+     127,
+     137,
+     147,
+     146
+    ],
+    "psi0": "zero",
+    "n_cz_expected": 0,
+    "n_2q_logical": 0,
+    "edges_used": []
+   },
+   "exact": {
+    "E0": -14.925971109908655,
+    "E0_method": "ED (sector Lanczos) + free-fermion E0",
+    "energy_noiseless": -11.0,
+    "in_sector_noiseless": 1.0,
+    "source": "results/results.json"
+   },
+   "ops": {
+    "measure": 12
+   },
+   "n_2q": 0,
+   "depth_2q": 0,
+   "swaps": 0,
+   "physical_qubits": [
+    123,
+    124,
+    125,
+    126,
+    127,
+    136,
+    137,
+    141,
+    142,
+    143,
+    146,
+    147
+   ],
+   "duration_s": 1.56e-06,
+   "shots": 0,
+   "counts": null
+  },
+  {
+   "label": "tfim_h1_z_chain12_j1",
+   "meta": {
+    "family": "tfim_h1_z",
+    "n": 12,
+    "j": 1,
+    "dt": 0.2,
+    "D": 4,
+    "graph": "chain",
+    "layout_group": "chain12",
+    "path": [
+     141,
+     142,
+     143,
+     136,
+     123,
+     124,
+     125,
+     126,
+     127,
+     137,
+     147,
+     146
+    ],
+    "psi0": "zero",
+    "n_cz_expected": 22,
+    "n_2q_logical": 11,
+    "edges_used": [
+     [
+      123,
+      124
+     ],
+     [
+      123,
+      136
+     ],
+     [
+      124,
+      125
+     ],
+     [
+      125,
+      126
+     ],
+     [
+      126,
+      127
+     ],
+     [
+      127,
+      137
+     ],
+     [
+      136,
+      143
+     ],
+     [
+      137,
+      147
+     ],
+     [
+      141,
+      142
+     ],
+     [
+      142,
+      143
+     ],
+     [
+      146,
+      147
+     ]
+    ]
+   },
+   "exact": {
+    "E0": -14.925971109908655,
+    "E0_method": "ED (sector Lanczos) + free-fermion E0",
+    "energy_noiseless": -11.113871991551324,
+    "in_sector_noiseless": 1.0,
+    "source": "results/results.json"
+   },
+   "ops": {
+    "rz": 75,
+    "sx": 72,
+    "cz": 22,
+    "x": 4,
+    "measure": 12
+   },
+   "n_2q": 22,
+   "depth_2q": 4,
+   "swaps": 0,
+   "physical_qubits": [
+    123,
+    124,
+    125,
+    126,
+    127,
+    136,
+    137,
+    141,
+    142,
+    143,
+    146,
+    147
+   ],
+   "duration_s": 2.152e-06,
+   "shots": 0,
+   "counts": null
+  },
+  {
+   "label": "tfim_h1_z_chain12_j2",
+   "meta": {
+    "family": "tfim_h1_z",
+    "n": 12,
+    "j": 2,
+    "dt": 0.2,
+    "D": 4,
+    "graph": "chain",
+    "layout_group": "chain12",
+    "path": [
+     141,
+     142,
+     143,
+     136,
+     123,
+     124,
+     125,
+     126,
+     127,
+     137,
+     147,
+     146
+    ],
+    "psi0": "zero",
+    "n_cz_expected": 44,
+    "n_2q_logical": 22,
+    "edges_used": [
+     [
+      123,
+      124
+     ],
+     [
+      123,
+      136
+     ],
+     [
+      124,
+      125
+     ],
+     [
+      125,
+      126
+     ],
+     [
+      126,
+      127
+     ],
+     [
+      127,
+      137
+     ],
+     [
+      136,
+      143
+     ],
+     [
+      137,
+      147
+     ],
+     [
+      141,
+      142
+     ],
+     [
+      142,
+      143
+     ],
+     [
+      146,
+      147
+     ]
+    ]
+   },
+   "exact": {
+    "E0": -14.925971109908655,
+    "E0_method": "ED (sector Lanczos) + free-fermion E0",
+    "energy_noiseless": -11.306034806225306,
+    "in_sector_noiseless": 1.0,
+    "source": "results/results.json"
+   },
+   "ops": {
+    "rz": 112,
+    "sx": 118,
+    "cz": 44,
+    "x": 5,
+    "measure": 12
+   },
+   "n_2q": 44,
+   "depth_2q": 8,
+   "swaps": 0,
+   "physical_qubits": [
+    123,
+    124,
+    125,
+    126,
+    127,
+    136,
+    137,
+    141,
+    142,
+    143,
+    146,
+    147
+   ],
+   "duration_s": 2.6719999999999996e-06,
+   "shots": 0,
+   "counts": null
+  },
+  {
+   "label": "tfim_h1_z_chain12_j3",
+   "meta": {
+    "family": "tfim_h1_z",
+    "n": 12,
+    "j": 3,
+    "dt": 0.2,
+    "D": 4,
+    "graph": "chain",
+    "layout_group": "chain12",
+    "path": [
+     141,
+     142,
+     143,
+     136,
+     123,
+     124,
+     125,
+     126,
+     127,
+     137,
+     147,
+     146
+    ],
+    "psi0": "zero",
+    "n_cz_expected": 66,
+    "n_2q_logical": 33,
+    "edges_used": [
+     [
+      123,
+      124
+     ],
+     [
+      123,
+      136
+     ],
+     [
+      124,
+      125
+     ],
+     [
+      125,
+      126
+     ],
+     [
+      126,
+      127
+     ],
+     [
+      127,
+      137
+     ],
+     [
+      136,
+      143
+     ],
+     [
+      137,
+      147
+     ],
+     [
+      141,
+      142
+     ],
+     [
+      142,
+      143
+     ],
+     [
+      146,
+      147
+     ]
+    ]
+   },
+   "exact": {
+    "E0": -14.925971109908655,
+    "E0_method": "ED (sector Lanczos) + free-fermion E0",
+    "energy_noiseless": -11.344903627564118,
+    "in_sector_noiseless": 1.0,
+    "source": "results/results.json"
+   },
+   "ops": {
+    "rz": 146,
+    "sx": 162,
+    "cz": 66,
+    "x": 5,
+    "measure": 12
+   },
+   "n_2q": 66,
+   "depth_2q": 12,
+   "swaps": 0,
+   "physical_qubits": [
+    123,
+    124,
+    125,
+    126,
+    127,
+    136,
+    137,
+    141,
+    142,
+    143,
+    146,
+    147
+   ],
+   "duration_s": 3.191999999999999e-06,
+   "shots": 0,
+   "counts": null
+  },
+  {
+   "label": "tfim_h1_z_chain12_j4",
+   "meta": {
+    "family": "tfim_h1_z",
+    "n": 12,
+    "j": 4,
+    "dt": 0.2,
+    "D": 4,
+    "graph": "chain",
+    "layout_group": "chain12",
+    "path": [
+     141,
+     142,
+     143,
+     136,
+     123,
+     124,
+     125,
+     126,
+     127,
+     137,
+     147,
+     146
+    ],
+    "psi0": "zero",
+    "n_cz_expected": 88,
+    "n_2q_logical": 44,
+    "edges_used": [
+     [
+      123,
+      124
+     ],
+     [
+      123,
+      136
+     ],
+     [
+      124,
+      125
+     ],
+     [
+      125,
+      126
+     ],
+     [
+      126,
+      127
+     ],
+     [
+      127,
+      137
+     ],
+     [
+      136,
+      143
+     ],
+     [
+      137,
+      147
+     ],
+     [
+      141,
+      142
+     ],
+     [
+      142,
+      143
+     ],
+     [
+      146,
+      147
+     ]
+    ]
+   },
+   "exact": {
+    "E0": -14.925971109908655,
+    "E0_method": "ED (sector Lanczos) + free-fermion E0",
+    "energy_noiseless": -11.2324198769786,
+    "in_sector_noiseless": 1.0,
+    "source": "results/results.json"
+   },
+   "ops": {
+    "rz": 180,
+    "sx": 206,
+    "cz": 88,
+    "x": 5,
+    "measure": 12
+   },
+   "n_2q": 88,
+   "depth_2q": 16,
+   "swaps": 0,
+   "physical_qubits": [
+    123,
+    124,
+    125,
+    126,
+    127,
+    136,
+    137,
+    141,
+    142,
+    143,
+    146,
+    147
+   ],
+   "duration_s": 3.7119999999999994e-06,
+   "shots": 0,
+   "counts": null
+  },
+  {
+   "label": "tfim_h0.5_z_chain12_j0",
+   "meta": {
+    "family": "tfim_h0.5_z",
+    "n": 12,
+    "j": 0,
+    "dt": 0.3,
+    "D": 4,
+    "graph": "chain",
+    "layout_group": "chain12",
+    "path": [
+     141,
+     142,
+     143,
+     136,
+     123,
+     124,
+     125,
+     126,
+     127,
+     137,
+     147,
+     146
+    ],
+    "psi0": "zero",
+    "n_cz_expected": 0,
+    "n_2q_logical": 0,
+    "edges_used": []
+   },
+   "exact": {
+    "E0": -11.892044872938799,
+    "E0_method": "ED (sector Lanczos) + free-fermion E0",
+    "energy_noiseless": -11.0,
+    "in_sector_noiseless": 1.0,
+    "source": "results/results.json"
+   },
+   "ops": {
+    "measure": 12
+   },
+   "n_2q": 0,
+   "depth_2q": 0,
+   "swaps": 0,
+   "physical_qubits": [
+    123,
+    124,
+    125,
+    126,
+    127,
+    136,
+    137,
+    141,
+    142,
+    143,
+    146,
+    147
+   ],
+   "duration_s": 1.56e-06,
+   "shots": 0,
+   "counts": null
+  },
+  {
+   "label": "tfim_h0.5_z_chain12_j1",
+   "meta": {
+    "family": "tfim_h0.5_z",
+    "n": 12,
+    "j": 1,
+    "dt": 0.3,
+    "D": 4,
+    "graph": "chain",
+    "layout_group": "chain12",
+    "path": [
+     141,
+     142,
+     143,
+     136,
+     123,
+     124,
+     125,
+     126,
+     127,
+     137,
+     147,
+     146
+    ],
+    "psi0": "zero",
+    "n_cz_expected": 22,
+    "n_2q_logical": 11,
+    "edges_used": [
+     [
+      123,
+      124
+     ],
+     [
+      123,
+      136
+     ],
+     [
+      124,
+      125
+     ],
+     [
+      125,
+      126
+     ],
+     [
+      126,
+      127
+     ],
+     [
+      127,
+      137
+     ],
+     [
+      136,
+      143
+     ],
+     [
+      137,
+      147
+     ],
+     [
+      141,
+      142
+     ],
+     [
+      142,
+      143
+     ],
+     [
+      146,
+      147
+     ]
+    ]
+   },
+   "exact": {
+    "E0": -11.892044872938799,
+    "E0_method": "ED (sector Lanczos) + free-fermion E0",
+    "energy_noiseless": -11.09582366052775,
+    "in_sector_noiseless": 1.0,
+    "source": "results/results.json"
+   },
+   "ops": {
+    "rz": 75,
+    "sx": 72,
+    "cz": 22,
+    "x": 4,
+    "measure": 12
+   },
+   "n_2q": 22,
+   "depth_2q": 4,
+   "swaps": 0,
+   "physical_qubits": [
+    123,
+    124,
+    125,
+    126,
+    127,
+    136,
+    137,
+    141,
+    142,
+    143,
+    146,
+    147
+   ],
+   "duration_s": 2.152e-06,
+   "shots": 0,
+   "counts": null
+  },
+  {
+   "label": "tfim_h0.5_z_chain12_j2",
+   "meta": {
+    "family": "tfim_h0.5_z",
+    "n": 12,
+    "j": 2,
+    "dt": 0.3,
+    "D": 4,
+    "graph": "chain",
+    "layout_group": "chain12",
+    "path": [
+     141,
+     142,
+     143,
+     136,
+     123,
+     124,
+     125,
+     126,
+     127,
+     137,
+     147,
+     146
+    ],
+    "psi0": "zero",
+    "n_cz_expected": 44,
+    "n_2q_logical": 22,
+    "edges_used": [
+     [
+      123,
+      124
+     ],
+     [
+      123,
+      136
+     ],
+     [
+      124,
+      125
+     ],
+     [
+      125,
+      126
+     ],
+     [
+      126,
+      127
+     ],
+     [
+      127,
+      137
+     ],
+     [
+      136,
+      143
+     ],
+     [
+      137,
+      147
+     ],
+     [
+      141,
+      142
+     ],
+     [
+      142,
+      143
+     ],
+     [
+      146,
+      147
+     ]
+    ]
+   },
+   "exact": {
+    "E0": -11.892044872938799,
+    "E0_method": "ED (sector Lanczos) + free-fermion E0",
+    "energy_noiseless": -11.229551733903623,
+    "in_sector_noiseless": 1.0,
+    "source": "results/results.json"
+   },
+   "ops": {
+    "rz": 119,
+    "sx": 121,
+    "cz": 44,
+    "x": 8,
+    "measure": 12
+   },
+   "n_2q": 44,
+   "depth_2q": 8,
+   "swaps": 0,
+   "physical_qubits": [
+    123,
+    124,
+    125,
+    126,
+    127,
+    136,
+    137,
+    141,
+    142,
+    143,
+    146,
+    147
+   ],
+   "duration_s": 2.6719999999999996e-06,
+   "shots": 0,
+   "counts": null
+  },
+  {
+   "label": "tfim_h0.5_z_chain12_j3",
+   "meta": {
+    "family": "tfim_h0.5_z",
+    "n": 12,
+    "j": 3,
+    "dt": 0.3,
+    "D": 4,
+    "graph": "chain",
+    "layout_group": "chain12",
+    "path": [
+     141,
+     142,
+     143,
+     136,
+     123,
+     124,
+     125,
+     126,
+     127,
+     137,
+     147,
+     146
+    ],
+    "psi0": "zero",
+    "n_cz_expected": 66,
+    "n_2q_logical": 33,
+    "edges_used": [
+     [
+      123,
+      124
+     ],
+     [
+      123,
+      136
+     ],
+     [
+      124,
+      125
+     ],
+     [
+      125,
+      126
+     ],
+     [
+      126,
+      127
+     ],
+     [
+      127,
+      137
+     ],
+     [
+      136,
+      143
+     ],
+     [
+      137,
+      147
+     ],
+     [
+      141,
+      142
+     ],
+     [
+      142,
+      143
+     ],
+     [
+      146,
+      147
+     ]
+    ]
+   },
+   "exact": {
+    "E0": -11.892044872938799,
+    "E0_method": "ED (sector Lanczos) + free-fermion E0",
+    "energy_noiseless": -11.209833720304855,
+    "in_sector_noiseless": 1.0,
+    "source": "results/results.json"
+   },
+   "ops": {
+    "rz": 162,
+    "sx": 168,
+    "cz": 66,
+    "x": 11,
+    "measure": 12
+   },
+   "n_2q": 66,
+   "depth_2q": 12,
+   "swaps": 0,
+   "physical_qubits": [
+    123,
+    124,
+    125,
+    126,
+    127,
+    136,
+    137,
+    141,
+    142,
+    143,
+    146,
+    147
+   ],
+   "duration_s": 3.191999999999999e-06,
+   "shots": 0,
+   "counts": null
+  },
+  {
+   "label": "tfim_h0.5_z_chain12_j4",
+   "meta": {
+    "family": "tfim_h0.5_z",
+    "n": 12,
+    "j": 4,
+    "dt": 0.3,
+    "D": 4,
+    "graph": "chain",
+    "layout_group": "chain12",
+    "path": [
+     141,
+     142,
+     143,
+     136,
+     123,
+     124,
+     125,
+     126,
+     127,
+     137,
+     147,
+     146
+    ],
+    "psi0": "zero",
+    "n_cz_expected": 88,
+    "n_2q_logical": 44,
+    "edges_used": [
+     [
+      123,
+      124
+     ],
+     [
+      123,
+      136
+     ],
+     [
+      124,
+      125
+     ],
+     [
+      125,
+      126
+     ],
+     [
+      126,
+      127
+     ],
+     [
+      127,
+      137
+     ],
+     [
+      136,
+      143
+     ],
+     [
+      137,
+      147
+     ],
+     [
+      141,
+      142
+     ],
+     [
+      142,
+      143
+     ],
+     [
+      146,
+      147
+     ]
+    ]
+   },
+   "exact": {
+    "E0": -11.892044872938799,
+    "E0_method": "ED (sector Lanczos) + free-fermion E0",
+    "energy_noiseless": -11.115562989564937,
+    "in_sector_noiseless": 1.0,
+    "source": "results/results.json"
+   },
+   "ops": {
+    "rz": 205,
+    "sx": 215,
+    "cz": 88,
+    "x": 14,
+    "measure": 12
+   },
+   "n_2q": 88,
+   "depth_2q": 16,
+   "swaps": 0,
+   "physical_qubits": [
+    123,
+    124,
+    125,
+    126,
+    127,
+    136,
+    137,
+    141,
+    142,
+    143,
+    146,
+    147
+   ],
+   "duration_s": 3.7119999999999994e-06,
+   "shots": 0,
+   "counts": null
+  },
+  {
+   "label": "xxz_d1_chain24_j0",
+   "meta": {
+    "family": "xxz_d1",
+    "n": 24,
+    "j": 0,
+    "dt": 0.05,
+    "D": 4,
+    "graph": "chain",
+    "layout_group": "chain24",
+    "path": [
+     141,
+     142,
+     143,
+     136,
+     123,
+     124,
+     125,
+     126,
+     127,
+     128,
+     129,
+     118,
+     109,
+     110,
+     111,
+     98,
+     91,
+     90,
+     89,
+     88,
+     87,
+     97,
+     107,
+     108
+    ],
+    "psi0": "neel",
+    "n_cz_expected": 0,
+    "n_2q_logical": 0,
+    "edges_used": []
+   },
+   "exact": {
+    "E0": -41.815143041452494,
+    "E0_method": "DMRG2 (quimb, chi_max 128)",
+    "energy_noiseless": -23.0,
+    "in_sector_noiseless": 1.0,
+    "source": "results/results.json"
+   },
+   "ops": {
+    "x": 12,
+    "measure": 24
+   },
+   "n_2q": 0,
+   "depth_2q": 0,
+   "swaps": 0,
+   "physical_qubits": [
+    87,
+    88,
+    89,
+    90,
+    91,
+    97,
+    98,
+    107,
+    108,
+    109,
+    110,
+    111,
+    118,
+    123,
+    124,
+    125,
+    126,
+    127,
+    128,
+    129,
+    136,
+    141,
+    142,
+    143
+   ],
+   "duration_s": 1.584e-06,
+   "shots": 0,
+   "counts": null
+  },
+  {
+   "label": "xxz_d1_chain24_j1",
+   "meta": {
+    "family": "xxz_d1",
+    "n": 24,
+    "j": 1,
+    "dt": 0.05,
+    "D": 4,
+    "graph": "chain",
+    "layout_group": "chain24",
+    "path": [
+     141,
+     142,
+     143,
+     136,
+     123,
+     124,
+     125,
+     126,
+     127,
+     128,
+     129,
+     118,
+     109,
+     110,
+     111,
+     98,
+     91,
+     90,
+     89,
+     88,
+     87,
+     97,
+     107,
+     108
+    ],
+    "psi0": "neel",
+    "n_cz_expected": 105,
+    "n_2q_logical": 105,
+    "edges_used": [
+     [
+      87,
+      88
+     ],
+     [
+      87,
+      97
+     ],
+     [
+      88,
+      89
+     ],
+     [
+      89,
+      90
+     ],
+     [
+      90,
+      91
+     ],
+     [
+      91,
+      98
+     ],
+     [
+      97,
+      107
+     ],
+     [
+      98,
+      111
+     ],
+     [
+      107,
+      108
+     ],
+     [
+      109,
+      110
+     ],
+     [
+      109,
+      118
+     ],
+     [
+      110,
+      111
+     ],
+     [
+      118,
+      129
+     ],
+     [
+      123,
+      124
+     ],
+     [
+      123,
+      136
+     ],
+     [
+      124,
+      125
+     ],
+     [
+      125,
+      126
+     ],
+     [
+      126,
+      127
+     ],
+     [
+      127,
+      128
+     ],
+     [
+      128,
+      129
+     ],
+     [
+      136,
+      143
+     ],
+     [
+      141,
+      142
+     ],
+     [
+      142,
+      143
+     ]
+    ]
+   },
+   "exact": {
+    "E0": -41.815143041452494,
+    "E0_method": "DMRG2 (quimb, chi_max 128)",
+    "energy_noiseless": -22.998980851361296,
+    "in_sector_noiseless": 1.0,
+    "source": "results/results.json"
+   },
+   "ops": {
+    "rz": 247,
+    "sx": 292,
+    "cz": 93,
+    "measure": 24
+   },
+   "n_2q": 93,
+   "depth_2q": 8,
+   "swaps": 0,
+   "physical_qubits": [
+    87,
+    88,
+    89,
+    90,
+    91,
+    97,
+    98,
+    107,
+    108,
+    109,
+    110,
+    111,
+    118,
+    123,
+    124,
+    125,
+    126,
+    127,
+    128,
+    129,
+    136,
+    141,
+    142,
+    143
+   ],
+   "duration_s": 2.592e-06,
+   "shots": 0,
+   "counts": null
+  },
+  {
+   "label": "xxz_d1_chain24_j2",
+   "meta": {
+    "family": "xxz_d1",
+    "n": 24,
+    "j": 2,
+    "dt": 0.05,
+    "D": 4,
+    "graph": "chain",
+    "layout_group": "chain24",
+    "path": [
+     141,
+     142,
+     143,
+     136,
+     123,
+     124,
+     125,
+     126,
+     127,
+     128,
+     129,
+     118,
+     109,
+     110,
+     111,
+     98,
+     91,
+     90,
+     89,
+     88,
+     87,
+     97,
+     107,
+     108
+    ],
+    "psi0": "neel",
+    "n_cz_expected": 174,
+    "n_2q_logical": 174,
+    "edges_used": [
+     [
+      87,
+      88
+     ],
+     [
+      87,
+      97
+     ],
+     [
+      88,
+      89
+     ],
+     [
+      89,
+      90
+     ],
+     [
+      90,
+      91
+     ],
+     [
+      91,
+      98
+     ],
+     [
+      97,
+      107
+     ],
+     [
+      98,
+      111
+     ],
+     [
+      107,
+      108
+     ],
+     [
+      109,
+      110
+     ],
+     [
+      109,
+      118
+     ],
+     [
+      110,
+      111
+     ],
+     [
+      118,
+      129
+     ],
+     [
+      123,
+      124
+     ],
+     [
+      123,
+      136
+     ],
+     [
+      124,
+      125
+     ],
+     [
+      125,
+      126
+     ],
+     [
+      126,
+      127
+     ],
+     [
+      127,
+      128
+     ],
+     [
+      128,
+      129
+     ],
+     [
+      136,
+      143
+     ],
+     [
+      141,
+      142
+     ],
+     [
+      142,
+      143
+     ]
+    ]
+   },
+   "exact": {
+    "E0": -41.815143041452494,
+    "E0_method": "DMRG2 (quimb, chi_max 128)",
+    "energy_noiseless": -22.996227436913763,
+    "in_sector_noiseless": 1.0,
+    "source": "results/results.json"
+   },
+   "ops": {
+    "rz": 364,
+    "sx": 475,
+    "cz": 162,
+    "measure": 24
+   },
+   "n_2q": 162,
+   "depth_2q": 14,
+   "swaps": 0,
+   "physical_qubits": [
+    87,
+    88,
+    89,
+    90,
+    91,
+    97,
+    98,
+    107,
+    108,
+    109,
+    110,
+    111,
+    118,
+    123,
+    124,
+    125,
+    126,
+    127,
+    128,
+    129,
+    136,
+    141,
+    142,
+    143
+   ],
+   "duration_s": 3.3359999999999982e-06,
+   "shots": 0,
+   "counts": null
+  },
+  {
+   "label": "xxz_d1_chain24_j3",
+   "meta": {
+    "family": "xxz_d1",
+    "n": 24,
+    "j": 3,
+    "dt": 0.05,
+    "D": 4,
+    "graph": "chain",
+    "layout_group": "chain24",
+    "path": [
+     141,
+     142,
+     143,
+     136,
+     123,
+     124,
+     125,
+     126,
+     127,
+     128,
+     129,
+     118,
+     109,
+     110,
+     111,
+     98,
+     91,
+     90,
+     89,
+     88,
+     87,
+     97,
+     107,
+     108
+    ],
+    "psi0": "neel",
+    "n_cz_expected": 243,
+    "n_2q_logical": 243,
+    "edges_used": [
+     [
+      87,
+      88
+     ],
+     [
+      87,
+      97
+     ],
+     [
+      88,
+      89
+     ],
+     [
+      89,
+      90
+     ],
+     [
+      90,
+      91
+     ],
+     [
+      91,
+      98
+     ],
+     [
+      97,
+      107
+     ],
+     [
+      98,
+      111
+     ],
+     [
+      107,
+      108
+     ],
+     [
+      109,
+      110
+     ],
+     [
+      109,
+      118
+     ],
+     [
+      110,
+      111
+     ],
+     [
+      118,
+      129
+     ],
+     [
+      123,
+      124
+     ],
+     [
+      123,
+      136
+     ],
+     [
+      124,
+      125
+     ],
+     [
+      125,
+      126
+     ],
+     [
+      126,
+      127
+     ],
+     [
+      127,
+      128
+     ],
+     [
+      128,
+      129
+     ],
+     [
+      136,
+      143
+     ],
+     [
+      141,
+      142
+     ],
+     [
+      142,
+      143
+     ]
+    ]
+   },
+   "exact": {
+    "E0": -41.815143041452494,
+    "E0_method": "DMRG2 (quimb, chi_max 128)",
+    "energy_noiseless": -22.992519959726227,
+    "in_sector_noiseless": 1.0,
+    "source": "results/results.json"
+   },
+   "ops": {
+    "rz": 480,
+    "sx": 658,
+    "cz": 231,
+    "measure": 24
+   },
+   "n_2q": 231,
+   "depth_2q": 20,
+   "swaps": 0,
+   "physical_qubits": [
+    87,
+    88,
+    89,
+    90,
+    91,
+    97,
+    98,
+    107,
+    108,
+    109,
+    110,
+    111,
+    118,
+    123,
+    124,
+    125,
+    126,
+    127,
+    128,
+    129,
+    136,
+    141,
+    142,
+    143
+   ],
+   "duration_s": 4.079999999999999e-06,
+   "shots": 0,
+   "counts": null
+  },
+  {
+   "label": "xxz_d1_chain24_j4",
+   "meta": {
+    "family": "xxz_d1",
+    "n": 24,
+    "j": 4,
+    "dt": 0.05,
+    "D": 4,
+    "graph": "chain",
+    "layout_group": "chain24",
+    "path": [
+     141,
+     142,
+     143,
+     136,
+     123,
+     124,
+     125,
+     126,
+     127,
+     128,
+     129,
+     118,
+     109,
+     110,
+     111,
+     98,
+     91,
+     90,
+     89,
+     88,
+     87,
+     97,
+     107,
+     108
+    ],
+    "psi0": "neel",
+    "n_cz_expected": 312,
+    "n_2q_logical": 312,
+    "edges_used": [
+     [
+      87,
+      88
+     ],
+     [
+      87,
+      97
+     ],
+     [
+      88,
+      89
+     ],
+     [
+      89,
+      90
+     ],
+     [
+      90,
+      91
+     ],
+     [
+      91,
+      98
+     ],
+     [
+      97,
+      107
+     ],
+     [
+      98,
+      111
+     ],
+     [
+      107,
+      108
+     ],
+     [
+      109,
+      110
+     ],
+     [
+      109,
+      118
+     ],
+     [
+      110,
+      111
+     ],
+     [
+      118,
+      129
+     ],
+     [
+      123,
+      124
+     ],
+     [
+      123,
+      136
+     ],
+     [
+      124,
+      125
+     ],
+     [
+      125,
+      126
+     ],
+     [
+      126,
+      127
+     ],
+     [
+      127,
+      128
+     ],
+     [
+      128,
+      129
+     ],
+     [
+      136,
+      143
+     ],
+     [
+      141,
+      142
+     ],
+     [
+      142,
+      143
+     ]
+    ]
+   },
+   "exact": {
+    "E0": -41.815143041452494,
+    "E0_method": "DMRG2 (quimb, chi_max 128)",
+    "energy_noiseless": -22.988788969545606,
+    "in_sector_noiseless": 1.0,
+    "source": "results/results.json"
+   },
+   "ops": {
+    "rz": 596,
+    "sx": 841,
+    "cz": 300,
+    "measure": 24
+   },
+   "n_2q": 300,
+   "depth_2q": 26,
+   "swaps": 0,
+   "physical_qubits": [
+    87,
+    88,
+    89,
+    90,
+    91,
+    97,
+    98,
+    107,
+    108,
+    109,
+    110,
+    111,
+    118,
+    123,
+    124,
+    125,
+    126,
+    127,
+    128,
+    129,
+    136,
+    141,
+    142,
+    143
+   ],
+   "duration_s": 4.824e-06,
+   "shots": 0,
+   "counts": null
+  },
+  {
+   "label": "xxz_d0.5_chain24_j0",
+   "meta": {
+    "family": "xxz_d0.5",
+    "n": 24,
+    "j": 0,
+    "dt": 0.05,
+    "D": 4,
+    "graph": "chain",
+    "layout_group": "chain24",
+    "path": [
+     141,
+     142,
+     143,
+     136,
+     123,
+     124,
+     125,
+     126,
+     127,
+     128,
+     129,
+     118,
+     109,
+     110,
+     111,
+     98,
+     91,
+     90,
+     89,
+     88,
+     87,
+     97,
+     107,
+     108
+    ],
+    "psi0": "neel",
+    "n_cz_expected": 0,
+    "n_2q_logical": 0,
+    "edges_used": []
+   },
+   "exact": {
+    "E0": -35.32984816755686,
+    "E0_method": "DMRG2 (quimb, chi_max 128)",
+    "energy_noiseless": -11.5,
+    "in_sector_noiseless": 1.0,
+    "source": "results/results.json"
+   },
+   "ops": {
+    "x": 12,
+    "measure": 24
+   },
+   "n_2q": 0,
+   "depth_2q": 0,
+   "swaps": 0,
+   "physical_qubits": [
+    87,
+    88,
+    89,
+    90,
+    91,
+    97,
+    98,
+    107,
+    108,
+    109,
+    110,
+    111,
+    118,
+    123,
+    124,
+    125,
+    126,
+    127,
+    128,
+    129,
+    136,
+    141,
+    142,
+    143
+   ],
+   "duration_s": 1.584e-06,
+   "shots": 0,
+   "counts": null
+  },
+  {
+   "label": "xxz_d0.5_chain24_j1",
+   "meta": {
+    "family": "xxz_d0.5",
+    "n": 24,
+    "j": 1,
+    "dt": 0.05,
+    "D": 4,
+    "graph": "chain",
+    "layout_group": "chain24",
+    "path": [
+     141,
+     142,
+     143,
+     136,
+     123,
+     124,
+     125,
+     126,
+     127,
+     128,
+     129,
+     118,
+     109,
+     110,
+     111,
+     98,
+     91,
+     90,
+     89,
+     88,
+     87,
+     97,
+     107,
+     108
+    ],
+    "psi0": "neel",
+    "n_cz_expected": 105,
+    "n_2q_logical": 105,
+    "edges_used": [
+     [
+      87,
+      88
+     ],
+     [
+      87,
+      97
+     ],
+     [
+      88,
+      89
+     ],
+     [
+      89,
+      90
+     ],
+     [
+      90,
+      91
+     ],
+     [
+      91,
+      98
+     ],
+     [
+      97,
+      107
+     ],
+     [
+      98,
+      111
+     ],
+     [
+      107,
+      108
+     ],
+     [
+      109,
+      110
+     ],
+     [
+      109,
+      118
+     ],
+     [
+      110,
+      111
+     ],
+     [
+      118,
+      129
+     ],
+     [
+      123,
+      124
+     ],
+     [
+      123,
+      136
+     ],
+     [
+      124,
+      125
+     ],
+     [
+      125,
+      126
+     ],
+     [
+      126,
+      127
+     ],
+     [
+      127,
+      128
+     ],
+     [
+      128,
+      129
+     ],
+     [
+      136,
+      143
+     ],
+     [
+      141,
+      142
+     ],
+     [
+      142,
+      143
+     ]
+    ]
+   },
+   "exact": {
+    "E0": -35.32984816755686,
+    "E0_method": "DMRG2 (quimb, chi_max 128)",
+    "energy_noiseless": -11.499271055780392,
+    "in_sector_noiseless": 1.0,
+    "source": "results/results.json"
+   },
+   "ops": {
+    "rz": 292,
+    "sx": 303,
+    "cz": 93,
+    "measure": 24
+   },
+   "n_2q": 93,
+   "depth_2q": 8,
+   "swaps": 0,
+   "physical_qubits": [
+    87,
+    88,
+    89,
+    90,
+    91,
+    97,
+    98,
+    107,
+    108,
+    109,
+    110,
+    111,
+    118,
+    123,
+    124,
+    125,
+    126,
+    127,
+    128,
+    129,
+    136,
+    141,
+    142,
+    143
+   ],
+   "duration_s": 2.616e-06,
+   "shots": 0,
+   "counts": null
+  },
+  {
+   "label": "xxz_d0.5_chain24_j2",
+   "meta": {
+    "family": "xxz_d0.5",
+    "n": 24,
+    "j": 2,
+    "dt": 0.05,
+    "D": 4,
+    "graph": "chain",
+    "layout_group": "chain24",
+    "path": [
+     141,
+     142,
+     143,
+     136,
+     123,
+     124,
+     125,
+     126,
+     127,
+     128,
+     129,
+     118,
+     109,
+     110,
+     111,
+     98,
+     91,
+     90,
+     89,
+     88,
+     87,
+     97,
+     107,
+     108
+    ],
+    "psi0": "neel",
+    "n_cz_expected": 174,
+    "n_2q_logical": 174,
+    "edges_used": [
+     [
+      87,
+      88
+     ],
+     [
+      87,
+      97
+     ],
+     [
+      88,
+      89
+     ],
+     [
+      89,
+      90
+     ],
+     [
+      90,
+      91
+     ],
+     [
+      91,
+      98
+     ],
+     [
+      97,
+      107
+     ],
+     [
+      98,
+      111
+     ],
+     [
+      107,
+      108
+     ],
+     [
+      109,
+      110
+     ],
+     [
+      109,
+      118
+     ],
+     [
+      110,
+      111
+     ],
+     [
+      118,
+      129
+     ],
+     [
+      123,
+      124
+     ],
+     [
+      123,
+      136
+     ],
+     [
+      124,
+      125
+     ],
+     [
+      125,
+      126
+     ],
+     [
+      126,
+      127
+     ],
+     [
+      127,
+      128
+     ],
+     [
+      128,
+      129
+     ],
+     [
+      136,
+      143
+     ],
+     [
+      141,
+      142
+     ],
+     [
+      142,
+      143
+     ]
+    ]
+   },
+   "exact": {
+    "E0": -35.32984816755686,
+    "E0_method": "DMRG2 (quimb, chi_max 128)",
+    "energy_noiseless": -11.497274806315758,
+    "in_sector_noiseless": 1.0,
+    "source": "results/results.json"
+   },
+   "ops": {
+    "rz": 413,
+    "sx": 490,
+    "cz": 162,
+    "measure": 24
+   },
+   "n_2q": 162,
+   "depth_2q": 14,
+   "swaps": 0,
+   "physical_qubits": [
+    87,
+    88,
+    89,
+    90,
+    91,
+    97,
+    98,
+    107,
+    108,
+    109,
+    110,
+    111,
+    118,
+    123,
+    124,
+    125,
+    126,
+    127,
+    128,
+    129,
+    136,
+    141,
+    142,
+    143
+   ],
+   "duration_s": 3.3839999999999984e-06,
+   "shots": 0,
+   "counts": null
+  },
+  {
+   "label": "xxz_d0.5_chain24_j3",
+   "meta": {
+    "family": "xxz_d0.5",
+    "n": 24,
+    "j": 3,
+    "dt": 0.05,
+    "D": 4,
+    "graph": "chain",
+    "layout_group": "chain24",
+    "path": [
+     141,
+     142,
+     143,
+     136,
+     123,
+     124,
+     125,
+     126,
+     127,
+     128,
+     129,
+     118,
+     109,
+     110,
+     111,
+     98,
+     91,
+     90,
+     89,
+     88,
+     87,
+     97,
+     107,
+     108
+    ],
+    "psi0": "neel",
+    "n_cz_expected": 243,
+    "n_2q_logical": 243,
+    "edges_used": [
+     [
+      87,
+      88
+     ],
+     [
+      87,
+      97
+     ],
+     [
+      88,
+      89
+     ],
+     [
+      89,
+      90
+     ],
+     [
+      90,
+      91
+     ],
+     [
+      91,
+      98
+     ],
+     [
+      97,
+      107
+     ],
+     [
+      98,
+      111
+     ],
+     [
+      107,
+      108
+     ],
+     [
+      109,
+      110
+     ],
+     [
+      109,
+      118
+     ],
+     [
+      110,
+      111
+     ],
+     [
+      118,
+      129
+     ],
+     [
+      123,
+      124
+     ],
+     [
+      123,
+      136
+     ],
+     [
+      124,
+      125
+     ],
+     [
+      125,
+      126
+     ],
+     [
+      126,
+      127
+     ],
+     [
+      127,
+      128
+     ],
+     [
+      128,
+      129
+     ],
+     [
+      136,
+      143
+     ],
+     [
+      141,
+      142
+     ],
+     [
+      142,
+      143
+     ]
+    ]
+   },
+   "exact": {
+    "E0": -35.32984816755686,
+    "E0_method": "DMRG2 (quimb, chi_max 128)",
+    "energy_noiseless": -11.494513408319476,
+    "in_sector_noiseless": 1.0,
+    "source": "results/results.json"
+   },
+   "ops": {
+    "rz": 534,
+    "sx": 675,
+    "cz": 231,
+    "measure": 24
+   },
+   "n_2q": 231,
+   "depth_2q": 20,
+   "swaps": 0,
+   "physical_qubits": [
+    87,
+    88,
+    89,
+    90,
+    91,
+    97,
+    98,
+    107,
+    108,
+    109,
+    110,
+    111,
+    118,
+    123,
+    124,
+    125,
+    126,
+    127,
+    128,
+    129,
+    136,
+    141,
+    142,
+    143
+   ],
+   "duration_s": 4.151999999999999e-06,
+   "shots": 0,
+   "counts": null
+  },
+  {
+   "label": "xxz_d0.5_chain24_j4",
+   "meta": {
+    "family": "xxz_d0.5",
+    "n": 24,
+    "j": 4,
+    "dt": 0.05,
+    "D": 4,
+    "graph": "chain",
+    "layout_group": "chain24",
+    "path": [
+     141,
+     142,
+     143,
+     136,
+     123,
+     124,
+     125,
+     126,
+     127,
+     128,
+     129,
+     118,
+     109,
+     110,
+     111,
+     98,
+     91,
+     90,
+     89,
+     88,
+     87,
+     97,
+     107,
+     108
+    ],
+    "psi0": "neel",
+    "n_cz_expected": 312,
+    "n_2q_logical": 312,
+    "edges_used": [
+     [
+      87,
+      88
+     ],
+     [
+      87,
+      97
+     ],
+     [
+      88,
+      89
+     ],
+     [
+      89,
+      90
+     ],
+     [
+      90,
+      91
+     ],
+     [
+      91,
+      98
+     ],
+     [
+      97,
+      107
+     ],
+     [
+      98,
+      111
+     ],
+     [
+      107,
+      108
+     ],
+     [
+      109,
+      110
+     ],
+     [
+      109,
+      118
+     ],
+     [
+      110,
+      111
+     ],
+     [
+      118,
+      129
+     ],
+     [
+      123,
+      124
+     ],
+     [
+      123,
+      136
+     ],
+     [
+      124,
+      125
+     ],
+     [
+      125,
+      126
+     ],
+     [
+      126,
+      127
+     ],
+     [
+      127,
+      128
+     ],
+     [
+      128,
+      129
+     ],
+     [
+      136,
+      143
+     ],
+     [
+      141,
+      142
+     ],
+     [
+      142,
+      143
+     ]
+    ]
+   },
+   "exact": {
+    "E0": -35.32984816755686,
+    "E0_method": "DMRG2 (quimb, chi_max 128)",
+    "energy_noiseless": -11.491621484718895,
+    "in_sector_noiseless": 1.0,
+    "source": "results/results.json"
+   },
+   "ops": {
+    "rz": 655,
+    "sx": 860,
+    "cz": 300,
+    "measure": 24
+   },
+   "n_2q": 300,
+   "depth_2q": 26,
+   "swaps": 0,
+   "physical_qubits": [
+    87,
+    88,
+    89,
+    90,
+    91,
+    97,
+    98,
+    107,
+    108,
+    109,
+    110,
+    111,
+    118,
+    123,
+    124,
+    125,
+    126,
+    127,
+    128,
+    129,
+    136,
+    141,
+    142,
+    143
+   ],
+   "duration_s": 4.92e-06,
+   "shots": 0,
+   "counts": null
+  },
+  {
+   "label": "tfim_h1_z_chain24_j0",
+   "meta": {
+    "family": "tfim_h1_z",
+    "n": 24,
+    "j": 0,
+    "dt": 0.15,
+    "D": 4,
+    "graph": "chain",
+    "layout_group": "chain24",
+    "path": [
+     141,
+     142,
+     143,
+     136,
+     123,
+     124,
+     125,
+     126,
+     127,
+     128,
+     129,
+     118,
+     109,
+     110,
+     111,
+     98,
+     91,
+     90,
+     89,
+     88,
+     87,
+     97,
+     107,
+     108
+    ],
+    "psi0": "zero",
+    "n_cz_expected": 0,
+    "n_2q_logical": 0,
+    "edges_used": []
+   },
+   "exact": {
+    "E0": -30.199712331300358,
+    "E0_method": "DMRG2 (quimb, chi_max 128) + free-fermion E0",
+    "energy_noiseless": -23.0,
+    "in_sector_noiseless": 1.0,
+    "source": "results/results.json"
+   },
+   "ops": {
+    "measure": 24
+   },
+   "n_2q": 0,
+   "depth_2q": 0,
+   "swaps": 0,
+   "physical_qubits": [
+    87,
+    88,
+    89,
+    90,
+    91,
+    97,
+    98,
+    107,
+    108,
+    109,
+    110,
+    111,
+    118,
+    123,
+    124,
+    125,
+    126,
+    127,
+    128,
+    129,
+    136,
+    141,
+    142,
+    143
+   ],
+   "duration_s": 1.56e-06,
+   "shots": 0,
+   "counts": null
+  },
+  {
+   "label": "tfim_h1_z_chain24_j1",
+   "meta": {
+    "family": "tfim_h1_z",
+    "n": 24,
+    "j": 1,
+    "dt": 0.15,
+    "D": 4,
+    "graph": "chain",
+    "layout_group": "chain24",
+    "path": [
+     141,
+     142,
+     143,
+     136,
+     123,
+     124,
+     125,
+     126,
+     127,
+     128,
+     129,
+     118,
+     109,
+     110,
+     111,
+     98,
+     91,
+     90,
+     89,
+     88,
+     87,
+     97,
+     107,
+     108
+    ],
+    "psi0": "zero",
+    "n_cz_expected": 46,
+    "n_2q_logical": 23,
+    "edges_used": [
+     [
+      87,
+      88
+     ],
+     [
+      87,
+      97
+     ],
+     [
+      88,
+      89
+     ],
+     [
+      89,
+      90
+     ],
+     [
+      90,
+      91
+     ],
+     [
+      91,
+      98
+     ],
+     [
+      97,
+      107
+     ],
+     [
+      98,
+      111
+     ],
+     [
+      107,
+      108
+     ],
+     [
+      109,
+      110
+     ],
+     [
+      109,
+      118
+     ],
+     [
+      110,
+      111
+     ],
+     [
+      118,
+      129
+     ],
+     [
+      123,
+      124
+     ],
+     [
+      123,
+      136
+     ],
+     [
+      124,
+      125
+     ],
+     [
+      125,
+      126
+     ],
+     [
+      126,
+      127
+     ],
+     [
+      127,
+      128
+     ],
+     [
+      128,
+      129
+     ],
+     [
+      136,
+      143
+     ],
+     [
+      141,
+      142
+     ],
+     [
+      142,
+      143
+     ]
+    ]
+   },
+   "exact": {
+    "E0": -30.199712331300358,
+    "E0_method": "DMRG2 (quimb, chi_max 128) + free-fermion E0",
+    "energy_noiseless": -23.082970805398254,
+    "in_sector_noiseless": 1.0,
+    "source": "results/results.json"
+   },
+   "ops": {
+    "rz": 153,
+    "sx": 149,
+    "cz": 46,
+    "x": 8,
+    "measure": 24
+   },
+   "n_2q": 46,
+   "depth_2q": 4,
+   "swaps": 0,
+   "physical_qubits": [
+    87,
+    88,
+    89,
+    90,
+    91,
+    97,
+    98,
+    107,
+    108,
+    109,
+    110,
+    111,
+    118,
+    123,
+    124,
+    125,
+    126,
+    127,
+    128,
+    129,
+    136,
+    141,
+    142,
+    143
+   ],
+   "duration_s": 2.1120000000000003e-06,
+   "shots": 0,
+   "counts": null
+  },
+  {
+   "label": "tfim_h1_z_chain24_j2",
+   "meta": {
+    "family": "tfim_h1_z",
+    "n": 24,
+    "j": 2,
+    "dt": 0.15,
+    "D": 4,
+    "graph": "chain",
+    "layout_group": "chain24",
+    "path": [
+     141,
+     142,
+     143,
+     136,
+     123,
+     124,
+     125,
+     126,
+     127,
+     128,
+     129,
+     118,
+     109,
+     110,
+     111,
+     98,
+     91,
+     90,
+     89,
+     88,
+     87,
+     97,
+     107,
+     108
+    ],
+    "psi0": "zero",
+    "n_cz_expected": 92,
+    "n_2q_logical": 46,
+    "edges_used": [
+     [
+      87,
+      88
+     ],
+     [
+      87,
+      97
+     ],
+     [
+      88,
+      89
+     ],
+     [
+      89,
+      90
+     ],
+     [
+      90,
+      91
+     ],
+     [
+      91,
+      98
+     ],
+     [
+      97,
+      107
+     ],
+     [
+      98,
+      111
+     ],
+     [
+      107,
+      108
+     ],
+     [
+      109,
+      110
+     ],
+     [
+      109,
+      118
+     ],
+     [
+      110,
+      111
+     ],
+     [
+      118,
+      129
+     ],
+     [
+      123,
+      124
+     ],
+     [
+      123,
+      136
+     ],
+     [
+      124,
+      125
+     ],
+     [
+      125,
+      126
+     ],
+     [
+      126,
+      127
+     ],
+     [
+      127,
+      128
+     ],
+     [
+      128,
+      129
+     ],
+     [
+      136,
+      143
+     ],
+     [
+      141,
+      142
+     ],
+     [
+      142,
+      143
+     ]
+    ]
+   },
+   "exact": {
+    "E0": -30.199712331300358,
+    "E0_method": "DMRG2 (quimb, chi_max 128) + free-fermion E0",
+    "energy_noiseless": -23.264998058410182,
+    "in_sector_noiseless": 1.0,
+    "source": "results/results.json"
+   },
+   "ops": {
+    "rz": 237,
+    "sx": 248,
+    "cz": 92,
+    "x": 15,
+    "measure": 24
+   },
+   "n_2q": 92,
+   "depth_2q": 8,
+   "swaps": 0,
+   "physical_qubits": [
+    87,
+    88,
+    89,
+    90,
+    91,
+    97,
+    98,
+    107,
+    108,
+    109,
+    110,
+    111,
+    118,
+    123,
+    124,
+    125,
+    126,
+    127,
+    128,
+    129,
+    136,
+    141,
+    142,
+    143
+   ],
+   "duration_s": 2.616e-06,
+   "shots": 0,
+   "counts": null
+  },
+  {
+   "label": "tfim_h1_z_chain24_j3",
+   "meta": {
+    "family": "tfim_h1_z",
+    "n": 24,
+    "j": 3,
+    "dt": 0.15,
+    "D": 4,
+    "graph": "chain",
+    "layout_group": "chain24",
+    "path": [
+     141,
+     142,
+     143,
+     136,
+     123,
+     124,
+     125,
+     126,
+     127,
+     128,
+     129,
+     118,
+     109,
+     110,
+     111,
+     98,
+     91,
+     90,
+     89,
+     88,
+     87,
+     97,
+     107,
+     108
+    ],
+    "psi0": "zero",
+    "n_cz_expected": 138,
+    "n_2q_logical": 69,
+    "edges_used": [
+     [
+      87,
+      88
+     ],
+     [
+      87,
+      97
+     ],
+     [
+      88,
+      89
+     ],
+     [
+      89,
+      90
+     ],
+     [
+      90,
+      91
+     ],
+     [
+      91,
+      98
+     ],
+     [
+      97,
+      107
+     ],
+     [
+      98,
+      111
+     ],
+     [
+      107,
+      108
+     ],
+     [
+      109,
+      110
+     ],
+     [
+      109,
+      118
+     ],
+     [
+      110,
+      111
+     ],
+     [
+      118,
+      129
+     ],
+     [
+      123,
+      124
+     ],
+     [
+      123,
+      136
+     ],
+     [
+      124,
+      125
+     ],
+     [
+      125,
+      126
+     ],
+     [
+      126,
+      127
+     ],
+     [
+      127,
+      128
+     ],
+     [
+      128,
+      129
+     ],
+     [
+      136,
+      143
+     ],
+     [
+      141,
+      142
+     ],
+     [
+      142,
+      143
+     ]
+    ]
+   },
+   "exact": {
+    "E0": -30.199712331300358,
+    "E0_method": "DMRG2 (quimb, chi_max 128) + free-fermion E0",
+    "energy_noiseless": -23.405385047348332,
+    "in_sector_noiseless": 1.0,
+    "source": "results/results.json"
+   },
+   "ops": {
+    "rz": 328,
+    "sx": 347,
+    "cz": 138,
+    "x": 22,
+    "measure": 24
+   },
+   "n_2q": 138,
+   "depth_2q": 12,
+   "swaps": 0,
+   "physical_qubits": [
+    87,
+    88,
+    89,
+    90,
+    91,
+    97,
+    98,
+    107,
+    108,
+    109,
+    110,
+    111,
+    118,
+    123,
+    124,
+    125,
+    126,
+    127,
+    128,
+    129,
+    136,
+    141,
+    142,
+    143
+   ],
+   "duration_s": 3.119999999999999e-06,
+   "shots": 0,
+   "counts": null
+  },
+  {
+   "label": "tfim_h1_z_chain24_j4",
+   "meta": {
+    "family": "tfim_h1_z",
+    "n": 24,
+    "j": 4,
+    "dt": 0.15,
+    "D": 4,
+    "graph": "chain",
+    "layout_group": "chain24",
+    "path": [
+     141,
+     142,
+     143,
+     136,
+     123,
+     124,
+     125,
+     126,
+     127,
+     128,
+     129,
+     118,
+     109,
+     110,
+     111,
+     98,
+     91,
+     90,
+     89,
+     88,
+     87,
+     97,
+     107,
+     108
+    ],
+    "psi0": "zero",
+    "n_cz_expected": 184,
+    "n_2q_logical": 92,
+    "edges_used": [
+     [
+      87,
+      88
+     ],
+     [
+      87,
+      97
+     ],
+     [
+      88,
+      89
+     ],
+     [
+      89,
+      90
+     ],
+     [
+      90,
+      91
+     ],
+     [
+      91,
+      98
+     ],
+     [
+      97,
+      107
+     ],
+     [
+      98,
+      111
+     ],
+     [
+      107,
+      108
+     ],
+     [
+      109,
+      110
+     ],
+     [
+      109,
+      118
+     ],
+     [
+      110,
+      111
+     ],
+     [
+      118,
+      129
+     ],
+     [
+      123,
+      124
+     ],
+     [
+      123,
+      136
+     ],
+     [
+      124,
+      125
+     ],
+     [
+      125,
+      126
+     ],
+     [
+      126,
+      127
+     ],
+     [
+      127,
+      128
+     ],
+     [
+      128,
+      129
+     ],
+     [
+      136,
+      143
+     ],
+     [
+      141,
+      142
+     ],
+     [
+      142,
+      143
+     ]
+    ]
+   },
+   "exact": {
+    "E0": -30.199712331300358,
+    "E0_method": "DMRG2 (quimb, chi_max 128) + free-fermion E0",
+    "energy_noiseless": -23.412112754852817,
+    "in_sector_noiseless": 1.0,
+    "source": "results/results.json"
+   },
+   "ops": {
+    "rz": 419,
+    "sx": 446,
+    "cz": 184,
+    "x": 29,
+    "measure": 24
+   },
+   "n_2q": 184,
+   "depth_2q": 16,
+   "swaps": 0,
+   "physical_qubits": [
+    87,
+    88,
+    89,
+    90,
+    91,
+    97,
+    98,
+    107,
+    108,
+    109,
+    110,
+    111,
+    118,
+    123,
+    124,
+    125,
+    126,
+    127,
+    128,
+    129,
+    136,
+    141,
+    142,
+    143
+   ],
+   "duration_s": 3.6239999999999987e-06,
+   "shots": 0,
+   "counts": null
+  },
+  {
+   "label": "tfim_h0.5_z_chain24_j0",
+   "meta": {
+    "family": "tfim_h0.5_z",
+    "n": 24,
+    "j": 0,
+    "dt": 0.2,
+    "D": 4,
+    "graph": "chain",
+    "layout_group": "chain24",
+    "path": [
+     141,
+     142,
+     143,
+     136,
+     123,
+     124,
+     125,
+     126,
+     127,
+     128,
+     129,
+     118,
+     109,
+     110,
+     111,
+     98,
+     91,
+     90,
+     89,
+     88,
+     87,
+     97,
+     107,
+     108
+    ],
+    "psi0": "zero",
+    "n_cz_expected": 0,
+    "n_2q_logical": 0,
+    "edges_used": []
+   },
+   "exact": {
+    "E0": -24.654394836369903,
+    "E0_method": "DMRG2 (quimb, chi_max 128) + free-fermion E0",
+    "energy_noiseless": -23.0,
+    "in_sector_noiseless": 1.0,
+    "source": "results/results.json"
+   },
+   "ops": {
+    "measure": 24
+   },
+   "n_2q": 0,
+   "depth_2q": 0,
+   "swaps": 0,
+   "physical_qubits": [
+    87,
+    88,
+    89,
+    90,
+    91,
+    97,
+    98,
+    107,
+    108,
+    109,
+    110,
+    111,
+    118,
+    123,
+    124,
+    125,
+    126,
+    127,
+    128,
+    129,
+    136,
+    141,
+    142,
+    143
+   ],
+   "duration_s": 1.56e-06,
+   "shots": 0,
+   "counts": null
+  },
+  {
+   "label": "tfim_h0.5_z_chain24_j1",
+   "meta": {
+    "family": "tfim_h0.5_z",
+    "n": 24,
+    "j": 1,
+    "dt": 0.2,
+    "D": 4,
+    "graph": "chain",
+    "layout_group": "chain24",
+    "path": [
+     141,
+     142,
+     143,
+     136,
+     123,
+     124,
+     125,
+     126,
+     127,
+     128,
+     129,
+     118,
+     109,
+     110,
+     111,
+     98,
+     91,
+     90,
+     89,
+     88,
+     87,
+     97,
+     107,
+     108
+    ],
+    "psi0": "zero",
+    "n_cz_expected": 46,
+    "n_2q_logical": 23,
+    "edges_used": [
+     [
+      87,
+      88
+     ],
+     [
+      87,
+      97
+     ],
+     [
+      88,
+      89
+     ],
+     [
+      89,
+      90
+     ],
+     [
+      90,
+      91
+     ],
+     [
+      91,
+      98
+     ],
+     [
+      97,
+      107
+     ],
+     [
+      98,
+      111
+     ],
+     [
+      107,
+      108
+     ],
+     [
+      109,
+      110
+     ],
+     [
+      109,
+      118
+     ],
+     [
+      110,
+      111
+     ],
+     [
+      118,
+      129
+     ],
+     [
+      123,
+      124
+     ],
+     [
+      123,
+      136
+     ],
+     [
+      124,
+      125
+     ],
+     [
+      125,
+      126
+     ],
+     [
+      126,
+      127
+     ],
+     [
+      127,
+      128
+     ],
+     [
+      128,
+      129
+     ],
+     [
+      136,
+      143
+     ],
+     [
+      141,
+      142
+     ],
+     [
+      142,
+      143
+     ]
+    ]
+   },
+   "exact": {
+    "E0": -24.654394836369903,
+    "E0_method": "DMRG2 (quimb, chi_max 128) + free-fermion E0",
+    "energy_noiseless": -23.047630779066488,
+    "in_sector_noiseless": 1.0,
+    "source": "results/results.json"
+   },
+   "ops": {
+    "rz": 153,
+    "sx": 149,
+    "cz": 46,
+    "x": 8,
+    "measure": 24
+   },
+   "n_2q": 46,
+   "depth_2q": 4,
+   "swaps": 0,
+   "physical_qubits": [
+    87,
+    88,
+    89,
+    90,
+    91,
+    97,
+    98,
+    107,
+    108,
+    109,
+    110,
+    111,
+    118,
+    123,
+    124,
+    125,
+    126,
+    127,
+    128,
+    129,
+    136,
+    141,
+    142,
+    143
+   ],
+   "duration_s": 2.1120000000000003e-06,
+   "shots": 0,
+   "counts": null
+  },
+  {
+   "label": "tfim_h0.5_z_chain24_j2",
+   "meta": {
+    "family": "tfim_h0.5_z",
+    "n": 24,
+    "j": 2,
+    "dt": 0.2,
+    "D": 4,
+    "graph": "chain",
+    "layout_group": "chain24",
+    "path": [
+     141,
+     142,
+     143,
+     136,
+     123,
+     124,
+     125,
+     126,
+     127,
+     128,
+     129,
+     118,
+     109,
+     110,
+     111,
+     98,
+     91,
+     90,
+     89,
+     88,
+     87,
+     97,
+     107,
+     108
+    ],
+    "psi0": "zero",
+    "n_cz_expected": 92,
+    "n_2q_logical": 46,
+    "edges_used": [
+     [
+      87,
+      88
+     ],
+     [
+      87,
+      97
+     ],
+     [
+      88,
+      89
+     ],
+     [
+      89,
+      90
+     ],
+     [
+      90,
+      91
+     ],
+     [
+      91,
+      98
+     ],
+     [
+      97,
+      107
+     ],
+     [
+      98,
+      111
+     ],
+     [
+      107,
+      108
+     ],
+     [
+      109,
+      110
+     ],
+     [
+      109,
+      118
+     ],
+     [
+      110,
+      111
+     ],
+     [
+      118,
+      129
+     ],
+     [
+      123,
+      124
+     ],
+     [
+      123,
+      136
+     ],
+     [
+      124,
+      125
+     ],
+     [
+      125,
+      126
+     ],
+     [
+      126,
+      127
+     ],
+     [
+      127,
+      128
+     ],
+     [
+      128,
+      129
+     ],
+     [
+      136,
+      143
+     ],
+     [
+      141,
+      142
+     ],
+     [
+      142,
+      143
+     ]
+    ]
+   },
+   "exact": {
+    "E0": -24.654394836369903,
+    "E0_method": "DMRG2 (quimb, chi_max 128) + free-fermion E0",
+    "energy_noiseless": -23.151737582026033,
+    "in_sector_noiseless": 1.0,
+    "source": "results/results.json"
+   },
+   "ops": {
+    "rz": 223,
+    "sx": 241,
+    "cz": 92,
+    "x": 8,
+    "measure": 24
+   },
+   "n_2q": 92,
+   "depth_2q": 8,
+   "swaps": 0,
+   "physical_qubits": [
+    87,
+    88,
+    89,
+    90,
+    91,
+    97,
+    98,
+    107,
+    108,
+    109,
+    110,
+    111,
+    118,
+    123,
+    124,
+    125,
+    126,
+    127,
+    128,
+    129,
+    136,
+    141,
+    142,
+    143
+   ],
+   "duration_s": 2.592e-06,
+   "shots": 0,
+   "counts": null
+  },
+  {
+   "label": "tfim_h0.5_z_chain24_j3",
+   "meta": {
+    "family": "tfim_h0.5_z",
+    "n": 24,
+    "j": 3,
+    "dt": 0.2,
+    "D": 4,
+    "graph": "chain",
+    "layout_group": "chain24",
+    "path": [
+     141,
+     142,
+     143,
+     136,
+     123,
+     124,
+     125,
+     126,
+     127,
+     128,
+     129,
+     118,
+     109,
+     110,
+     111,
+     98,
+     91,
+     90,
+     89,
+     88,
+     87,
+     97,
+     107,
+     108
+    ],
+    "psi0": "zero",
+    "n_cz_expected": 138,
+    "n_2q_logical": 69,
+    "edges_used": [
+     [
+      87,
+      88
+     ],
+     [
+      87,
+      97
+     ],
+     [
+      88,
+      89
+     ],
+     [
+      89,
+      90
+     ],
+     [
+      90,
+      91
+     ],
+     [
+      91,
+      98
+     ],
+     [
+      97,
+      107
+     ],
+     [
+      98,
+      111
+     ],
+     [
+      107,
+      108
+     ],
+     [
+      109,
+      110
+     ],
+     [
+      109,
+      118
+     ],
+     [
+      110,
+      111
+     ],
+     [
+      118,
+      129
+     ],
+     [
+      123,
+      124
+     ],
+     [
+      123,
+      136
+     ],
+     [
+      124,
+      125
+     ],
+     [
+      125,
+      126
+     ],
+     [
+      126,
+      127
+     ],
+     [
+      127,
+      128
+     ],
+     [
+      128,
+      129
+     ],
+     [
+      136,
+      143
+     ],
+     [
+      141,
+      142
+     ],
+     [
+      142,
+      143
+     ]
+    ]
+   },
+   "exact": {
+    "E0": -24.654394836369903,
+    "E0_method": "DMRG2 (quimb, chi_max 128) + free-fermion E0",
+    "energy_noiseless": -23.230803045222114,
+    "in_sector_noiseless": 1.0,
+    "source": "results/results.json"
+   },
+   "ops": {
+    "rz": 293,
+    "sx": 333,
+    "cz": 138,
+    "x": 8,
+    "measure": 24
+   },
+   "n_2q": 138,
+   "depth_2q": 12,
+   "swaps": 0,
+   "physical_qubits": [
+    87,
+    88,
+    89,
+    90,
+    91,
+    97,
+    98,
+    107,
+    108,
+    109,
+    110,
+    111,
+    118,
+    123,
+    124,
+    125,
+    126,
+    127,
+    128,
+    129,
+    136,
+    141,
+    142,
+    143
+   ],
+   "duration_s": 3.0719999999999987e-06,
+   "shots": 0,
+   "counts": null
+  },
+  {
+   "label": "tfim_h0.5_z_chain24_j4",
+   "meta": {
+    "family": "tfim_h0.5_z",
+    "n": 24,
+    "j": 4,
+    "dt": 0.2,
+    "D": 4,
+    "graph": "chain",
+    "layout_group": "chain24",
+    "path": [
+     141,
+     142,
+     143,
+     136,
+     123,
+     124,
+     125,
+     126,
+     127,
+     128,
+     129,
+     118,
+     109,
+     110,
+     111,
+     98,
+     91,
+     90,
+     89,
+     88,
+     87,
+     97,
+     107,
+     108
+    ],
+    "psi0": "zero",
+    "n_cz_expected": 184,
+    "n_2q_logical": 92,
+    "edges_used": [
+     [
+      87,
+      88
+     ],
+     [
+      87,
+      97
+     ],
+     [
+      88,
+      89
+     ],
+     [
+      89,
+      90
+     ],
+     [
+      90,
+      91
+     ],
+     [
+      91,
+      98
+     ],
+     [
+      97,
+      107
+     ],
+     [
+      98,
+      111
+     ],
+     [
+      107,
+      108
+     ],
+     [
+      109,
+      110
+     ],
+     [
+      109,
+      118
+     ],
+     [
+      110,
+      111
+     ],
+     [
+      118,
+      129
+     ],
+     [
+      123,
+      124
+     ],
+     [
+      123,
+      136
+     ],
+     [
+      124,
+      125
+     ],
+     [
+      125,
+      126
+     ],
+     [
+      126,
+      127
+     ],
+     [
+      127,
+      128
+     ],
+     [
+      128,
+      129
+     ],
+     [
+      136,
+      143
+     ],
+     [
+      141,
+      142
+     ],
+     [
+      142,
+      143
+     ]
+    ]
+   },
+   "exact": {
+    "E0": -24.654394836369903,
+    "E0_method": "DMRG2 (quimb, chi_max 128) + free-fermion E0",
+    "energy_noiseless": -23.23174478325571,
+    "in_sector_noiseless": 1.0,
+    "source": "results/results.json"
+   },
+   "ops": {
+    "rz": 363,
+    "sx": 425,
+    "cz": 184,
+    "x": 8,
+    "measure": 24
+   },
+   "n_2q": 184,
+   "depth_2q": 16,
+   "swaps": 0,
+   "physical_qubits": [
+    87,
+    88,
+    89,
+    90,
+    91,
+    97,
+    98,
+    107,
+    108,
+    109,
+    110,
+    111,
+    118,
+    123,
+    124,
+    125,
+    126,
+    127,
+    128,
+    129,
+    136,
+    141,
+    142,
+    143
+   ],
+   "duration_s": 3.5519999999999983e-06,
+   "shots": 0,
+   "counts": null
+  },
+  {
+   "label": "xxz_d1_chain48_j0",
+   "meta": {
+    "family": "xxz_d1",
+    "n": 48,
+    "j": 0,
+    "dt": 0.05,
+    "D": 4,
+    "graph": "chain",
+    "layout_group": "chain48",
+    "path": [
+     140,
+     141,
+     142,
+     143,
+     136,
+     123,
+     124,
+     125,
+     126,
+     127,
+     128,
+     129,
+     118,
+     109,
+     110,
+     111,
+     98,
+     91,
+     92,
+     93,
+     79,
+     73,
+     74,
+     75,
+     59,
+     55,
+     54,
+     53,
+     39,
+     33,
+     34,
+     35,
+     19,
+     15,
+     14,
+     13,
+     12,
+     11,
+     10,
+     9,
+     8,
+     7,
+     17,
+     27,
+     26,
+     25,
+     24,
+     23
+    ],
+    "psi0": "neel",
+    "n_cz_expected": 0,
+    "n_2q_logical": 0,
+    "edges_used": []
+   },
+   "exact": {
+    "E0": -84.34382525696557,
+    "E0_method": "DMRG2 (quimb, chi_max 128)",
+    "energy_noiseless": -47.0,
+    "in_sector_noiseless": 1.0,
+    "source": "results/results.json"
+   },
+   "ops": {
+    "x": 24,
+    "measure": 48
+   },
+   "n_2q": 0,
+   "depth_2q": 0,
+   "swaps": 0,
+   "physical_qubits": [
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    17,
+    19,
+    23,
+    24,
+    25,
+    26,
+    27,
+    33,
+    34,
+    35,
+    39,
+    53,
+    54,
+    55,
+    59,
+    73,
+    74,
+    75,
+    79,
+    91,
+    92,
+    93,
+    98,
+    109,
+    110,
+    111,
+    118,
+    123,
+    124,
+    125,
+    126,
+    127,
+    128,
+    129,
+    136,
+    140,
+    141,
+    142,
+    143
+   ],
+   "duration_s": 1.584e-06,
+   "shots": 0,
+   "counts": null
+  },
+  {
+   "label": "xxz_d1_chain48_j1",
+   "meta": {
+    "family": "xxz_d1",
+    "n": 48,
+    "j": 1,
+    "dt": 0.05,
+    "D": 4,
+    "graph": "chain",
+    "layout_group": "chain48",
+    "path": [
+     140,
+     141,
+     142,
+     143,
+     136,
+     123,
+     124,
+     125,
+     126,
+     127,
+     128,
+     129,
+     118,
+     109,
+     110,
+     111,
+     98,
+     91,
+     92,
+     93,
+     79,
+     73,
+     74,
+     75,
+     59,
+     55,
+     54,
+     53,
+     39,
+     33,
+     34,
+     35,
+     19,
+     15,
+     14,
+     13,
+     12,
+     11,
+     10,
+     9,
+     8,
+     7,
+     17,
+     27,
+     26,
+     25,
+     24,
+     23
+    ],
+    "psi0": "neel",
+    "n_cz_expected": 213,
+    "n_2q_logical": 213,
+    "edges_used": [
+     [
+      7,
+      8
+     ],
+     [
+      7,
+      17
+     ],
+     [
+      8,
+      9
+     ],
+     [
+      9,
+      10
+     ],
+     [
+      10,
+      11
+     ],
+     [
+      11,
+      12
+     ],
+     [
+      12,
+      13
+     ],
+     [
+      13,
+      14
+     ],
+     [
+      14,
+      15
+     ],
+     [
+      15,
+      19
+     ],
+     [
+      17,
+      27
+     ],
+     [
+      19,
+      35
+     ],
+     [
+      23,
+      24
+     ],
+     [
+      24,
+      25
+     ],
+     [
+      25,
+      26
+     ],
+     [
+      26,
+      27
+     ],
+     [
+      33,
+      34
+     ],
+     [
+      33,
+      39
+     ],
+     [
+      34,
+      35
+     ],
+     [
+      39,
+      53
+     ],
+     [
+      53,
+      54
+     ],
+     [
+      54,
+      55
+     ],
+     [
+      55,
+      59
+     ],
+     [
+      59,
+      75
+     ],
+     [
+      73,
+      74
+     ],
+     [
+      73,
+      79
+     ],
+     [
+      74,
+      75
+     ],
+     [
+      79,
+      93
+     ],
+     [
+      91,
+      92
+     ],
+     [
+      91,
+      98
+     ],
+     [
+      92,
+      93
+     ],
+     [
+      98,
+      111
+     ],
+     [
+      109,
+      110
+     ],
+     [
+      109,
+      118
+     ],
+     [
+      110,
+      111
+     ],
+     [
+      118,
+      129
+     ],
+     [
+      123,
+      124
+     ],
+     [
+      123,
+      136
+     ],
+     [
+      124,
+      125
+     ],
+     [
+      125,
+      126
+     ],
+     [
+      126,
+      127
+     ],
+     [
+      127,
+      128
+     ],
+     [
+      128,
+      129
+     ],
+     [
+      136,
+      143
+     ],
+     [
+      140,
+      141
+     ],
+     [
+      141,
+      142
+     ],
+     [
+      142,
+      143
+     ]
+    ]
+   },
+   "exact": {
+    "E0": -84.34382525696557,
+    "E0_method": "DMRG2 (quimb, chi_max 128)",
+    "energy_noiseless": -46.997759362473055,
+    "in_sector_noiseless": 1.0,
+    "source": "results/results.json"
+   },
+   "ops": {
+    "sx": 592,
+    "rz": 499,
+    "cz": 189,
+    "measure": 48
+   },
+   "n_2q": 189,
+   "depth_2q": 8,
+   "swaps": 0,
+   "physical_qubits": [
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    17,
+    19,
+    23,
+    24,
+    25,
+    26,
+    27,
+    33,
+    34,
+    35,
+    39,
+    53,
+    54,
+    55,
+    59,
+    73,
+    74,
+    75,
+    79,
+    91,
+    92,
+    93,
+    98,
+    109,
+    110,
+    111,
+    118,
+    123,
+    124,
+    125,
+    126,
+    127,
+    128,
+    129,
+    136,
+    140,
+    141,
+    142,
+    143
+   ],
+   "duration_s": 2.592e-06,
+   "shots": 0,
+   "counts": null
+  },
+  {
+   "label": "xxz_d1_chain48_j2",
+   "meta": {
+    "family": "xxz_d1",
+    "n": 48,
+    "j": 2,
+    "dt": 0.05,
+    "D": 4,
+    "graph": "chain",
+    "layout_group": "chain48",
+    "path": [
+     140,
+     141,
+     142,
+     143,
+     136,
+     123,
+     124,
+     125,
+     126,
+     127,
+     128,
+     129,
+     118,
+     109,
+     110,
+     111,
+     98,
+     91,
+     92,
+     93,
+     79,
+     73,
+     74,
+     75,
+     59,
+     55,
+     54,
+     53,
+     39,
+     33,
+     34,
+     35,
+     19,
+     15,
+     14,
+     13,
+     12,
+     11,
+     10,
+     9,
+     8,
+     7,
+     17,
+     27,
+     26,
+     25,
+     24,
+     23
+    ],
+    "psi0": "neel",
+    "n_cz_expected": 354,
+    "n_2q_logical": 354,
+    "edges_used": [
+     [
+      7,
+      8
+     ],
+     [
+      7,
+      17
+     ],
+     [
+      8,
+      9
+     ],
+     [
+      9,
+      10
+     ],
+     [
+      10,
+      11
+     ],
+     [
+      11,
+      12
+     ],
+     [
+      12,
+      13
+     ],
+     [
+      13,
+      14
+     ],
+     [
+      14,
+      15
+     ],
+     [
+      15,
+      19
+     ],
+     [
+      17,
+      27
+     ],
+     [
+      19,
+      35
+     ],
+     [
+      23,
+      24
+     ],
+     [
+      24,
+      25
+     ],
+     [
+      25,
+      26
+     ],
+     [
+      26,
+      27
+     ],
+     [
+      33,
+      34
+     ],
+     [
+      33,
+      39
+     ],
+     [
+      34,
+      35
+     ],
+     [
+      39,
+      53
+     ],
+     [
+      53,
+      54
+     ],
+     [
+      54,
+      55
+     ],
+     [
+      55,
+      59
+     ],
+     [
+      59,
+      75
+     ],
+     [
+      73,
+      74
+     ],
+     [
+      73,
+      79
+     ],
+     [
+      74,
+      75
+     ],
+     [
+      79,
+      93
+     ],
+     [
+      91,
+      92
+     ],
+     [
+      91,
+      98
+     ],
+     [
+      92,
+      93
+     ],
+     [
+      98,
+      111
+     ],
+     [
+      109,
+      110
+     ],
+     [
+      109,
+      118
+     ],
+     [
+      110,
+      111
+     ],
+     [
+      118,
+      129
+     ],
+     [
+      123,
+      124
+     ],
+     [
+      123,
+      136
+     ],
+     [
+      124,
+      125
+     ],
+     [
+      125,
+      126
+     ],
+     [
+      126,
+      127
+     ],
+     [
+      127,
+      128
+     ],
+     [
+      128,
+      129
+     ],
+     [
+      136,
+      143
+     ],
+     [
+      140,
+      141
+     ],
+     [
+      141,
+      142
+     ],
+     [
+      142,
+      143
+     ]
+    ]
+   },
+   "exact": {
+    "E0": -84.34382525696557,
+    "E0_method": "DMRG2 (quimb, chi_max 128)",
+    "energy_noiseless": -46.991710720876355,
+    "in_sector_noiseless": 1.0,
+    "source": "results/results.json"
+   },
+   "ops": {
+    "sx": 967,
+    "rz": 736,
+    "cz": 330,
+    "measure": 48
+   },
+   "n_2q": 330,
+   "depth_2q": 14,
+   "swaps": 0,
+   "physical_qubits": [
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    17,
+    19,
+    23,
+    24,
+    25,
+    26,
+    27,
+    33,
+    34,
+    35,
+    39,
+    53,
+    54,
+    55,
+    59,
+    73,
+    74,
+    75,
+    79,
+    91,
+    92,
+    93,
+    98,
+    109,
+    110,
+    111,
+    118,
+    123,
+    124,
+    125,
+    126,
+    127,
+    128,
+    129,
+    136,
+    140,
+    141,
+    142,
+    143
+   ],
+   "duration_s": 3.3359999999999982e-06,
+   "shots": 0,
+   "counts": null
+  },
+  {
+   "label": "xxz_d1_chain48_j3",
+   "meta": {
+    "family": "xxz_d1",
+    "n": 48,
+    "j": 3,
+    "dt": 0.05,
+    "D": 4,
+    "graph": "chain",
+    "layout_group": "chain48",
+    "path": [
+     140,
+     141,
+     142,
+     143,
+     136,
+     123,
+     124,
+     125,
+     126,
+     127,
+     128,
+     129,
+     118,
+     109,
+     110,
+     111,
+     98,
+     91,
+     92,
+     93,
+     79,
+     73,
+     74,
+     75,
+     59,
+     55,
+     54,
+     53,
+     39,
+     33,
+     34,
+     35,
+     19,
+     15,
+     14,
+     13,
+     12,
+     11,
+     10,
+     9,
+     8,
+     7,
+     17,
+     27,
+     26,
+     25,
+     24,
+     23
+    ],
+    "psi0": "neel",
+    "n_cz_expected": 495,
+    "n_2q_logical": 495,
+    "edges_used": [
+     [
+      7,
+      8
+     ],
+     [
+      7,
+      17
+     ],
+     [
+      8,
+      9
+     ],
+     [
+      9,
+      10
+     ],
+     [
+      10,
+      11
+     ],
+     [
+      11,
+      12
+     ],
+     [
+      12,
+      13
+     ],
+     [
+      13,
+      14
+     ],
+     [
+      14,
+      15
+     ],
+     [
+      15,
+      19
+     ],
+     [
+      17,
+      27
+     ],
+     [
+      19,
+      35
+     ],
+     [
+      23,
+      24
+     ],
+     [
+      24,
+      25
+     ],
+     [
+      25,
+      26
+     ],
+     [
+      26,
+      27
+     ],
+     [
+      33,
+      34
+     ],
+     [
+      33,
+      39
+     ],
+     [
+      34,
+      35
+     ],
+     [
+      39,
+      53
+     ],
+     [
+      53,
+      54
+     ],
+     [
+      54,
+      55
+     ],
+     [
+      55,
+      59
+     ],
+     [
+      59,
+      75
+     ],
+     [
+      73,
+      74
+     ],
+     [
+      73,
+      79
+     ],
+     [
+      74,
+      75
+     ],
+     [
+      79,
+      93
+     ],
+     [
+      91,
+      92
+     ],
+     [
+      91,
+      98
+     ],
+     [
+      92,
+      93
+     ],
+     [
+      98,
+      111
+     ],
+     [
+      109,
+      110
+     ],
+     [
+      109,
+      118
+     ],
+     [
+      110,
+      111
+     ],
+     [
+      118,
+      129
+     ],
+     [
+      123,
+      124
+     ],
+     [
+      123,
+      136
+     ],
+     [
+      124,
+      125
+     ],
+     [
+      125,
+      126
+     ],
+     [
+      126,
+      127
+     ],
+     [
+      127,
+      128
+     ],
+     [
+      128,
+      129
+     ],
+     [
+      136,
+      143
+     ],
+     [
+      140,
+      141
+     ],
+     [
+      141,
+      142
+     ],
+     [
+      142,
+      143
+     ]
+    ]
+   },
+   "exact": {
+    "E0": -84.34382525696557,
+    "E0_method": "DMRG2 (quimb, chi_max 128)",
+    "energy_noiseless": -46.98358193804488,
+    "in_sector_noiseless": 1.0,
+    "source": "results/results.json"
+   },
+   "ops": {
+    "sx": 1342,
+    "rz": 972,
+    "cz": 471,
+    "measure": 48
+   },
+   "n_2q": 471,
+   "depth_2q": 20,
+   "swaps": 0,
+   "physical_qubits": [
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    17,
+    19,
+    23,
+    24,
+    25,
+    26,
+    27,
+    33,
+    34,
+    35,
+    39,
+    53,
+    54,
+    55,
+    59,
+    73,
+    74,
+    75,
+    79,
+    91,
+    92,
+    93,
+    98,
+    109,
+    110,
+    111,
+    118,
+    123,
+    124,
+    125,
+    126,
+    127,
+    128,
+    129,
+    136,
+    140,
+    141,
+    142,
+    143
+   ],
+   "duration_s": 4.079999999999999e-06,
+   "shots": 0,
+   "counts": null
+  },
+  {
+   "label": "xxz_d1_chain48_j4",
+   "meta": {
+    "family": "xxz_d1",
+    "n": 48,
+    "j": 4,
+    "dt": 0.05,
+    "D": 4,
+    "graph": "chain",
+    "layout_group": "chain48",
+    "path": [
+     140,
+     141,
+     142,
+     143,
+     136,
+     123,
+     124,
+     125,
+     126,
+     127,
+     128,
+     129,
+     118,
+     109,
+     110,
+     111,
+     98,
+     91,
+     92,
+     93,
+     79,
+     73,
+     74,
+     75,
+     59,
+     55,
+     54,
+     53,
+     39,
+     33,
+     34,
+     35,
+     19,
+     15,
+     14,
+     13,
+     12,
+     11,
+     10,
+     9,
+     8,
+     7,
+     17,
+     27,
+     26,
+     25,
+     24,
+     23
+    ],
+    "psi0": "neel",
+    "n_cz_expected": 636,
+    "n_2q_logical": 636,
+    "edges_used": [
+     [
+      7,
+      8
+     ],
+     [
+      7,
+      17
+     ],
+     [
+      8,
+      9
+     ],
+     [
+      9,
+      10
+     ],
+     [
+      10,
+      11
+     ],
+     [
+      11,
+      12
+     ],
+     [
+      12,
+      13
+     ],
+     [
+      13,
+      14
+     ],
+     [
+      14,
+      15
+     ],
+     [
+      15,
+      19
+     ],
+     [
+      17,
+      27
+     ],
+     [
+      19,
+      35
+     ],
+     [
+      23,
+      24
+     ],
+     [
+      24,
+      25
+     ],
+     [
+      25,
+      26
+     ],
+     [
+      26,
+      27
+     ],
+     [
+      33,
+      34
+     ],
+     [
+      33,
+      39
+     ],
+     [
+      34,
+      35
+     ],
+     [
+      39,
+      53
+     ],
+     [
+      53,
+      54
+     ],
+     [
+      54,
+      55
+     ],
+     [
+      55,
+      59
+     ],
+     [
+      59,
+      75
+     ],
+     [
+      73,
+      74
+     ],
+     [
+      73,
+      79
+     ],
+     [
+      74,
+      75
+     ],
+     [
+      79,
+      93
+     ],
+     [
+      91,
+      92
+     ],
+     [
+      91,
+      98
+     ],
+     [
+      92,
+      93
+     ],
+     [
+      98,
+      111
+     ],
+     [
+      109,
+      110
+     ],
+     [
+      109,
+      118
+     ],
+     [
+      110,
+      111
+     ],
+     [
+      118,
+      129
+     ],
+     [
+      123,
+      124
+     ],
+     [
+      123,
+      136
+     ],
+     [
+      124,
+      125
+     ],
+     [
+      125,
+      126
+     ],
+     [
+      126,
+      127
+     ],
+     [
+      127,
+      128
+     ],
+     [
+      128,
+      129
+     ],
+     [
+      136,
+      143
+     ],
+     [
+      140,
+      141
+     ],
+     [
+      141,
+      142
+     ],
+     [
+      142,
+      143
+     ]
+    ]
+   },
+   "exact": {
+    "E0": -84.34382525696557,
+    "E0_method": "DMRG2 (quimb, chi_max 128)",
+    "energy_noiseless": -46.97543526185487,
+    "in_sector_noiseless": 1.0,
+    "source": "results/results.json"
+   },
+   "ops": {
+    "sx": 1717,
+    "rz": 1208,
+    "cz": 612,
+    "measure": 48
+   },
+   "n_2q": 612,
+   "depth_2q": 26,
+   "swaps": 0,
+   "physical_qubits": [
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    17,
+    19,
+    23,
+    24,
+    25,
+    26,
+    27,
+    33,
+    34,
+    35,
+    39,
+    53,
+    54,
+    55,
+    59,
+    73,
+    74,
+    75,
+    79,
+    91,
+    92,
+    93,
+    98,
+    109,
+    110,
+    111,
+    118,
+    123,
+    124,
+    125,
+    126,
+    127,
+    128,
+    129,
+    136,
+    140,
+    141,
+    142,
+    143
+   ],
+   "duration_s": 4.824e-06,
+   "shots": 0,
+   "counts": null
+  },
+  {
+   "label": "xxz_d0.5_chain48_j0",
+   "meta": {
+    "family": "xxz_d0.5",
+    "n": 48,
+    "j": 0,
+    "dt": 0.05,
+    "D": 4,
+    "graph": "chain",
+    "layout_group": "chain48",
+    "path": [
+     140,
+     141,
+     142,
+     143,
+     136,
+     123,
+     124,
+     125,
+     126,
+     127,
+     128,
+     129,
+     118,
+     109,
+     110,
+     111,
+     98,
+     91,
+     92,
+     93,
+     79,
+     73,
+     74,
+     75,
+     59,
+     55,
+     54,
+     53,
+     39,
+     33,
+     34,
+     35,
+     19,
+     15,
+     14,
+     13,
+     12,
+     11,
+     10,
+     9,
+     8,
+     7,
+     17,
+     27,
+     26,
+     25,
+     24,
+     23
+    ],
+    "psi0": "neel",
+    "n_cz_expected": 0,
+    "n_2q_logical": 0,
+    "edges_used": []
+   },
+   "exact": {
+    "E0": -71.31735059021636,
+    "E0_method": "DMRG2 (quimb, chi_max 128)",
+    "energy_noiseless": -23.5,
+    "in_sector_noiseless": 1.0,
+    "source": "results/results.json"
+   },
+   "ops": {
+    "x": 24,
+    "measure": 48
+   },
+   "n_2q": 0,
+   "depth_2q": 0,
+   "swaps": 0,
+   "physical_qubits": [
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    17,
+    19,
+    23,
+    24,
+    25,
+    26,
+    27,
+    33,
+    34,
+    35,
+    39,
+    53,
+    54,
+    55,
+    59,
+    73,
+    74,
+    75,
+    79,
+    91,
+    92,
+    93,
+    98,
+    109,
+    110,
+    111,
+    118,
+    123,
+    124,
+    125,
+    126,
+    127,
+    128,
+    129,
+    136,
+    140,
+    141,
+    142,
+    143
+   ],
+   "duration_s": 1.584e-06,
+   "shots": 0,
+   "counts": null
+  },
+  {
+   "label": "xxz_d0.5_chain48_j1",
+   "meta": {
+    "family": "xxz_d0.5",
+    "n": 48,
+    "j": 1,
+    "dt": 0.05,
+    "D": 4,
+    "graph": "chain",
+    "layout_group": "chain48",
+    "path": [
+     140,
+     141,
+     142,
+     143,
+     136,
+     123,
+     124,
+     125,
+     126,
+     127,
+     128,
+     129,
+     118,
+     109,
+     110,
+     111,
+     98,
+     91,
+     92,
+     93,
+     79,
+     73,
+     74,
+     75,
+     59,
+     55,
+     54,
+     53,
+     39,
+     33,
+     34,
+     35,
+     19,
+     15,
+     14,
+     13,
+     12,
+     11,
+     10,
+     9,
+     8,
+     7,
+     17,
+     27,
+     26,
+     25,
+     24,
+     23
+    ],
+    "psi0": "neel",
+    "n_cz_expected": 213,
+    "n_2q_logical": 213,
+    "edges_used": [
+     [
+      7,
+      8
+     ],
+     [
+      7,
+      17
+     ],
+     [
+      8,
+      9
+     ],
+     [
+      9,
+      10
+     ],
+     [
+      10,
+      11
+     ],
+     [
+      11,
+      12
+     ],
+     [
+      12,
+      13
+     ],
+     [
+      13,
+      14
+     ],
+     [
+      14,
+      15
+     ],
+     [
+      15,
+      19
+     ],
+     [
+      17,
+      27
+     ],
+     [
+      19,
+      35
+     ],
+     [
+      23,
+      24
+     ],
+     [
+      24,
+      25
+     ],
+     [
+      25,
+      26
+     ],
+     [
+      26,
+      27
+     ],
+     [
+      33,
+      34
+     ],
+     [
+      33,
+      39
+     ],
+     [
+      34,
+      35
+     ],
+     [
+      39,
+      53
+     ],
+     [
+      53,
+      54
+     ],
+     [
+      54,
+      55
+     ],
+     [
+      55,
+      59
+     ],
+     [
+      59,
+      75
+     ],
+     [
+      73,
+      74
+     ],
+     [
+      73,
+      79
+     ],
+     [
+      74,
+      75
+     ],
+     [
+      79,
+      93
+     ],
+     [
+      91,
+      92
+     ],
+     [
+      91,
+      98
+     ],
+     [
+      92,
+      93
+     ],
+     [
+      98,
+      111
+     ],
+     [
+      109,
+      110
+     ],
+     [
+      109,
+      118
+     ],
+     [
+      110,
+      111
+     ],
+     [
+      118,
+      129
+     ],
+     [
+      123,
+      124
+     ],
+     [
+      123,
+      136
+     ],
+     [
+      124,
+      125
+     ],
+     [
+      125,
+      126
+     ],
+     [
+      126,
+      127
+     ],
+     [
+      127,
+      128
+     ],
+     [
+      128,
+      129
+     ],
+     [
+      136,
+      143
+     ],
+     [
+      140,
+      141
+     ],
+     [
+      141,
+      142
+     ],
+     [
+      142,
+      143
+     ]
+    ]
+   },
+   "exact": {
+    "E0": -71.31735059021636,
+    "E0_method": "DMRG2 (quimb, chi_max 128)",
+    "energy_noiseless": -23.498382008721336,
+    "in_sector_noiseless": 1.0,
+    "source": "results/results.json"
+   },
+   "ops": {
+    "rz": 585,
+    "sx": 615,
+    "cz": 189,
+    "measure": 48
+   },
+   "n_2q": 189,
+   "depth_2q": 8,
+   "swaps": 0,
+   "physical_qubits": [
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    17,
+    19,
+    23,
+    24,
+    25,
+    26,
+    27,
+    33,
+    34,
+    35,
+    39,
+    53,
+    54,
+    55,
+    59,
+    73,
+    74,
+    75,
+    79,
+    91,
+    92,
+    93,
+    98,
+    109,
+    110,
+    111,
+    118,
+    123,
+    124,
+    125,
+    126,
+    127,
+    128,
+    129,
+    136,
+    140,
+    141,
+    142,
+    143
+   ],
+   "duration_s": 2.616e-06,
+   "shots": 0,
+   "counts": null
+  },
+  {
+   "label": "xxz_d0.5_chain48_j2",
+   "meta": {
+    "family": "xxz_d0.5",
+    "n": 48,
+    "j": 2,
+    "dt": 0.05,
+    "D": 4,
+    "graph": "chain",
+    "layout_group": "chain48",
+    "path": [
+     140,
+     141,
+     142,
+     143,
+     136,
+     123,
+     124,
+     125,
+     126,
+     127,
+     128,
+     129,
+     118,
+     109,
+     110,
+     111,
+     98,
+     91,
+     92,
+     93,
+     79,
+     73,
+     74,
+     75,
+     59,
+     55,
+     54,
+     53,
+     39,
+     33,
+     34,
+     35,
+     19,
+     15,
+     14,
+     13,
+     12,
+     11,
+     10,
+     9,
+     8,
+     7,
+     17,
+     27,
+     26,
+     25,
+     24,
+     23
+    ],
+    "psi0": "neel",
+    "n_cz_expected": 354,
+    "n_2q_logical": 354,
+    "edges_used": [
+     [
+      7,
+      8
+     ],
+     [
+      7,
+      17
+     ],
+     [
+      8,
+      9
+     ],
+     [
+      9,
+      10
+     ],
+     [
+      10,
+      11
+     ],
+     [
+      11,
+      12
+     ],
+     [
+      12,
+      13
+     ],
+     [
+      13,
+      14
+     ],
+     [
+      14,
+      15
+     ],
+     [
+      15,
+      19
+     ],
+     [
+      17,
+      27
+     ],
+     [
+      19,
+      35
+     ],
+     [
+      23,
+      24
+     ],
+     [
+      24,
+      25
+     ],
+     [
+      25,
+      26
+     ],
+     [
+      26,
+      27
+     ],
+     [
+      33,
+      34
+     ],
+     [
+      33,
+      39
+     ],
+     [
+      34,
+      35
+     ],
+     [
+      39,
+      53
+     ],
+     [
+      53,
+      54
+     ],
+     [
+      54,
+      55
+     ],
+     [
+      55,
+      59
+     ],
+     [
+      59,
+      75
+     ],
+     [
+      73,
+      74
+     ],
+     [
+      73,
+      79
+     ],
+     [
+      74,
+      75
+     ],
+     [
+      79,
+      93
+     ],
+     [
+      91,
+      92
+     ],
+     [
+      91,
+      98
+     ],
+     [
+      92,
+      93
+     ],
+     [
+      98,
+      111
+     ],
+     [
+      109,
+      110
+     ],
+     [
+      109,
+      118
+     ],
+     [
+      110,
+      111
+     ],
+     [
+      118,
+      129
+     ],
+     [
+      123,
+      124
+     ],
+     [
+      123,
+      136
+     ],
+     [
+      124,
+      125
+     ],
+     [
+      125,
+      126
+     ],
+     [
+      126,
+      127
+     ],
+     [
+      127,
+      128
+     ],
+     [
+      128,
+      129
+     ],
+     [
+      136,
+      143
+     ],
+     [
+      140,
+      141
+     ],
+     [
+      141,
+      142
+     ],
+     [
+      142,
+      143
+     ]
+    ]
+   },
+   "exact": {
+    "E0": -71.31735059021636,
+    "E0_method": "DMRG2 (quimb, chi_max 128)",
+    "energy_noiseless": -23.49395428951776,
+    "in_sector_noiseless": 1.0,
+    "source": "results/results.json"
+   },
+   "ops": {
+    "rz": 833,
+    "sx": 994,
+    "cz": 330,
+    "measure": 48
+   },
+   "n_2q": 330,
+   "depth_2q": 14,
+   "swaps": 0,
+   "physical_qubits": [
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    17,
+    19,
+    23,
+    24,
+    25,
+    26,
+    27,
+    33,
+    34,
+    35,
+    39,
+    53,
+    54,
+    55,
+    59,
+    73,
+    74,
+    75,
+    79,
+    91,
+    92,
+    93,
+    98,
+    109,
+    110,
+    111,
+    118,
+    123,
+    124,
+    125,
+    126,
+    127,
+    128,
+    129,
+    136,
+    140,
+    141,
+    142,
+    143
+   ],
+   "duration_s": 3.3839999999999984e-06,
+   "shots": 0,
+   "counts": null
+  },
+  {
+   "label": "xxz_d0.5_chain48_j3",
+   "meta": {
+    "family": "xxz_d0.5",
+    "n": 48,
+    "j": 3,
+    "dt": 0.05,
+    "D": 4,
+    "graph": "chain",
+    "layout_group": "chain48",
+    "path": [
+     140,
+     141,
+     142,
+     143,
+     136,
+     123,
+     124,
+     125,
+     126,
+     127,
+     128,
+     129,
+     118,
+     109,
+     110,
+     111,
+     98,
+     91,
+     92,
+     93,
+     79,
+     73,
+     74,
+     75,
+     59,
+     55,
+     54,
+     53,
+     39,
+     33,
+     34,
+     35,
+     19,
+     15,
+     14,
+     13,
+     12,
+     11,
+     10,
+     9,
+     8,
+     7,
+     17,
+     27,
+     26,
+     25,
+     24,
+     23
+    ],
+    "psi0": "neel",
+    "n_cz_expected": 495,
+    "n_2q_logical": 495,
+    "edges_used": [
+     [
+      7,
+      8
+     ],
+     [
+      7,
+      17
+     ],
+     [
+      8,
+      9
+     ],
+     [
+      9,
+      10
+     ],
+     [
+      10,
+      11
+     ],
+     [
+      11,
+      12
+     ],
+     [
+      12,
+      13
+     ],
+     [
+      13,
+      14
+     ],
+     [
+      14,
+      15
+     ],
+     [
+      15,
+      19
+     ],
+     [
+      17,
+      27
+     ],
+     [
+      19,
+      35
+     ],
+     [
+      23,
+      24
+     ],
+     [
+      24,
+      25
+     ],
+     [
+      25,
+      26
+     ],
+     [
+      26,
+      27
+     ],
+     [
+      33,
+      34
+     ],
+     [
+      33,
+      39
+     ],
+     [
+      34,
+      35
+     ],
+     [
+      39,
+      53
+     ],
+     [
+      53,
+      54
+     ],
+     [
+      54,
+      55
+     ],
+     [
+      55,
+      59
+     ],
+     [
+      59,
+      75
+     ],
+     [
+      73,
+      74
+     ],
+     [
+      73,
+      79
+     ],
+     [
+      74,
+      75
+     ],
+     [
+      79,
+      93
+     ],
+     [
+      91,
+      92
+     ],
+     [
+      91,
+      98
+     ],
+     [
+      92,
+      93
+     ],
+     [
+      98,
+      111
+     ],
+     [
+      109,
+      110
+     ],
+     [
+      109,
+      118
+     ],
+     [
+      110,
+      111
+     ],
+     [
+      118,
+      129
+     ],
+     [
+      123,
+      124
+     ],
+     [
+      123,
+      136
+     ],
+     [
+      124,
+      125
+     ],
+     [
+      125,
+      126
+     ],
+     [
+      126,
+      127
+     ],
+     [
+      127,
+      128
+     ],
+     [
+      128,
+      129
+     ],
+     [
+      136,
+      143
+     ],
+     [
+      140,
+      141
+     ],
+     [
+      141,
+      142
+     ],
+     [
+      142,
+      143
+     ]
+    ]
+   },
+   "exact": {
+    "E0": -71.31735059021636,
+    "E0_method": "DMRG2 (quimb, chi_max 128)",
+    "energy_noiseless": -23.487840528509818,
+    "in_sector_noiseless": 1.0,
+    "source": "results/results.json"
+   },
+   "ops": {
+    "rz": 1074,
+    "sx": 1371,
+    "cz": 471,
+    "measure": 48
+   },
+   "n_2q": 471,
+   "depth_2q": 20,
+   "swaps": 0,
+   "physical_qubits": [
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    17,
+    19,
+    23,
+    24,
+    25,
+    26,
+    27,
+    33,
+    34,
+    35,
+    39,
+    53,
+    54,
+    55,
+    59,
+    73,
+    74,
+    75,
+    79,
+    91,
+    92,
+    93,
+    98,
+    109,
+    110,
+    111,
+    118,
+    123,
+    124,
+    125,
+    126,
+    127,
+    128,
+    129,
+    136,
+    140,
+    141,
+    142,
+    143
+   ],
+   "duration_s": 4.151999999999999e-06,
+   "shots": 0,
+   "counts": null
+  },
+  {
+   "label": "xxz_d0.5_chain48_j4",
+   "meta": {
+    "family": "xxz_d0.5",
+    "n": 48,
+    "j": 4,
+    "dt": 0.05,
+    "D": 4,
+    "graph": "chain",
+    "layout_group": "chain48",
+    "path": [
+     140,
+     141,
+     142,
+     143,
+     136,
+     123,
+     124,
+     125,
+     126,
+     127,
+     128,
+     129,
+     118,
+     109,
+     110,
+     111,
+     98,
+     91,
+     92,
+     93,
+     79,
+     73,
+     74,
+     75,
+     59,
+     55,
+     54,
+     53,
+     39,
+     33,
+     34,
+     35,
+     19,
+     15,
+     14,
+     13,
+     12,
+     11,
+     10,
+     9,
+     8,
+     7,
+     17,
+     27,
+     26,
+     25,
+     24,
+     23
+    ],
+    "psi0": "neel",
+    "n_cz_expected": 636,
+    "n_2q_logical": 636,
+    "edges_used": [
+     [
+      7,
+      8
+     ],
+     [
+      7,
+      17
+     ],
+     [
+      8,
+      9
+     ],
+     [
+      9,
+      10
+     ],
+     [
+      10,
+      11
+     ],
+     [
+      11,
+      12
+     ],
+     [
+      12,
+      13
+     ],
+     [
+      13,
+      14
+     ],
+     [
+      14,
+      15
+     ],
+     [
+      15,
+      19
+     ],
+     [
+      17,
+      27
+     ],
+     [
+      19,
+      35
+     ],
+     [
+      23,
+      24
+     ],
+     [
+      24,
+      25
+     ],
+     [
+      25,
+      26
+     ],
+     [
+      26,
+      27
+     ],
+     [
+      33,
+      34
+     ],
+     [
+      33,
+      39
+     ],
+     [
+      34,
+      35
+     ],
+     [
+      39,
+      53
+     ],
+     [
+      53,
+      54
+     ],
+     [
+      54,
+      55
+     ],
+     [
+      55,
+      59
+     ],
+     [
+      59,
+      75
+     ],
+     [
+      73,
+      74
+     ],
+     [
+      73,
+      79
+     ],
+     [
+      74,
+      75
+     ],
+     [
+      79,
+      93
+     ],
+     [
+      91,
+      92
+     ],
+     [
+      91,
+      98
+     ],
+     [
+      92,
+      93
+     ],
+     [
+      98,
+      111
+     ],
+     [
+      109,
+      110
+     ],
+     [
+      109,
+      118
+     ],
+     [
+      110,
+      111
+     ],
+     [
+      118,
+      129
+     ],
+     [
+      123,
+      124
+     ],
+     [
+      123,
+      136
+     ],
+     [
+      124,
+      125
+     ],
+     [
+      125,
+      126
+     ],
+     [
+      126,
+      127
+     ],
+     [
+      127,
+      128
+     ],
+     [
+      128,
+      129
+     ],
+     [
+      136,
+      143
+     ],
+     [
+      140,
+      141
+     ],
+     [
+      141,
+      142
+     ],
+     [
+      142,
+      143
+     ]
+    ]
+   },
+   "exact": {
+    "E0": -71.31735059021636,
+    "E0_method": "DMRG2 (quimb, chi_max 128)",
+    "energy_noiseless": -23.481462798947167,
+    "in_sector_noiseless": 1.0,
+    "source": "results/results.json"
+   },
+   "ops": {
+    "rz": 1315,
+    "sx": 1748,
+    "cz": 612,
+    "measure": 48
+   },
+   "n_2q": 612,
+   "depth_2q": 26,
+   "swaps": 0,
+   "physical_qubits": [
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    17,
+    19,
+    23,
+    24,
+    25,
+    26,
+    27,
+    33,
+    34,
+    35,
+    39,
+    53,
+    54,
+    55,
+    59,
+    73,
+    74,
+    75,
+    79,
+    91,
+    92,
+    93,
+    98,
+    109,
+    110,
+    111,
+    118,
+    123,
+    124,
+    125,
+    126,
+    127,
+    128,
+    129,
+    136,
+    140,
+    141,
+    142,
+    143
+   ],
+   "duration_s": 4.92e-06,
+   "shots": 0,
+   "counts": null
+  },
+  {
+   "label": "tfim_h1_z_chain48_j0",
+   "meta": {
+    "family": "tfim_h1_z",
+    "n": 48,
+    "j": 0,
+    "dt": 0.1,
+    "D": 4,
+    "graph": "chain",
+    "layout_group": "chain48",
+    "path": [
+     140,
+     141,
+     142,
+     143,
+     136,
+     123,
+     124,
+     125,
+     126,
+     127,
+     128,
+     129,
+     118,
+     109,
+     110,
+     111,
+     98,
+     91,
+     92,
+     93,
+     79,
+     73,
+     74,
+     75,
+     59,
+     55,
+     54,
+     53,
+     39,
+     33,
+     34,
+     35,
+     19,
+     15,
+     14,
+     13,
+     12,
+     11,
+     10,
+     9,
+     8,
+     7,
+     17,
+     27,
+     26,
+     25,
+     24,
+     23
+    ],
+    "psi0": "zero",
+    "n_cz_expected": 0,
+    "n_2q_logical": 0,
+    "edges_used": []
+   },
+   "exact": {
+    "E0": -60.754816964991846,
+    "E0_method": "DMRG2 (quimb, chi_max 128) + free-fermion E0",
+    "energy_noiseless": -47.0,
+    "in_sector_noiseless": 1.0,
+    "source": "results/results.json"
+   },
+   "ops": {
+    "measure": 48
+   },
+   "n_2q": 0,
+   "depth_2q": 0,
+   "swaps": 0,
+   "physical_qubits": [
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    17,
+    19,
+    23,
+    24,
+    25,
+    26,
+    27,
+    33,
+    34,
+    35,
+    39,
+    53,
+    54,
+    55,
+    59,
+    73,
+    74,
+    75,
+    79,
+    91,
+    92,
+    93,
+    98,
+    109,
+    110,
+    111,
+    118,
+    123,
+    124,
+    125,
+    126,
+    127,
+    128,
+    129,
+    136,
+    140,
+    141,
+    142,
+    143
+   ],
+   "duration_s": 1.56e-06,
+   "shots": 0,
+   "counts": null
+  },
+  {
+   "label": "tfim_h1_z_chain48_j1",
+   "meta": {
+    "family": "tfim_h1_z",
+    "n": 48,
+    "j": 1,
+    "dt": 0.1,
+    "D": 4,
+    "graph": "chain",
+    "layout_group": "chain48",
+    "path": [
+     140,
+     141,
+     142,
+     143,
+     136,
+     123,
+     124,
+     125,
+     126,
+     127,
+     128,
+     129,
+     118,
+     109,
+     110,
+     111,
+     98,
+     91,
+     92,
+     93,
+     79,
+     73,
+     74,
+     75,
+     59,
+     55,
+     54,
+     53,
+     39,
+     33,
+     34,
+     35,
+     19,
+     15,
+     14,
+     13,
+     12,
+     11,
+     10,
+     9,
+     8,
+     7,
+     17,
+     27,
+     26,
+     25,
+     24,
+     23
+    ],
+    "psi0": "zero",
+    "n_cz_expected": 94,
+    "n_2q_logical": 47,
+    "edges_used": [
+     [
+      7,
+      8
+     ],
+     [
+      7,
+      17
+     ],
+     [
+      8,
+      9
+     ],
+     [
+      9,
+      10
+     ],
+     [
+      10,
+      11
+     ],
+     [
+      11,
+      12
+     ],
+     [
+      12,
+      13
+     ],
+     [
+      13,
+      14
+     ],
+     [
+      14,
+      15
+     ],
+     [
+      15,
+      19
+     ],
+     [
+      17,
+      27
+     ],
+     [
+      19,
+      35
+     ],
+     [
+      23,
+      24
+     ],
+     [
+      24,
+      25
+     ],
+     [
+      25,
+      26
+     ],
+     [
+      26,
+      27
+     ],
+     [
+      33,
+      34
+     ],
+     [
+      33,
+      39
+     ],
+     [
+      34,
+      35
+     ],
+     [
+      39,
+      53
+     ],
+     [
+      53,
+      54
+     ],
+     [
+      54,
+      55
+     ],
+     [
+      55,
+      59
+     ],
+     [
+      59,
+      75
+     ],
+     [
+      73,
+      74
+     ],
+     [
+      73,
+      79
+     ],
+     [
+      74,
+      75
+     ],
+     [
+      79,
+      93
+     ],
+     [
+      91,
+      92
+     ],
+     [
+      91,
+      98
+     ],
+     [
+      92,
+      93
+     ],
+     [
+      98,
+      111
+     ],
+     [
+      109,
+      110
+     ],
+     [
+      109,
+      118
+     ],
+     [
+      110,
+      111
+     ],
+     [
+      118,
+      129
+     ],
+     [
+      123,
+      124
+     ],
+     [
+      123,
+      136
+     ],
+     [
+      124,
+      125
+     ],
+     [
+      125,
+      126
+     ],
+     [
+      126,
+      127
+     ],
+     [
+      127,
+      128
+     ],
+     [
+      128,
+      129
+     ],
+     [
+      136,
+      143
+     ],
+     [
+      140,
+      141
+     ],
+     [
+      141,
+      142
+     ],
+     [
+      142,
+      143
+     ]
+    ]
+   },
+   "exact": {
+    "E0": -60.754816964991846,
+    "E0_method": "DMRG2 (quimb, chi_max 128) + free-fermion E0",
+    "energy_noiseless": -47.03568264118139,
+    "in_sector_noiseless": 1.0,
+    "source": "results/results.json"
+   },
+   "ops": {
+    "rz": 293,
+    "sx": 295,
+    "cz": 94,
+    "x": 10,
+    "measure": 48
+   },
+   "n_2q": 94,
+   "depth_2q": 4,
+   "swaps": 0,
+   "physical_qubits": [
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    17,
+    19,
+    23,
+    24,
+    25,
+    26,
+    27,
+    33,
+    34,
+    35,
+    39,
+    53,
+    54,
+    55,
+    59,
+    73,
+    74,
+    75,
+    79,
+    91,
+    92,
+    93,
+    98,
+    109,
+    110,
+    111,
+    118,
+    123,
+    124,
+    125,
+    126,
+    127,
+    128,
+    129,
+    136,
+    140,
+    141,
+    142,
+    143
+   ],
+   "duration_s": 2.1120000000000003e-06,
+   "shots": 0,
+   "counts": null
+  },
+  {
+   "label": "tfim_h1_z_chain48_j2",
+   "meta": {
+    "family": "tfim_h1_z",
+    "n": 48,
+    "j": 2,
+    "dt": 0.1,
+    "D": 4,
+    "graph": "chain",
+    "layout_group": "chain48",
+    "path": [
+     140,
+     141,
+     142,
+     143,
+     136,
+     123,
+     124,
+     125,
+     126,
+     127,
+     128,
+     129,
+     118,
+     109,
+     110,
+     111,
+     98,
+     91,
+     92,
+     93,
+     79,
+     73,
+     74,
+     75,
+     59,
+     55,
+     54,
+     53,
+     39,
+     33,
+     34,
+     35,
+     19,
+     15,
+     14,
+     13,
+     12,
+     11,
+     10,
+     9,
+     8,
+     7,
+     17,
+     27,
+     26,
+     25,
+     24,
+     23
+    ],
+    "psi0": "zero",
+    "n_cz_expected": 188,
+    "n_2q_logical": 94,
+    "edges_used": [
+     [
+      7,
+      8
+     ],
+     [
+      7,
+      17
+     ],
+     [
+      8,
+      9
+     ],
+     [
+      9,
+      10
+     ],
+     [
+      10,
+      11
+     ],
+     [
+      11,
+      12
+     ],
+     [
+      12,
+      13
+     ],
+     [
+      13,
+      14
+     ],
+     [
+      14,
+      15
+     ],
+     [
+      15,
+      19
+     ],
+     [
+      17,
+      27
+     ],
+     [
+      19,
+      35
+     ],
+     [
+      23,
+      24
+     ],
+     [
+      24,
+      25
+     ],
+     [
+      25,
+      26
+     ],
+     [
+      26,
+      27
+     ],
+     [
+      33,
+      34
+     ],
+     [
+      33,
+      39
+     ],
+     [
+      34,
+      35
+     ],
+     [
+      39,
+      53
+     ],
+     [
+      53,
+      54
+     ],
+     [
+      54,
+      55
+     ],
+     [
+      55,
+      59
+     ],
+     [
+      59,
+      75
+     ],
+     [
+      73,
+      74
+     ],
+     [
+      73,
+      79
+     ],
+     [
+      74,
+      75
+     ],
+     [
+      79,
+      93
+     ],
+     [
+      91,
+      92
+     ],
+     [
+      91,
+      98
+     ],
+     [
+      92,
+      93
+     ],
+     [
+      98,
+      111
+     ],
+     [
+      109,
+      110
+     ],
+     [
+      109,
+      118
+     ],
+     [
+      110,
+      111
+     ],
+     [
+      118,
+      129
+     ],
+     [
+      123,
+      124
+     ],
+     [
+      123,
+      136
+     ],
+     [
+      124,
+      125
+     ],
+     [
+      125,
+      126
+     ],
+     [
+      126,
+      127
+     ],
+     [
+      127,
+      128
+     ],
+     [
+      128,
+      129
+     ],
+     [
+      136,
+      143
+     ],
+     [
+      140,
+      141
+     ],
+     [
+      141,
+      142
+     ],
+     [
+      142,
+      143
+     ]
+    ]
+   },
+   "exact": {
+    "E0": -60.754816964991846,
+    "E0_method": "DMRG2 (quimb, chi_max 128) + free-fermion E0",
+    "energy_noiseless": -47.12914767447543,
+    "in_sector_noiseless": 1.0,
+    "source": "results/results.json"
+   },
+   "ops": {
+    "rz": 474,
+    "sx": 501,
+    "cz": 188,
+    "x": 28,
+    "measure": 48
+   },
+   "n_2q": 188,
+   "depth_2q": 8,
+   "swaps": 0,
+   "physical_qubits": [
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    17,
+    19,
+    23,
+    24,
+    25,
+    26,
+    27,
+    33,
+    34,
+    35,
+    39,
+    53,
+    54,
+    55,
+    59,
+    73,
+    74,
+    75,
+    79,
+    91,
+    92,
+    93,
+    98,
+    109,
+    110,
+    111,
+    118,
+    123,
+    124,
+    125,
+    126,
+    127,
+    128,
+    129,
+    136,
+    140,
+    141,
+    142,
+    143
+   ],
+   "duration_s": 2.616e-06,
+   "shots": 0,
+   "counts": null
+  },
+  {
+   "label": "tfim_h1_z_chain48_j3",
+   "meta": {
+    "family": "tfim_h1_z",
+    "n": 48,
+    "j": 3,
+    "dt": 0.1,
+    "D": 4,
+    "graph": "chain",
+    "layout_group": "chain48",
+    "path": [
+     140,
+     141,
+     142,
+     143,
+     136,
+     123,
+     124,
+     125,
+     126,
+     127,
+     128,
+     129,
+     118,
+     109,
+     110,
+     111,
+     98,
+     91,
+     92,
+     93,
+     79,
+     73,
+     74,
+     75,
+     59,
+     55,
+     54,
+     53,
+     39,
+     33,
+     34,
+     35,
+     19,
+     15,
+     14,
+     13,
+     12,
+     11,
+     10,
+     9,
+     8,
+     7,
+     17,
+     27,
+     26,
+     25,
+     24,
+     23
+    ],
+    "psi0": "zero",
+    "n_cz_expected": 282,
+    "n_2q_logical": 141,
+    "edges_used": [
+     [
+      7,
+      8
+     ],
+     [
+      7,
+      17
+     ],
+     [
+      8,
+      9
+     ],
+     [
+      9,
+      10
+     ],
+     [
+      10,
+      11
+     ],
+     [
+      11,
+      12
+     ],
+     [
+      12,
+      13
+     ],
+     [
+      13,
+      14
+     ],
+     [
+      14,
+      15
+     ],
+     [
+      15,
+      19
+     ],
+     [
+      17,
+      27
+     ],
+     [
+      19,
+      35
+     ],
+     [
+      23,
+      24
+     ],
+     [
+      24,
+      25
+     ],
+     [
+      25,
+      26
+     ],
+     [
+      26,
+      27
+     ],
+     [
+      33,
+      34
+     ],
+     [
+      33,
+      39
+     ],
+     [
+      34,
+      35
+     ],
+     [
+      39,
+      53
+     ],
+     [
+      53,
+      54
+     ],
+     [
+      54,
+      55
+     ],
+     [
+      55,
+      59
+     ],
+     [
+      59,
+      75
+     ],
+     [
+      73,
+      74
+     ],
+     [
+      73,
+      79
+     ],
+     [
+      74,
+      75
+     ],
+     [
+      79,
+      93
+     ],
+     [
+      91,
+      92
+     ],
+     [
+      91,
+      98
+     ],
+     [
+      92,
+      93
+     ],
+     [
+      98,
+      111
+     ],
+     [
+      109,
+      110
+     ],
+     [
+      109,
+      118
+     ],
+     [
+      110,
+      111
+     ],
+     [
+      118,
+      129
+     ],
+     [
+      123,
+      124
+     ],
+     [
+      123,
+      136
+     ],
+     [
+      124,
+      125
+     ],
+     [
+      125,
+      126
+     ],
+     [
+      126,
+      127
+     ],
+     [
+      127,
+      128
+     ],
+     [
+      128,
+      129
+     ],
+     [
+      136,
+      143
+     ],
+     [
+      140,
+      141
+     ],
+     [
+      141,
+      142
+     ],
+     [
+      142,
+      143
+     ]
+    ]
+   },
+   "exact": {
+    "E0": -60.754816964991846,
+    "E0_method": "DMRG2 (quimb, chi_max 128) + free-fermion E0",
+    "energy_noiseless": -47.24541944788206,
+    "in_sector_noiseless": 1.0,
+    "source": "results/results.json"
+   },
+   "ops": {
+    "rz": 670,
+    "sx": 707,
+    "cz": 282,
+    "x": 46,
+    "measure": 48
+   },
+   "n_2q": 282,
+   "depth_2q": 12,
+   "swaps": 0,
+   "physical_qubits": [
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    17,
+    19,
+    23,
+    24,
+    25,
+    26,
+    27,
+    33,
+    34,
+    35,
+    39,
+    53,
+    54,
+    55,
+    59,
+    73,
+    74,
+    75,
+    79,
+    91,
+    92,
+    93,
+    98,
+    109,
+    110,
+    111,
+    118,
+    123,
+    124,
+    125,
+    126,
+    127,
+    128,
+    129,
+    136,
+    140,
+    141,
+    142,
+    143
+   ],
+   "duration_s": 3.119999999999999e-06,
+   "shots": 0,
+   "counts": null
+  },
+  {
+   "label": "tfim_h1_z_chain48_j4",
+   "meta": {
+    "family": "tfim_h1_z",
+    "n": 48,
+    "j": 4,
+    "dt": 0.1,
+    "D": 4,
+    "graph": "chain",
+    "layout_group": "chain48",
+    "path": [
+     140,
+     141,
+     142,
+     143,
+     136,
+     123,
+     124,
+     125,
+     126,
+     127,
+     128,
+     129,
+     118,
+     109,
+     110,
+     111,
+     98,
+     91,
+     92,
+     93,
+     79,
+     73,
+     74,
+     75,
+     59,
+     55,
+     54,
+     53,
+     39,
+     33,
+     34,
+     35,
+     19,
+     15,
+     14,
+     13,
+     12,
+     11,
+     10,
+     9,
+     8,
+     7,
+     17,
+     27,
+     26,
+     25,
+     24,
+     23
+    ],
+    "psi0": "zero",
+    "n_cz_expected": 376,
+    "n_2q_logical": 188,
+    "edges_used": [
+     [
+      7,
+      8
+     ],
+     [
+      7,
+      17
+     ],
+     [
+      8,
+      9
+     ],
+     [
+      9,
+      10
+     ],
+     [
+      10,
+      11
+     ],
+     [
+      11,
+      12
+     ],
+     [
+      12,
+      13
+     ],
+     [
+      13,
+      14
+     ],
+     [
+      14,
+      15
+     ],
+     [
+      15,
+      19
+     ],
+     [
+      17,
+      27
+     ],
+     [
+      19,
+      35
+     ],
+     [
+      23,
+      24
+     ],
+     [
+      24,
+      25
+     ],
+     [
+      25,
+      26
+     ],
+     [
+      26,
+      27
+     ],
+     [
+      33,
+      34
+     ],
+     [
+      33,
+      39
+     ],
+     [
+      34,
+      35
+     ],
+     [
+      39,
+      53
+     ],
+     [
+      53,
+      54
+     ],
+     [
+      54,
+      55
+     ],
+     [
+      55,
+      59
+     ],
+     [
+      59,
+      75
+     ],
+     [
+      73,
+      74
+     ],
+     [
+      73,
+      79
+     ],
+     [
+      74,
+      75
+     ],
+     [
+      79,
+      93
+     ],
+     [
+      91,
+      92
+     ],
+     [
+      91,
+      98
+     ],
+     [
+      92,
+      93
+     ],
+     [
+      98,
+      111
+     ],
+     [
+      109,
+      110
+     ],
+     [
+      109,
+      118
+     ],
+     [
+      110,
+      111
+     ],
+     [
+      118,
+      129
+     ],
+     [
+      123,
+      124
+     ],
+     [
+      123,
+      136
+     ],
+     [
+      124,
+      125
+     ],
+     [
+      125,
+      126
+     ],
+     [
+      126,
+      127
+     ],
+     [
+      127,
+      128
+     ],
+     [
+      128,
+      129
+     ],
+     [
+      136,
+      143
+     ],
+     [
+      140,
+      141
+     ],
+     [
+      141,
+      142
+     ],
+     [
+      142,
+      143
+     ]
+    ]
+   },
+   "exact": {
+    "E0": -60.754816964991846,
+    "E0_method": "DMRG2 (quimb, chi_max 128) + free-fermion E0",
+    "energy_noiseless": -47.342823504729736,
+    "in_sector_noiseless": 1.0,
+    "source": "results/results.json"
+   },
+   "ops": {
+    "rz": 866,
+    "sx": 913,
+    "cz": 376,
+    "x": 64,
+    "measure": 48
+   },
+   "n_2q": 376,
+   "depth_2q": 16,
+   "swaps": 0,
+   "physical_qubits": [
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    17,
+    19,
+    23,
+    24,
+    25,
+    26,
+    27,
+    33,
+    34,
+    35,
+    39,
+    53,
+    54,
+    55,
+    59,
+    73,
+    74,
+    75,
+    79,
+    91,
+    92,
+    93,
+    98,
+    109,
+    110,
+    111,
+    118,
+    123,
+    124,
+    125,
+    126,
+    127,
+    128,
+    129,
+    136,
+    140,
+    141,
+    142,
+    143
+   ],
+   "duration_s": 3.6239999999999987e-06,
+   "shots": 0,
+   "counts": null
+  },
+  {
+   "label": "tfim_h0.5_z_chain48_j0",
+   "meta": {
+    "family": "tfim_h0.5_z",
+    "n": 48,
+    "j": 0,
+    "dt": 0.2,
+    "D": 4,
+    "graph": "chain",
+    "layout_group": "chain48",
+    "path": [
+     140,
+     141,
+     142,
+     143,
+     136,
+     123,
+     124,
+     125,
+     126,
+     127,
+     128,
+     129,
+     118,
+     109,
+     110,
+     111,
+     98,
+     91,
+     92,
+     93,
+     79,
+     73,
+     74,
+     75,
+     59,
+     55,
+     54,
+     53,
+     39,
+     33,
+     34,
+     35,
+     19,
+     15,
+     14,
+     13,
+     12,
+     11,
+     10,
+     9,
+     8,
+     7,
+     17,
+     27,
+     26,
+     25,
+     24,
+     23
+    ],
+    "psi0": "zero",
+    "n_cz_expected": 0,
+    "n_2q_logical": 0,
+    "edges_used": []
+   },
+   "exact": {
+    "E0": -50.17946063102719,
+    "E0_method": "DMRG2 (quimb, chi_max 128) + free-fermion E0",
+    "energy_noiseless": -47.0,
+    "in_sector_noiseless": 1.0,
+    "source": "results/results.json"
+   },
+   "ops": {
+    "measure": 48
+   },
+   "n_2q": 0,
+   "depth_2q": 0,
+   "swaps": 0,
+   "physical_qubits": [
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    17,
+    19,
+    23,
+    24,
+    25,
+    26,
+    27,
+    33,
+    34,
+    35,
+    39,
+    53,
+    54,
+    55,
+    59,
+    73,
+    74,
+    75,
+    79,
+    91,
+    92,
+    93,
+    98,
+    109,
+    110,
+    111,
+    118,
+    123,
+    124,
+    125,
+    126,
+    127,
+    128,
+    129,
+    136,
+    140,
+    141,
+    142,
+    143
+   ],
+   "duration_s": 1.56e-06,
+   "shots": 0,
+   "counts": null
+  },
+  {
+   "label": "tfim_h0.5_z_chain48_j1",
+   "meta": {
+    "family": "tfim_h0.5_z",
+    "n": 48,
+    "j": 1,
+    "dt": 0.2,
+    "D": 4,
+    "graph": "chain",
+    "layout_group": "chain48",
+    "path": [
+     140,
+     141,
+     142,
+     143,
+     136,
+     123,
+     124,
+     125,
+     126,
+     127,
+     128,
+     129,
+     118,
+     109,
+     110,
+     111,
+     98,
+     91,
+     92,
+     93,
+     79,
+     73,
+     74,
+     75,
+     59,
+     55,
+     54,
+     53,
+     39,
+     33,
+     34,
+     35,
+     19,
+     15,
+     14,
+     13,
+     12,
+     11,
+     10,
+     9,
+     8,
+     7,
+     17,
+     27,
+     26,
+     25,
+     24,
+     23
+    ],
+    "psi0": "zero",
+    "n_cz_expected": 94,
+    "n_2q_logical": 47,
+    "edges_used": [
+     [
+      7,
+      8
+     ],
+     [
+      7,
+      17
+     ],
+     [
+      8,
+      9
+     ],
+     [
+      9,
+      10
+     ],
+     [
+      10,
+      11
+     ],
+     [
+      11,
+      12
+     ],
+     [
+      12,
+      13
+     ],
+     [
+      13,
+      14
+     ],
+     [
+      14,
+      15
+     ],
+     [
+      15,
+      19
+     ],
+     [
+      17,
+      27
+     ],
+     [
+      19,
+      35
+     ],
+     [
+      23,
+      24
+     ],
+     [
+      24,
+      25
+     ],
+     [
+      25,
+      26
+     ],
+     [
+      26,
+      27
+     ],
+     [
+      33,
+      34
+     ],
+     [
+      33,
+      39
+     ],
+     [
+      34,
+      35
+     ],
+     [
+      39,
+      53
+     ],
+     [
+      53,
+      54
+     ],
+     [
+      54,
+      55
+     ],
+     [
+      55,
+      59
+     ],
+     [
+      59,
+      75
+     ],
+     [
+      73,
+      74
+     ],
+     [
+      73,
+      79
+     ],
+     [
+      74,
+      75
+     ],
+     [
+      79,
+      93
+     ],
+     [
+      91,
+      92
+     ],
+     [
+      91,
+      98
+     ],
+     [
+      92,
+      93
+     ],
+     [
+      98,
+      111
+     ],
+     [
+      109,
+      110
+     ],
+     [
+      109,
+      118
+     ],
+     [
+      110,
+      111
+     ],
+     [
+      118,
+      129
+     ],
+     [
+      123,
+      124
+     ],
+     [
+      123,
+      136
+     ],
+     [
+      124,
+      125
+     ],
+     [
+      125,
+      126
+     ],
+     [
+      126,
+      127
+     ],
+     [
+      127,
+      128
+     ],
+     [
+      128,
+      129
+     ],
+     [
+      136,
+      143
+     ],
+     [
+      140,
+      141
+     ],
+     [
+      141,
+      142
+     ],
+     [
+      142,
+      143
+     ]
+    ]
+   },
+   "exact": {
+    "E0": -50.17946063102719,
+    "E0_method": "DMRG2 (quimb, chi_max 128) + free-fermion E0",
+    "energy_noiseless": -47.098751126695234,
+    "in_sector_noiseless": 1.0,
+    "source": "results/results.json"
+   },
+   "ops": {
+    "rz": 292,
+    "sx": 295,
+    "cz": 94,
+    "x": 10,
+    "measure": 48
+   },
+   "n_2q": 94,
+   "depth_2q": 4,
+   "swaps": 0,
+   "physical_qubits": [
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    17,
+    19,
+    23,
+    24,
+    25,
+    26,
+    27,
+    33,
+    34,
+    35,
+    39,
+    53,
+    54,
+    55,
+    59,
+    73,
+    74,
+    75,
+    79,
+    91,
+    92,
+    93,
+    98,
+    109,
+    110,
+    111,
+    118,
+    123,
+    124,
+    125,
+    126,
+    127,
+    128,
+    129,
+    136,
+    140,
+    141,
+    142,
+    143
+   ],
+   "duration_s": 2.1120000000000003e-06,
+   "shots": 0,
+   "counts": null
+  },
+  {
+   "label": "tfim_h0.5_z_chain48_j2",
+   "meta": {
+    "family": "tfim_h0.5_z",
+    "n": 48,
+    "j": 2,
+    "dt": 0.2,
+    "D": 4,
+    "graph": "chain",
+    "layout_group": "chain48",
+    "path": [
+     140,
+     141,
+     142,
+     143,
+     136,
+     123,
+     124,
+     125,
+     126,
+     127,
+     128,
+     129,
+     118,
+     109,
+     110,
+     111,
+     98,
+     91,
+     92,
+     93,
+     79,
+     73,
+     74,
+     75,
+     59,
+     55,
+     54,
+     53,
+     39,
+     33,
+     34,
+     35,
+     19,
+     15,
+     14,
+     13,
+     12,
+     11,
+     10,
+     9,
+     8,
+     7,
+     17,
+     27,
+     26,
+     25,
+     24,
+     23
+    ],
+    "psi0": "zero",
+    "n_cz_expected": 188,
+    "n_2q_logical": 94,
+    "edges_used": [
+     [
+      7,
+      8
+     ],
+     [
+      7,
+      17
+     ],
+     [
+      8,
+      9
+     ],
+     [
+      9,
+      10
+     ],
+     [
+      10,
+      11
+     ],
+     [
+      11,
+      12
+     ],
+     [
+      12,
+      13
+     ],
+     [
+      13,
+      14
+     ],
+     [
+      14,
+      15
+     ],
+     [
+      15,
+      19
+     ],
+     [
+      17,
+      27
+     ],
+     [
+      19,
+      35
+     ],
+     [
+      23,
+      24
+     ],
+     [
+      24,
+      25
+     ],
+     [
+      25,
+      26
+     ],
+     [
+      26,
+      27
+     ],
+     [
+      33,
+      34
+     ],
+     [
+      33,
+      39
+     ],
+     [
+      34,
+      35
+     ],
+     [
+      39,
+      53
+     ],
+     [
+      53,
+      54
+     ],
+     [
+      54,
+      55
+     ],
+     [
+      55,
+      59
+     ],
+     [
+      59,
+      75
+     ],
+     [
+      73,
+      74
+     ],
+     [
+      73,
+      79
+     ],
+     [
+      74,
+      75
+     ],
+     [
+      79,
+      93
+     ],
+     [
+      91,
+      92
+     ],
+     [
+      91,
+      98
+     ],
+     [
+      92,
+      93
+     ],
+     [
+      98,
+      111
+     ],
+     [
+      109,
+      110
+     ],
+     [
+      109,
+      118
+     ],
+     [
+      110,
+      111
+     ],
+     [
+      118,
+      129
+     ],
+     [
+      123,
+      124
+     ],
+     [
+      123,
+      136
+     ],
+     [
+      124,
+      125
+     ],
+     [
+      125,
+      126
+     ],
+     [
+      126,
+      127
+     ],
+     [
+      127,
+      128
+     ],
+     [
+      128,
+      129
+     ],
+     [
+      136,
+      143
+     ],
+     [
+      140,
+      141
+     ],
+     [
+      141,
+      142
+     ],
+     [
+      142,
+      143
+     ]
+    ]
+   },
+   "exact": {
+    "E0": -50.17946063102719,
+    "E0_method": "DMRG2 (quimb, chi_max 128) + free-fermion E0",
+    "energy_noiseless": -47.31421045958033,
+    "in_sector_noiseless": 1.0,
+    "source": "results/results.json"
+   },
+   "ops": {
+    "rz": 435,
+    "sx": 483,
+    "cz": 188,
+    "x": 10,
+    "measure": 48
+   },
+   "n_2q": 188,
+   "depth_2q": 8,
+   "swaps": 0,
+   "physical_qubits": [
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    17,
+    19,
+    23,
+    24,
+    25,
+    26,
+    27,
+    33,
+    34,
+    35,
+    39,
+    53,
+    54,
+    55,
+    59,
+    73,
+    74,
+    75,
+    79,
+    91,
+    92,
+    93,
+    98,
+    109,
+    110,
+    111,
+    118,
+    123,
+    124,
+    125,
+    126,
+    127,
+    128,
+    129,
+    136,
+    140,
+    141,
+    142,
+    143
+   ],
+   "duration_s": 2.592e-06,
+   "shots": 0,
+   "counts": null
+  },
+  {
+   "label": "tfim_h0.5_z_chain48_j3",
+   "meta": {
+    "family": "tfim_h0.5_z",
+    "n": 48,
+    "j": 3,
+    "dt": 0.2,
+    "D": 4,
+    "graph": "chain",
+    "layout_group": "chain48",
+    "path": [
+     140,
+     141,
+     142,
+     143,
+     136,
+     123,
+     124,
+     125,
+     126,
+     127,
+     128,
+     129,
+     118,
+     109,
+     110,
+     111,
+     98,
+     91,
+     92,
+     93,
+     79,
+     73,
+     74,
+     75,
+     59,
+     55,
+     54,
+     53,
+     39,
+     33,
+     34,
+     35,
+     19,
+     15,
+     14,
+     13,
+     12,
+     11,
+     10,
+     9,
+     8,
+     7,
+     17,
+     27,
+     26,
+     25,
+     24,
+     23
+    ],
+    "psi0": "zero",
+    "n_cz_expected": 282,
+    "n_2q_logical": 141,
+    "edges_used": [
+     [
+      7,
+      8
+     ],
+     [
+      7,
+      17
+     ],
+     [
+      8,
+      9
+     ],
+     [
+      9,
+      10
+     ],
+     [
+      10,
+      11
+     ],
+     [
+      11,
+      12
+     ],
+     [
+      12,
+      13
+     ],
+     [
+      13,
+      14
+     ],
+     [
+      14,
+      15
+     ],
+     [
+      15,
+      19
+     ],
+     [
+      17,
+      27
+     ],
+     [
+      19,
+      35
+     ],
+     [
+      23,
+      24
+     ],
+     [
+      24,
+      25
+     ],
+     [
+      25,
+      26
+     ],
+     [
+      26,
+      27
+     ],
+     [
+      33,
+      34
+     ],
+     [
+      33,
+      39
+     ],
+     [
+      34,
+      35
+     ],
+     [
+      39,
+      53
+     ],
+     [
+      53,
+      54
+     ],
+     [
+      54,
+      55
+     ],
+     [
+      55,
+      59
+     ],
+     [
+      59,
+      75
+     ],
+     [
+      73,
+      74
+     ],
+     [
+      73,
+      79
+     ],
+     [
+      74,
+      75
+     ],
+     [
+      79,
+      93
+     ],
+     [
+      91,
+      92
+     ],
+     [
+      91,
+      98
+     ],
+     [
+      92,
+      93
+     ],
+     [
+      98,
+      111
+     ],
+     [
+      109,
+      110
+     ],
+     [
+      109,
+      118
+     ],
+     [
+      110,
+      111
+     ],
+     [
+      118,
+      129
+     ],
+     [
+      123,
+      124
+     ],
+     [
+      123,
+      136
+     ],
+     [
+      124,
+      125
+     ],
+     [
+      125,
+      126
+     ],
+     [
+      126,
+      127
+     ],
+     [
+      127,
+      128
+     ],
+     [
+      128,
+      129
+     ],
+     [
+      136,
+      143
+     ],
+     [
+      140,
+      141
+     ],
+     [
+      141,
+      142
+     ],
+     [
+      142,
+      143
+     ]
+    ]
+   },
+   "exact": {
+    "E0": -50.17946063102719,
+    "E0_method": "DMRG2 (quimb, chi_max 128) + free-fermion E0",
+    "energy_noiseless": -47.47687654468249,
+    "in_sector_noiseless": 1.0,
+    "source": "results/results.json"
+   },
+   "ops": {
+    "rz": 577,
+    "sx": 671,
+    "cz": 282,
+    "x": 10,
+    "measure": 48
+   },
+   "n_2q": 282,
+   "depth_2q": 12,
+   "swaps": 0,
+   "physical_qubits": [
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    17,
+    19,
+    23,
+    24,
+    25,
+    26,
+    27,
+    33,
+    34,
+    35,
+    39,
+    53,
+    54,
+    55,
+    59,
+    73,
+    74,
+    75,
+    79,
+    91,
+    92,
+    93,
+    98,
+    109,
+    110,
+    111,
+    118,
+    123,
+    124,
+    125,
+    126,
+    127,
+    128,
+    129,
+    136,
+    140,
+    141,
+    142,
+    143
+   ],
+   "duration_s": 3.0719999999999987e-06,
+   "shots": 0,
+   "counts": null
+  },
+  {
+   "label": "tfim_h0.5_z_chain48_j4",
+   "meta": {
+    "family": "tfim_h0.5_z",
+    "n": 48,
+    "j": 4,
+    "dt": 0.2,
+    "D": 4,
+    "graph": "chain",
+    "layout_group": "chain48",
+    "path": [
+     140,
+     141,
+     142,
+     143,
+     136,
+     123,
+     124,
+     125,
+     126,
+     127,
+     128,
+     129,
+     118,
+     109,
+     110,
+     111,
+     98,
+     91,
+     92,
+     93,
+     79,
+     73,
+     74,
+     75,
+     59,
+     55,
+     54,
+     53,
+     39,
+     33,
+     34,
+     35,
+     19,
+     15,
+     14,
+     13,
+     12,
+     11,
+     10,
+     9,
+     8,
+     7,
+     17,
+     27,
+     26,
+     25,
+     24,
+     23
+    ],
+    "psi0": "zero",
+    "n_cz_expected": 376,
+    "n_2q_logical": 188,
+    "edges_used": [
+     [
+      7,
+      8
+     ],
+     [
+      7,
+      17
+     ],
+     [
+      8,
+      9
+     ],
+     [
+      9,
+      10
+     ],
+     [
+      10,
+      11
+     ],
+     [
+      11,
+      12
+     ],
+     [
+      12,
+      13
+     ],
+     [
+      13,
+      14
+     ],
+     [
+      14,
+      15
+     ],
+     [
+      15,
+      19
+     ],
+     [
+      17,
+      27
+     ],
+     [
+      19,
+      35
+     ],
+     [
+      23,
+      24
+     ],
+     [
+      24,
+      25
+     ],
+     [
+      25,
+      26
+     ],
+     [
+      26,
+      27
+     ],
+     [
+      33,
+      34
+     ],
+     [
+      33,
+      39
+     ],
+     [
+      34,
+      35
+     ],
+     [
+      39,
+      53
+     ],
+     [
+      53,
+      54
+     ],
+     [
+      54,
+      55
+     ],
+     [
+      55,
+      59
+     ],
+     [
+      59,
+      75
+     ],
+     [
+      73,
+      74
+     ],
+     [
+      73,
+      79
+     ],
+     [
+      74,
+      75
+     ],
+     [
+      79,
+      93
+     ],
+     [
+      91,
+      92
+     ],
+     [
+      91,
+      98
+     ],
+     [
+      92,
+      93
+     ],
+     [
+      98,
+      111
+     ],
+     [
+      109,
+      110
+     ],
+     [
+      109,
+      118
+     ],
+     [
+      110,
+      111
+     ],
+     [
+      118,
+      129
+     ],
+     [
+      123,
+      124
+     ],
+     [
+      123,
+      136
+     ],
+     [
+      124,
+      125
+     ],
+     [
+      125,
+      126
+     ],
+     [
+      126,
+      127
+     ],
+     [
+      127,
+      128
+     ],
+     [
+      128,
+      129
+     ],
+     [
+      136,
+      143
+     ],
+     [
+      140,
+      141
+     ],
+     [
+      141,
+      142
+     ],
+     [
+      142,
+      143
+     ]
+    ]
+   },
+   "exact": {
+    "E0": -50.17946063102719,
+    "E0_method": "DMRG2 (quimb, chi_max 128) + free-fermion E0",
+    "energy_noiseless": -47.47711392637978,
+    "in_sector_noiseless": 1.0,
+    "source": "results/results.json"
+   },
+   "ops": {
+    "rz": 719,
+    "sx": 859,
+    "cz": 376,
+    "x": 10,
+    "measure": 48
+   },
+   "n_2q": 376,
+   "depth_2q": 16,
+   "swaps": 0,
+   "physical_qubits": [
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    17,
+    19,
+    23,
+    24,
+    25,
+    26,
+    27,
+    33,
+    34,
+    35,
+    39,
+    53,
+    54,
+    55,
+    59,
+    73,
+    74,
+    75,
+    79,
+    91,
+    92,
+    93,
+    98,
+    109,
+    110,
+    111,
+    118,
+    123,
+    124,
+    125,
+    126,
+    127,
+    128,
+    129,
+    136,
+    140,
+    141,
+    142,
+    143
+   ],
+   "duration_s": 3.5519999999999983e-06,
+   "shots": 0,
+   "counts": null
+  },
+  {
+   "label": "xxz_d1_hh40_j0",
+   "meta": {
+    "family": "xxz_d1",
+    "n": 40,
+    "j": 0,
+    "dt": 0.05,
+    "D": 4,
+    "graph": "hh",
+    "layout_group": "hh40",
+    "path": [
+     77,
+     84,
+     78,
+     85,
+     89,
+     86,
+     88,
+     90,
+     92,
+     87,
+     91,
+     97,
+     98,
+     112,
+     107,
+     111,
+     108,
+     110,
+     145,
+     109,
+     120,
+     144,
+     142,
+     146,
+     118,
+     130,
+     121,
+     143,
+     147,
+     129,
+     122,
+     136,
+     137,
+     128,
+     123,
+     127,
+     124,
+     126,
+     125,
+     117
+    ],
+    "psi0": "neel",
+    "n_cz_expected": 0,
+    "edges": [
+     [
+      0,
+      3
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      2,
+      4
+     ],
+     [
+      3,
+      5
+     ],
+     [
+      4,
+      6
+     ],
+     [
+      4,
+      7
+     ],
+     [
+      5,
+      9
+     ],
+     [
+      6,
+      9
+     ],
+     [
+      7,
+      10
+     ],
+     [
+      8,
+      10
+     ],
+     [
+      9,
+      11
+     ],
+     [
+      10,
+      12
+     ],
+     [
+      11,
+      14
+     ],
+     [
+      12,
+      15
+     ],
+     [
+      13,
+      15
+     ],
+     [
+      14,
+      16
+     ],
+     [
+      15,
+      17
+     ],
+     [
+      16,
+      19
+     ],
+     [
+      17,
+      19
+     ],
+     [
+      18,
+      21
+     ],
+     [
+      18,
+      23
+     ],
+     [
+      19,
+      24
+     ],
+     [
+      20,
+      26
+     ],
+     [
+      21,
+      27
+     ],
+     [
+      22,
+      27
+     ],
+     [
+      23,
+      28
+     ],
+     [
+      24,
+      29
+     ],
+     [
+      25,
+      29
+     ],
+     [
+      26,
+      30
+     ],
+     [
+      27,
+      31
+     ],
+     [
+      28,
+      32
+     ],
+     [
+      29,
+      33
+     ],
+     [
+      30,
+      34
+     ],
+     [
+      31,
+      34
+     ],
+     [
+      32,
+      35
+     ],
+     [
+      33,
+      35
+     ],
+     [
+      34,
+      36
+     ],
+     [
+      35,
+      37
+     ],
+     [
+      36,
+      38
+     ],
+     [
+      37,
+      38
+     ],
+     [
+      38,
+      39
+     ]
+    ],
+    "n_2q_logical": 0,
+    "edges_used": []
+   },
+   "exact": {
+    "E0": -66.86935036770323,
+    "E0_method": "DMRG2 (quimb, chi_max 256)",
+    "energy_noiseless": -41.0,
+    "in_sector_noiseless": 1.0,
+    "source": "results/results.json"
+   },
+   "ops": {
+    "x": 15,
+    "measure": 40
+   },
+   "n_2q": 0,
+   "depth_2q": 0,
+   "swaps": 0,
+   "physical_qubits": [
+    77,
+    78,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    97,
+    98,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112,
+    117,
+    118,
+    120,
+    121,
+    122,
+    123,
+    124,
+    125,
+    126,
+    127,
+    128,
+    129,
+    130,
+    136,
+    137,
+    142,
+    143,
+    144,
+    145,
+    146,
+    147
+   ],
+   "duration_s": 1.584e-06,
+   "shots": 0,
+   "counts": null
+  },
+  {
+   "label": "xxz_d1_hh40_j1",
+   "meta": {
+    "family": "xxz_d1",
+    "n": 40,
+    "j": 1,
+    "dt": 0.05,
+    "D": 4,
+    "graph": "hh",
+    "layout_group": "hh40",
+    "path": [
+     77,
+     84,
+     78,
+     85,
+     89,
+     86,
+     88,
+     90,
+     92,
+     87,
+     91,
+     97,
+     98,
+     112,
+     107,
+     111,
+     108,
+     110,
+     145,
+     109,
+     120,
+     144,
+     142,
+     146,
+     118,
+     130,
+     121,
+     143,
+     147,
+     129,
+     122,
+     136,
+     137,
+     128,
+     123,
+     127,
+     124,
+     126,
+     125,
+     117
+    ],
+    "psi0": "neel",
+    "n_cz_expected": 213,
+    "edges": [
+     [
+      0,
+      3
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      2,
+      4
+     ],
+     [
+      3,
+      5
+     ],
+     [
+      4,
+      6
+     ],
+     [
+      4,
+      7
+     ],
+     [
+      5,
+      9
+     ],
+     [
+      6,
+      9
+     ],
+     [
+      7,
+      10
+     ],
+     [
+      8,
+      10
+     ],
+     [
+      9,
+      11
+     ],
+     [
+      10,
+      12
+     ],
+     [
+      11,
+      14
+     ],
+     [
+      12,
+      15
+     ],
+     [
+      13,
+      15
+     ],
+     [
+      14,
+      16
+     ],
+     [
+      15,
+      17
+     ],
+     [
+      16,
+      19
+     ],
+     [
+      17,
+      19
+     ],
+     [
+      18,
+      21
+     ],
+     [
+      18,
+      23
+     ],
+     [
+      19,
+      24
+     ],
+     [
+      20,
+      26
+     ],
+     [
+      21,
+      27
+     ],
+     [
+      22,
+      27
+     ],
+     [
+      23,
+      28
+     ],
+     [
+      24,
+      29
+     ],
+     [
+      25,
+      29
+     ],
+     [
+      26,
+      30
+     ],
+     [
+      27,
+      31
+     ],
+     [
+      28,
+      32
+     ],
+     [
+      29,
+      33
+     ],
+     [
+      30,
+      34
+     ],
+     [
+      31,
+      34
+     ],
+     [
+      32,
+      35
+     ],
+     [
+      33,
+      35
+     ],
+     [
+      34,
+      36
+     ],
+     [
+      35,
+      37
+     ],
+     [
+      36,
+      38
+     ],
+     [
+      37,
+      38
+     ],
+     [
+      38,
+      39
+     ]
+    ],
+    "n_2q_logical": 213,
+    "edges_used": [
+     [
+      77,
+      85
+     ],
+     [
+      78,
+      89
+     ],
+     [
+      84,
+      85
+     ],
+     [
+      85,
+      86
+     ],
+     [
+      86,
+      87
+     ],
+     [
+      87,
+      88
+     ],
+     [
+      87,
+      97
+     ],
+     [
+      88,
+      89
+     ],
+     [
+      89,
+      90
+     ],
+     [
+      90,
+      91
+     ],
+     [
+      91,
+      92
+     ],
+     [
+      91,
+      98
+     ],
+     [
+      97,
+      107
+     ],
+     [
+      98,
+      111
+     ],
+     [
+      107,
+      108
+     ],
+     [
+      108,
+      109
+     ],
+     [
+      109,
+      110
+     ],
+     [
+      109,
+      118
+     ],
+     [
+      110,
+      111
+     ],
+     [
+      111,
+      112
+     ],
+     [
+      117,
+      125
+     ],
+     [
+      118,
+      129
+     ],
+     [
+      120,
+      121
+     ],
+     [
+      121,
+      122
+     ],
+     [
+      122,
+      123
+     ],
+     [
+      123,
+      124
+     ],
+     [
+      123,
+      136
+     ],
+     [
+      124,
+      125
+     ],
+     [
+      125,
+      126
+     ],
+     [
+      126,
+      127
+     ],
+     [
+      127,
+      128
+     ],
+     [
+      127,
+      137
+     ],
+     [
+      128,
+      129
+     ],
+     [
+      129,
+      130
+     ],
+     [
+      136,
+      143
+     ],
+     [
+      137,
+      147
+     ],
+     [
+      142,
+      143
+     ],
+     [
+      143,
+      144
+     ],
+     [
+      144,
+      145
+     ],
+     [
+      145,
+      146
+     ],
+     [
+      146,
+      147
+     ]
+    ]
+   },
+   "exact": {
+    "E0": -66.86935036770323,
+    "E0_method": "DMRG2 (quimb, chi_max 256)",
+    "energy_noiseless": -40.99768924083652,
+    "in_sector_noiseless": 1.0,
+    "source": "results/results.json"
+   },
+   "ops": {
+    "rz": 454,
+    "sx": 547,
+    "cz": 186,
+    "measure": 40
+   },
+   "n_2q": 186,
+   "depth_2q": 14,
+   "swaps": 0,
+   "physical_qubits": [
+    77,
+    78,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    97,
+    98,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112,
+    117,
+    118,
+    120,
+    121,
+    122,
+    123,
+    124,
+    125,
+    126,
+    127,
+    128,
+    129,
+    130,
+    136,
+    137,
+    142,
+    143,
+    144,
+    145,
+    146,
+    147
+   ],
+   "duration_s": 3.3359999999999982e-06,
+   "shots": 0,
+   "counts": null
+  },
+  {
+   "label": "xxz_d1_hh40_j2",
+   "meta": {
+    "family": "xxz_d1",
+    "n": 40,
+    "j": 2,
+    "dt": 0.05,
+    "D": 4,
+    "graph": "hh",
+    "layout_group": "hh40",
+    "path": [
+     77,
+     84,
+     78,
+     85,
+     89,
+     86,
+     88,
+     90,
+     92,
+     87,
+     91,
+     97,
+     98,
+     112,
+     107,
+     111,
+     108,
+     110,
+     145,
+     109,
+     120,
+     144,
+     142,
+     146,
+     118,
+     130,
+     121,
+     143,
+     147,
+     129,
+     122,
+     136,
+     137,
+     128,
+     123,
+     127,
+     124,
+     126,
+     125,
+     117
+    ],
+    "psi0": "neel",
+    "n_cz_expected": 381,
+    "edges": [
+     [
+      0,
+      3
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      2,
+      4
+     ],
+     [
+      3,
+      5
+     ],
+     [
+      4,
+      6
+     ],
+     [
+      4,
+      7
+     ],
+     [
+      5,
+      9
+     ],
+     [
+      6,
+      9
+     ],
+     [
+      7,
+      10
+     ],
+     [
+      8,
+      10
+     ],
+     [
+      9,
+      11
+     ],
+     [
+      10,
+      12
+     ],
+     [
+      11,
+      14
+     ],
+     [
+      12,
+      15
+     ],
+     [
+      13,
+      15
+     ],
+     [
+      14,
+      16
+     ],
+     [
+      15,
+      17
+     ],
+     [
+      16,
+      19
+     ],
+     [
+      17,
+      19
+     ],
+     [
+      18,
+      21
+     ],
+     [
+      18,
+      23
+     ],
+     [
+      19,
+      24
+     ],
+     [
+      20,
+      26
+     ],
+     [
+      21,
+      27
+     ],
+     [
+      22,
+      27
+     ],
+     [
+      23,
+      28
+     ],
+     [
+      24,
+      29
+     ],
+     [
+      25,
+      29
+     ],
+     [
+      26,
+      30
+     ],
+     [
+      27,
+      31
+     ],
+     [
+      28,
+      32
+     ],
+     [
+      29,
+      33
+     ],
+     [
+      30,
+      34
+     ],
+     [
+      31,
+      34
+     ],
+     [
+      32,
+      35
+     ],
+     [
+      33,
+      35
+     ],
+     [
+      34,
+      36
+     ],
+     [
+      35,
+      37
+     ],
+     [
+      36,
+      38
+     ],
+     [
+      37,
+      38
+     ],
+     [
+      38,
+      39
+     ]
+    ],
+    "n_2q_logical": 381,
+    "edges_used": [
+     [
+      77,
+      85
+     ],
+     [
+      78,
+      89
+     ],
+     [
+      84,
+      85
+     ],
+     [
+      85,
+      86
+     ],
+     [
+      86,
+      87
+     ],
+     [
+      87,
+      88
+     ],
+     [
+      87,
+      97
+     ],
+     [
+      88,
+      89
+     ],
+     [
+      89,
+      90
+     ],
+     [
+      90,
+      91
+     ],
+     [
+      91,
+      92
+     ],
+     [
+      91,
+      98
+     ],
+     [
+      97,
+      107
+     ],
+     [
+      98,
+      111
+     ],
+     [
+      107,
+      108
+     ],
+     [
+      108,
+      109
+     ],
+     [
+      109,
+      110
+     ],
+     [
+      109,
+      118
+     ],
+     [
+      110,
+      111
+     ],
+     [
+      111,
+      112
+     ],
+     [
+      117,
+      125
+     ],
+     [
+      118,
+      129
+     ],
+     [
+      120,
+      121
+     ],
+     [
+      121,
+      122
+     ],
+     [
+      122,
+      123
+     ],
+     [
+      123,
+      124
+     ],
+     [
+      123,
+      136
+     ],
+     [
+      124,
+      125
+     ],
+     [
+      125,
+      126
+     ],
+     [
+      126,
+      127
+     ],
+     [
+      127,
+      128
+     ],
+     [
+      127,
+      137
+     ],
+     [
+      128,
+      129
+     ],
+     [
+      129,
+      130
+     ],
+     [
+      136,
+      143
+     ],
+     [
+      137,
+      147
+     ],
+     [
+      142,
+      143
+     ],
+     [
+      143,
+      144
+     ],
+     [
+      144,
+      145
+     ],
+     [
+      145,
+      146
+     ],
+     [
+      146,
+      147
+     ]
+    ]
+   },
+   "exact": {
+    "E0": -66.86935036770323,
+    "E0_method": "DMRG2 (quimb, chi_max 256)",
+    "energy_noiseless": -40.99167638779361,
+    "in_sector_noiseless": 1.0,
+    "source": "results/results.json"
+   },
+   "ops": {
+    "rz": 736,
+    "sx": 941,
+    "cz": 342,
+    "measure": 40
+   },
+   "n_2q": 342,
+   "depth_2q": 26,
+   "swaps": 0,
+   "physical_qubits": [
+    77,
+    78,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    97,
+    98,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112,
+    117,
+    118,
+    120,
+    121,
+    122,
+    123,
+    124,
+    125,
+    126,
+    127,
+    128,
+    129,
+    130,
+    136,
+    137,
+    142,
+    143,
+    144,
+    145,
+    146,
+    147
+   ],
+   "duration_s": 4.824e-06,
+   "shots": 0,
+   "counts": null
+  },
+  {
+   "label": "xxz_d1_hh40_j3",
+   "meta": {
+    "family": "xxz_d1",
+    "n": 40,
+    "j": 3,
+    "dt": 0.05,
+    "D": 4,
+    "graph": "hh",
+    "layout_group": "hh40",
+    "path": [
+     77,
+     84,
+     78,
+     85,
+     89,
+     86,
+     88,
+     90,
+     92,
+     87,
+     91,
+     97,
+     98,
+     112,
+     107,
+     111,
+     108,
+     110,
+     145,
+     109,
+     120,
+     144,
+     142,
+     146,
+     118,
+     130,
+     121,
+     143,
+     147,
+     129,
+     122,
+     136,
+     137,
+     128,
+     123,
+     127,
+     124,
+     126,
+     125,
+     117
+    ],
+    "psi0": "neel",
+    "n_cz_expected": 549,
+    "edges": [
+     [
+      0,
+      3
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      2,
+      4
+     ],
+     [
+      3,
+      5
+     ],
+     [
+      4,
+      6
+     ],
+     [
+      4,
+      7
+     ],
+     [
+      5,
+      9
+     ],
+     [
+      6,
+      9
+     ],
+     [
+      7,
+      10
+     ],
+     [
+      8,
+      10
+     ],
+     [
+      9,
+      11
+     ],
+     [
+      10,
+      12
+     ],
+     [
+      11,
+      14
+     ],
+     [
+      12,
+      15
+     ],
+     [
+      13,
+      15
+     ],
+     [
+      14,
+      16
+     ],
+     [
+      15,
+      17
+     ],
+     [
+      16,
+      19
+     ],
+     [
+      17,
+      19
+     ],
+     [
+      18,
+      21
+     ],
+     [
+      18,
+      23
+     ],
+     [
+      19,
+      24
+     ],
+     [
+      20,
+      26
+     ],
+     [
+      21,
+      27
+     ],
+     [
+      22,
+      27
+     ],
+     [
+      23,
+      28
+     ],
+     [
+      24,
+      29
+     ],
+     [
+      25,
+      29
+     ],
+     [
+      26,
+      30
+     ],
+     [
+      27,
+      31
+     ],
+     [
+      28,
+      32
+     ],
+     [
+      29,
+      33
+     ],
+     [
+      30,
+      34
+     ],
+     [
+      31,
+      34
+     ],
+     [
+      32,
+      35
+     ],
+     [
+      33,
+      35
+     ],
+     [
+      34,
+      36
+     ],
+     [
+      35,
+      37
+     ],
+     [
+      36,
+      38
+     ],
+     [
+      37,
+      38
+     ],
+     [
+      38,
+      39
+     ]
+    ],
+    "n_2q_logical": 549,
+    "edges_used": [
+     [
+      77,
+      85
+     ],
+     [
+      78,
+      89
+     ],
+     [
+      84,
+      85
+     ],
+     [
+      85,
+      86
+     ],
+     [
+      86,
+      87
+     ],
+     [
+      87,
+      88
+     ],
+     [
+      87,
+      97
+     ],
+     [
+      88,
+      89
+     ],
+     [
+      89,
+      90
+     ],
+     [
+      90,
+      91
+     ],
+     [
+      91,
+      92
+     ],
+     [
+      91,
+      98
+     ],
+     [
+      97,
+      107
+     ],
+     [
+      98,
+      111
+     ],
+     [
+      107,
+      108
+     ],
+     [
+      108,
+      109
+     ],
+     [
+      109,
+      110
+     ],
+     [
+      109,
+      118
+     ],
+     [
+      110,
+      111
+     ],
+     [
+      111,
+      112
+     ],
+     [
+      117,
+      125
+     ],
+     [
+      118,
+      129
+     ],
+     [
+      120,
+      121
+     ],
+     [
+      121,
+      122
+     ],
+     [
+      122,
+      123
+     ],
+     [
+      123,
+      124
+     ],
+     [
+      123,
+      136
+     ],
+     [
+      124,
+      125
+     ],
+     [
+      125,
+      126
+     ],
+     [
+      126,
+      127
+     ],
+     [
+      127,
+      128
+     ],
+     [
+      127,
+      137
+     ],
+     [
+      128,
+      129
+     ],
+     [
+      129,
+      130
+     ],
+     [
+      136,
+      143
+     ],
+     [
+      137,
+      147
+     ],
+     [
+      142,
+      143
+     ],
+     [
+      143,
+      144
+     ],
+     [
+      144,
+      145
+     ],
+     [
+      145,
+      146
+     ],
+     [
+      146,
+      147
+     ]
+    ]
+   },
+   "exact": {
+    "E0": -66.86935036770323,
+    "E0_method": "DMRG2 (quimb, chi_max 256)",
+    "energy_noiseless": -40.9844646332487,
+    "in_sector_noiseless": 1.0,
+    "source": "results/results.json"
+   },
+   "ops": {
+    "rz": 1016,
+    "sx": 1335,
+    "cz": 498,
+    "measure": 40
+   },
+   "n_2q": 498,
+   "depth_2q": 38,
+   "swaps": 0,
+   "physical_qubits": [
+    77,
+    78,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    97,
+    98,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112,
+    117,
+    118,
+    120,
+    121,
+    122,
+    123,
+    124,
+    125,
+    126,
+    127,
+    128,
+    129,
+    130,
+    136,
+    137,
+    142,
+    143,
+    144,
+    145,
+    146,
+    147
+   ],
+   "duration_s": 6.312000000000005e-06,
+   "shots": 0,
+   "counts": null
+  },
+  {
+   "label": "xxz_d1_hh40_j4",
+   "meta": {
+    "family": "xxz_d1",
+    "n": 40,
+    "j": 4,
+    "dt": 0.05,
+    "D": 4,
+    "graph": "hh",
+    "layout_group": "hh40",
+    "path": [
+     77,
+     84,
+     78,
+     85,
+     89,
+     86,
+     88,
+     90,
+     92,
+     87,
+     91,
+     97,
+     98,
+     112,
+     107,
+     111,
+     108,
+     110,
+     145,
+     109,
+     120,
+     144,
+     142,
+     146,
+     118,
+     130,
+     121,
+     143,
+     147,
+     129,
+     122,
+     136,
+     137,
+     128,
+     123,
+     127,
+     124,
+     126,
+     125,
+     117
+    ],
+    "psi0": "neel",
+    "n_cz_expected": 717,
+    "edges": [
+     [
+      0,
+      3
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      2,
+      4
+     ],
+     [
+      3,
+      5
+     ],
+     [
+      4,
+      6
+     ],
+     [
+      4,
+      7
+     ],
+     [
+      5,
+      9
+     ],
+     [
+      6,
+      9
+     ],
+     [
+      7,
+      10
+     ],
+     [
+      8,
+      10
+     ],
+     [
+      9,
+      11
+     ],
+     [
+      10,
+      12
+     ],
+     [
+      11,
+      14
+     ],
+     [
+      12,
+      15
+     ],
+     [
+      13,
+      15
+     ],
+     [
+      14,
+      16
+     ],
+     [
+      15,
+      17
+     ],
+     [
+      16,
+      19
+     ],
+     [
+      17,
+      19
+     ],
+     [
+      18,
+      21
+     ],
+     [
+      18,
+      23
+     ],
+     [
+      19,
+      24
+     ],
+     [
+      20,
+      26
+     ],
+     [
+      21,
+      27
+     ],
+     [
+      22,
+      27
+     ],
+     [
+      23,
+      28
+     ],
+     [
+      24,
+      29
+     ],
+     [
+      25,
+      29
+     ],
+     [
+      26,
+      30
+     ],
+     [
+      27,
+      31
+     ],
+     [
+      28,
+      32
+     ],
+     [
+      29,
+      33
+     ],
+     [
+      30,
+      34
+     ],
+     [
+      31,
+      34
+     ],
+     [
+      32,
+      35
+     ],
+     [
+      33,
+      35
+     ],
+     [
+      34,
+      36
+     ],
+     [
+      35,
+      37
+     ],
+     [
+      36,
+      38
+     ],
+     [
+      37,
+      38
+     ],
+     [
+      38,
+      39
+     ]
+    ],
+    "n_2q_logical": 717,
+    "edges_used": [
+     [
+      77,
+      85
+     ],
+     [
+      78,
+      89
+     ],
+     [
+      84,
+      85
+     ],
+     [
+      85,
+      86
+     ],
+     [
+      86,
+      87
+     ],
+     [
+      87,
+      88
+     ],
+     [
+      87,
+      97
+     ],
+     [
+      88,
+      89
+     ],
+     [
+      89,
+      90
+     ],
+     [
+      90,
+      91
+     ],
+     [
+      91,
+      92
+     ],
+     [
+      91,
+      98
+     ],
+     [
+      97,
+      107
+     ],
+     [
+      98,
+      111
+     ],
+     [
+      107,
+      108
+     ],
+     [
+      108,
+      109
+     ],
+     [
+      109,
+      110
+     ],
+     [
+      109,
+      118
+     ],
+     [
+      110,
+      111
+     ],
+     [
+      111,
+      112
+     ],
+     [
+      117,
+      125
+     ],
+     [
+      118,
+      129
+     ],
+     [
+      120,
+      121
+     ],
+     [
+      121,
+      122
+     ],
+     [
+      122,
+      123
+     ],
+     [
+      123,
+      124
+     ],
+     [
+      123,
+      136
+     ],
+     [
+      124,
+      125
+     ],
+     [
+      125,
+      126
+     ],
+     [
+      126,
+      127
+     ],
+     [
+      127,
+      128
+     ],
+     [
+      127,
+      137
+     ],
+     [
+      128,
+      129
+     ],
+     [
+      129,
+      130
+     ],
+     [
+      136,
+      143
+     ],
+     [
+      137,
+      147
+     ],
+     [
+      142,
+      143
+     ],
+     [
+      143,
+      144
+     ],
+     [
+      144,
+      145
+     ],
+     [
+      145,
+      146
+     ],
+     [
+      146,
+      147
+     ]
+    ]
+   },
+   "exact": {
+    "E0": -66.86935036770323,
+    "E0_method": "DMRG2 (quimb, chi_max 256)",
+    "energy_noiseless": -40.981317080260105,
+    "in_sector_noiseless": 1.0,
+    "source": "results/results.json"
+   },
+   "ops": {
+    "rz": 1296,
+    "sx": 1729,
+    "cz": 654,
+    "measure": 40
+   },
+   "n_2q": 654,
+   "depth_2q": 50,
+   "swaps": 0,
+   "physical_qubits": [
+    77,
+    78,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    97,
+    98,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112,
+    117,
+    118,
+    120,
+    121,
+    122,
+    123,
+    124,
+    125,
+    126,
+    127,
+    128,
+    129,
+    130,
+    136,
+    137,
+    142,
+    143,
+    144,
+    145,
+    146,
+    147
+   ],
+   "duration_s": 7.800000000000012e-06,
+   "shots": 0,
+   "counts": null
+  },
+  {
+   "label": "tfim_h1_z_hh40_j0",
+   "meta": {
+    "family": "tfim_h1_z",
+    "n": 40,
+    "j": 0,
+    "dt": 0.1,
+    "D": 4,
+    "graph": "hh",
+    "layout_group": "hh40",
+    "path": [
+     77,
+     84,
+     78,
+     85,
+     89,
+     86,
+     88,
+     90,
+     92,
+     87,
+     91,
+     97,
+     98,
+     112,
+     107,
+     111,
+     108,
+     110,
+     145,
+     109,
+     120,
+     144,
+     142,
+     146,
+     118,
+     130,
+     121,
+     143,
+     147,
+     129,
+     122,
+     136,
+     137,
+     128,
+     123,
+     127,
+     124,
+     126,
+     125,
+     117
+    ],
+    "psi0": "zero",
+    "n_cz_expected": 0,
+    "edges": [
+     [
+      0,
+      3
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      2,
+      4
+     ],
+     [
+      3,
+      5
+     ],
+     [
+      4,
+      6
+     ],
+     [
+      4,
+      7
+     ],
+     [
+      5,
+      9
+     ],
+     [
+      6,
+      9
+     ],
+     [
+      7,
+      10
+     ],
+     [
+      8,
+      10
+     ],
+     [
+      9,
+      11
+     ],
+     [
+      10,
+      12
+     ],
+     [
+      11,
+      14
+     ],
+     [
+      12,
+      15
+     ],
+     [
+      13,
+      15
+     ],
+     [
+      14,
+      16
+     ],
+     [
+      15,
+      17
+     ],
+     [
+      16,
+      19
+     ],
+     [
+      17,
+      19
+     ],
+     [
+      18,
+      21
+     ],
+     [
+      18,
+      23
+     ],
+     [
+      19,
+      24
+     ],
+     [
+      20,
+      26
+     ],
+     [
+      21,
+      27
+     ],
+     [
+      22,
+      27
+     ],
+     [
+      23,
+      28
+     ],
+     [
+      24,
+      29
+     ],
+     [
+      25,
+      29
+     ],
+     [
+      26,
+      30
+     ],
+     [
+      27,
+      31
+     ],
+     [
+      28,
+      32
+     ],
+     [
+      29,
+      33
+     ],
+     [
+      30,
+      34
+     ],
+     [
+      31,
+      34
+     ],
+     [
+      32,
+      35
+     ],
+     [
+      33,
+      35
+     ],
+     [
+      34,
+      36
+     ],
+     [
+      35,
+      37
+     ],
+     [
+      36,
+      38
+     ],
+     [
+      37,
+      38
+     ],
+     [
+      38,
+      39
+     ]
+    ],
+    "n_2q_logical": 0,
+    "edges_used": []
+   },
+   "exact": {
+    "E0": -52.283681338145016,
+    "E0_method": "DMRG2 (quimb, chi_max 256)",
+    "energy_noiseless": -41.0,
+    "in_sector_noiseless": 1.0,
+    "source": "results/results.json"
+   },
+   "ops": {
+    "measure": 40
+   },
+   "n_2q": 0,
+   "depth_2q": 0,
+   "swaps": 0,
+   "physical_qubits": [
+    77,
+    78,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    97,
+    98,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112,
+    117,
+    118,
+    120,
+    121,
+    122,
+    123,
+    124,
+    125,
+    126,
+    127,
+    128,
+    129,
+    130,
+    136,
+    137,
+    142,
+    143,
+    144,
+    145,
+    146,
+    147
+   ],
+   "duration_s": 1.56e-06,
+   "shots": 0,
+   "counts": null
+  },
+  {
+   "label": "tfim_h1_z_hh40_j1",
+   "meta": {
+    "family": "tfim_h1_z",
+    "n": 40,
+    "j": 1,
+    "dt": 0.1,
+    "D": 4,
+    "graph": "hh",
+    "layout_group": "hh40",
+    "path": [
+     77,
+     84,
+     78,
+     85,
+     89,
+     86,
+     88,
+     90,
+     92,
+     87,
+     91,
+     97,
+     98,
+     112,
+     107,
+     111,
+     108,
+     110,
+     145,
+     109,
+     120,
+     144,
+     142,
+     146,
+     118,
+     130,
+     121,
+     143,
+     147,
+     129,
+     122,
+     136,
+     137,
+     128,
+     123,
+     127,
+     124,
+     126,
+     125,
+     117
+    ],
+    "psi0": "zero",
+    "n_cz_expected": 82,
+    "edges": [
+     [
+      0,
+      3
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      2,
+      4
+     ],
+     [
+      3,
+      5
+     ],
+     [
+      4,
+      6
+     ],
+     [
+      4,
+      7
+     ],
+     [
+      5,
+      9
+     ],
+     [
+      6,
+      9
+     ],
+     [
+      7,
+      10
+     ],
+     [
+      8,
+      10
+     ],
+     [
+      9,
+      11
+     ],
+     [
+      10,
+      12
+     ],
+     [
+      11,
+      14
+     ],
+     [
+      12,
+      15
+     ],
+     [
+      13,
+      15
+     ],
+     [
+      14,
+      16
+     ],
+     [
+      15,
+      17
+     ],
+     [
+      16,
+      19
+     ],
+     [
+      17,
+      19
+     ],
+     [
+      18,
+      21
+     ],
+     [
+      18,
+      23
+     ],
+     [
+      19,
+      24
+     ],
+     [
+      20,
+      26
+     ],
+     [
+      21,
+      27
+     ],
+     [
+      22,
+      27
+     ],
+     [
+      23,
+      28
+     ],
+     [
+      24,
+      29
+     ],
+     [
+      25,
+      29
+     ],
+     [
+      26,
+      30
+     ],
+     [
+      27,
+      31
+     ],
+     [
+      28,
+      32
+     ],
+     [
+      29,
+      33
+     ],
+     [
+      30,
+      34
+     ],
+     [
+      31,
+      34
+     ],
+     [
+      32,
+      35
+     ],
+     [
+      33,
+      35
+     ],
+     [
+      34,
+      36
+     ],
+     [
+      35,
+      37
+     ],
+     [
+      36,
+      38
+     ],
+     [
+      37,
+      38
+     ],
+     [
+      38,
+      39
+     ]
+    ],
+    "n_2q_logical": 41,
+    "edges_used": [
+     [
+      77,
+      85
+     ],
+     [
+      78,
+      89
+     ],
+     [
+      84,
+      85
+     ],
+     [
+      85,
+      86
+     ],
+     [
+      86,
+      87
+     ],
+     [
+      87,
+      88
+     ],
+     [
+      87,
+      97
+     ],
+     [
+      88,
+      89
+     ],
+     [
+      89,
+      90
+     ],
+     [
+      90,
+      91
+     ],
+     [
+      91,
+      92
+     ],
+     [
+      91,
+      98
+     ],
+     [
+      97,
+      107
+     ],
+     [
+      98,
+      111
+     ],
+     [
+      107,
+      108
+     ],
+     [
+      108,
+      109
+     ],
+     [
+      109,
+      110
+     ],
+     [
+      109,
+      118
+     ],
+     [
+      110,
+      111
+     ],
+     [
+      111,
+      112
+     ],
+     [
+      117,
+      125
+     ],
+     [
+      118,
+      129
+     ],
+     [
+      120,
+      121
+     ],
+     [
+      121,
+      122
+     ],
+     [
+      122,
+      123
+     ],
+     [
+      123,
+      124
+     ],
+     [
+      123,
+      136
+     ],
+     [
+      124,
+      125
+     ],
+     [
+      125,
+      126
+     ],
+     [
+      126,
+      127
+     ],
+     [
+      127,
+      128
+     ],
+     [
+      127,
+      137
+     ],
+     [
+      128,
+      129
+     ],
+     [
+      129,
+      130
+     ],
+     [
+      136,
+      143
+     ],
+     [
+      137,
+      147
+     ],
+     [
+      142,
+      143
+     ],
+     [
+      143,
+      144
+     ],
+     [
+      144,
+      145
+     ],
+     [
+      145,
+      146
+     ],
+     [
+      146,
+      147
+     ]
+    ]
+   },
+   "exact": {
+    "E0": -52.283681338145016,
+    "E0_method": "DMRG2 (quimb, chi_max 256)",
+    "energy_noiseless": -41.039421433239575,
+    "in_sector_noiseless": 1.0,
+    "source": "results/results.json"
+   },
+   "ops": {
+    "rz": 262,
+    "sx": 259,
+    "cz": 82,
+    "x": 10,
+    "measure": 40
+   },
+   "n_2q": 82,
+   "depth_2q": 6,
+   "swaps": 0,
+   "physical_qubits": [
+    77,
+    78,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    97,
+    98,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112,
+    117,
+    118,
+    120,
+    121,
+    122,
+    123,
+    124,
+    125,
+    126,
+    127,
+    128,
+    129,
+    130,
+    136,
+    137,
+    142,
+    143,
+    144,
+    145,
+    146,
+    147
+   ],
+   "duration_s": 2.352e-06,
+   "shots": 0,
+   "counts": null
+  },
+  {
+   "label": "tfim_h1_z_hh40_j2",
+   "meta": {
+    "family": "tfim_h1_z",
+    "n": 40,
+    "j": 2,
+    "dt": 0.1,
+    "D": 4,
+    "graph": "hh",
+    "layout_group": "hh40",
+    "path": [
+     77,
+     84,
+     78,
+     85,
+     89,
+     86,
+     88,
+     90,
+     92,
+     87,
+     91,
+     97,
+     98,
+     112,
+     107,
+     111,
+     108,
+     110,
+     145,
+     109,
+     120,
+     144,
+     142,
+     146,
+     118,
+     130,
+     121,
+     143,
+     147,
+     129,
+     122,
+     136,
+     137,
+     128,
+     123,
+     127,
+     124,
+     126,
+     125,
+     117
+    ],
+    "psi0": "zero",
+    "n_cz_expected": 164,
+    "edges": [
+     [
+      0,
+      3
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      2,
+      4
+     ],
+     [
+      3,
+      5
+     ],
+     [
+      4,
+      6
+     ],
+     [
+      4,
+      7
+     ],
+     [
+      5,
+      9
+     ],
+     [
+      6,
+      9
+     ],
+     [
+      7,
+      10
+     ],
+     [
+      8,
+      10
+     ],
+     [
+      9,
+      11
+     ],
+     [
+      10,
+      12
+     ],
+     [
+      11,
+      14
+     ],
+     [
+      12,
+      15
+     ],
+     [
+      13,
+      15
+     ],
+     [
+      14,
+      16
+     ],
+     [
+      15,
+      17
+     ],
+     [
+      16,
+      19
+     ],
+     [
+      17,
+      19
+     ],
+     [
+      18,
+      21
+     ],
+     [
+      18,
+      23
+     ],
+     [
+      19,
+      24
+     ],
+     [
+      20,
+      26
+     ],
+     [
+      21,
+      27
+     ],
+     [
+      22,
+      27
+     ],
+     [
+      23,
+      28
+     ],
+     [
+      24,
+      29
+     ],
+     [
+      25,
+      29
+     ],
+     [
+      26,
+      30
+     ],
+     [
+      27,
+      31
+     ],
+     [
+      28,
+      32
+     ],
+     [
+      29,
+      33
+     ],
+     [
+      30,
+      34
+     ],
+     [
+      31,
+      34
+     ],
+     [
+      32,
+      35
+     ],
+     [
+      33,
+      35
+     ],
+     [
+      34,
+      36
+     ],
+     [
+      35,
+      37
+     ],
+     [
+      36,
+      38
+     ],
+     [
+      37,
+      38
+     ],
+     [
+      38,
+      39
+     ]
+    ],
+    "n_2q_logical": 82,
+    "edges_used": [
+     [
+      77,
+      85
+     ],
+     [
+      78,
+      89
+     ],
+     [
+      84,
+      85
+     ],
+     [
+      85,
+      86
+     ],
+     [
+      86,
+      87
+     ],
+     [
+      87,
+      88
+     ],
+     [
+      87,
+      97
+     ],
+     [
+      88,
+      89
+     ],
+     [
+      89,
+      90
+     ],
+     [
+      90,
+      91
+     ],
+     [
+      91,
+      92
+     ],
+     [
+      91,
+      98
+     ],
+     [
+      97,
+      107
+     ],
+     [
+      98,
+      111
+     ],
+     [
+      107,
+      108
+     ],
+     [
+      108,
+      109
+     ],
+     [
+      109,
+      110
+     ],
+     [
+      109,
+      118
+     ],
+     [
+      110,
+      111
+     ],
+     [
+      111,
+      112
+     ],
+     [
+      117,
+      125
+     ],
+     [
+      118,
+      129
+     ],
+     [
+      120,
+      121
+     ],
+     [
+      121,
+      122
+     ],
+     [
+      122,
+      123
+     ],
+     [
+      123,
+      124
+     ],
+     [
+      123,
+      136
+     ],
+     [
+      124,
+      125
+     ],
+     [
+      125,
+      126
+     ],
+     [
+      126,
+      127
+     ],
+     [
+      127,
+      128
+     ],
+     [
+      127,
+      137
+     ],
+     [
+      128,
+      129
+     ],
+     [
+      129,
+      130
+     ],
+     [
+      136,
+      143
+     ],
+     [
+      137,
+      147
+     ],
+     [
+      142,
+      143
+     ],
+     [
+      143,
+      144
+     ],
+     [
+      144,
+      145
+     ],
+     [
+      145,
+      146
+     ],
+     [
+      146,
+      147
+     ]
+    ]
+   },
+   "exact": {
+    "E0": -52.283681338145016,
+    "E0_method": "DMRG2 (quimb, chi_max 256)",
+    "energy_noiseless": -41.136701552332845,
+    "in_sector_noiseless": 1.0,
+    "source": "results/results.json"
+   },
+   "ops": {
+    "rz": 408,
+    "sx": 431,
+    "cz": 164,
+    "x": 21,
+    "measure": 40
+   },
+   "n_2q": 164,
+   "depth_2q": 12,
+   "swaps": 0,
+   "physical_qubits": [
+    77,
+    78,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    97,
+    98,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112,
+    117,
+    118,
+    120,
+    121,
+    122,
+    123,
+    124,
+    125,
+    126,
+    127,
+    128,
+    129,
+    130,
+    136,
+    137,
+    142,
+    143,
+    144,
+    145,
+    146,
+    147
+   ],
+   "duration_s": 3.095999999999999e-06,
+   "shots": 0,
+   "counts": null
+  },
+  {
+   "label": "tfim_h1_z_hh40_j3",
+   "meta": {
+    "family": "tfim_h1_z",
+    "n": 40,
+    "j": 3,
+    "dt": 0.1,
+    "D": 4,
+    "graph": "hh",
+    "layout_group": "hh40",
+    "path": [
+     77,
+     84,
+     78,
+     85,
+     89,
+     86,
+     88,
+     90,
+     92,
+     87,
+     91,
+     97,
+     98,
+     112,
+     107,
+     111,
+     108,
+     110,
+     145,
+     109,
+     120,
+     144,
+     142,
+     146,
+     118,
+     130,
+     121,
+     143,
+     147,
+     129,
+     122,
+     136,
+     137,
+     128,
+     123,
+     127,
+     124,
+     126,
+     125,
+     117
+    ],
+    "psi0": "zero",
+    "n_cz_expected": 246,
+    "edges": [
+     [
+      0,
+      3
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      2,
+      4
+     ],
+     [
+      3,
+      5
+     ],
+     [
+      4,
+      6
+     ],
+     [
+      4,
+      7
+     ],
+     [
+      5,
+      9
+     ],
+     [
+      6,
+      9
+     ],
+     [
+      7,
+      10
+     ],
+     [
+      8,
+      10
+     ],
+     [
+      9,
+      11
+     ],
+     [
+      10,
+      12
+     ],
+     [
+      11,
+      14
+     ],
+     [
+      12,
+      15
+     ],
+     [
+      13,
+      15
+     ],
+     [
+      14,
+      16
+     ],
+     [
+      15,
+      17
+     ],
+     [
+      16,
+      19
+     ],
+     [
+      17,
+      19
+     ],
+     [
+      18,
+      21
+     ],
+     [
+      18,
+      23
+     ],
+     [
+      19,
+      24
+     ],
+     [
+      20,
+      26
+     ],
+     [
+      21,
+      27
+     ],
+     [
+      22,
+      27
+     ],
+     [
+      23,
+      28
+     ],
+     [
+      24,
+      29
+     ],
+     [
+      25,
+      29
+     ],
+     [
+      26,
+      30
+     ],
+     [
+      27,
+      31
+     ],
+     [
+      28,
+      32
+     ],
+     [
+      29,
+      33
+     ],
+     [
+      30,
+      34
+     ],
+     [
+      31,
+      34
+     ],
+     [
+      32,
+      35
+     ],
+     [
+      33,
+      35
+     ],
+     [
+      34,
+      36
+     ],
+     [
+      35,
+      37
+     ],
+     [
+      36,
+      38
+     ],
+     [
+      37,
+      38
+     ],
+     [
+      38,
+      39
+     ]
+    ],
+    "n_2q_logical": 123,
+    "edges_used": [
+     [
+      77,
+      85
+     ],
+     [
+      78,
+      89
+     ],
+     [
+      84,
+      85
+     ],
+     [
+      85,
+      86
+     ],
+     [
+      86,
+      87
+     ],
+     [
+      87,
+      88
+     ],
+     [
+      87,
+      97
+     ],
+     [
+      88,
+      89
+     ],
+     [
+      89,
+      90
+     ],
+     [
+      90,
+      91
+     ],
+     [
+      91,
+      92
+     ],
+     [
+      91,
+      98
+     ],
+     [
+      97,
+      107
+     ],
+     [
+      98,
+      111
+     ],
+     [
+      107,
+      108
+     ],
+     [
+      108,
+      109
+     ],
+     [
+      109,
+      110
+     ],
+     [
+      109,
+      118
+     ],
+     [
+      110,
+      111
+     ],
+     [
+      111,
+      112
+     ],
+     [
+      117,
+      125
+     ],
+     [
+      118,
+      129
+     ],
+     [
+      120,
+      121
+     ],
+     [
+      121,
+      122
+     ],
+     [
+      122,
+      123
+     ],
+     [
+      123,
+      124
+     ],
+     [
+      123,
+      136
+     ],
+     [
+      124,
+      125
+     ],
+     [
+      125,
+      126
+     ],
+     [
+      126,
+      127
+     ],
+     [
+      127,
+      128
+     ],
+     [
+      127,
+      137
+     ],
+     [
+      128,
+      129
+     ],
+     [
+      129,
+      130
+     ],
+     [
+      136,
+      143
+     ],
+     [
+      137,
+      147
+     ],
+     [
+      142,
+      143
+     ],
+     [
+      143,
+      144
+     ],
+     [
+      144,
+      145
+     ],
+     [
+      145,
+      146
+     ],
+     [
+      146,
+      147
+     ]
+    ]
+   },
+   "exact": {
+    "E0": -52.283681338145016,
+    "E0_method": "DMRG2 (quimb, chi_max 256)",
+    "energy_noiseless": -41.24267214515528,
+    "in_sector_noiseless": 1.0,
+    "source": "results/results.json"
+   },
+   "ops": {
+    "rz": 573,
+    "sx": 606,
+    "cz": 246,
+    "x": 33,
+    "measure": 40
+   },
+   "n_2q": 246,
+   "depth_2q": 18,
+   "swaps": 0,
+   "physical_qubits": [
+    77,
+    78,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    97,
+    98,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112,
+    117,
+    118,
+    120,
+    121,
+    122,
+    123,
+    124,
+    125,
+    126,
+    127,
+    128,
+    129,
+    130,
+    136,
+    137,
+    142,
+    143,
+    144,
+    145,
+    146,
+    147
+   ],
+   "duration_s": 3.839999999999999e-06,
+   "shots": 0,
+   "counts": null
+  },
+  {
+   "label": "tfim_h1_z_hh40_j4",
+   "meta": {
+    "family": "tfim_h1_z",
+    "n": 40,
+    "j": 4,
+    "dt": 0.1,
+    "D": 4,
+    "graph": "hh",
+    "layout_group": "hh40",
+    "path": [
+     77,
+     84,
+     78,
+     85,
+     89,
+     86,
+     88,
+     90,
+     92,
+     87,
+     91,
+     97,
+     98,
+     112,
+     107,
+     111,
+     108,
+     110,
+     145,
+     109,
+     120,
+     144,
+     142,
+     146,
+     118,
+     130,
+     121,
+     143,
+     147,
+     129,
+     122,
+     136,
+     137,
+     128,
+     123,
+     127,
+     124,
+     126,
+     125,
+     117
+    ],
+    "psi0": "zero",
+    "n_cz_expected": 328,
+    "edges": [
+     [
+      0,
+      3
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      2,
+      4
+     ],
+     [
+      3,
+      5
+     ],
+     [
+      4,
+      6
+     ],
+     [
+      4,
+      7
+     ],
+     [
+      5,
+      9
+     ],
+     [
+      6,
+      9
+     ],
+     [
+      7,
+      10
+     ],
+     [
+      8,
+      10
+     ],
+     [
+      9,
+      11
+     ],
+     [
+      10,
+      12
+     ],
+     [
+      11,
+      14
+     ],
+     [
+      12,
+      15
+     ],
+     [
+      13,
+      15
+     ],
+     [
+      14,
+      16
+     ],
+     [
+      15,
+      17
+     ],
+     [
+      16,
+      19
+     ],
+     [
+      17,
+      19
+     ],
+     [
+      18,
+      21
+     ],
+     [
+      18,
+      23
+     ],
+     [
+      19,
+      24
+     ],
+     [
+      20,
+      26
+     ],
+     [
+      21,
+      27
+     ],
+     [
+      22,
+      27
+     ],
+     [
+      23,
+      28
+     ],
+     [
+      24,
+      29
+     ],
+     [
+      25,
+      29
+     ],
+     [
+      26,
+      30
+     ],
+     [
+      27,
+      31
+     ],
+     [
+      28,
+      32
+     ],
+     [
+      29,
+      33
+     ],
+     [
+      30,
+      34
+     ],
+     [
+      31,
+      34
+     ],
+     [
+      32,
+      35
+     ],
+     [
+      33,
+      35
+     ],
+     [
+      34,
+      36
+     ],
+     [
+      35,
+      37
+     ],
+     [
+      36,
+      38
+     ],
+     [
+      37,
+      38
+     ],
+     [
+      38,
+      39
+     ]
+    ],
+    "n_2q_logical": 164,
+    "edges_used": [
+     [
+      77,
+      85
+     ],
+     [
+      78,
+      89
+     ],
+     [
+      84,
+      85
+     ],
+     [
+      85,
+      86
+     ],
+     [
+      86,
+      87
+     ],
+     [
+      87,
+      88
+     ],
+     [
+      87,
+      97
+     ],
+     [
+      88,
+      89
+     ],
+     [
+      89,
+      90
+     ],
+     [
+      90,
+      91
+     ],
+     [
+      91,
+      92
+     ],
+     [
+      91,
+      98
+     ],
+     [
+      97,
+      107
+     ],
+     [
+      98,
+      111
+     ],
+     [
+      107,
+      108
+     ],
+     [
+      108,
+      109
+     ],
+     [
+      109,
+      110
+     ],
+     [
+      109,
+      118
+     ],
+     [
+      110,
+      111
+     ],
+     [
+      111,
+      112
+     ],
+     [
+      117,
+      125
+     ],
+     [
+      118,
+      129
+     ],
+     [
+      120,
+      121
+     ],
+     [
+      121,
+      122
+     ],
+     [
+      122,
+      123
+     ],
+     [
+      123,
+      124
+     ],
+     [
+      123,
+      136
+     ],
+     [
+      124,
+      125
+     ],
+     [
+      125,
+      126
+     ],
+     [
+      126,
+      127
+     ],
+     [
+      127,
+      128
+     ],
+     [
+      127,
+      137
+     ],
+     [
+      128,
+      129
+     ],
+     [
+      129,
+      130
+     ],
+     [
+      136,
+      143
+     ],
+     [
+      137,
+      147
+     ],
+     [
+      142,
+      143
+     ],
+     [
+      143,
+      144
+     ],
+     [
+      144,
+      145
+     ],
+     [
+      145,
+      146
+     ],
+     [
+      146,
+      147
+     ]
+    ]
+   },
+   "exact": {
+    "E0": -52.283681338145016,
+    "E0_method": "DMRG2 (quimb, chi_max 256)",
+    "energy_noiseless": -41.31082263015278,
+    "in_sector_noiseless": 1.0,
+    "source": "results/results.json"
+   },
+   "ops": {
+    "rz": 739,
+    "sx": 780,
+    "cz": 328,
+    "x": 45,
+    "measure": 40
+   },
+   "n_2q": 328,
+   "depth_2q": 24,
+   "swaps": 0,
+   "physical_qubits": [
+    77,
+    78,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    97,
+    98,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112,
+    117,
+    118,
+    120,
+    121,
+    122,
+    123,
+    124,
+    125,
+    126,
+    127,
+    128,
+    129,
+    130,
+    136,
+    137,
+    142,
+    143,
+    144,
+    145,
+    146,
+    147
+   ],
+   "duration_s": 4.584e-06,
+   "shots": 0,
+   "counts": null
+  }
+ ]
+}

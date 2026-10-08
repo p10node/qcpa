@@ -1,0 +1,382 @@
+[run] fake_fez: graph c70821, 151 qubits, 164 couplers, colour classes [63, 61, 40], RCM bandwidth 10, bulk 82 (physical 65)
+[run] 66 circuits (full plan ∪ default plan)
+  θ=0.000: Clifford, Stim exact for k=[2, 5, 10, 15, 20] (Z-stabiliser dims [151, 151, 151, 151, 151]) 0.4s
+  θ=0.200: light cone exact z_bulk k≤6, M k≤5 (95.8s)
+  θ=0.200: SPD z_bulk δ=0.01: ok, 20 steps, peak 37 terms, 0.0s
+  θ=0.200: SPD z_bulk δ=0.003: ok, 20 steps, peak 45 terms, 0.0s
+  θ=0.200: SPD z_bulk δ=0.001: ok, 20 steps, peak 159 terms, 0.0s
+  θ=0.200: SPD z_bulk δ=0.0003: ok, 20 steps, peak 588 terms, 0.1s
+  θ=0.200: SPD z10 δ=0.01: ok, 20 steps, peak 849 terms, 0.1s
+  θ=0.200: SPD z10 δ=0.001: ok, 20 steps, peak 13,497 terms, 0.8s
+  θ=0.200: SPD z17 δ=0.01: ok, 20 steps, peak 816 terms, 0.1s, collapsed at step 13
+  θ=0.200: SPD z17 δ=0.001: ok, 20 steps, peak 101,809 terms, 4.0s
+  θ=0.200: SPD m δ=0.01: ok, 20 steps, peak 9,310 terms, 1.1s
+  θ=0.200: SPD m δ=0.003: ok, 20 steps, peak 26,291 terms, 2.5s
+  θ=0.400: light cone exact z_bulk k≤6, M k≤5 (116.7s)
+  θ=0.400: SPD z_bulk δ=0.01: ok, 20 steps, peak 96 terms, 0.0s
+  θ=0.400: SPD z_bulk δ=0.003: ok, 20 steps, peak 540 terms, 0.1s
+  θ=0.400: SPD z_bulk δ=0.001: ok, 20 steps, peak 2,888 terms, 0.1s
+  θ=0.400: SPD z_bulk δ=0.0003: ok, 20 steps, peak 13,519 terms, 0.7s
+  θ=0.400: SPD z10 δ=0.01: ok, 20 steps, peak 1,178 terms, 0.1s, collapsed at step 12
+  θ=0.400: SPD z10 δ=0.001: ok, 20 steps, peak 34,026 terms, 2.3s
+  θ=0.400: SPD z17 δ=0.01: ok, 20 steps, peak 1,910 terms, 0.0s, collapsed at step 4
+  θ=0.400: SPD z17 δ=0.001: ok, 20 steps, peak 136,421 terms, 1.5s, collapsed at step 7
+  θ=0.400: SPD m δ=0.01: ok, 20 steps, peak 21,405 terms, 2.6s
+  θ=0.400: SPD m δ=0.003: ok, 20 steps, peak 110,175 terms, 13.8s
+  θ=0.600: light cone exact z_bulk k≤6, M k≤5 (123.7s)
+  θ=0.600: SPD z_bulk δ=0.01: ok, 20 steps, peak 260 terms, 0.1s
+  θ=0.600: SPD z_bulk δ=0.003: ok, 20 steps, peak 2,199 terms, 0.1s
+  θ=0.600: SPD z_bulk δ=0.001: ok, 20 steps, peak 15,144 terms, 1.0s
+  θ=0.600: SPD z_bulk δ=0.0003: ok, 20 steps, peak 113,302 terms, 6.8s
+  θ=0.600: SPD z10 δ=0.01: ok, 20 steps, peak 2,734 terms, 0.0s, collapsed at step 5
+  θ=0.600: SPD z10 δ=0.001: ok, 20 steps, peak 140,641 terms, 1.8s, collapsed at step 17
+  θ=0.600: SPD z17 δ=0.01: ok, 20 steps, peak 3,473 terms, 0.0s, collapsed at step 2
+  θ=0.600: SPD z17 δ=0.001: ok, 20 steps, peak 213,761 terms, 1.2s, collapsed at step 4
+  θ=0.600: SPD m δ=0.01: ok, 20 steps, peak 37,792 terms, 5.4s
+  θ=0.600: SPD m δ=0.003: ok, 20 steps, peak 237,636 terms, 36.7s
+  θ=0.800: light cone exact z_bulk k≤6, M k≤5 (132.5s)
+  θ=0.800: SPD z_bulk δ=0.01: ok, 20 steps, peak 779 terms, 0.1s
+  θ=0.800: SPD z_bulk δ=0.003: ok, 20 steps, peak 4,611 terms, 0.2s
+  θ=0.800: SPD z_bulk δ=0.001: ok, 20 steps, peak 30,272 terms, 1.5s
+  θ=0.800: SPD z_bulk δ=0.0003: ok, 20 steps, peak 245,851 terms, 15.9s
+  θ=0.800: SPD z10 δ=0.01: ok, 20 steps, peak 3,828 terms, 0.0s, collapsed at step 2
+  θ=0.800: SPD z10 δ=0.001: ok, 20 steps, peak 262,876 terms, 1.5s, collapsed at step 6
+  θ=0.800: SPD z17 δ=0.01: ok, 20 steps, peak 7,814 terms, 0.0s, collapsed at step 1
+  θ=0.800: SPD z17 δ=0.001: ok, 20 steps, peak 376,832 terms, 1.0s, collapsed at step 3
+  θ=0.800: SPD m δ=0.01: ok, 20 steps, peak 89,245 terms, 6.6s
+  θ=0.800: SPD m δ=0.003: ok, 20 steps, peak 596,342 terms, 56.3s
+  θ=1.000: light cone exact z_bulk k≤6, M k≤5 (117.2s)
+  θ=1.000: SPD z_bulk δ=0.01: ok, 20 steps, peak 1,340 terms, 0.0s, collapsed at step 14
+  θ=1.000: SPD z_bulk δ=0.003: ok, 20 steps, peak 9,679 terms, 0.1s, collapsed at step 19
+  θ=1.000: SPD z_bulk δ=0.001: ok, 20 steps, peak 75,567 terms, 1.8s
+  θ=1.000: SPD z_bulk δ=0.0003: ok, 20 steps, peak 611,500 terms, 25.2s
+  θ=1.000: SPD z10 δ=0.01: ok, 20 steps, peak 2,270 terms, 0.0s, collapsed at step 3
+  θ=1.000: SPD z10 δ=0.001: ok, 20 steps, peak 193,407 terms, 1.6s, collapsed at step 5
+  θ=1.000: SPD z17 δ=0.01: ok, 20 steps, peak 2,517 terms, 0.0s, collapsed at step 2
+  θ=1.000: SPD z17 δ=0.001: ok, 20 steps, peak 209,439 terms, 1.3s, collapsed at step 3
+  θ=1.000: SPD m δ=0.01: ok, 20 steps, peak 143,662 terms, 7.8s
+  θ=1.000: SPD m δ=0.003: ok, 20 steps, peak 1,071,848 terms, 62.8s
+  θ=1.200: light cone exact z_bulk k≤6, M k≤5 (113.7s)
+  θ=1.200: SPD z_bulk δ=0.01: ok, 20 steps, peak 1,577 terms, 0.0s, collapsed at step 11
+  θ=1.200: SPD z_bulk δ=0.003: ok, 20 steps, peak 12,642 terms, 0.2s, collapsed at step 13
+  θ=1.200: SPD z_bulk δ=0.001: ok, 20 steps, peak 100,891 terms, 2.1s, collapsed at step 16
+  θ=1.200: SPD z_bulk δ=0.0003: ok, 20 steps, peak 943,338 terms, 25.4s, collapsed at step 20
+  θ=1.200: SPD z10 δ=0.01: ok, 20 steps, peak 1,908 terms, 0.0s, collapsed at step 5
+  θ=1.200: SPD z10 δ=0.001: ok, 20 steps, peak 117,902 terms, 1.6s, collapsed at step 6
+  θ=1.200: SPD z17 δ=0.01: ok, 20 steps, peak 2,327 terms, 0.0s, collapsed at step 4
+  θ=1.200: SPD z17 δ=0.001: ok, 20 steps, peak 146,388 terms, 1.5s, collapsed at step 5
+  θ=1.200: SPD m δ=0.01: ok, 20 steps, peak 173,465 terms, 6.1s
+  θ=1.200: SPD m δ=0.003: ok, 20 steps, peak 1,482,906 terms, 71.8s
+  θ=1.571: Clifford, Stim exact for k=[2, 5, 10, 15, 20] (Z-stabiliser dims [15, 0, 15, 4, 15]) 0.3s
+  θ=0.200: light-cone MPS z17 k=2: +0.72738, cone 23, χ=256 (max bond 15), F = 1.00000000, bound 5.6e-07, 0s
+  θ=0.200: light-cone MPS z10 k=5: +0.83849, cone 43, χ=256 (max bond 50), F = 1.00000000, bound 3.2e-05, 1s
+  θ=0.200: light-cone MPS z17 k=5: +0.73367, cone 56, χ=256 (max bond 79), F = 1.00000000, bound 5.3e-05, 3s
+  θ=0.200: light-cone MPS z_bulk k=10: +0.97374, cone 64, χ=256 (max bond 256), F = 0.99999999, bound 2.0e-04, 191s
+  θ=0.400: light-cone MPS z17 k=2: +0.27376, cone 23, χ=256 (max bond 16), F = 1.00000000, bound 0.0e+00, 0s
+  θ=0.400: light-cone MPS z10 k=5: +0.50087, cone 43, χ=256 (max bond 159), F = 1.00000000, bound 3.0e-05, 3s
+  θ=0.400: light-cone MPS z17 k=5: +0.29224, cone 56, χ=256 (max bond 256), F = 0.99999998, bound 2.8e-04, 70s
+  θ=0.400: light-cone MPS z_bulk k=10: +0.89913, cone 64, χ=256 (max bond 256), F = 0.99952784, bound 4.3e-02, 437s
+  θ=0.600: light-cone MPS z17 k=2: +0.03788, cone 23, χ=256 (max bond 16), F = 1.00000000, bound 1.6e-07, 0s
+  θ=0.600: light-cone MPS z10 k=5: +0.15778, cone 43, χ=256 (max bond 256), F = 1.00000000, bound 1.2e-04, 4s
+  θ=0.600: light-cone MPS z17 k=5: +0.05418, cone 56, χ=256 (max bond 256), F = 0.99990114, bound 2.0e-02, 72s
+  θ=0.600: light-cone MPS z_bulk k=10: +0.61366, cone 64, χ=256 (max bond 256), F = 0.94406313, bound 4.7e-01, 421s
+  θ=0.800: light-cone MPS z17 k=2: -0.00030, cone 23, χ=256 (max bond 16), F = 1.00000000, bound 1.1e-07, 0s
+  θ=0.800: light-cone MPS z10 k=5: +0.03133, cone 43, χ=256 (max bond 256), F = 0.99999306, bound 5.3e-03, 3s
+  θ=0.800: light-cone MPS z17 k=5: +0.00605, cone 56, χ=256 (max bond 256), F = 0.98416636, bound 2.5e-01, 61s
+  θ=0.800: light-cone MPS z_bulk k=10: +0.33401, cone 64, χ=256 (max bond 256), F = 0.46883071, bound 1.5e+00, 407s
+  θ=1.000: light-cone MPS z17 k=2: -0.00004, cone 23, χ=256 (max bond 16), F = 1.00000000, bound 0.0e+00, 0s
+  θ=1.000: light-cone MPS z10 k=5: +0.00200, cone 43, χ=256 (max bond 256), F = 0.99926400, bound 5.4e-02, 3s
+  θ=1.000: light-cone MPS z17 k=5: -0.00006, cone 56, χ=256 (max bond 256), F = 0.75140657, bound 1.0e+00, 70s
+  θ=1.000: light-cone MPS z_bulk k=10: +0.15638, cone 64, χ=256 (max bond 256), F = 0.02400353, bound 2.0e+00, 531s
+  θ=1.200: light-cone MPS z17 k=2: +0.00027, cone 23, χ=256 (max bond 16), F = 1.00000000, bound 0.0e+00, 0s
+/Users/pierreneter/WD/workplace--pierreneter/oss/qcpa/experiments/39-kicked-ising-heavy-hex-156/.venv/lib/python3.13/site-packages/quimb/tensor/decomp.py:1028: UserWarning: Got: Internal algorithm failed to converge., falling back to scipy gesvd driver.
+  warnings.warn(f"Got: {e}, falling back to scipy gesvd driver.")
+  θ=1.200: light-cone MPS z10 k=5: +0.00011, cone 43, χ=256 (max bond 256), F = 0.99385623, bound 1.6e-01, 5s
+  θ=1.200: light-cone MPS z17 k=5: -0.00001, cone 56, χ=256 (max bond 256), F = 0.27384127, bound 1.7e+00, 70s
+  θ=1.200: light-cone MPS z_bulk k=10: +0.07252, cone 64, χ=256 (max bond 256), F = 0.00002531, bound 2.0e+00, 516s
+  θ=0.200: MPS χ=32: ok, steps [1, 2, 3, 4, 5, 6, 7, 10, 15, 20], 69s, F(k=20) = 0.99
+  θ=0.400: MPS χ=32: ok, steps [1, 2, 3, 4, 5, 6, 7, 10, 15, 20], 70s, F(k=20) = 0.623
+  θ=0.400: MPS χ=128: ok, steps [1, 2, 3, 4, 5, 6, 7, 10, 15, 20], 968s, F(k=20) = 0.892
+  θ=0.600: MPS χ=32: ok, steps [1, 2, 3, 4, 5, 6, 7, 10, 15, 20], 64s, F(k=20) = 0.0195
+  θ=0.800: MPS χ=32: ok, steps [1, 2, 3, 4, 5, 6, 7, 10, 15, 20], 63s, F(k=20) = 5.27e-08
+  θ=0.800: MPS χ=128: ok, steps [1, 2, 3, 4, 5, 6, 7, 10, 15, 20], 986s, F(k=20) = 3.81e-06
+  θ=1.000: MPS χ=32: ok, steps [1, 2, 3, 4, 5, 6, 7, 10, 15, 20], 36s, F(k=20) = 7.5e-22
+  θ=1.200: MPS χ=32: ok, steps [1, 2, 3, 4, 5, 6, 7, 10, 15, 20], 34s, F(k=20) = 7.71e-48
+  θ=0.000: noisy SPD (calibration model) 31.7s, status {'z_bulk': 'ok', 'z10': 'ok', 'z17': 'ok', 'm': 'ok'}
+  θ=0.200: noisy SPD (calibration model) 13.6s, status {'z_bulk': 'ok', 'z10': 'ok', 'z17': 'ok', 'm': 'ok'}
+  θ=0.400: noisy SPD (calibration model) 33.5s, status {'z_bulk': 'ok', 'z10': 'ok', 'z17': 'ok', 'm': 'ok'}
+  θ=0.600: noisy SPD (calibration model) 66.4s, status {'z_bulk': 'ok', 'z10': 'ok', 'z17': 'ok', 'm': 'ok'}
+  θ=0.800: noisy SPD (calibration model) 103.9s, status {'z_bulk': 'ok', 'z10': 'ok', 'z17': 'ok', 'm': 'ok'}
+  θ=1.000: noisy SPD (calibration model) 108.0s, status {'z_bulk': 'ok', 'z10': 'ok', 'z17': 'ok', 'm': 'ok'}
+  θ=1.200: noisy SPD (calibration model) 95.2s, status {'z_bulk': 'ok', 'z10': 'ok', 'z17': 'ok', 'm': 'ok'}
+  θ=1.571: noisy SPD (calibration model) 2.4s, status {'z_bulk': 'ok', 'z10': 'ok', 'z17': 'ok', 'm': 'ok'}
+[run] referee bundle written to results/referees_c70821.json
+[run] Aer light-cone rehearsal θ=0.40 k=2: ⟨Z_b⟩ = +0.7820 ± 0.0139 (6 qubits, density_matrix, 4s)
+[run] Aer light-cone rehearsal θ=0.40 k=5: ⟨Z_b⟩ = +0.7870 ± 0.0138 (19 qubits, statevector, 348s)
+[run] Aer light-cone rehearsal θ=0.80 k=2: ⟨Z_b⟩ = +0.4050 ± 0.0204 (6 qubits, density_matrix, 5s)
+[run] Aer light-cone rehearsal θ=0.80 k=5: ⟨Z_b⟩ = +0.4620 ± 0.0198 (19 qubits, statevector, 362s)
+{
+  "headline": {
+    "graph": {
+      "n": 151,
+      "couplers": 164,
+      "signature": "c70821",
+      "dropped_couplers": 11,
+      "dropped_qubits": 5,
+      "rcm_bandwidth": 10
+    },
+    "default_job": {
+      "circuits": 12,
+      "qpu_s_estimate": 17.252928
+    },
+    "full_job": {
+      "circuits": 66,
+      "qpu_s_estimate": 95.1818112
+    },
+    "referee_classes_default_job": {
+      "exact": 22,
+      "bounded": 3,
+      "unreferenced": 23
+    },
+    "referee_classes_computed_points": {
+      "exact": 110,
+      "bounded": 22,
+      "unreferenced": 132
+    },
+    "ladder_theta0.8": {
+      "k": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "exact_z_bulk": [
+        0.6967067093471655,
+        0.4854002388493664,
+        0.5122097753187621,
+        0.5392419068392365,
+        0.5632016247607561,
+        0.5105861304222769
+      ],
+      "spd_max_err": {
+        "0.01": 0.056596359511811356,
+        "0.003": 0.027823242710525165,
+        "0.001": 0.01446745239285463,
+        "0.0003": 0.0017671423927352325
+      },
+      "mps_err_at_kmax": {
+        "32": 0.23777626241577843,
+        "128": 0.17475012412400548
+      }
+    },
+    "theta0.8_k20": {
+      "z_bulk": {
+        "class": "unreferenced",
+        "referee": 0.22013274371787156,
+        "uncertainty": 0.4224717667096877,
+        "spd": 0.22013274371787156,
+        "spd_delta": 0.0003,
+        "spd_next": 0.1842341889212408,
+        "mps": 0.6426045104275593,
+        "mps_chi": 128,
+        "mps_fidelity": 3.813378201352972e-06,
+        "model": 0.0940184241501846
+      },
+      "m": {
+        "class": "unreferenced",
+        "referee": 0.19659379230725813,
+        "uncertainty": 0.46601267210130093,
+        "spd": 0.19659379230725813,
+        "spd_delta": 0.003,
+        "spd_next": 0.1365956255062827,
+        "mps": 0.6626064644085591,
+        "mps_chi": 128,
+        "mps_fidelity": 3.813378201352972e-06,
+        "model": 0.10580682320894795
+      },
+      "z10": {
+        "class": "unreferenced",
+        "referee": 0.12612361333661423,
+        "uncertainty": null,
+        "spd": null,
+        "spd_delta": null,
+        "spd_next": null,
+        "mps": 0.12612361333661423,
+        "mps_chi": 128,
+        "mps_fidelity": 3.813378201352972e-06,
+        "model": 0.0
+      },
+      "z17": {
+        "class": "unreferenced",
+        "referee": 0.04587433358054193,
+        "uncertainty": null,
+        "spd": null,
+        "spd_delta": null,
+        "spd_next": null,
+        "mps": 0.04587433358054193,
+        "mps_chi": 128,
+        "mps_fidelity": 3.813378201352972e-06,
+        "model": 0.0
+      },
+      "zne_model": {
+        "z_bulk": 0.13199443310027692,
+        "m": 0.1506936090456296,
+        "z10": 0.0,
+        "z17": 0.0
+      }
+    },
+    "clifford_checks": {
+      "gc70821_th1.571_k02_x1": {
+        "z_stabiliser_dimension": 15,
+        "n_checks": 14,
+        "check_weights": [
+          6,
+          10
+        ],
+        "model": 0.7150598020512232,
+        "fake_stim": 0.7158571428571427,
+        "fake_stim_se": 0.003497797043317857
+      },
+      "gc70821_th1.571_k05_x1": {
+        "z_stabiliser_dimension": 0,
+        "n_checks": 0,
+        "check_weights": [],
+        "model": null,
+        "fake_stim": null,
+        "fake_stim_se": null
+      },
+      "gc70821_th1.571_k10_x1": {
+        "z_stabiliser_dimension": 15,
+        "n_checks": 14,
+        "check_weights": [
+          6,
+          10
+        ],
+        "model": 0.29788989067660104,
+        "fake_stim": 0.29596428571428574,
+        "fake_stim_se": 0.0043363222204583374
+      },
+      "gc70821_th1.571_k15_x1": {
+        "z_stabiliser_dimension": 4,
+        "n_checks": 0,
+        "check_weights": [],
+        "model": null,
+        "fake_stim": null,
+        "fake_stim_se": null
+      },
+      "gc70821_th1.571_k20_x1": {
+        "z_stabiliser_dimension": 15,
+        "n_checks": 14,
+        "check_weights": [
+          6,
+          10
+        ],
+        "model": 0.1085874798072801,
+        "fake_stim": 0.10646428571428569,
+        "fake_stim_se": 0.004307244433104391
+      },
+      "gc70821_th0.000_k20_x1": {
+        "z_stabiliser_dimension": 151,
+        "n_checks": 151,
+        "check_weights": [
+          1
+        ],
+        "model": 0.7373325193023775,
+        "fake_stim": null,
+        "fake_stim_se": null
+      }
+    },
+    "patch21_vs_chip_exact": {
+      "0.4000": {
+        "5": {
+          "patch21_exact": {
+            "z_bulk": 0.918486147181799,
+            "m": 0.90944744583672,
+            "zz_bulk": 0.8741149854672754
+          },
+          "chip_exact": {
+            "z_bulk": 0.9272520651533435,
+            "m": 0.9036505741530485
+          }
+        },
+        "10": {
+          "patch21_exact": {
+            "z_bulk": 0.9083011606760235,
+            "m": 0.8651905897942652,
+            "zz_bulk": 0.8771343478500717
+          },
+          "chip_exact": {
+            "z_bulk": null,
+            "m": null
+          }
+        },
+        "20": {
+          "patch21_exact": {
+            "z_bulk": 0.9014908851244049,
+            "m": 0.8298824103771112,
+            "zz_bulk": 0.877714999900242
+          },
+          "chip_exact": {
+            "z_bulk": null,
+            "m": null
+          }
+        }
+      },
+      "0.8000": {
+        "5": {
+          "patch21_exact": {
+            "z_bulk": 0.46855338283910075,
+            "m": 0.4591191840854461,
+            "zz_bulk": 0.4662789101394226
+          },
+          "chip_exact": {
+            "z_bulk": 0.5632016247607561,
+            "m": 0.45909193889623406
+          }
+        },
+        "10": {
+          "patch21_exact": {
+            "z_bulk": 0.38987295182278303,
+            "m": 0.31767635788780335,
+            "zz_bulk": 0.4675765613934195
+          },
+          "chip_exact": {
+            "z_bulk": null,
+            "m": null
+          }
+        },
+        "20": {
+          "patch21_exact": {
+            "z_bulk": 0.24807409127909197,
+            "m": 0.24019900880083564,
+            "zz_bulk": 0.3912649571839717
+          },
+          "chip_exact": {
+            "z_bulk": null,
+            "m": null
+          }
+        }
+      }
+    }
+  }
+}
+[run] done in 7414 s; results in results/results.json
+uv run python -u run.py --out results  7993.03s user 103.65s system 109% cpu 2:03:35.16 total
+
+# ---- re-run from the checkpoint after adding the prediction-reliability flags, the noise ablation and the per-observable figures (2026-10-08 ~08:00); referees, MPS and predictions reused, Aer light cones from results/rehearsal_cache_c70821.json ----
+[run] fake_fez: graph c70821, 151 qubits, 164 couplers, colour classes [63, 61, 40], RCM bandwidth 10, bulk 82 (physical 65)
+[run] 66 circuits (full plan ∪ default plan)
+  checkpoint results/checkpoint_c70821.json: reusing 8 referee, 6 MPS, 8 prediction θ
+[run] referee bundle written to results/referees_c70821.json
+[run] Aer light-cone rehearsal θ=0.40 k=2: ⟨Z_b⟩ = +0.7820 ± 0.0139 (6 qubits, density_matrix, 4s)
+[run] Aer light-cone rehearsal θ=0.40 k=5: ⟨Z_b⟩ = +0.7870 ± 0.0138 (19 qubits, statevector, 348s)
+[run] Aer light-cone rehearsal θ=0.80 k=2: ⟨Z_b⟩ = +0.4050 ± 0.0204 (6 qubits, density_matrix, 5s)
+[run] Aer light-cone rehearsal θ=0.80 k=5: ⟨Z_b⟩ = +0.4620 ± 0.0198 (19 qubits, statevector, 362s)
+[run] noise ablation (10-qubit sub-graph) θ=0.4 k=5: M exact 0.915, Pauli model 0.836, Aer+T1 0.848 (λ 0.8441665944283586), Aer depolarising-only 0.826 (λ 1.1282758938990465)
+[run] noise ablation (10-qubit sub-graph) θ=0.4 k=20: M exact 0.924, Pauli model 0.667, Aer+T1 0.750 (λ 0.6381909508820055), Aer depolarising-only 0.674 (λ 0.9673649939591291)
+[run] noise ablation (10-qubit sub-graph) θ=0.8 k=5: M exact 0.541, Pauli model 0.487, Aer+T1 0.499 (λ 0.7776685546628488), Aer depolarising-only 0.479 (λ 1.1586389305245601)
+[run] noise ablation (10-qubit sub-graph) θ=0.8 k=20: M exact 0.423, Pauli model 0.270, Aer+T1 0.315 (λ 0.6593134863261298), Aer depolarising-only 0.267 (λ 1.0262148186906748)
+[run] done in 62 s; results in results/results.json
+uv run python -u run.py --out results  98.43s user 1.11s system 159% cpu 1:02.44 total

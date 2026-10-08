@@ -147,7 +147,7 @@ Nighthawk (120 qubits, square lattice, `ibm_miami`/`ibm_boston`) is Premium/Flex
 | 44 | **Sample-based quantum diagonalisation (SQD) chemistry at 32–52 qubits**: LUCJ ansatz for N₂ / a small Fe–S cluster, samples → classical subspace diagonalisation                            | 52-qubit LUCJ is not exactly simulable                                                    | SHCI / DMRG / CCSD(T) energies                                                                | 06                        | 50–100 per molecule (10⁵ shots)           | pyscf + SQD post-processing (heavy classical side) |
 | 45 | **Krylov quantum diagonalisation** of TFIM / Heisenberg ground energy at 50–100 qubits (Hadamard test + controlled Trotter, Yoshioka et al. 2025)                                            | 100 qubits, ancilla-controlled layers → routed                                            | DMRG (1D); MPS at small 2D sizes                                                              | 38, 06                    | 100–150                                   | `EstimatorV2`                                      |
 | 46 | **Random-circuit sampling at 50–156 qubits** with verifiable sub-structure: mirror circuits (U U†), 20-qubit patch XEB, Clifford core + sparse T gates                                       | full XEB is uncomputable                                                                  | extrapolation from 36's f = 0.9626 per cycle; patch fidelities                                | 36                        | 50–80                                     | —                                                  |
-| 47 | **QAOA on the native heavy-hex graph at 100–156 qubits**, p = 1…3 with angle transfer from 01, **fractional RZZ vs CZ-decomposed** on identical circuits                                     | p ≥ 3 at 156 qubits is beyond simulation                                                  | p = 1, 2 light-cone exact; Gurobi exact MaxCut on heavy-hex                                   | 01, 34                    | 80 (54 circuits)                          | `use_fractional_gates=True`                        |
+| 47 | **QAOA on the native heavy-hex graph at 20–144 qubits**, p = 1…3 with angle transfer from 01, **fractional RZZ vs CZ-decomposed** on identical circuits | the energy error per gate of a single-pulse RZZ vs two CZ is a device property (energies are light-cone exact at p ≤ 3 — cones ≤ 15 qubits; only the full output distribution is hard; heavy-hex is bipartite, so the instance is a ±J spin glass) | light-cone exact p ≤ 3; HiGHS (`scipy.optimize.milp`) exact ground states in ≤ 0.12 s | 01, 34 | 2 × 21 (15 circuits per compilation) | `--fractional` |
 | 48 | **Error-mitigation showdown at scale**: PEA (IBM's utility method) vs ZNE vs TREX vs raw on the observables of 39 at 50–100 qubits                                                           | the PEA sampling overhead γ² is only measurable on real noise                             | Clifford points + SPD                                                                         | 38, 39                    | 150–300                                   | `EstimatorV2` resilience options                   |
 | 49 | **Measurement-induced dynamics (MIPT-style) on a Clifford chain** of 20–40 qubits, measurement rate p, thousands of mid-circuit measurements                                                 | measurement back-action and reset error are real                                          | Stim exact (Clifford) — this measures measurement noise, it claims no advantage               | 16                        | 60                                        | mid-circuit measure                                |
 
@@ -155,10 +155,76 @@ Nighthawk (120 qubits, square lattice, `ibm_miami`/`ibm_boston`) is Premium/Flex
 44, 45, 48. Premium/Flex only (Nighthawk square lattice): a degree-4 surface code, 2D square-lattice Ising, 7 500-gate
 circuits — not planned.
 
-**Harness work before any of them (one qcore change, tested locally on the `density` backend ≤ 11 qubits):**
+**Harness work (done 2026-10-08 in `qcore.hwjob`, 47 qcore tests, exercised locally on `fake:fez`):**
 
-- IR: `Circuit.measure(q, c)`, `reset(q)`, `cond(c, gate)` → `if_test` on export; the `density` backend already simulates reset and mid-circuit measurement.
-- `qcore.hwjob`: several classical registers, an `EstimatorV2` path with `resilience` (ZNE / PEA / TREX), a `--fractional` flag.
+- Dynamic circuits are handed in as qiskit `QuantumCircuit`s with any number of classical registers (mid-circuit `measure`, `reset`, `if_test`); `meta["final_register"]` names the register that becomes `item.counts`, `item.registers` holds every register's qubit-ordered counts and `item.joint` the joint counts over all registers in declaration order (what a multi-round decoder needs). The qcore IR was left alone: it already has `measure`/`reset`, and feed-forward lives in the hardware scripts.
+- An `EstimatorV2` path: every `Item` carries `observables=[...]` (qcore order), with `--resilience {0,1,2}` (1 = TREX), `--zne-factors`, `--pea` (probabilistic error amplification as the ZNE amplifier) and `--twirl`; results in `item.evs/stds`. Fake backends honour only shots and seed: qiskit-ibm-runtime's local mode ignores the mitigation options (experiment 48), so a fake rehearsal of a mitigated job is a raw run.
+- `--fractional`: real backends are opened with `use_fractional_gates=True`; fake targets are patched with `rzz`/`rx` (CZ / sx error as stand-ins) and every `rzz` angle is folded into [0, π/2] with `FoldRzzAngle`, so dry runs and rehearsals need no key.
+- `meta["cost_factor"]` scales the QPU-second estimate for long dynamic circuits; `count_ops_recursive` counts gates inside control-flow blocks.
 - `scripts/qpu_daily.sh` for 43 (the owner runs it; a Claude Code session may not submit).
 
 **Suggested order:** 39 (cheapest, continues 38, strongest referee) → 40 (newest platform feature, exactly verifiable) → 41 → 43 running in the background from day one.
+
+### Status 2026-10-08: all eleven built, dry-run on `fake:fez`, rehearsed where a laptop can; every QPU job is pending
+
+Each folder has `scripts/hardware_run_ibm.py` (on `qcore.hwjob`), `scripts/HARDWARE.md` (dry-run table, estimate, commands, how to read the record), the fake-twin rehearsal record and a README §5.x "Hardware run (pending)" that names the record fields to compare with the referee numbers. The owner submits; `scripts/qpu_submit_wave2.sh [backend] [core|rest|all]` chains the default jobs and writes `results_hardware_jobs.tsv` for `scripts/qpu_collect_all.sh`.
+
+| exp | default job | ≈ QPU s | laptop verdict the device has to beat or confirm |
+|---|---|---|---|
+| 39 | 12 circuits × 4 000 (`--full` 66, 95 s) | 17 | 22 of 48 points exact, the utility cell (θ_h = 0.8, k = 20) has no referee; plaquette stabilisers are the only check at the Clifford angle; **done 2026-10-08 (job `db3l144vf2bc73ctclkg`, 15 QPU s):** live graph 154 qubits; exact k = 5 points within 1.6 SE, plaquettes 0.38 / 0.19 (model 0.43 / 0.22), M retention 95–98 % above the model; utility cell 0.32 ± 0.02 sits between SPD 0.18–0.21 and MPS 0.64 — no referee, no win claimed |
+| 40 | 30 circuits | 49 | the CX ladder beats the constant-depth dynamic GHZ wherever entanglement is certifiable (reset + readout idling); **done 2026-10-08 (job `db3l194vf2bc73ctclpg`, 34 QPU s):** ordering held, GME certified only for the ladder at n = 8 (0.712); all arms 10–21 SE below the model; feed-forward latency 0.97 ± 0.31 µs; loss at the mid-circuit fusion boundaries |
+| 41 | 29 circuits (`--full` 54, 140 s) | 49 | Λ = 6.8 [6.0, 7.9] predicted for \|1…1⟩; the affordable real-time lookup correction has no threshold; **2026-10-08: job `db3l1esvf2bc73ctclvg` REJECTED (error 1524, 0 QPU s) — the active circuits' nested `if_test` tree is not allowed on IBM QPUs; default is now `--ff-style flat`, resubmit the same plan (≈ 49 QPU s)**; **done 2026-10-08 (job `db3s0m2mb58s7388a9s0`, 34 QPU s, flat feed-forward; first job rejected):** Λ = 2.38 [2.06, 2.81] vs 6.67 predicted; \|0…0⟩ 2 failures in 96 000; reset error undetectable; feed-forward = a 2–3 µs idle window per round |
+| 42 | 19 circuits × 2 000 | 29 | error per reuse 1.6 % = the calibration's T1/T2; ξ-bounded states hold at L = 200, GHZ accumulates; **done 2026-10-08 (job `db3l1jsvf2bc73ctcm60`, 23 QPU s):** X-memory error 9.5 %/reuse = 6× T2 (coherent ≈ 0.4 rad bond phase per measure + reset), Z memory at calibration; reset fails after a 1 at 3 %; ξ-bounded states hold to L = 200; reuse beats the unitary chain 1.6–2.9× |
+| 43 | 32 circuits × 1 000, daily | 11 / day | method recovers the twins' calibration within 4–11 %; frozen twins are 1.2–2.3× pessimistic on CZ error; **day 1 done 2026-10-08 (job `db3la6slf4us73c1ha70`, 11 QPU s):** RB 1.67× and CZ layers 1.29× the calibration, readout exact and independent, spectator loss 16× the twin's floor, T2* 0.27× echo T2; 6 more days fit the window |
+| 44 | 3 circuits × 75 000 | 79 | heavy-hex-local LUCJ is 99.5 % HF: noisy-model, Aer and uniform-random samples give the same SQD energy (15–19 mHa); **done 2026-10-08 (job `db3ll2svf2bc73ctdesg`, 62 QPU s):** 6.3 % in-sector at 32 q; SQD beats uniform by 7–14 mHa, tied by a 3-parameter classical sampler, 3–5× behind selected CI |
+| 45 | 30 circuits | 42 | CIPSI beats every sampled Krylov subspace at equal size from n = 24; noise mostly costs distinct configurations; **done 2026-10-08 (job `db3ll7imb58s73880ej0`, 33 QPU s):** TFIM samples within 0.008 of noiseless, XXZ 0.02–0.03 worse (sector leakage ≈ 5 × 10⁻³ per CZ on six qubits); CIPSI beats every sampled subspace 1.3–4.7× |
+| 46 | 22 circuits (`--full` 59, 83 s) | 31 | error per CZ flat in n on the twin (7.7–8.1 × 10⁻³, 2× the real 36 value); patch XEB biased high 1.15–2×; **done 2026-10-08 (job `db3l1qslf4us73c1h0sg`, 25 QPU s):** ε per CZ 6.6 / 7.4 × 10⁻³ at 24 / 44 qubits (≥ 8.4 at 99), 1.6–1.8× 36's chain value; patch XEB confirmed as an upper bound; chip depth-8 F ≈ 0.046 [0.022, 0.097] |
+| 47 | 15 circuits per compilation (fractional first, then CZ with `--qubits-from`) | 2 × 21 | fractional RZZ halves the 2q count and keeps η ≈ 0.8 of the CZ energy error (0.5 with readout removed); **done 2026-10-08 (jobs `db3l204vf2bc73ctcmh0` + `db3l254lf4us73c1h17g`, 18 + 18 QPU s):** η = 0.86 [0.82, 0.91] (0.73 without readout) — fractional RZZ cuts the energy error by 14 %, not half; retention 0.89–0.92 vs 0.88–0.92 at p = 1 |
+| 48 | 12 circuits × 3 jobs (`--arm raw`, `trex`, `zne`; `pea` opt-in on one lattice) | 84 (+ PEA learning) | raw/TREX never reach a 0.02 bias; ZNE wins at k = 5; nothing reaches the target at k = 10 on 50–100 qubits; **done 2026-10-08 (raw `db3lld84qg6s73c0vog0` 15 s, TREX `db3llhsvf2bc73ctdfng` 24 s, ZNE `db3llmslf4us73c1hq20` 52 s):** raw/TREX never reach 0.02; ZNE does only at 21 qubits at 123–198 QPU s per point; stabilisers keep 0.15–0.41 at 50–100 qubits; 56 / 708 IBM ZNE fits degenerate; PEA not run |
+| 49 | 18 circuits | 28 by duration (71 by the conservative cost formula) | a measurement layer costs ≈ 5× a CZ layer per qubit on the twin (0.028 vs 5.2 × 10⁻³); **done 2026-10-08 (job `db3llrsvf2bc73ctdgdg`, 22 QPU s — measurement layers cost nothing):** bit loss 3.0–3.2 %/layer (model 2.2–2.4 %); excess is measurement-associated dephasing, not CZ error (measurement-free circuits 1.7× calibration); meas/gate ratio 1.5–5.4 depending on the model |
+
+Groups: `core` = 39 40 41 42 46 47 ≈ 230 QPU s (one Open Plan window together with the daily census, ≈ 11 s/day); `rest` = 44 45 48 49 ≈ 230–280 QPU s (the next window, or the 180-minute opt-in). Harness lessons from the build are in the `qcore.hwjob` docstring (local mode ignores mitigation options; the QPU rule of thumb omits twirling randomisations and PEA learning; `--job` re-checks labels only, so scripts store their layouts in the pending record).
+
+### Outcome 2026-10-08: all eleven ran (386 QPU s); 41's first submission was rejected by the QPU
+
+The owner submitted `core` and `rest` on `ibm_fez` the same day (usage 600 → 129 s), then 41 again with the flat
+feed-forward (34 QPU s, usage → 95 s). Every record is in the experiment's `results/hardware/`, re-analysed offline from the
+stored counts (each folder gained a `scripts/*hardware*.py` or `run.py --hardware` path that reproduces the record's
+metrics exactly and adds bootstrap CIs), and written into README §5.x; the status table above carries the one-line
+result. What the eleven runs say together:
+
+- **Every calibration-derived prediction was optimistic, usually by 1.3–2×, sometimes by an order of magnitude.** RB
+  1.67× and CZ layers 1.29× the calibration on the census day (43); mirror circuits 1.1–1.2× the calibration and 1.6–1.8×
+  36's chain value (46); GHZ bounds 10–21 SE below the model (40); raw/TREX biases 1.2–3.7× the same-day model (48);
+  deterministic-bit loss 1.3–1.5× (49); Néel-sector leakage ≈ 2× the calibrated CZ error, concentrated on six qubits
+  (45); QAOA energy 0.01–0.04 below the model (47). The two exceptions run the other way: the full-chip magnetisation
+  kept 95–98 % where a depolarising model said 86–90 % (39 — the model's form, not its size, is wrong for ⟨Z⟩), and the
+  SQD samples beat the uniform-random control by 7–14 mHa (44).
+- **Mid-circuit measurement is the dominant new error, and it is not in the calibration.** A neighbour's measure +
+  reset puts a coherent ≈ 0.4 rad phase on the bond qubit (42: X-memory loss 9.5 % per reuse, 6× the T2 value, while Z
+  memory matches T1); reset fails after a true 1 at 3 % and the glitch rate grows along a 200-reuse chain (42); the
+  dynamic GHZ circuits lose 3–7 % extra per fusion boundary, not at the reset qubit (40); the excess in the Clifford
+  chains is measurement-associated dephasing (49: measurement-free circuits sit at 1.7× calibration, circuits with
+  measurement layers at 4–5×). Measurement layers cost no QPU time (49: 22 s billed against 71 s from the cost formula).
+  The repetition-code memory (41) tells the same story from the other side: the reset itself adds no detectable error
+  and detector rates stay flat over rounds, but |1⟩ data decay 1.5–1.9× faster per round than the calibrated T1, gate
+  errors depend on the data state and leakage-like stuck ancillas add correlated failures, so Λ = 2.38 [2.06, 2.81]
+  against 6.67 predicted; the flat real-time correction costs a 2–3 µs idle window per round and ends up no better
+  than doing nothing.
+- **The classical referee still wins wherever it exists.** Selected CI is 3–5× more accurate than SQD on the device
+  samples at equal dimension and a three-parameter HF + CCSD-shaped bit-flip sampler ties them (44); CIPSI beats every
+  sampled Krylov subspace 1.3–4.7× (45); SA and the MILP are exact in milliseconds where QAOA reaches r ≤ 0.57 (47); one
+  amplitude of the 151-qubit depth-8 random circuit contracts at width 12 (46); and the one cell nobody can check — the
+  utility cell of 39 — is where the device (0.32 ± 0.02) sits between SPD (0.18–0.21) and MPS χ = 128 (0.64).
+- **Mitigation and compilation buy less than advertised.** ZNE reaches a 0.02 bias only at 21 qubits, at 123–198 QPU s
+  per observable (2–9× the prediction), and nowhere at 50–100 qubits; IBM's ZNE error bars are rescaled three-point fit
+  residuals and 56 of 708 fits were degenerate "0 ± 0" (48). Fractional RZZ halves the two-qubit count but cuts the
+  energy error by 14 %, not half (47: η = 0.86 [0.82, 0.91]).
+- **What the device certified:** its own error budget — per-CZ, per-measurement, per-reset, readout and their
+  correlations (no readout correlations, clustered gate failures, spectator loss 16× the twin's floor: 43). No run
+  supports an advantage claim; each README says so in its §6.
+- **Harness lessons (fixed in `qcore.hwjob` the same day):** IBM QPUs reject nested `if_test` (41, error 1524, 0 QPU s;
+  the flat form is now the default and the resubmission ran); a `--job` fetch rebuilt layouts on a newer
+  calibration and recorded qubits that never ran (44, 45, 49; the harness now pins layouts from the pending record and
+  prints a mismatch); the QPU-second rule of thumb over-counts dynamic circuits and ignores PEA's learning phase;
+  local mode ignores mitigation options, so a fake rehearsal of a mitigated job is a raw run.

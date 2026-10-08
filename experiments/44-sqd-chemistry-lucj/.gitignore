@@ -1,0 +1,5 @@
+results/fci_vec_*.npy
+.venv/
+__pycache__/
+.pytest_cache/
+results/hardware/.analysis_tmp/

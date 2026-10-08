@@ -29,8 +29,11 @@ Hardware batches: `qcore.hwjob.run_cli(name, build, analyse)` turns a `build(arg
 into a CLI that transpiles with perfect-layout checks (refuses SWAPs unless asked), estimates QPU seconds, rehearses on
 `--backend fake:fez` (local noisy Aer), submits one job (`--submit [--no-wait]`), re-analyses finished jobs read-only
 (`--job ID`) and writes secret-free JSON records. Credentials only from `QISKIT_IBM_TOKEN`. Used by the
-`scripts/hardware_run_ibm.py` of experiments 16, 34, 36, 37 (38 predates it); `uv add 'qcore[ibm]'` or
-`uv run --with 'qiskit-ibm-runtime>=0.40'`.
+`scripts/hardware_run_ibm.py` of experiments 16, 34, 36, 37 (38 predates it) and 39–49; `uv add 'qcore[ibm]'` or
+`uv run --with 'qiskit-ibm-runtime>=0.40'`. Since 2026-10-08 it also takes dynamic circuits (qiskit circuits with several
+classical registers: `item.registers`, `item.joint`, `meta["final_register"]`), an EstimatorV2 path (`Item(observables=[...])`,
+`--resilience`, `--zne-factors`, `--pea`), `--fractional` (single-pulse RZZ/RX; fake targets patched, angles folded) and
+`meta["cost_factor"]` for the QPU-second estimate of long circuits.
 
 Noise, reset and mid-circuit measurement need the density backend:
 

@@ -1,0 +1,68 @@
+[exp49-clifford-mipt] backend fake_fez (156 q) (fake, local)
+[exp49-clifford-mipt] chain of 40 qubits (outlier level 1, 0.069 s): [75, 59, 55, 54, 53, 39, 33, 34, 35, 19, 15, 14, 13, 12, 11, 18, 31, 30, 29, 38, 49, 48, 47, 46, 45, 37, 25, 26, 27, 17, 7, 6, 5, 4, 3, 16, 23, 22, 21, 36]
+  n20_p0.00_T4_r0                          2q    38 (logical 38, depth    4) perfect qubits  20 dur 2 µs
+  n20_p0.00_T8_r0                          2q    76 (logical 76, depth    8) perfect qubits  20 dur 2 µs
+  n20_p0.00_T16_r0                         2q   152 (logical 152, depth   16) perfect qubits  20 dur 3 µs
+  n20_p0.10_T4_r0                          2q    38 (logical 38, depth    4) perfect qubits  20 dur 7 µs ×1.9
+  n20_p0.10_T8_r0                          2q    76 (logical 76, depth    8) perfect qubits  20 dur 13 µs ×3.1
+  n20_p0.10_T16_r0                         2q   152 (logical 152, depth   16) perfect qubits  20 dur 25 µs ×5.2
+  n20_p0.30_T4_r0                          2q    38 (logical 38, depth    4) perfect qubits  20 dur 8 µs ×2.2
+  n20_p0.30_T8_r0                          2q    76 (logical 76, depth    8) perfect qubits  20 dur 15 µs ×3.4
+  n20_p0.30_T16_r0                         2q   152 (logical 152, depth   16) perfect qubits  20 dur 29 µs ×5.8
+  n40_p0.00_T4_r0                          2q    78 (logical 78, depth    4) perfect qubits  40 dur 2 µs
+  n40_p0.00_T8_r0                          2q   156 (logical 156, depth    8) perfect qubits  40 dur 2 µs
+  n40_p0.00_T16_r0                         2q   312 (logical 312, depth   16) perfect qubits  40 dur 3 µs
+  n40_p0.10_T4_r0                          2q    78 (logical 78, depth    4) perfect qubits  40 dur 8 µs ×2.2
+  n40_p0.10_T8_r0                          2q   156 (logical 156, depth    8) perfect qubits  40 dur 15 µs ×3.4
+  n40_p0.10_T16_r0                         2q   312 (logical 312, depth   16) perfect qubits  40 dur 29 µs ×5.8
+  n40_p0.30_T4_r0                          2q    78 (logical 78, depth    4) perfect qubits  40 dur 8 µs ×2.2
+  n40_p0.30_T8_r0                          2q   156 (logical 156, depth    8) perfect qubits  40 dur 15 µs ×3.4
+  n40_p0.30_T16_r0                         2q   312 (logical 312, depth   16) perfect qubits  40 dur 29 µs ×5.8
+[exp49-clifford-mipt] sampler: 18 circuits × 4000 shots ≈ 71 QPU s; 40 distinct physical qubits; calibration {"n_qubits": 40, "readout_error_median": 0.00732421875, "readout_error_max": 0.032958984375, "t1_median_us": 156.61271044659273, "t2_median_us": 112.07547017859673, "qubits_missing_t1_t2": 0, "two_qub
+    stim rehearsal n20_p0.00_T4_r0          0.01 s  20 qubits, {'pulses_1q': 57, 'cz': 38, 'mid_layers': 0}
+    stim rehearsal n20_p0.00_T8_r0          0.01 s  20 qubits, {'pulses_1q': 115, 'cz': 76, 'mid_layers': 0}
+    stim rehearsal n20_p0.00_T16_r0         0.02 s  20 qubits, {'pulses_1q': 238, 'cz': 152, 'mid_layers': 0}
+    stim rehearsal n20_p0.10_T4_r0          0.01 s  20 qubits, {'pulses_1q': 63, 'cz': 38, 'mid_layers': 2}
+    stim rehearsal n20_p0.10_T8_r0          0.01 s  20 qubits, {'pulses_1q': 134, 'cz': 76, 'mid_layers': 6}
+    stim rehearsal n20_p0.10_T16_r0         0.03 s  20 qubits, {'pulses_1q': 270, 'cz': 152, 'mid_layers': 13}
+    stim rehearsal n20_p0.30_T4_r0          0.01 s  20 qubits, {'pulses_1q': 66, 'cz': 38, 'mid_layers': 3}
+    stim rehearsal n20_p0.30_T8_r0          0.01 s  20 qubits, {'pulses_1q': 137, 'cz': 76, 'mid_layers': 7}
+    stim rehearsal n20_p0.30_T16_r0         0.03 s  20 qubits, {'pulses_1q': 278, 'cz': 152, 'mid_layers': 15}
+    stim rehearsal n40_p0.00_T4_r0          0.01 s  40 qubits, {'pulses_1q': 112, 'cz': 78, 'mid_layers': 0}
+    stim rehearsal n40_p0.00_T8_r0          0.01 s  40 qubits, {'pulses_1q': 230, 'cz': 156, 'mid_layers': 0}
+    stim rehearsal n40_p0.00_T16_r0         0.03 s  40 qubits, {'pulses_1q': 486, 'cz': 312, 'mid_layers': 0}
+    stim rehearsal n40_p0.10_T4_r0          0.01 s  40 qubits, {'pulses_1q': 132, 'cz': 78, 'mid_layers': 3}
+    stim rehearsal n40_p0.10_T8_r0          0.03 s  40 qubits, {'pulses_1q': 272, 'cz': 156, 'mid_layers': 7}
+    stim rehearsal n40_p0.10_T16_r0         0.05 s  40 qubits, {'pulses_1q': 552, 'cz': 312, 'mid_layers': 15}
+    stim rehearsal n40_p0.30_T4_r0          0.01 s  40 qubits, {'pulses_1q': 132, 'cz': 78, 'mid_layers': 3}
+    stim rehearsal n40_p0.30_T8_r0          0.03 s  40 qubits, {'pulses_1q': 272, 'cz': 156, 'mid_layers': 7}
+    stim rehearsal n40_p0.30_T16_r0         0.05 s  40 qubits, {'pulses_1q': 552, 'cz': 312, 'mid_layers': 15}
+
+[exp49-clifford-mipt] deterministic final bits and mid-circuit inconsistencies (device or rehearsal vs calibration model)
+  circuit             det     acc  ±shot   model      z  mid inc   model  P(cons) χ²/dof unif (vs readout model)
+  n20_p0.00_T4_r0       0     –      –       –      –        –       –     0.9557   1.57 (0.82)
+  n20_p0.00_T8_r0       0     –      –       –      –        –       –     0.6843   1.99 (1.16)
+  n20_p0.00_T16_r0      0     –      –       –      –        –       –     1.0000   1.08 (0.71)
+  n20_p0.10_T4_r0       2  0.9852 0.0013  0.9830    1.7   0.0198  0.0204   0.8097   1.52 (1.23)
+  n20_p0.10_T8_r0       7  0.9119 0.0018  0.9113    0.3   0.0182  0.0187   0.3175   1.44 (0.84)
+  n20_p0.10_T16_r0      4  0.9734 0.0012  0.9745   -0.8   0.0189  0.0187   0.3922   1.80 (1.20)
+  n20_p0.30_T4_r0       7  0.9547 0.0013  0.9552   -0.4   0.0391  0.0389   0.5325   1.54 (0.82)
+  n20_p0.30_T8_r0      12  0.9296 0.0012  0.9286    0.8   0.0342  0.0343   0.2333   1.61 (1.00)
+  n20_p0.30_T16_r0     13  0.9465 0.0009  0.9459    0.6   0.0549  0.0551   0.1417   1.54 (0.89)
+  n40_p0.00_T4_r0       1  0.9838 0.0020  0.9840   -0.1      –       –     0.9407   1.16 (0.78)
+  n40_p0.00_T8_r0       0     –      –       –      –        –       –     0.6870   1.54 (1.10)
+  n40_p0.00_T16_r0      0     –      –       –      –        –       –     0.3720   1.54 (1.15)
+  n40_p0.10_T4_r0      10  0.9355 0.0012  0.9358   -0.2   0.0142  0.0130   0.3767   2.17 (1.11)
+  n40_p0.10_T8_r0      10  0.9723 0.0008  0.9721    0.3   0.0137  0.0130   0.3325   1.56 (1.06)
+  n40_p0.10_T16_r0     13  0.9083 0.0011  0.9066    1.6   0.1067  0.1063   0.0820   1.55 (0.97)
+  n40_p0.30_T4_r0      21  0.9503 0.0008  0.9505   -0.4   0.0506  0.0509   0.2700   1.52 (1.21)
+  n40_p0.30_T8_r0      18  0.9330 0.0009  0.9319    1.3   0.0819  0.0833   0.0620   1.80 (1.18)
+  n40_p0.30_T16_r0     18  0.9109 0.0010  0.9121   -1.1   0.1156  0.1165   0.0047   1.44 (0.92)
+  p = 0.00: deterministic-bit error vs age [0.0163] at ages [4]
+  p = 0.10: deterministic-bit error vs age [0.0202, 0.0615, 0.0433, 0.0672, 0.144, 0.219, 0.481, 0.4295] at ages [1, 2, 3, 4, 7, 8, 15, 16] → 0.0201 per layer (A = 0.999)
+  p = 0.30: deterministic-bit error vs age [0.0236, 0.0244, 0.0502, 0.1097, 0.0675, 0.2225, 0.4037, 0.2023, 0.2333, 0.4323, 0.3137] at ages [1, 2, 3, 4, 5, 6, 7, 8, 10, 14, 15] → 0.0230 per layer (A = 1.011)
+  DEM fit over 282 detectors / 13 circuits: λ_gate = 1.015 [0.953, 1.091], λ_idle = 0.987 [0.961, 1.008], λ_readout = 0.991 [0.972, 1.009]
+  implied per-qubit error: gate layer 5.24e-03, measurement layer (idle) 0.0284, readout 0.0106; meas/gate ratio 5.42 [4.9641391431153465, 5.82508058182199]
+[exp49-clifford-mipt] metrics {"per_circuit": [{"label": "n20_p0.00_T4_r0", "n": 20, "p": 0.0, "T": 4, "real": 0, "shots": 4000, "distinct_records": 3981, "M": 20, "n_mid": 0, "n_random_mid": 0, "n_det_mid": 0, "n_det_final": 0, "n_random_final_seq": 19, "det_final": null, "mid_inconsistent": null, "p_record_consistent": 0.95575, "p_record_consistent_uniform": 0.5, "p_final_in_support": 0.95575, "p_final_in_support_uniform": 0.5, "n_constraints_final": 1, "uniformity": {"positions": 19, "chi2": 29.736, "dof": 19, "p_value": 0.05525586893849408, "mean_p1": 0.49455263157894735, "mean_p1_se": 0.0018136906252750292, "mean_p1_mid": null, "mean_p1_final": 0.49455263157894735, "mean_p1_model": 0.4962350945723684, "chi2_vs_model": 15.495552248281264, "p_value_vs_model": 0.6906240972229845}, "model": null}, {"label": "n20_p0.00_T8_r0", "n": 20, "p": 0.0, "T": 8, "real": 0, "shots": 4000, "distinct_records": 3941, "M": 20, "n_mid": 0, "n_random_mid": 0, "n_det_mid": 0, "n_det_final": 0, "n_random_final_seq": 16, "det_final": null, "mid_inconsistent": null, "p_record_consistent": 0.68425, "p_record_consistent_uniform": 0.0625, "p_final_in_support": 0.68425, "p_final_in_support_uniform": 0.0625, "n_constraints_final": 4, "uniformity": {"positions": 16, "chi2": 31.856, "dof": 16, "p_value": 0.010440177479390939, "mean_p1": 0.49859375000000006, "mean_p1_se": 0.001976423537605237, "mean_p1_mid": null, "mean_p1_final": 0.49859375000000006, "mean_p1_model": 0.496429443359375, "chi2_vs_model": 18.505144607796137, "p_value_
+[exp49-clifford-mipt] written results/hardware/exp49-clifford-mipt_fake_fez_local.json
+uv run python scripts/hardware_run_ibm.py --backend fake:fez --submit  8.58s user 0.59s system 103% cpu 8.816 total

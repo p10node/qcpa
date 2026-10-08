@@ -1,0 +1,27 @@
+[project]
+name = "dynamic-entanglement"
+version = "0.1.0"
+description = "Long-range GHZ states in constant depth with mid-circuit measurement + feed-forward (dynamic circuits) vs the unitary CX ladder on a Heron path, with exact Stim stabilizer referees and a calibration-derived circuit-level noise model"
+requires-python = ">=3.12,<3.15"
+dependencies = [
+    "qcore[ibm,stim]",
+    "numpy>=2.0",
+    "networkx>=3.3",
+    "matplotlib>=3.9",
+]
+
+[tool.uv.sources]
+qcore = { path = "../../qcore", editable = true }
+
+[dependency-groups]
+dev = ["pytest>=8"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/dynamic_entanglement"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

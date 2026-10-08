@@ -1,0 +1,1284 @@
+{
+ "seed": 0,
+ "backend": "fake_fez",
+ "qcore_version": "0.1.0",
+ "timestamp": "2026-10-08T01:02:09.741799+00:00",
+ "config": {
+  "quick": true,
+  "systems": [
+   "10o_eq"
+  ],
+  "shots_per_arm": 20000,
+  "n_boot": 2,
+  "aer_trajectories_20q": 2,
+  "aer_trajectories_32q": 4,
+  "mps_chi_32q": 64,
+  "aer32_systems": [
+   "16o_eq"
+  ],
+  "shot_sweep": {
+   "shots": [
+    300,
+    3000
+   ],
+   "replicates": 2
+  },
+  "lucj_r2": false,
+  "backend_for_layout_and_noise": "fake_fez",
+  "basis": "6-31g",
+  "frozen_core": 2,
+  "geometry": "N2, R = 1.0977 A (experimental r_e) and 1.5 A",
+  "omp_threads": null
+ },
+ "metrics": {
+  "systems": {
+   "10o_eq": {
+    "key": "10o_eq",
+    "R": 1.0977,
+    "space": "10o",
+    "norb": 10,
+    "nelec": [
+     5,
+     5
+    ],
+    "n_qubits_data": 20,
+    "referees": {
+     "E_HF": -108.8677633759077,
+     "E_CCSD": -108.97498793120141,
+     "E_CCSD(T)": -108.97648272790323,
+     "E_CISD": -108.97052585788903,
+     "E_FCI": -108.9775270495778,
+     "ccsd_converged": true
+    },
+    "fci_info": {
+     "source": "pyscf direct_spin1 (63 504 determinants)"
+    },
+    "timings": {
+     "rhf_s": 0.03442666699993424,
+     "ccsd_s": 0.036744499986525625,
+     "ccsd_t_s": 0.003773083008127287,
+     "cisd_s": 0.011557499994523823,
+     "fci_s": 0.13648820799426176
+    },
+    "circuit_r1": {
+     "label": "N2_10o_eq_r1_ab0-4-8",
+     "pairs_ab": [
+      [
+       0,
+       0
+      ],
+      [
+       4,
+       4
+      ],
+      [
+       8,
+       8
+      ]
+     ],
+     "embedding": {
+      "alpha": [
+       107,
+       97,
+       87,
+       88,
+       89,
+       78,
+       69,
+       70,
+       71,
+       58
+      ],
+      "beta": [
+       109,
+       110,
+       111,
+       98,
+       91,
+       92,
+       93,
+       79,
+       73,
+       74
+      ],
+      "anc": {
+       "0": 108,
+       "4": 90,
+       "8": 72
+      },
+      "pairs_ab": [
+       [
+        0,
+        0
+       ],
+       [
+        4,
+        4
+       ],
+       [
+        8,
+        8
+       ]
+      ],
+      "score_neglog_success": 1.4753567303909285,
+      "est_success_cz_readout": 0.22869712927555494,
+      "n_mappings_scanned": 18,
+      "seconds": 0.011482166999485344,
+      "dropped_qubits": [
+       113
+      ],
+      "dropped_edges": [
+       [
+        27,
+        28
+       ],
+       [
+        31,
+        32
+       ],
+       [
+        32,
+        33
+       ],
+       [
+        68,
+        69
+       ],
+       [
+        80,
+        81
+       ],
+       [
+        106,
+        107
+       ],
+       [
+        139,
+        155
+       ],
+       [
+        153,
+        154
+       ]
+      ]
+     },
+     "n_qubits_used": 23,
+     "physical_qubits": [
+      58,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      78,
+      79,
+      87,
+      88,
+      89,
+      90,
+      91,
+      92,
+      93,
+      97,
+      98,
+      107,
+      108,
+      109,
+      110,
+      111
+     ],
+     "n_2q_logical": 146,
+     "n_2q_isa": 260,
+     "depth_2q": 40,
+     "swaps": 0,
+     "ops": {
+      "rz": 612,
+      "sx": 630,
+      "cz": 260,
+      "x": 45,
+      "barrier": 1,
+      "measure": 23
+     },
+     "duration_us": 6.576000000000007,
+     "F_gates_calibration": 0.2789360741232642,
+     "readout_error_median": 0.008056640625,
+     "readout_fidelity_product": 0.7745111938128857,
+     "ffsim_routed_comparison": {
+      "n_2q_isa": 268,
+      "depth_2q": 44,
+      "note": "ffsim.qiskit.generate_lucj_pass_manager, opt level 3, routed (SWAPs via bridge ancillas)"
+     },
+     "lucj": {
+      "energy": -108.88504567693353,
+      "error_mha": 92.48137264427214,
+      "p_hf": 0.9974421216747732,
+      "n_det_p_gt_1e-6": 43,
+      "n_det_p_gt_1e-4": 6
+     }
+    },
+    "arms": {
+     "lucj_ideal": {
+      "sector": {
+       "shots": 20000,
+       "right_sector_fraction": 1.0,
+       "right_sector_se": 7.071067811865475e-153,
+       "n_electrons_mean": 10.0,
+       "n_unique": 19,
+       "n_unique_right_sector": 19
+      },
+      "per_K": {
+       "30": {
+        "energy": -108.94427779392105,
+        "dim": 100,
+        "dim_a": 10,
+        "seconds": 0.08230650000041351,
+        "n_iterations": 2,
+        "trace": [
+         {
+          "energy": -108.94427779392105,
+          "dims": [
+           100
+          ]
+         },
+         {
+          "energy": -108.94427779392105,
+          "dims": [
+           100
+          ]
+         }
+        ],
+        "error_mha": 33.24925565675585
+       },
+       "60": {
+        "energy": -108.94427779392105,
+        "dim": 100,
+        "dim_a": 10,
+        "seconds": 0.07663208298617974,
+        "n_iterations": 2,
+        "trace": [
+         {
+          "energy": -108.94427779392105,
+          "dims": [
+           100
+          ]
+         },
+         {
+          "energy": -108.94427779392105,
+          "dims": [
+           100
+          ]
+         }
+        ],
+        "error_mha": 33.24925565675585
+       },
+       "120": {
+        "energy": -108.94427779392105,
+        "dim": 100,
+        "dim_a": 10,
+        "seconds": 0.07525804100441746,
+        "n_iterations": 2,
+        "trace": [
+         {
+          "energy": -108.94427779392105,
+          "dims": [
+           100
+          ]
+         },
+         {
+          "energy": -108.94427779392105,
+          "dims": [
+           100
+          ]
+         }
+        ],
+        "error_mha": 33.24925565675585
+       }
+      },
+      "bootstrap": {
+       "n_boot": 2,
+       "shots_per_subset": 10000,
+       "subset_fraction": 0.5,
+       "replace": false,
+       "n_failed": 0,
+       "seconds": 0.07489766698563471,
+       "dim_mean": 64.0,
+       "dims": [
+        64,
+        64
+       ],
+       "energies": [
+        -108.9442753622072,
+        -108.9442753622072
+       ],
+       "energy_mean": -108.9442753622072,
+       "energy_lo": -108.9442753622072,
+       "energy_hi": -108.9442753622072,
+       "energy_min": -108.9442753622072,
+       "energy_sd": 0.0,
+       "error_mha_mean": 33.25168737060835,
+       "error_mha_lo": 33.25168737060835,
+       "error_mha_hi": 33.25168737060835,
+       "chem_acc_fraction": 0.0,
+       "K": 60
+      },
+      "how": "exact |LUCJ|^2 samples (ffsim)",
+      "seconds": 0.35000508298981003
+     },
+     "device_model": {
+      "sector": {
+       "shots": 20000,
+       "right_sector_fraction": 0.2632,
+       "right_sector_se": 0.003113886317770769,
+       "n_electrons_mean": 10.0057,
+       "n_unique": 14438,
+       "n_unique_right_sector": 903
+      },
+      "per_K": {
+       "30": {
+        "energy": -108.95623317762286,
+        "dim": 900,
+        "dim_a": 30,
+        "seconds": 1.5340223340026569,
+        "n_iterations": 3,
+        "trace": [
+         {
+          "energy": -108.89832205316009,
+          "dims": [
+           900
+          ]
+         },
+         {
+          "energy": -108.95623317762286,
+          "dims": [
+           900
+          ]
+         },
+         {
+          "energy": -108.95623317762286,
+          "dims": [
+           900
+          ]
+         }
+        ],
+        "error_mha": 21.29387195493848
+       },
+       "60": {
+        "energy": -108.96515763743118,
+        "dim": 3600,
+        "dim_a": 60,
+        "seconds": 1.5905856250028592,
+        "n_iterations": 3,
+        "trace": [
+         {
+          "energy": -108.91099420240965,
+          "dims": [
+           3600
+          ]
+         },
+         {
+          "energy": -108.96515763743118,
+          "dims": [
+           3600
+          ]
+         },
+         {
+          "energy": -108.96515763743118,
+          "dims": [
+           3600
+          ]
+         }
+        ],
+        "error_mha": 12.369412146625791
+       },
+       "120": {
+        "energy": -108.96862377021652,
+        "dim": 14400,
+        "dim_a": 120,
+        "seconds": 2.4263380419870373,
+        "n_iterations": 4,
+        "trace": [
+         {
+          "energy": -108.95533965703322,
+          "dims": [
+           14400
+          ]
+         },
+         {
+          "energy": -108.96856150372477,
+          "dims": [
+           14400
+          ]
+         },
+         {
+          "energy": -108.96862377021652,
+          "dims": [
+           14400
+          ]
+         },
+         {
+          "energy": -108.96862377021652,
+          "dims": [
+           14400
+          ]
+         }
+        ],
+        "error_mha": 8.903279361277328
+       }
+      },
+      "bootstrap": {
+       "n_boot": 2,
+       "shots_per_subset": 10000,
+       "subset_fraction": 0.5,
+       "replace": false,
+       "n_failed": 0,
+       "seconds": 1.7522651239996776,
+       "dim_mean": 3600.0,
+       "dims": [
+        3600,
+        3600
+       ],
+       "energies": [
+        -108.9654333994091,
+        -108.97309193758973
+       ],
+       "energy_mean": -108.96926266849941,
+       "energy_lo": -108.97290047413522,
+       "energy_hi": -108.9656248628636,
+       "energy_min": -108.97309193758973,
+       "energy_sd": 0.005415404281503328,
+       "error_mha_mean": 8.26438107839067,
+       "error_mha_lo": 4.626575442588887,
+       "error_mha_hi": 11.902186714192453,
+       "chem_acc_fraction": 0.0,
+       "K": 60
+      },
+      "how": "global depolarising F = 0.2789 (calibration of the ISA circuit) + readout flips",
+      "seconds": 7.31559237500187
+     },
+     "fake_fez_aer": {
+      "sector": {
+       "shots": 20000,
+       "right_sector_fraction": 0.2412,
+       "right_sector_se": 0.003025083139353363,
+       "n_electrons_mean": 10.26815,
+       "n_unique": 1003,
+       "n_unique_right_sector": 113
+      },
+      "per_K": {
+       "30": {
+        "energy": -108.94791140335322,
+        "dim": 900,
+        "dim_a": 30,
+        "seconds": 0.1692434169817716,
+        "n_iterations": 3,
+        "trace": [
+         {
+          "energy": -108.94477841011988,
+          "dims": [
+           900
+          ]
+         },
+         {
+          "energy": -108.94791140335322,
+          "dims": [
+           900
+          ]
+         },
+         {
+          "energy": -108.94791140335322,
+          "dims": [
+           900
+          ]
+         }
+        ],
+        "error_mha": 29.61564622458468
+       },
+       "60": {
+        "energy": -108.96421655924537,
+        "dim": 3600,
+        "dim_a": 60,
+        "seconds": 0.28275120799662545,
+        "n_iterations": 4,
+        "trace": [
+         {
+          "energy": -108.96273761838232,
+          "dims": [
+           3600
+          ]
+         },
+         {
+          "energy": -108.96362575989768,
+          "dims": [
+           3600
+          ]
+         },
+         {
+          "energy": -108.96421655924537,
+          "dims": [
+           3600
+          ]
+         },
+         {
+          "energy": -108.96421655924537,
+          "dims": [
+           3600
+          ]
+         }
+        ],
+        "error_mha": 13.310490332429481
+       },
+       "120": {
+        "energy": -108.97351946909679,
+        "dim": 11449,
+        "dim_a": 107,
+        "seconds": 0.420785333000822,
+        "n_iterations": 5,
+        "trace": [
+         {
+          "energy": -108.96277404031183,
+          "dims": [
+           3844
+          ]
+         },
+         {
+          "energy": -108.97253823444245,
+          "dims": [
+           9025
+          ]
+         },
+         {
+          "energy": -108.97346526363873,
+          "dims": [
+           10609
+          ]
+         },
+         {
+          "energy": -108.97346793183598,
+          "dims": [
+           11025
+          ]
+         },
+         {
+          "energy": -108.97351946909679,
+          "dims": [
+           11449
+          ]
+         }
+        ],
+        "error_mha": 4.007580481015793
+       }
+      },
+      "ancilla_flag_rate": 0.01435,
+      "ancilla_flag_se": 0.0008409541455989143,
+      "sector_given_anc_clean": {
+       "shots": 19713,
+       "right_sector_fraction": 0.2415157510272409,
+       "right_sector_se": 0.003048383849583929,
+       "n_electrons_mean": 10.26637244457972,
+       "n_unique": 992,
+       "n_unique_right_sector": 113
+      },
+      "bootstrap": {
+       "n_boot": 2,
+       "shots_per_subset": 10000,
+       "subset_fraction": 0.5,
+       "replace": false,
+       "n_failed": 0,
+       "seconds": 0.3590355000051204,
+       "dim_mean": 3600.0,
+       "dims": [
+        3600,
+        3600
+       ],
+       "energies": [
+        -108.96387875857718,
+        -108.96272804695431
+       ],
+       "energy_mean": -108.96330340276575,
+       "energy_lo": -108.96384999078661,
+       "energy_hi": -108.96275681474488,
+       "energy_min": -108.96387875857718,
+       "energy_sd": 0.0008136759917215179,
+       "error_mha_mean": 14.22364681205579,
+       "error_mha_lo": 13.677058791192565,
+       "error_mha_hi": 14.770234832919016,
+       "chem_acc_fraction": 0.0,
+       "K": 60
+      },
+      "how": "Aer statevector noise trajectories (2 x 10000 samples, fake backend noise model + readout)",
+      "seconds": 1.2574159159848932,
+      "sampling_seconds": 8.823489166999934,
+      "trajectory_sector": {
+       "per_trajectory": [
+        0.4161,
+        0.0663
+       ],
+       "mean": 0.24120000000000003,
+       "se_between_trajectories": 0.1749
+      }
+     },
+     "cisd": {
+      "sector": {
+       "shots": 20000,
+       "right_sector_fraction": 1.0,
+       "right_sector_se": 7.071067811865475e-153,
+       "n_electrons_mean": 10.0,
+       "n_unique": 92,
+       "n_unique_right_sector": 92
+      },
+      "per_K": {
+       "30": {
+        "energy": -108.96952957933118,
+        "dim": 900,
+        "dim_a": 30,
+        "seconds": 0.08627354199416004,
+        "n_iterations": 2,
+        "trace": [
+         {
+          "energy": -108.96952957933118,
+          "dims": [
+           900
+          ]
+         },
+         {
+          "energy": -108.96952957933118,
+          "dims": [
+           900
+          ]
+         }
+        ],
+        "error_mha": 7.997470246621674
+       },
+       "60": {
+        "energy": -108.97425891521108,
+        "dim": 1521,
+        "dim_a": 39,
+        "seconds": 0.09477708302438259,
+        "n_iterations": 2,
+        "trace": [
+         {
+          "energy": -108.97425891521108,
+          "dims": [
+           1521
+          ]
+         },
+         {
+          "energy": -108.97425891521108,
+          "dims": [
+           1521
+          ]
+         }
+        ],
+        "error_mha": 3.2681343667206875
+       },
+       "120": {
+        "energy": -108.97425891521108,
+        "dim": 1521,
+        "dim_a": 39,
+        "seconds": 0.095328374998644,
+        "n_iterations": 2,
+        "trace": [
+         {
+          "energy": -108.97425891521108,
+          "dims": [
+           1521
+          ]
+         },
+         {
+          "energy": -108.97425891521108,
+          "dims": [
+           1521
+          ]
+         }
+        ],
+        "error_mha": 3.2681343667206875
+       }
+      },
+      "bootstrap": {
+       "n_boot": 2,
+       "shots_per_subset": 10000,
+       "subset_fraction": 0.5,
+       "replace": false,
+       "n_failed": 0,
+       "seconds": 0.11954066701582633,
+       "dim_mean": 1124.5,
+       "dims": [
+        1225,
+        1024
+       ],
+       "energies": [
+        -108.9727452859482,
+        -108.97232316334227
+       ],
+       "energy_mean": -108.97253422464524,
+       "energy_lo": -108.97273473288305,
+       "energy_hi": -108.97233371640742,
+       "energy_min": -108.9727452859482,
+       "energy_sd": 0.00029848575715230345,
+       "error_mha_mean": 4.992824932564588,
+       "error_mha_lo": 4.792316694743093,
+       "error_mha_hi": 5.193333170386083,
+       "chem_acc_fraction": 0.0,
+       "K": 60
+      },
+      "how": "|c_I|^2 of the CISD wavefunction (pyscf)",
+      "seconds": 0.4161287500173785
+     },
+     "uniform": {
+      "sector": {
+       "shots": 20000,
+       "right_sector_fraction": 0.06095,
+       "right_sector_se": 0.0016916722126345872,
+       "n_electrons_mean": 9.98965,
+       "n_unique": 19824,
+       "n_unique_right_sector": 1206
+      },
+      "per_K": {
+       "30": {
+        "energy": -108.95513437353299,
+        "dim": 900,
+        "dim_a": 30,
+        "seconds": 2.045420959009789,
+        "n_iterations": 3,
+        "trace": [
+         {
+          "energy": -108.89403170741159,
+          "dims": [
+           900
+          ]
+         },
+         {
+          "energy": -108.95513437353299,
+          "dims": [
+           900
+          ]
+         },
+         {
+          "energy": -108.95513437353299,
+          "dims": [
+           900
+          ]
+         }
+        ],
+        "error_mha": 22.39267604481654
+       },
+       "60": {
+        "energy": -108.96972258739677,
+        "dim": 3600,
+        "dim_a": 60,
+        "seconds": 3.174088916013716,
+        "n_iterations": 4,
+        "trace": [
+         {
+          "energy": -108.89833098193921,
+          "dims": [
+           3600
+          ]
+         },
+         {
+          "energy": -108.96308315553551,
+          "dims": [
+           3600
+          ]
+         },
+         {
+          "energy": -108.96972258739677,
+          "dims": [
+           3600
+          ]
+         },
+         {
+          "energy": -108.96972258739677,
+          "dims": [
+           3600
+          ]
+         }
+        ],
+        "error_mha": 7.804462181027816
+       },
+       "120": {
+        "energy": -108.97543743267244,
+        "dim": 14400,
+        "dim_a": 120,
+        "seconds": 3.3200952079787385,
+        "n_iterations": 4,
+        "trace": [
+         {
+          "energy": -108.91925373622026,
+          "dims": [
+           14400
+          ]
+         },
+         {
+          "energy": -108.97466620464036,
+          "dims": [
+           14400
+          ]
+         },
+         {
+          "energy": -108.97543743267244,
+          "dims": [
+           14400
+          ]
+         },
+         {
+          "energy": -108.97543743267244,
+          "dims": [
+           14400
+          ]
+         }
+        ],
+        "error_mha": 2.0896169053656877
+       }
+      },
+      "bootstrap": {
+       "n_boot": 2,
+       "shots_per_subset": 10000,
+       "subset_fraction": 0.5,
+       "replace": false,
+       "n_failed": 0,
+       "seconds": 2.7368523339973763,
+       "dim_mean": 3600.0,
+       "dims": [
+        3600,
+        3600
+       ],
+       "energies": [
+        -108.9616776095018,
+        -108.96290135685138
+       ],
+       "energy_mean": -108.96228948317659,
+       "energy_lo": -108.96287076316764,
+       "energy_hi": -108.96170820318555,
+       "energy_min": -108.96290135685138,
+       "energy_sd": 0.0008653200493401553,
+       "error_mha_mean": 15.237566401211211,
+       "error_mha_lo": 14.656286410165364,
+       "error_mha_hi": 15.818846392257058,
+       "chem_acc_fraction": 0.0,
+       "K": 60
+      },
+      "how": "uniform random 2N-bit strings",
+      "seconds": 11.287613541993778
+     },
+     "fci_oracle": {
+      "sector": {
+       "shots": 20000,
+       "right_sector_fraction": 1.0,
+       "right_sector_se": 7.071067811865475e-153,
+       "n_electrons_mean": 10.0,
+       "n_unique": 111,
+       "n_unique_right_sector": 111
+      },
+      "per_K": {
+       "30": {
+        "energy": -108.97156722164317,
+        "dim": 900,
+        "dim_a": 30,
+        "seconds": 0.08958408300532028,
+        "n_iterations": 2,
+        "trace": [
+         {
+          "energy": -108.97156722164317,
+          "dims": [
+           900
+          ]
+         },
+         {
+          "energy": -108.97156722164317,
+          "dims": [
+           900
+          ]
+         }
+        ],
+        "error_mha": 5.9598279346317895
+       },
+       "60": {
+        "energy": -108.97596581734464,
+        "dim": 3249,
+        "dim_a": 57,
+        "seconds": 0.10917800001334399,
+        "n_iterations": 2,
+        "trace": [
+         {
+          "energy": -108.97596581734464,
+          "dims": [
+           3249
+          ]
+         },
+         {
+          "energy": -108.97596581734464,
+          "dims": [
+           3249
+          ]
+         }
+        ],
+        "error_mha": 1.5612322331577388
+       },
+       "120": {
+        "energy": -108.97596581734464,
+        "dim": 3249,
+        "dim_a": 57,
+        "seconds": 0.10741108297952451,
+        "n_iterations": 2,
+        "trace": [
+         {
+          "energy": -108.97596581734464,
+          "dims": [
+           3249
+          ]
+         },
+         {
+          "energy": -108.97596581734464,
+          "dims": [
+           3249
+          ]
+         }
+        ],
+        "error_mha": 1.5612322331577388
+       }
+      },
+      "bootstrap": {
+       "n_boot": 2,
+       "shots_per_subset": 10000,
+       "subset_fraction": 0.5,
+       "replace": false,
+       "n_failed": 0,
+       "seconds": 0.1265411670319736,
+       "dim_mean": 1982.5,
+       "dims": [
+        2116,
+        1849
+       ],
+       "energies": [
+        -108.97435514420667,
+        -108.97457858111305
+       ],
+       "energy_mean": -108.97446686265985,
+       "energy_lo": -108.97457299519039,
+       "energy_hi": -108.97436073012933,
+       "energy_min": -108.97457858111305,
+       "energy_sd": 0.00015799375166961768,
+       "error_mha_mean": 3.060186917942076,
+       "error_mha_lo": 2.9540543874109204,
+       "error_mha_hi": 3.1663194484732315,
+       "chem_acc_fraction": 0.0,
+       "K": 60
+      },
+      "how": "|c_I|^2 of the exact ground state",
+      "seconds": 0.4539962089911569
+     }
+    },
+    "shot_sweep": {
+     "device_model": {
+      "K": 60,
+      "300": {
+       "error_mha": [
+        14.325414928109126,
+        12.223853628768211
+       ],
+       "dims": [
+        3600,
+        3600
+       ],
+       "n_failed": 0,
+       "error_mha_mean": 13.274634278438668,
+       "error_mha_min": 12.223853628768211,
+       "error_mha_max": 14.325414928109126
+      },
+      "3000": {
+       "error_mha": [
+        12.357357237206656,
+        12.45311449289943
+       ],
+       "dims": [
+        3600,
+        3600
+       ],
+       "n_failed": 0,
+       "error_mha_mean": 12.405235865053044,
+       "error_mha_min": 12.357357237206656,
+       "error_mha_max": 12.45311449289943
+      }
+     },
+     "fake_fez_aer": {
+      "K": 60,
+      "300": {
+       "error_mha": [
+        21.71517328369532,
+        26.963302881384266
+       ],
+       "dims": [
+        1936,
+        1521
+       ],
+       "n_failed": 0,
+       "error_mha_mean": 24.339238082539794,
+       "error_mha_min": 21.71517328369532,
+       "error_mha_max": 26.963302881384266
+      },
+      "3000": {
+       "error_mha": [
+        9.04927343687234,
+        19.318367784805446
+       ],
+       "dims": [
+        3600,
+        3600
+       ],
+       "n_failed": 0,
+       "error_mha_mean": 14.183820610838893,
+       "error_mha_min": 9.04927343687234,
+       "error_mha_max": 19.318367784805446
+      }
+     },
+     "cisd": {
+      "K": 60,
+      "300": {
+       "error_mha": [
+        42.67781894473899,
+        36.28714500551666
+       ],
+       "dims": [
+        25,
+        25
+       ],
+       "n_failed": 0,
+       "error_mha_mean": 39.482481975127826,
+       "error_mha_min": 36.28714500551666,
+       "error_mha_max": 42.67781894473899
+      },
+      "3000": {
+       "error_mha": [
+        8.227161871261046,
+        9.701971917579044
+       ],
+       "dims": [
+        784,
+        676
+       ],
+       "n_failed": 0,
+       "error_mha_mean": 8.964566894420045,
+       "error_mha_min": 8.227161871261046,
+       "error_mha_max": 9.701971917579044
+      }
+     },
+     "uniform": {
+      "K": 60,
+      "300": {
+       "error_mha": [
+        16.310184436392205,
+        47.12913364664928
+       ],
+       "dims": [
+        3600,
+        3600
+       ],
+       "n_failed": 0,
+       "error_mha_mean": 31.719659041520742,
+       "error_mha_min": 16.310184436392205,
+       "error_mha_max": 47.12913364664928
+      },
+      "3000": {
+       "error_mha": [
+        11.446082402372326,
+        10.95134852359081
+       ],
+       "dims": [
+        3600,
+        3600
+       ],
+       "n_failed": 0,
+       "error_mha_mean": 11.198715462981568,
+       "error_mha_min": 10.95134852359081,
+       "error_mha_max": 11.446082402372326
+      }
+     },
+     "fci_oracle": {
+      "K": 60,
+      "300": {
+       "error_mha": [
+        28.802676335217825,
+        22.157622801941557
+       ],
+       "dims": [
+        81,
+        121
+       ],
+       "n_failed": 0,
+       "error_mha_mean": 25.48014956857969,
+       "error_mha_min": 22.157622801941557,
+       "error_mha_max": 28.802676335217825
+      },
+      "3000": {
+       "error_mha": [
+        5.826212888308646,
+        7.94100232923256
+       ],
+       "dims": [
+        1089,
+        900
+       ],
+       "n_failed": 0,
+       "error_mha_mean": 6.883607608770603,
+       "error_mha_min": 5.826212888308646,
+       "error_mha_max": 7.94100232923256
+      }
+     }
+    },
+    "aufbau": {
+     "30": {
+      "energy": -108.96445667513217,
+      "dim": 900,
+      "error_mha": 13.070374445632638
+     },
+     "60": {
+      "energy": -108.97083074444924,
+      "dim": 3600,
+      "error_mha": 6.696305128556901
+     },
+     "120": {
+      "energy": -108.97635983791224,
+      "dim": 14400,
+      "error_mha": 1.1672116655603304
+     }
+    },
+    "selected_ci": [
+     {
+      "cutoff": 0.03,
+      "energy": -108.9546804189136,
+      "dim": 81,
+      "n_strings": [
+       9,
+       9
+      ],
+      "seconds": 0.005905291996896267,
+      "error_mha": 22.84663066420478
+     },
+     {
+      "cutoff": 0.01,
+      "energy": -108.97078618186987,
+      "dim": 841,
+      "n_strings": [
+       29,
+       29
+      ],
+      "seconds": 0.009517625003354624,
+      "error_mha": 6.740867707932807
+     },
+     {
+      "cutoff": 0.003,
+      "energy": -108.97540564467182,
+      "dim": 2401,
+      "n_strings": [
+       49,
+       49
+      ],
+      "seconds": 0.021618458995362744,
+      "error_mha": 2.121404905977897
+     }
+    ],
+    "seconds": 36.45207308398676
+   }
+  },
+  "headline": {
+   "10o_eq": {
+    "E_FCI": -108.9775270495778,
+    "E_HF_err_mha": 109.76367367010198,
+    "E_CCSD_err_mha": 2.5391183763900926,
+    "E_CCSD(T)_err_mha": 1.0443216745699146,
+    "E_CISD_err_mha": 7.001191688772224,
+    "LUCJ_r1_err_mha": 92.48137264427214,
+    "sqd_lucj_ideal": {
+     "K": 60,
+     "err_mha_mean": 33.25168737060835,
+     "lo": 33.25168737060835,
+     "hi": 33.25168737060835,
+     "dim_mean": 64.0,
+     "right_sector": 1.0
+    },
+    "sqd_device_model": {
+     "K": 60,
+     "err_mha_mean": 8.26438107839067,
+     "lo": 4.626575442588887,
+     "hi": 11.902186714192453,
+     "dim_mean": 3600.0,
+     "right_sector": 0.2632
+    },
+    "sqd_fake_fez_aer": {
+     "K": 60,
+     "err_mha_mean": 14.22364681205579,
+     "lo": 13.677058791192565,
+     "hi": 14.770234832919016,
+     "dim_mean": 3600.0,
+     "right_sector": 0.2412
+    },
+    "sqd_cisd": {
+     "K": 60,
+     "err_mha_mean": 4.992824932564588,
+     "lo": 4.792316694743093,
+     "hi": 5.193333170386083,
+     "dim_mean": 1124.5,
+     "right_sector": 1.0
+    },
+    "sqd_uniform": {
+     "K": 60,
+     "err_mha_mean": 15.237566401211211,
+     "lo": 14.656286410165364,
+     "hi": 15.818846392257058,
+     "dim_mean": 3600.0,
+     "right_sector": 0.06095
+    },
+    "sqd_fci_oracle": {
+     "K": 60,
+     "err_mha_mean": 3.060186917942076,
+     "lo": 2.9540543874109204,
+     "hi": 3.1663194484732315,
+     "dim_mean": 1982.5,
+     "right_sector": 1.0
+    },
+    "aufbau_err_mha_at_Kmax": 1.1672116655603304,
+    "selected_ci": [
+     [
+      81,
+      22.84663066420478
+     ],
+     [
+      841,
+      6.740867707932807
+     ],
+     [
+      2401,
+      2.121404905977897
+     ]
+    ]
+   }
+  },
+  "chem_acc_mha": 1.5936,
+  "sqd_settings": {
+   "10o": {
+    "samples_per_batch": 1000,
+    "max_iterations": 5,
+    "K_grid": [
+     30,
+     60,
+     120
+    ],
+    "K_headline": 60
+   },
+   "16o": {
+    "samples_per_batch": 2000,
+    "max_iterations": 5,
+    "K_grid": [
+     100,
+     200,
+     400
+    ],
+    "K_headline": 400
+   }
+  }
+ },
+ "wall_s": 37.59638358297525,
+ "machine": "macOS-27.0.1-arm64-arm-64bit-Mach-O"
+}

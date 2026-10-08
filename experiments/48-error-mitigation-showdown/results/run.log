@@ -1,0 +1,45 @@
+[exp48] quick=False sizes=[12, 21, 50, 100] steps=[5, 10] thetas=[0.8, 1.5707963267948966] arms=['raw', 'trex', 'zne', 'pea', 'fold'] device=fake:fez
+[A] device fake_fez: kept 151 of 156 qubits; dropped couplers [[27, 28], [31, 32], [32, 33], [63, 64], [68, 69], [71, 72], [72, 73], [80, 81], [106, 107], [139, 155], [153, 154]], qubits [], outside component [32, 72, 80, 154, 155]
+[A] heavyhex12: n=12, 12 couplers, colours [6, 6, 0], bulk 0 (phys 132), bandwidth 2, path10 [7, 5, 3, 1, 0, 2, 4, 6, 8, 10]; stabilizers k=5: none, k=10: w6 = +1
+[B] heavyhex12 θ=0.80: referees in 3.2 s: k=5: zb +0.4848 (exact), m +0.4848 (exact), w10 +0.1903 (exact); k=10: zb +0.3433 (exact), m +0.3433 (exact), w10 +0.4576 (exact), stab +0.3671 (exact)
+[C] heavyhex12 θ=0.80: model in 105.4 s (noise {'cz_median': 0.003777319076551433, 'cz_max': 0.005607477683633899, 'sx_median': 0.00022329807742852494, 'readout_median': 0.013671875, 'readout_max': 0.10595703125})
+[B] heavyhex12 θ=1.57: referees in 0.0 s: k=5: zb +0.0000 (clifford), m +0.0000 (clifford), w10 +0.0000 (clifford); k=10: zb +0.0000 (clifford), m +0.0000 (clifford), w10 +0.0000 (clifford), stab +1.0000 (clifford)
+[C] heavyhex12 θ=1.57: model in 0.1 s (noise {'cz_median': 0.003777319076551433, 'cz_max': 0.005607477683633899, 'sx_median': 0.00022329807742852494, 'readout_median': 0.013671875, 'readout_max': 0.10595703125})
+[A] heavyhex21: n=21, 22 couplers, colours [10, 10, 2], bulk 7 (phys 111), bandwidth 3, path10 [0, 1, 3, 5, 7, 9, 12, 14, 16, 18]; stabilizers k=5: w4 = +1, k=10: w2 = -1
+[B] heavyhex21 θ=0.80: referees in 7.1 s: k=5: zb +0.4686 (exact), m +0.4591 (exact), w10 +0.1104 (exact), stab +0.1891 (exact); k=10: zb +0.3899 (exact), m +0.3177 (exact), w10 +0.0877 (exact), stab +0.4676 (exact)
+[C] heavyhex21 θ=0.80: model in 91.5 s (noise {'cz_median': 0.003503990269532742, 'cz_max': 0.006132283609759981, 'sx_median': 0.000222690092414439, 'readout_median': 0.008544921875, 'readout_max': 0.10595703125})
+[B] heavyhex21 θ=1.57: referees in 1.0 s: k=5: zb +0.0000 (clifford), m +0.0000 (clifford), w10 +0.0000 (clifford), stab +1.0000 (clifford); k=10: zb +0.0000 (clifford), m +0.0000 (clifford), w10 +0.0000 (clifford), stab -1.0000 (clifford)
+[C] heavyhex21 θ=1.57: model in 0.2 s (noise {'cz_median': 0.003503990269532742, 'cz_max': 0.006132283609759981, 'sx_median': 0.000222690092414439, 'readout_median': 0.008544921875, 'readout_max': 0.10595703125})
+[A] ball50: n=50, 53 couplers, colours [21, 19, 13], bulk 18 (phys 111), bandwidth 6, path10 [3, 6, 10, 13, 18, 22, 27, 21, 17, 12]; stabilizers k=5: w6 = +1, k=10: w6 = +1
+    MPS χ=64: ok, F_est {'5': 0.7018452966687228, '10': 0.23067608969130948}, 12 s
+    MPS χ=128: ok, F_est {'5': 0.8562531120120029, '10': 0.3682117983665078}, 58 s
+[B] ball50 θ=0.80: referees in 113.8 s: k=5: zb +0.4982 (lightcone), m +0.4676 (lightcone), w10 +0.0404 (lightcone-mps), stab +0.1456 (lightcone); k=10: zb +0.4526 (spd/mps), m +0.4305 (spd/mps), w10 -0.0343 (spd/mps), stab +0.0865 (spd/mps)
+[C] ball50 θ=0.80: model in 92.5 s (noise {'cz_median': 0.003900182702777699, 'cz_max': 0.017612111923856866, 'sx_median': 0.0002305249836379745, 'readout_median': 0.00927734375, 'readout_max': 0.10595703125})
+[B] ball50 θ=1.57: referees in 0.0 s: k=5: zb +0.0000 (clifford), m +0.0000 (clifford), w10 +0.0000 (clifford), stab +1.0000 (clifford); k=10: zb +0.0000 (clifford), m +0.0000 (clifford), w10 +0.0000 (clifford), stab +1.0000 (clifford)
+[C] ball50 θ=1.57: model in 0.5 s (noise {'cz_median': 0.003900182702777699, 'cz_max': 0.017612111923856866, 'sx_median': 0.0002305249836379745, 'readout_median': 0.00927734375, 'readout_max': 0.10595703125})
+[A] ball100: n=100, 107 couplers, colours [41, 39, 27], bulk 48 (phys 111), bandwidth 7, path10 [25, 29, 36, 41, 48, 42, 37, 31, 26, 21]; stabilizers k=5: none, k=10: w6 = +1
+    MPS χ=64: ok, F_est {'5': 0.36692714925377706, '10': 0.03428749865865834}, 30 s
+    MPS χ=128: ok, F_est {'5': 0.5834337041917038, '10': 0.09002203077939099}, 143 s
+[B] ball100 θ=0.80: referees in 240.9 s: k=5: zb +0.4982 (lightcone), m +0.4667 (lightcone), w10 +0.0431 (lightcone-mps); k=10: zb +0.4503 (spd/mps), m +0.5358 (spd/mps), w10 -0.0348 (spd/mps), stab +0.1291 (spd/mps)
+[C] ball100 θ=0.80: model in 143.2 s (noise {'cz_median': 0.0038481508314059387, 'cz_max': 0.01916576266430392, 'sx_median': 0.00022329807742852494, 'readout_median': 0.0074462890625, 'readout_max': 0.10595703125})
+[B] ball100 θ=1.57: referees in 0.0 s: k=5: zb +0.0000 (clifford), m +0.0000 (clifford), w10 +0.0000 (clifford); k=10: zb +0.0000 (clifford), m +0.0000 (clifford), w10 +0.0000 (clifford), stab +1.0000 (clifford)
+[C] ball100 θ=1.57: model in 0.8 s (noise {'cz_median': 0.0038481508314059387, 'cz_max': 0.01916576266430392, 'sx_median': 0.00022329807742852494, 'readout_median': 0.0074462890625, 'readout_max': 0.10595703125})
+[D] n=21 k=5: wins {'fold': 1, 'zne': 2}; none reaches 0.02 at []; uncertified []; model unreliable ['θ=0.80 stab (model +0.149 vs referee +0.189)', 'θ=0.80 w10 (model +0.015 vs referee +0.110)']
+[D] n=21 k=10: wins {'zne': 2}; none reaches 0.02 at ['θ=1.57 stab']; uncertified []; model unreliable ['θ=0.80 m (model +0.282 vs referee +0.318)', 'θ=0.80 w10 (model +0.000 vs referee +0.088)']
+[D] n=50 k=5: wins {'fold': 1, 'zne': 1}; none reaches 0.02 at ['θ=1.57 stab']; uncertified ['θ=0.80 w10 (lightcone-mps)']; model unreliable ['θ=0.80 stab (model +0.102 vs referee +0.146)']
+[D] n=50 k=10: wins {}; none reaches 0.02 at ['θ=1.57 stab']; uncertified ['θ=0.80 m (spd/mps)', 'θ=0.80 stab (spd/mps)', 'θ=0.80 w10 (spd/mps)', 'θ=0.80 zb (spd/mps)']; model unreliable []
+[D] n=100 k=5: wins {'fold': 1, 'zne': 1}; none reaches 0.02 at []; uncertified ['θ=0.80 w10 (lightcone-mps)']; model unreliable []
+[D] n=100 k=10: wins {}; none reaches 0.02 at ['θ=1.57 stab']; uncertified ['θ=0.80 m (spd/mps)', 'θ=0.80 stab (spd/mps)', 'θ=0.80 w10 (spd/mps)', 'θ=0.80 zb (spd/mps)']; model unreliable []
+[D] QPU budget: {"raw": 16.799999999999997, "trex": 16.799999999999997, "zne": 50.39999999999999, "pea": 50.39999999999999, "fold": 42.0, "four_estimator_jobs_without_pea": 83.99999999999999}; PEA learning (9 layers) ≈ 1,990,656 shots ≈ 697 s by the rule (unvalidated)
+[E] fold arm (Sampler, not run): {'heavyhex21': {'circuits': 10, 'rzz_scale3_kmax': 660, 'qpu_s': 14.0}, 'ball50': {'circuits': 10, 'rzz_scale3_kmax': 1590, 'qpu_s': 14.0}, 'ball100': {'circuits': 10, 'rzz_scale3_kmax': 3210, 'qpu_s': 14.0}}
+  rehearsal raw: 14 points vs model (raw): median |z| = 1.07, max |z| = 2.54
+  rehearsal trex: 6 points vs model (raw): median |z| = 0.60, max |z| = 2.52
+  rehearsal zne: 6 points vs model (raw): median |z| = 0.60, max |z| = 2.52
+  rehearsal pea: 6 points vs model (raw): median |z| = 0.60, max |z| = 2.52
+  rehearsal fold: 14 points vs model (fold): median |z| = 0.34, max |z| = 3.30
+[G] model bias vs SPD truncation at 21 q (main vs coarse δ): k5_zb (δ 0.0001 vs 0.001): 0.0057, k5_m (δ 0.0001 vs 0.001): 0.0013, k5_stab (δ 0.001 vs 0.001): 0.0000, k10_zb (δ 0.0001 vs 0.001): 0.0094, k10_m (δ 0.001 vs 0.001): 0.0000, k10_stab (δ 0.0001 vs 0.001): 0.0011
+[B] experiment 38 cross-check (21 q exact ⟨Z_b⟩, M): max |Δ| = 1.1102230246251565e-16
+[B'] exp38 hardware ibm_fez (db1408jid5ic73eqjq2g): k=5 zb bias -0.049±0.014 (model -0.055); k=5 m bias -0.075±0.005 (model -0.062); k=5 w10 bias -0.011±0.016 (model -0.009); k=5 stab bias -0.066±0.016 (model -0.052); k=10 zb bias -0.100±0.015 (model -0.088); k=10 m bias -0.104±0.006 (model -0.089); k=10 w10 bias -0.059±0.016 (model +0.000); k=10 stab bias -0.131±0.015 (model -0.076)
+[B'] exp38 hardware ibm_fez+XY4 (db1a6o3id5ic73eqs89g): k=5 zb bias -0.083±0.015 (model -0.055); k=5 m bias -0.150±0.006 (model -0.062); k=5 w10 bias -0.055±0.016 (model -0.009); k=5 stab bias -0.134±0.016 (model -0.052); k=10 zb bias -0.133±0.015 (model -0.088); k=10 m bias -0.167±0.006 (model -0.089); k=10 w10 bias -0.065±0.016 (model +0.000); k=10 stab bias -0.147±0.015 (model -0.076)
+[B'] exp38 hardware ibm_marrakesh (db1ag83id5ic73eqsku0): k=5 zb bias -0.067±0.014 (model -0.055); k=5 m bias -0.087±0.005 (model -0.062); k=5 w10 bias -0.061±0.016 (model -0.009); k=5 stab bias -0.112±0.016 (model -0.052); k=10 zb bias -0.105±0.015 (model -0.088); k=10 m bias -0.121±0.006 (model -0.089); k=10 w10 bias -0.038±0.016 (model +0.000); k=10 stab bias -0.117±0.015 (model -0.076)
+[H] done in 825 s; 230 table rows

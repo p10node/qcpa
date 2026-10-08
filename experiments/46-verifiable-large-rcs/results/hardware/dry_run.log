@@ -1,0 +1,27 @@
+[exp46-verifiable-rcs] backend fake_fez (156 q) (fake, local)
+[exp46-verifiable-rcs] built 22 circuits {'A': 9, 'B': 6, 'C': 6, 'X36': 1}; 13 exact patch / chain distributions
+[exp46-verifiable-rcs] chip 151 qubits, 163 usable couplers (colours [63, 58, 42]), 12 couplers dropped, 11 readout outliers kept out of the core; patches [20, 13, 11, 22, 2, 20, 20, 23, 20]
+  A_n20_d04_s0                             2q    54 (logical 54, depth    8) perfect qubits  20 dur 3 µs
+  A_n20_d08_s0                             2q   106 (logical 106, depth   16) perfect qubits  20 dur 4 µs
+  A_n20_d16_s0                             2q   206 (logical 206, depth   32) perfect qubits  20 dur 6 µs
+  B_n20_d04_s0                             2q    27 (logical 27, depth    4) perfect qubits  20 dur 2 µs
+  B_n20_d08_s0                             2q    53 (logical 53, depth    8) perfect qubits  20 dur 3 µs
+  C_n20_d08_k0_s0                          2q   106 (logical 106, depth   16) perfect qubits  20 dur 3 µs
+  C_n20_d08_k8_s0                          2q   106 (logical 106, depth   16) perfect qubits  20 dur 3 µs
+  A_n40_d04_s0                             2q   126 (logical 126, depth    8) perfect qubits  44 dur 3 µs
+  A_n40_d08_s0                             2q   248 (logical 248, depth   16) perfect qubits  44 dur 4 µs
+  A_n40_d16_s0                             2q   478 (logical 478, depth   32) perfect qubits  44 dur 6 µs
+  B_n40_d04_s0                             2q    58 (logical 58, depth    4) perfect qubits  44 dur 2 µs
+  B_n40_d08_s0                             2q   115 (logical 115, depth    8) perfect qubits  44 dur 3 µs
+  C_n40_d08_k0_s0                          2q   248 (logical 248, depth   16) perfect qubits  44 dur 3 µs
+  C_n40_d08_k8_s0                          2q   248 (logical 248, depth   16) perfect qubits  44 dur 3 µs
+  A_n80_d04_s0                             2q   258 (logical 258, depth    8) perfect qubits  88 dur 3 µs
+  A_n80_d08_s0                             2q   508 (logical 508, depth   16) perfect qubits  88 dur 4 µs
+  A_n80_d16_s0                             2q   994 (logical 994, depth   32) perfect qubits  88 dur 6 µs
+  B_n80_d04_s0                             2q   114 (logical 114, depth    4) perfect qubits  88 dur 2 µs
+  B_n80_d08_s0                             2q   226 (logical 226, depth    8) perfect qubits  88 dur 3 µs
+  C_n80_d08_k0_s0                          2q   508 (logical 508, depth   16) perfect qubits  88 dur 3 µs
+  C_n80_d08_k8_s0                          2q   508 (logical 508, depth   16) perfect qubits  88 dur 3 µs
+  X36_chain20_d08_s0                       2q    76 (logical 76, depth    8) perfect qubits  20 dur 3 µs
+[exp46-verifiable-rcs] sampler: 22 circuits × 4000 shots ≈ 31 QPU s; 88 distinct physical qubits; calibration {"n_qubits": 88, "readout_error_median": 0.0074462890625, "readout_error_max": 0.0576171875, "t1_median_us": 147.05565021118264, "t2_median_us": 82.39025813000265, "two_qubit_error_median": 0.00385137
+[exp46-verifiable-rcs] dry run written to results/hardware/exp46-verifiable-rcs_dry_run.json; add --submit to run
