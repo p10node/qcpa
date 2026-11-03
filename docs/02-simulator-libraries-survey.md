@@ -26,26 +26,35 @@ Provider swapping in this repo is done by **our own tiny IR** (`qcore.ir.Circuit
 
 | Backend / library | Experiments | Role |
 |---|---|---|
-| qcore `aer` (qiskit-aer statevector) | 01–05, 07–10, 14, 16–19, 21, 22, 24–33, 38 (exact reference at 21–24 qubits, Pauli-trajectory noise) | default expval / sampling backend for QAOA, Grover, kernels, VQC, QAOA-on-QUBO arms |
+| qcore `aer` (qiskit-aer statevector) | 01–05, 07–10, 14, 16–19, 21, 22, 24–33, 38 (exact reference at 21–24 qubits, Pauli-trajectory noise), 50 (statevector checks of the modular-exponentiation blocks ≤ 23 qubits), 53 (1 000-shot training arm, fresh seed per call), 54 (cut fragments ≤ 13 qubits), 57 (QPE counting circuits verified to 22 qubits) | default expval / sampling backend for QAOA, Grover, kernels, VQC, QAOA-on-QUBO arms |
 | qcore `numpy` (reference) | 17 (Born machine likelihoods), 33 (kernel validation), tests everywhere | exact statevector for validation and small circuits |
 | qcore `density` / a local density-matrix kernel | 08, 32 (own `dm.py`: persistent state, per-qubit reset, Pauli features), 34 (depolarising + readout sweep, ZNE, readout inversion; a faster subclass `density_fast.py` cross-checked against the stock backend to 10⁻¹²), 38 (same subclass: Trotter-vs-noise budget at 8 qubits) | quantum reservoirs; noisy QAOA |
 | pennylane (+ lightning) | 06 (VQE ansätze), 17, 22 (adjoint gradients for VQLS), 24 (VQC gradients) | autodiff / adjoint differentiation |
 | qulacs | 06 | fast expval for chemistry Hamiltonians |
 | stim + pymatching | 11 (decoding data + MWPM), 16 (Clifford QCA at 10⁴ cells), 37 (decoder benchmark: PyMatching plain + correlated, `ldpc` 2.4 BP / BP+OSD, HiGHS ILP; DEM → H/L/priors as in stimbposd) | Clifford simulation, QEC |
-| quimb + cotengra | 12 (tensor-network #SAT), 23 (MPS density model), 36 (single-amplitude contraction cost/time via qcore's `to_quimb` + cotengra directly, `CircuitMPS` bond-dimension sweeps), 38 (`CircuitMPS` χ ≤ 128 on the heavy-hex kicked-Ising circuit) | tensor networks |
+| quimb + cotengra | 12 (tensor-network #SAT), 23 (MPS density model), 36 (single-amplitude contraction cost/time via qcore's `to_quimb` + cotengra directly, `CircuitMPS` bond-dimension sweeps), 38 (`CircuitMPS` χ ≤ 128 on the heavy-hex kicked-Ising circuit), 54 (χ = 2^k MPS referee for the cut chains) | tensor networks |
 | mqt.ddsim | 25 (79-qubit oracle validation via `Circuit.to_qasm2()`) | decision-diagram simulation |
-| dwave-neal / dimod (via `qcore.qubo.solve_sa`) | 02, 03, 04, 14, 19, 26–31 | simulated-annealing QUBO baseline; 27 samples fairness directly through dimod |
+| dwave-neal / dimod (via `qcore.qubo.solve_sa`) | 02, 03, 04, 14, 19, 26–31, 51, 52 | simulated-annealing QUBO baseline; 27 samples fairness directly through dimod |
 | sparse Pauli dynamics (own vectorised numpy, Begušić–Gray–Chan 2024; uint64 (x, z) masks, truncation δ) + `scipy.sparse.linalg.expm_multiply` exact time evolution | 38 | Heisenberg-picture classical simulation of the utility circuit; exact exp(−iHt) reference to 16 qubits |
-| simulated quantum annealing (own numpy PIMC, Santoro 2002 / Heim 2015; graph-coloured vectorised sweeps) | 35 | quantum-inspired sampler with transverse-field dynamics; reduces to SA at P = 1 (tested) |
-| simulated bifurcation (own numpy, Goto 2019/2021) | 14, 27, 31, 35 | quantum-inspired sampler with local fields; 14 also has an implicit-coupling variant (sparse matvec, `scipy.sparse.linalg.eigsh` for the matching spectral baseline) at 10⁵ nodes |
-| scipy HiGHS (`scipy.optimize.milp`) | 04, 27, 29 (enumeration), 30, 31 | exact ILP references |
+| simulated quantum annealing (own numpy PIMC, Santoro 2002 / Heim 2015; graph-coloured vectorised sweeps) | 35, 51 | quantum-inspired sampler with transverse-field dynamics; reduces to SA at P = 1 (tested) |
+| simulated bifurcation (own numpy, Goto 2019/2021) | 14, 27, 31, 35, 51 | quantum-inspired sampler with local fields; 14 also has an implicit-coupling variant (sparse matvec, `scipy.sparse.linalg.eigsh` for the matching spectral baseline) at 10⁵ nodes |
+| scipy HiGHS (`scipy.optimize.milp`) | 04, 27, 29 (enumeration), 30, 31, 51 (MILP factoring, exact to 27 bits), 52 (layout optimum), 55 (densest-k-subgraph to n = 48) | exact ILP references |
 | pyscf + openfermion | 06 | molecular Hamiltonians, FCI |
 | python-sat | 05 | DPLL / CDCL reference |
-| networkx | 01, 04, 14, 15, 20, 21, 26, 29–33 | graph instances and exact graph algorithms |
-| scikit-learn | 07, 08, 11, 13, 14, 17, 18, 20, 23, 24 | classical baselines, metrics |
+| networkx | 01, 04, 14, 15, 20, 21, 26, 29–33, 52, 55 | graph instances and exact graph algorithms |
+| scikit-learn | 07, 08, 11, 13, 14, 17, 18, 20, 23, 24, 53, 56 | classical baselines, metrics |
 | Homebrew LLVM 23 `opt` / `clang` (system tools, results cached) | 28 | real compiler pass pipelines |
 | CPython `sys.settrace`, stdlib parsers | 27 | real edge coverage of `tomllib`, `configparser`, `html.parser`, `re`, `email`, `urllib.parse` |
 | local git clone (public repository, offline) | 33 | 3 053 conventional-commit subjects |
+| own numpy: permutation tables of x → a·x mod N and an emulated semiclassical QPE | 50 | exact reference for Shor's circuits (qcore has no arbitrary-unitary or classically controlled gates) |
+| qiskit transpiler passes (`SabreLayout` / `SabreSwap`, installed by `qcore[aer]`) | 52 | the strongest practical mapping baseline; every layout is routed by the same pass so SWAP counts are comparable |
+| own numpy statevector pipeline for the re-uploading QNN (parameter-shift gradients, FFT spectrum, Jacobian rank) | 53 | exact ⟨Z₀⟩ and gradients at ≤ 6 qubits, faster than a backend round trip |
+| own quasi-probability gate / wire cutting (Mitarai–Fujii six-term RZZ decomposition, eight-term wire cut) and a signed-fragment numpy sampler | 54 | the decomposition under test; qcore cannot branch on a signed mid-circuit outcome, so the bulk sampler draws from cached exact fragment distributions that per-fragment Aer runs reproduce |
+| own hafnian (subset DP and power-trace), pure-state GBS k-photon law and Torontonian threshold law | 55 | exact photonic output distributions at n ≤ 16 modes; no strawberryfields / thewalrus |
+| own ℓ²-norm sample-and-query trees, ModFKV / Tang recommender, ARPACK (`scipy.sparse.linalg.svds`) and randomised SVD | 56 | dequantised algorithm under test and its exact / randomised referees |
+| own HyperLogLog (Ertl estimator) and closed-form Grover-power distributions | 57 | streaming cardinality baseline; exact counting distributions beyond the 22-qubit simulation limit |
+
+Gotcha found while building 53 (2026-11-03): `get_backend("aer", seed=s)` seeds the Aer simulator once, so identical circuits return identical counts on every `run` call and the ± parameter-shift circuits get correlated shot noise; draw a fresh seed per call when shots must be independent (53 and 57 do).
 
 Nothing else in the survey below was needed: cirq/qsim, Braket, pyQuil, TKET, CUDA-Q, Qibo and the rest stayed installed-but-unused options behind `get_backend`. The `ibm` provider was written and tested against the runtime API shape; experiment 38 ran one real job on `ibm_fez` (2026-10-04, 8 circuits × 4 000 shots, 11 QPU seconds of the free Open Plan) through qiskit-ibm-runtime's `SamplerV2` directly, because one job should carry all circuits while qcore's adapter submits one job per circuit (`experiments/38/scripts/hardware_run_ibm.py`; `SamplerV2` is deprecated in qiskit-ibm-runtime 0.50 in favour of the client-side `Sampler`).
 

@@ -190,7 +190,7 @@ Sim-feasible = qubits runnable on classical simulators today (statevector ~30 ex
 - Simulation ceiling → 30 q laptop, 36 q DGX, 40–50 q cluster; beyond that, TN or real HW.
 
 
-## 7. What this repository tested (2026-09-24, updated 2026-10-04)
+## 7. What this repository tested (2026-09-24, updated 2026-11-03)
 
 Every row is a laptop-scale experiment with an honest classical baseline; the verdict column is the README abstract's one-liner. Full table in the root README; synthesis in `docs/04`.
 
@@ -218,6 +218,14 @@ Every row is a laptop-scale experiment with an honest classical baseline; the ve
 | Quantum annealing dynamics, classically emulated (SQA; added 2026-09-25) | 35 | transverse-field annealing does not beat thermal annealing on penalty landscapes; local search on the objective still wins |
 | Noise and error mitigation for the variational arms (added 2026-09-25) | 34 | warm-started QAOA's simulated edge over its own warm start survives only ≈ 1 depolarising event per circuit; ZNE and readout inversion improve estimates, not samples |
 | Hamiltonian simulation / dynamics, the family with the live "utility" claim (added 2026-10-04) | 38 | at 21 qubits the exact statevector is the referee (2 s); a simulated device with p2 = 10⁻² beats an MPS at χ = 64 but loses 4× to sparse Pauli dynamics at 30 ms; first-order Trotter is second order in Z-basis observables; the optimal step count of a noisy device is ≈ 1 expected error event; one real `ibm_fez` job (11 QPU s) lands between the two simulated noise levels and is level with SPD on ⟨Z_b⟩ but with MPS χ = 64 on the magnetisation |
+| Shor's algorithm / order finding, end to end (added 2026-11-03) | 50 | textbook success probabilities and gate counts hold exactly at 16–23 qubits, but random outcomes plus gcd luck factor N = 21 / 33 as often as Shor; the counted 52n³ Toffolis are 170× Gidney–Ekerå at 2 048 bits and error correction dominates the gap |
+| Annealing cryptanalysis: factoring as a QUBO (added 2026-11-03) | 51 | the encoding is exact but its energy carries no partial credit; SA per read equals a uniform guess of the free bits at 10^2.8× the evaluations and scales as 2^1.12n against trial division's 2^0.51n; the "22-bit RSA" integer falls to Fermat in one step |
+| Quantum compilers: qubit mapping / routing as a QUBO (added 2026-11-03) | 52 | SABRE in 2 ms beats every QUBO layout by ≈ 5 SWAPs; the distance-weighted proxy tracks real SWAP counts weakly near the optimum and its certified optimum routes worse than SABRE 10/10 |
+| QML: data re-uploading models as Fourier series (added 2026-11-03) | 53 | the QNN never beats a ridge model on its own frequencies; 27–37× worse where its spectrum is unreachable; its one win (labels from a QNN teacher) ties a classical model given the QNN's power spectrum |
+| Circuit knitting / gate cutting (added 2026-11-03) | 54 | the estimator is exact and its variance sits at the γ^{2k} bound, so 10⁶ shots buy 2 CZ cuts (5 at θ = π/8); every cut circuit here is cheaper to run whole or as an MPS |
+| Photonic / Gaussian boson sampling for graph problems (added 2026-11-03) | 55 | GBS samples are denser than uniform ones (0.69 vs 0.47 of optimal) but first-moment-matched classical samplers explain 60–79 % of that and greedy + local search are never behind; 97 % of shots are unusable |
+| Dequantised algorithms: Tang's recommendation system (added 2026-11-03) | 56 | randomised SVD matches the exact SVD and beats Tang's sampled top-10 by 0.04–0.44 in precision; the sampling trees make a single user's list faster only beyond 10⁴–10⁵ users and 570–2 300× costlier per served user; the sample-to-list step that loses most is also the quantum algorithm's output model |
+| Quantum counting for database cardinality / selectivity (added 2026-11-03) | 57 | the 1/Q vs 1/√Q query slopes hold and MLAE needs 1.6–12.5× fewer queries than sampling at 10 % error, but only for black-box predicates below Q = N; counted in gates (10⁴–10⁶ CX per estimate), data loading and memory the scan, an index and HyperLogLog win |
 
 Seven jobs on IBM Heron devices (2026-10-04/05, 128 QPU seconds of the free plan; `docs/05` §4) put real-device rows next to 16, 34, 36, 37 and 38: every one lands where the calibrated error rate says it should (2–4 × 10⁻³ of signal per CZ), none changes a verdict.
 

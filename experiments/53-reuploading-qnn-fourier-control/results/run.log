@@ -1,0 +1,118 @@
+[setup] backend=aer seeds=[0, 1, 2, 3, 4] workers=4 quick=False
+[setup] numpy kernel vs qcore aer expval: max |diff| = 4.44e-16
+[spectrum] n=1 L=1 P=4 bound nL=1 light-cone K=1 FFT K=1 max|c| above K=1.1e-16 jac rank=3/3
+[spectrum] n=1 L=2 P=6 bound nL=2 light-cone K=2 FFT K=2 max|c| above K=8.6e-17 jac rank=5/5
+[spectrum] n=1 L=3 P=8 bound nL=3 light-cone K=3 FFT K=3 max|c| above K=1.3e-16 jac rank=7/7
+[spectrum] n=2 L=1 P=6 bound nL=2 light-cone K=2 FFT K=2 max|c| above K=7.7e-17 jac rank=5/5
+[spectrum] n=2 L=2 P=10 bound nL=4 light-cone K=4 FFT K=4 max|c| above K=7.9e-17 jac rank=9/9
+[spectrum] n=2 L=3 P=14 bound nL=6 light-cone K=6 FFT K=6 max|c| above K=8.5e-17 jac rank=13/13
+[spectrum] n=4 L=1 P=10 bound nL=4 light-cone K=3 FFT K=3 max|c| above K=7.8e-17 jac rank=6/7
+[spectrum] n=4 L=2 P=18 bound nL=8 light-cone K=7 FFT K=6 max|c| above K=8.0e-17 jac rank=13/13
+[spectrum] n=4 L=3 P=26 bound nL=12 light-cone K=11 FFT K=9 max|c| above K=1.0e-16 jac rank=19/19
+[spectrum] n=6 L=1 P=14 bound nL=6 light-cone K=3 FFT K=3 max|c| above K=7.7e-17 jac rank=6/7
+[spectrum] n=6 L=2 P=26 bound nL=12 light-cone K=8 FFT K=8 max|c| above K=8.3e-17 jac rank=17/17
+[spectrum] n=6 L=3 P=38 bound nL=18 light-cone K=14 FFT K=13 max|c| above K=1.2e-16 jac rank=27/27
+[degrees] n=2 L=2 per-feature light-cone=[2, 2] FFT=[2, 2] product-set dim=25 accessible dim=25 P=10 jac rank=10
+[degrees] n=2 L=3 per-feature light-cone=[3, 3] FFT=[3, 3] product-set dim=49 accessible dim=49 P=14 jac rank=14
+[degrees] n=4 L=2 per-feature light-cone=[2, 2, 1, 2] FFT=[2, 2, 1, 2] product-set dim=375 accessible dim=339 P=18 jac rank=16
+[degrees] n=6 L=1 per-feature light-cone=[1, 1, 0, 0, 0, 1] FFT=[1, 1, 0, 0, 0, 1] product-set dim=27 accessible dim=15 P=14 jac rank=6
+[degrees] n=6 L=2 per-feature light-cone=[2, 2, 1, 0, 1, 2] FFT=[2, 2, 1, 0, 1, 2] product-set dim=1125 accessible dim=945 P=26 jac rank=18
+[reach] random bounded targets 1d|n1L1: P=4 dim=3 reached 1.00 (median rel MSE 1.6e-12, max 3.9e-10)
+[reach] random bounded targets 1d|n1L2: P=6 dim=5 reached 1.00 (median rel MSE 2.2e-11, max 2.3e-10)
+[reach] random bounded targets 1d|n1L3: P=8 dim=7 reached 1.00 (median rel MSE 1.0e-10, max 1.8e-09)
+[reach] random bounded targets 1d|n2L1: P=6 dim=5 reached 0.13 (median rel MSE 3.4e-02, max 1.5e+00)
+[reach] random bounded targets 1d|n2L2: P=10 dim=9 reached 0.23 (median rel MSE 3.1e-02, max 1.7e-01)
+[reach] random bounded targets 1d|n3L1: P=8 dim=7 reached 0.00 (median rel MSE 1.7e-01, max 8.1e-01)
+[reach] random bounded targets 1d|n4L1: P=10 dim=7 reached 0.00 (median rel MSE 1.8e-01, max 6.9e-01)
+[reach] random bounded targets 2d|n2L2: P=10 dim=25 reached 0.00 (median rel MSE 3.2e-01, max 5.2e-01)
+[reach] random bounded targets 2d|n2L3: P=14 dim=49 reached 0.00 (median rel MSE 4.9e-01, max 6.2e-01)
+[reach] task target in_spectrum|n1L3: best rel MSE 1.64e-11
+[reach] task target in_spectrum|n2L2: best rel MSE 1.11e-09
+[reach] task target in_spectrum|n4L1: best rel MSE 9.19e-02
+[reach] task target in_spectrum|n6L1: best rel MSE 9.19e-02
+[reach] task target product_2d|n2L2: best rel MSE 1.41e-01
+[reach] task target product_2d|n2L3: best rel MSE 6.85e-09
+[reach] task target fourier_cls_4d|n4L2: best rel MSE 6.93e-01
+[reach] task target qnn_teacher_cls_4d|n4L2: best rel MSE 9.26e-08
+[task] in_spectrum|n1L3 P=8 fourier=7 qnn=0.0049[0.0003,0.0139] qnn_random_search=0.0282[0.0210,0.0354] fourier_ridge=0.0005[0.0003,0.0008] fourier_ridge_qnn_prior=0.0005[0.0003,0.0008] rff_ridge_P=0.0095[0.0018,0.0235] rbf_krr=0.0008[0.0005,0.0012]
+        qnn - best classical (fourier_ridge_qnn_prior) = +0.0044 [-0.0000, +0.0131];  optimisation gap (train MSE - OLS) = 0.0036
+[task] in_spectrum|n2L2 P=10 fourier=9 qnn=0.0009[0.0005,0.0012] qnn_random_search=0.0245[0.0210,0.0284] fourier_ridge=0.0006[0.0003,0.0010] fourier_ridge_qnn_prior=0.0006[0.0003,0.0009] rff_ridge_P=0.0057[0.0020,0.0114] rbf_krr=0.0008[0.0005,0.0012]
+        qnn - best classical (fourier_ridge_qnn_prior) = +0.0003 [-0.0001, +0.0007];  optimisation gap (train MSE - OLS) = 0.0004
+[task] in_spectrum|n4L1 P=10 fourier=7 qnn=0.0145[0.0138,0.0155] qnn_random_search=0.0331[0.0272,0.0390] fourier_ridge=0.0005[0.0003,0.0008] fourier_ridge_qnn_prior=0.0005[0.0003,0.0008] rff_ridge_P=0.0016[0.0012,0.0020] rbf_krr=0.0008[0.0005,0.0012]
+        qnn - best classical (fourier_ridge) = +0.0140 [+0.0132, +0.0151];  optimisation gap (train MSE - OLS) = 0.0121
+[task] in_spectrum|n6L1 P=14 fourier=7 qnn=0.0151[0.0139,0.0166] qnn_random_search=0.0323[0.0272,0.0380] fourier_ridge=0.0005[0.0003,0.0008] fourier_ridge_qnn_prior=0.0005[0.0003,0.0008] rff_ridge_P=0.0034[0.0014,0.0065] rbf_krr=0.0008[0.0005,0.0012]
+        qnn - best classical (fourier_ridge_qnn_prior) = +0.0146 [+0.0133, +0.0160];  optimisation gap (train MSE - OLS) = 0.0124
+[task] above_cutoff|n1L3 P=8 fourier=7 qnn=0.0969[0.0867,0.1113] qnn_random_search=0.1049[0.0879,0.1230] fourier_ridge=0.0974[0.0925,0.1038] fourier_ridge_qnn_prior=0.0950[0.0902,0.0997] rff_ridge_P=0.0719[0.0535,0.0827] rbf_krr=0.0050[0.0020,0.0104]
+        qnn - best classical (rbf_krr) = +0.0920 [+0.0838, +0.1066];  optimisation gap (train MSE - OLS) = 0.0011
+[task] above_cutoff|n2L2 P=10 fourier=9 qnn=0.0983[0.0878,0.1121] qnn_random_search=0.1085[0.0997,0.1222] fourier_ridge=0.1046[0.0989,0.1093] fourier_ridge_qnn_prior=0.0963[0.0910,0.1024] rff_ridge_P=0.0856[0.0520,0.1178] rbf_krr=0.0050[0.0020,0.0104]
+        qnn - best classical (rbf_krr) = +0.0933 [+0.0848, +0.1075];  optimisation gap (train MSE - OLS) = 0.0031
+[task] square_wave|n1L3 P=8 fourier=7 qnn=0.0881[0.0710,0.1174] qnn_random_search=0.1112[0.0888,0.1395] fourier_ridge=0.0793[0.0747,0.0836] fourier_ridge_qnn_prior=0.0789[0.0752,0.0817] rff_ridge_P=0.0573[0.0536,0.0611] rbf_krr=0.0443[0.0293,0.0719]
+        qnn - best classical (rbf_krr) = +0.0438 [-0.0008, +0.0846];  optimisation gap (train MSE - OLS) = 0.0130
+[task] square_wave|n2L2 P=10 fourier=9 qnn=0.0780[0.0747,0.0816] qnn_random_search=0.1354[0.1282,0.1417] fourier_ridge=0.1050[0.0831,0.1351] fourier_ridge_qnn_prior=0.0918[0.0785,0.1159] rff_ridge_P=0.0468[0.0404,0.0551] rbf_krr=0.0443[0.0293,0.0719]
+        qnn - best classical (rbf_krr) = +0.0336 [+0.0034, +0.0519];  optimisation gap (train MSE - OLS) = 0.0198
+[task] product_2d|n2L2 P=10 fourier=25 qnn=0.0255[0.0240,0.0278] qnn_random_search=0.1041[0.0961,0.1123] fourier_ridge=0.0010[0.0007,0.0014] fourier_ridge_qnn_prior=0.0010[0.0007,0.0014] fourier_sparse_P=0.0007[0.0004,0.0010] rff_ridge_P=0.1121[0.0768,0.1424] rbf_krr=0.0282[0.0094,0.0565]
+        qnn - best classical (fourier_sparse_P) = +0.0249 [+0.0233, +0.0271];  optimisation gap (train MSE - OLS) = 0.0212
+[task] product_2d|n2L3 P=14 fourier=49 qnn=0.0156[0.0013,0.0338] qnn_random_search=0.1110[0.1012,0.1207] fourier_ridge=0.0070[0.0044,0.0096] fourier_ridge_qnn_prior=0.0047[0.0026,0.0070] fourier_sparse_P=0.0018[0.0015,0.0021] rff_ridge_P=0.1200[0.0982,0.1422] rbf_krr=0.0282[0.0094,0.0565]
+        qnn - best classical (fourier_sparse_P) = +0.0138 [-0.0006, +0.0323];  optimisation gap (train MSE - OLS) = 0.0109
+[task] fourier_cls_4d|n4L2 P=18 fourier=339 qnn=0.5888[0.5316,0.6342] qnn_random_search=0.6012[0.5892,0.6208] logreg_fourier=0.7086[0.6748,0.7388] logreg_fourier_qnn_prior=0.7346[0.7244,0.7478] logreg_fourier_sparse_P=0.8510[0.8282,0.8738] logreg_rff_P=0.6240[0.5989,0.6494] rbf_krr=0.7476[0.7256,0.7724] logreg_raw=0.5406[0.5230,0.5540]
+        qnn - best classical (logreg_fourier_sparse_P) = -0.2622 [-0.3064, -0.2296];  optimisation gap (train MSE - OLS) = 0.8167
+[task] qnn_teacher_cls_4d|n4L2 P=18 fourier=339 qnn=0.8110[0.7924,0.8330] qnn_random_search=0.7164[0.7092,0.7236] logreg_fourier=0.6660[0.6470,0.6846] logreg_fourier_qnn_prior=0.7966[0.7846,0.8074] logreg_fourier_sparse_P=0.7168[0.6572,0.7622] logreg_rff_P=0.5292[0.5124,0.5434] rbf_krr=0.6532[0.6406,0.6630] logreg_raw=0.5236[0.5088,0.5438]
+        qnn - best classical (logreg_fourier_qnn_prior) = +0.0144 [-0.0110, +0.0388];  optimisation gap (train MSE - OLS) = 0.6221
+[learning curve] n_train=100: qnn=0.776 logreg_fourier=0.631 logreg_fourier_qnn_prior=0.755 logreg_fourier_sparse_P=0.627 rbf_krr=0.580  qnn - best classical (per seed) = +0.020
+[learning curve] n_train=200: qnn=0.813 logreg_fourier=0.661 logreg_fourier_qnn_prior=0.803 logreg_fourier_sparse_P=0.686 rbf_krr=0.648  qnn - best classical (per seed) = +0.010
+[learning curve] n_train=400: qnn=0.809 logreg_fourier=0.716 logreg_fourier_qnn_prior=0.837 logreg_fourier_sparse_P=0.795 rbf_krr=0.713  qnn - best classical (per seed) = -0.028
+[learning curve] n_train=800: qnn=0.849 logreg_fourier=0.789 logreg_fourier_qnn_prior=0.866 logreg_fourier_sparse_P=0.827 rbf_krr=0.772  qnn - best classical (per seed) = -0.016
+[shots] aer 1000 shots, 100 steps: test MSE 0.0011 vs exact 0.0012 (paired diff -0.0000 [-0.0002, +0.0001]); 680,000 shots / 680 circuits per epoch, 0.581 s per epoch
+[shots] binomial 100 shots, 100 steps: test MSE 0.0064 vs exact 0.0067 (paired diff -0.0002 [-0.0017, +0.0007]); 68,000 shots / 680 circuits per epoch, 0.001 s per epoch
+[shots] binomial 1000 shots, 100 steps: test MSE 0.0065 vs exact 0.0067 (paired diff -0.0002 [-0.0007, +0.0002]); 680,000 shots / 680 circuits per epoch, 0.000 s per epoch
+[shots] binomial 10000 shots, 100 steps: test MSE 0.0069 vs exact 0.0067 (paired diff +0.0003 [-0.0000, +0.0008]); 6,800,000 shots / 680 circuits per epoch, 0.000 s per epoch
+[shots] predicting with 1 000 shots per test point adds E[1 - f^2]/1000 = 0.00085 to the exact-model test MSE
+[gradvar] z0     n=1 L=1 P=4 Var[df/dtheta_1]=3.579e-01 [3.381e-01, 3.766e-01] Var[f]=3.375e-01
+[gradvar] z0     n=1 L=2 P=6 Var[df/dtheta_1]=3.429e-01 [3.230e-01, 3.591e-01] Var[f]=3.271e-01
+[gradvar] z0     n=1 L=4 P=10 Var[df/dtheta_1]=3.531e-01 [3.363e-01, 3.684e-01] Var[f]=3.222e-01
+[gradvar] z0     n=1 L=8 P=18 Var[df/dtheta_1]=3.306e-01 [3.175e-01, 3.445e-01] Var[f]=3.298e-01
+[gradvar] z0     n=2 L=1 P=6 Var[df/dtheta_1]=2.647e-01 [2.435e-01, 2.843e-01] Var[f]=2.444e-01
+[gradvar] z0     n=2 L=2 P=10 Var[df/dtheta_1]=1.772e-01 [1.625e-01, 1.894e-01] Var[f]=2.147e-01
+[gradvar] z0     n=2 L=4 P=18 Var[df/dtheta_1]=1.427e-01 [1.323e-01, 1.515e-01] Var[f]=1.934e-01
+[gradvar] z0     n=2 L=8 P=34 Var[df/dtheta_1]=1.413e-01 [1.336e-01, 1.492e-01] Var[f]=2.078e-01
+[gradvar] z0     n=4 L=1 P=10 Var[df/dtheta_1]=2.073e-01 [1.904e-01, 2.252e-01] Var[f]=2.105e-01
+[gradvar] z0     n=4 L=2 P=18 Var[df/dtheta_1]=9.718e-02 [8.765e-02, 1.067e-01] Var[f]=9.588e-02
+[gradvar] z0     n=4 L=4 P=34 Var[df/dtheta_1]=6.675e-02 [6.134e-02, 7.394e-02] Var[f]=8.248e-02
+[gradvar] z0     n=4 L=8 P=66 Var[df/dtheta_1]=3.698e-02 [3.381e-02, 4.009e-02] Var[f]=6.874e-02
+[gradvar] z0     n=6 L=1 P=14 Var[df/dtheta_1]=2.332e-01 [2.116e-01, 2.565e-01] Var[f]=2.196e-01
+[gradvar] z0     n=6 L=2 P=26 Var[df/dtheta_1]=1.020e-01 [9.186e-02, 1.101e-01] Var[f]=1.174e-01
+[gradvar] z0     n=6 L=4 P=50 Var[df/dtheta_1]=4.359e-02 [3.875e-02, 4.933e-02] Var[f]=5.527e-02
+[gradvar] z0     n=6 L=8 P=98 Var[df/dtheta_1]=1.143e-02 [1.070e-02, 1.216e-02] Var[f]=1.931e-02
+[gradvar] z0     n=8 L=1 P=18 Var[df/dtheta_1]=2.362e-01 [2.138e-01, 2.589e-01] Var[f]=2.423e-01
+[gradvar] z0     n=8 L=2 P=34 Var[df/dtheta_1]=1.142e-01 [1.033e-01, 1.253e-01] Var[f]=1.079e-01
+[gradvar] z0     n=8 L=4 P=66 Var[df/dtheta_1]=3.444e-02 [3.042e-02, 3.844e-02] Var[f]=5.041e-02
+[gradvar] z0     n=8 L=8 P=130 Var[df/dtheta_1]=9.913e-03 [8.359e-03, 1.157e-02] Var[f]=1.490e-02
+[gradvar] parity n=1 L=1 P=4 Var[df/dtheta_1]=3.356e-01 [3.190e-01, 3.535e-01] Var[f]=3.482e-01
+[gradvar] parity n=1 L=2 P=6 Var[df/dtheta_1]=3.105e-01 [2.937e-01, 3.291e-01] Var[f]=3.376e-01
+[gradvar] parity n=1 L=4 P=10 Var[df/dtheta_1]=3.216e-01 [3.037e-01, 3.387e-01] Var[f]=3.262e-01
+[gradvar] parity n=1 L=8 P=18 Var[df/dtheta_1]=3.304e-01 [3.151e-01, 3.439e-01] Var[f]=3.441e-01
+[gradvar] parity n=2 L=1 P=8 Var[df/dtheta_1]=1.480e-01 [1.318e-01, 1.636e-01] Var[f]=1.930e-01
+[gradvar] parity n=2 L=2 P=12 Var[df/dtheta_1]=1.303e-01 [1.200e-01, 1.398e-01] Var[f]=1.889e-01
+[gradvar] parity n=2 L=4 P=20 Var[df/dtheta_1]=1.385e-01 [1.292e-01, 1.506e-01] Var[f]=2.077e-01
+[gradvar] parity n=2 L=8 P=36 Var[df/dtheta_1]=1.343e-01 [1.243e-01, 1.443e-01] Var[f]=2.055e-01
+[gradvar] parity n=4 L=1 P=16 Var[df/dtheta_1]=3.481e-02 [2.979e-02, 4.097e-02] Var[f]=5.563e-02
+[gradvar] parity n=4 L=2 P=24 Var[df/dtheta_1]=2.877e-02 [2.599e-02, 3.151e-02] Var[f]=5.786e-02
+[gradvar] parity n=4 L=4 P=40 Var[df/dtheta_1]=3.031e-02 [2.791e-02, 3.256e-02] Var[f]=5.547e-02
+[gradvar] parity n=4 L=8 P=72 Var[df/dtheta_1]=2.923e-02 [2.717e-02, 3.106e-02] Var[f]=5.349e-02
+[gradvar] parity n=6 L=1 P=24 Var[df/dtheta_1]=5.937e-03 [5.052e-03, 6.811e-03] Var[f]=1.270e-02
+[gradvar] parity n=6 L=2 P=36 Var[df/dtheta_1]=6.679e-03 [5.960e-03, 7.433e-03] Var[f]=1.342e-02
+[gradvar] parity n=6 L=4 P=60 Var[df/dtheta_1]=7.681e-03 [7.147e-03, 8.340e-03] Var[f]=1.408e-02
+[gradvar] parity n=6 L=8 P=108 Var[df/dtheta_1]=8.065e-03 [7.456e-03, 8.660e-03] Var[f]=1.417e-02
+[gradvar] parity n=8 L=1 P=32 Var[df/dtheta_1]=1.694e-03 [1.376e-03, 1.976e-03] Var[f]=3.796e-03
+[gradvar] parity n=8 L=2 P=48 Var[df/dtheta_1]=1.603e-03 [1.389e-03, 1.870e-03] Var[f]=2.692e-03
+[gradvar] parity n=8 L=4 P=80 Var[df/dtheta_1]=1.674e-03 [1.527e-03, 1.826e-03] Var[f]=3.062e-03
+[gradvar] parity n=8 L=8 P=144 Var[df/dtheta_1]=2.033e-03 [1.893e-03, 2.202e-03] Var[f]=3.697e-03
+[gradvar] fit parity|L1: Var ~ 0.468^n
+[gradvar] fit parity|L2: Var ~ 0.481^n
+[gradvar] fit parity|L4: Var ~ 0.481^n
+[gradvar] fit parity|L8: Var ~ 0.500^n
+[gradvar] fit z0|L1: Var ~ 0.989^n
+[gradvar] fit z0|L2: Var ~ 0.938^n
+[gradvar] fit z0|L4: Var ~ 0.791^n
+[gradvar] fit z0|L8: Var ~ 0.633^n
+[done] wall-clock 612.9 s

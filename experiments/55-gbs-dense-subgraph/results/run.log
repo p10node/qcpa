@@ -1,0 +1,76 @@
+[exp55] backend=aer seed=0 quick=False cfg={'n_per_family': 8, 'n_named': None, 'S_grid': [1, 3, 10, 30, 100, 300, 1000, 3000, 10000], 'reps': 30, 'sweep_factors': [0.25, 0.5, 1.0, 2.0, 4.0], 'n_power': [4, 6, 8, 10, 12, 14, 16, 18, 20, 22, 24, 26, 28], 'n_dp': [8, 10, 12, 14, 16, 18, 20, 22], 'n_brute': [4, 6, 8, 10, 12, 14], 'n_thr': [8, 10, 12, 14, 16, 18], 'ilp_n': [16, 20, 24, 28, 32, 40, 48, 64, 80, 96], 'ilp_limit': 60.0, 'n_enum_max': 28, 'n_boot': 2000, 'quick': False, 'mean_photon_factor': 1.0, 'photon_model': 'pure state, no loss, B = c*Adj, <N> = k; PNR collision-free k-photon sector and threshold exactly-k clicks; LS = first-improvement vertex swaps, random restarts', 'compute': 'NumPy (own hafnian; qcore has no continuous-variable backend); backend recorded only'}
+planted-block-0      n=16 k=8 m= 34 opt= 19 (#opt   1) ILP=ok 0.04s greedy=1.000 | mean ratio unif 0.418 deg 0.693 nbar 0.778 maxent 0.738 GBS 0.771 thr 0.835 | P(opt) unif 7.77e-05 GBS 2.49e-02 | P_cf_k 0.0020 | 3.5s
+planted-block-1      n=16 k=8 m= 43 opt= 24 (#opt   1) ILP=ok 0.03s greedy=1.000 | mean ratio unif 0.418 deg 0.631 nbar 0.738 maxent 0.671 GBS 0.701 thr 0.799 | P(opt) unif 7.77e-05 GBS 2.41e-02 | P_cf_k 0.0036 | 2.8s
+planted-block-2      n=16 k=8 m= 43 opt= 22 (#opt   1) ILP=ok 0.01s greedy=1.000 | mean ratio unif 0.456 deg 0.605 nbar 0.713 maxent 0.643 GBS 0.686 thr 0.783 | P(opt) unif 7.77e-05 GBS 1.62e-02 | P_cf_k 0.0037 | 2.5s
+planted-block-3      n=16 k=8 m= 44 opt= 23 (#opt   1) ILP=ok 0.02s greedy=1.000 | mean ratio unif 0.446 deg 0.616 nbar 0.735 maxent 0.668 GBS 0.705 thr 0.802 | P(opt) unif 7.77e-05 GBS 1.71e-02 | P_cf_k 0.0032 | 2.6s
+planted-block-4      n=16 k=8 m= 44 opt= 23 (#opt   2) ILP=ok 0.03s greedy=1.000 | mean ratio unif 0.446 deg 0.655 nbar 0.767 maxent 0.704 GBS 0.736 thr 0.828 | P(opt) unif 1.55e-04 GBS 2.83e-02 | P_cf_k 0.0035 | 2.7s
+planted-block-5      n=16 k=8 m= 51 opt= 25 (#opt   1) ILP=ok 0.05s greedy=1.000 | mean ratio unif 0.476 deg 0.578 nbar 0.674 maxent 0.620 GBS 0.656 thr 0.747 | P(opt) unif 7.77e-05 GBS 1.61e-02 | P_cf_k 0.0050 | 2.9s
+planted-block-6      n=16 k=8 m= 43 opt= 23 (#opt   1) ILP=ok 0.02s greedy=1.000 | mean ratio unif 0.436 deg 0.640 nbar 0.749 maxent 0.699 GBS 0.730 thr 0.807 | P(opt) unif 7.77e-05 GBS 2.62e-02 | P_cf_k 0.0030 | 2.7s
+planted-block-7      n=16 k=8 m= 51 opt= 24 (#opt   3) ILP=ok 0.07s greedy=1.000 | mean ratio unif 0.496 deg 0.643 nbar 0.754 maxent 0.699 GBS 0.733 thr 0.815 | P(opt) unif 2.33e-04 GBS 2.81e-02 | P_cf_k 0.0042 | 2.5s
+planted-clique-0     n=14 k=6 m= 37 opt= 15 (#opt   1) ILP=ok 0.01s greedy=1.000 | mean ratio unif 0.407 deg 0.523 nbar 0.645 maxent 0.580 GBS 0.636 thr 0.725 | P(opt) unif 3.33e-04 GBS 2.99e-02 | P_cf_k 0.0200 | 1.4s
+planted-clique-1     n=14 k=6 m= 29 opt= 15 (#opt   1) ILP=ok 0.01s greedy=1.000 | mean ratio unif 0.319 deg 0.535 nbar 0.693 maxent 0.592 GBS 0.642 thr 0.775 | P(opt) unif 3.33e-04 GBS 7.96e-02 | P_cf_k 0.0142 | 1.4s
+planted-clique-2     n=14 k=6 m= 38 opt= 15 (#opt   1) ILP=ok 0.01s greedy=1.000 | mean ratio unif 0.418 deg 0.569 nbar 0.645 maxent 0.614 GBS 0.664 thr 0.715 | P(opt) unif 3.33e-04 GBS 2.65e-02 | P_cf_k 0.0195 | 1.4s
+planted-clique-3     n=14 k=6 m= 29 opt= 15 (#opt   1) ILP=ok 0.01s greedy=1.000 | mean ratio unif 0.319 deg 0.526 nbar 0.666 maxent 0.581 GBS 0.629 thr 0.762 | P(opt) unif 3.33e-04 GBS 9.07e-02 | P_cf_k 0.0134 | 1.4s
+planted-clique-4     n=14 k=6 m= 35 opt= 15 (#opt   1) ILP=ok 0.01s greedy=1.000 | mean ratio unif 0.385 deg 0.583 nbar 0.674 maxent 0.643 GBS 0.688 thr 0.742 | P(opt) unif 3.33e-04 GBS 3.79e-02 | P_cf_k 0.0161 | 1.4s
+planted-clique-5     n=14 k=6 m= 35 opt= 15 (#opt   1) ILP=ok 0.01s greedy=1.000 | mean ratio unif 0.385 deg 0.504 nbar 0.616 maxent 0.551 GBS 0.606 thr 0.703 | P(opt) unif 3.33e-04 GBS 3.89e-02 | P_cf_k 0.0201 | 1.4s
+planted-clique-6     n=14 k=6 m= 35 opt= 15 (#opt   1) ILP=ok 0.01s greedy=1.000 | mean ratio unif 0.385 deg 0.464 nbar 0.585 maxent 0.504 GBS 0.567 thr 0.694 | P(opt) unif 3.33e-04 GBS 4.09e-02 | P_cf_k 0.0217 | 1.4s
+planted-clique-7     n=14 k=6 m= 37 opt= 15 (#opt   1) ILP=ok 0.01s greedy=1.000 | mean ratio unif 0.407 deg 0.529 nbar 0.656 maxent 0.587 GBS 0.643 thr 0.733 | P(opt) unif 3.33e-04 GBS 2.97e-02 | P_cf_k 0.0199 | 1.5s
+er16-0               n=16 k=8 m= 30 opt= 13 (#opt  39) ILP=ok 0.04s greedy=1.000 | mean ratio unif 0.538 deg 0.680 nbar 0.774 maxent 0.687 GBS 0.777 thr 0.868 | P(opt) unif 3.03e-03 GBS 8.05e-02 | P_cf_k 0.0048 | 3.0s
+er16-1               n=16 k=8 m= 31 opt= 15 (#opt   5) ILP=ok 0.04s greedy=1.000 | mean ratio unif 0.482 deg 0.634 nbar 0.742 maxent 0.647 GBS 0.719 thr 0.828 | P(opt) unif 3.89e-04 GBS 3.17e-02 | P_cf_k 0.0042 | 2.5s
+er16-2               n=16 k=8 m= 33 opt= 15 (#opt   1) ILP=ok 0.04s greedy=0.800 | mean ratio unif 0.513 deg 0.604 nbar 0.666 maxent 0.617 GBS 0.688 thr 0.764 | P(opt) unif 7.77e-05 GBS 5.21e-03 | P_cf_k 0.0054 | 2.5s
+er16-3               n=16 k=8 m= 30 opt= 15 (#opt   6) ILP=ok 0.04s greedy=1.000 | mean ratio unif 0.467 deg 0.584 nbar 0.720 maxent 0.577 GBS 0.660 thr 0.821 | P(opt) unif 4.66e-04 GBS 3.19e-02 | P_cf_k 0.0044 | 2.6s
+er16-4               n=16 k=8 m= 42 opt= 19 (#opt   2) ILP=ok 0.07s greedy=1.000 | mean ratio unif 0.516 deg 0.633 nbar 0.704 maxent 0.662 GBS 0.714 thr 0.776 | P(opt) unif 1.55e-04 GBS 1.44e-02 | P_cf_k 0.0056 | 2.7s
+er16-5               n=16 k=8 m= 38 opt= 18 (#opt   1) ILP=ok 0.03s greedy=1.000 | mean ratio unif 0.493 deg 0.604 nbar 0.678 maxent 0.626 GBS 0.685 thr 0.760 | P(opt) unif 7.77e-05 GBS 9.32e-03 | P_cf_k 0.0049 | 2.6s
+er16-6               n=16 k=8 m= 34 opt= 15 (#opt   5) ILP=ok 0.09s greedy=1.000 | mean ratio unif 0.529 deg 0.701 nbar 0.751 maxent 0.724 GBS 0.786 thr 0.833 | P(opt) unif 3.89e-04 GBS 2.35e-02 | P_cf_k 0.0049 | 2.7s
+er16-7               n=16 k=8 m= 48 opt= 19 (#opt  11) ILP=ok 0.22s greedy=1.000 | mean ratio unif 0.589 deg 0.698 nbar 0.751 maxent 0.727 GBS 0.776 thr 0.823 | P(opt) unif 8.55e-04 GBS 2.60e-02 | P_cf_k 0.0061 | 3.3s
+er12-0               n=12 k=4 m= 32 opt=  6 (#opt   4) ILP=ok 0.07s greedy=1.000 | mean ratio unif 0.485 deg 0.536 nbar 0.568 maxent 0.553 GBS 0.676 thr 0.691 | P(opt) unif 8.08e-03 GBS 7.20e-02 | P_cf_k 0.0915 | 1.6s
+er12-1               n=12 k=4 m= 32 opt=  6 (#opt  12) ILP=ok 0.05s greedy=1.000 | mean ratio unif 0.485 deg 0.610 nbar 0.667 maxent 0.651 GBS 0.754 thr 0.769 | P(opt) unif 2.42e-02 GBS 2.13e-01 | P_cf_k 0.0818 | 1.5s
+er12-2               n=12 k=4 m= 31 opt=  6 (#opt   3) ILP=ok 0.01s greedy=1.000 | mean ratio unif 0.470 deg 0.559 nbar 0.591 maxent 0.580 GBS 0.694 thr 0.708 | P(opt) unif 6.06e-03 GBS 5.96e-02 | P_cf_k 0.0865 | 1.6s
+er12-3               n=12 k=4 m= 35 opt=  6 (#opt   6) ILP=ok 0.06s greedy=1.000 | mean ratio unif 0.530 deg 0.594 nbar 0.621 maxent 0.611 GBS 0.722 thr 0.734 | P(opt) unif 1.21e-02 GBS 8.61e-02 | P_cf_k 0.0870 | 1.4s
+er12-4               n=12 k=4 m= 33 opt=  6 (#opt  11) ILP=ok 0.06s greedy=1.000 | mean ratio unif 0.500 deg 0.615 nbar 0.664 maxent 0.648 GBS 0.751 thr 0.766 | P(opt) unif 2.22e-02 GBS 1.79e-01 | P_cf_k 0.0830 | 1.5s
+er12-5               n=12 k=4 m= 29 opt=  6 (#opt   4) ILP=ok 0.01s greedy=1.000 | mean ratio unif 0.439 deg 0.505 nbar 0.545 maxent 0.523 GBS 0.654 thr 0.680 | P(opt) unif 8.08e-03 GBS 9.78e-02 | P_cf_k 0.0890 | 1.5s
+er12-6               n=12 k=4 m= 35 opt=  6 (#opt  17) ILP=ok 0.03s greedy=1.000 | mean ratio unif 0.530 deg 0.680 nbar 0.725 maxent 0.721 GBS 0.800 thr 0.808 | P(opt) unif 3.43e-02 GBS 2.25e-01 | P_cf_k 0.0808 | 1.5s
+er12-7               n=12 k=4 m= 31 opt=  6 (#opt   3) ILP=ok 0.06s greedy=1.000 | mean ratio unif 0.470 deg 0.543 nbar 0.570 maxent 0.560 GBS 0.678 thr 0.695 | P(opt) unif 6.06e-03 GBS 6.08e-02 | P_cf_k 0.0877 | 1.6s
+petersen             n=10 k=6 m= 15 opt=  6 (#opt  70) ILP=ok 0.03s greedy=1.000 | mean ratio unif 0.833 deg 0.833 nbar 0.833 maxent 0.833 GBS 0.924 thr 0.956 | P(opt) unif 3.33e-01 GBS 6.06e-01 | P_cf_k 0.0171 | 1.6s
+frucht               n=12 k=6 m= 18 opt=  7 (#opt   8) ILP=ok 0.02s greedy=0.857 | mean ratio unif 0.584 deg 0.584 nbar 0.585 maxent 0.585 GBS 0.694 thr 0.769 | P(opt) unif 8.66e-03 GBS 5.54e-02 | P_cf_k 0.0264 | 1.9s
+chvatal              n=12 k=6 m= 24 opt=  8 (#opt   2) ILP=ok 0.11s greedy=0.875 | mean ratio unif 0.682 deg 0.682 nbar 0.682 maxent 0.682 GBS 0.813 thr 0.820 | P(opt) unif 2.16e-03 GBS 2.53e-02 | P_cf_k 0.0263 | 1.8s
+icosahedron          n=12 k=6 m= 30 opt= 10 (#opt  12) ILP=ok 0.08s greedy=1.000 | mean ratio unif 0.682 deg 0.682 nbar 0.682 maxent 0.682 GBS 0.771 thr 0.817 | P(opt) unif 1.30e-02 GBS 1.08e-01 | P_cf_k 0.0224 | 1.9s
+trunc-tetrahedron    n=12 k=6 m= 18 opt=  7 (#opt   6) ILP=ok 0.02s greedy=1.000 | mean ratio unif 0.584 deg 0.584 nbar 0.584 maxent 0.584 GBS 0.676 thr 0.766 | P(opt) unif 6.49e-03 GBS 1.76e-02 | P_cf_k 0.0256 | 1.5s
+krackhardt-kite      n=10 k=4 m= 18 opt=  6 (#opt   2) ILP=ok 0.01s greedy=1.000 | mean ratio unif 0.400 deg 0.538 nbar 0.622 maxent 0.563 GBS 0.669 thr 0.723 | P(opt) unif 9.52e-03 GBS 1.41e-01 | P_cf_k 0.0720 | 1.8s
+heawood              n=14 k=6 m= 21 opt=  6 (#opt  28) ILP=ok 0.04s greedy=1.000 | mean ratio unif 0.577 deg 0.577 nbar 0.577 maxent 0.577 GBS 0.780 thr 0.821 | P(opt) unif 9.32e-03 GBS 1.60e-01 | P_cf_k 0.0362 | 1.4s
+moebius-kantor       n=16 k=8 m= 24 opt=  9 (#opt  16) ILP=ok 0.05s greedy=1.000 | mean ratio unif 0.622 deg 0.622 nbar 0.622 maxent 0.622 GBS 0.776 thr 0.816 | P(opt) unif 1.24e-03 GBS 4.16e-02 | P_cf_k 0.0103 | 2.9s
+hypercube-Q4         n=16 k=8 m= 32 opt= 12 (#opt   8) ILP=ok 0.11s greedy=1.000 | mean ratio unif 0.622 deg 0.622 nbar 0.622 maxent 0.622 GBS 0.757 thr 0.776 | P(opt) unif 6.22e-04 GBS 3.12e-02 | P_cf_k 0.0109 | 3.2s
+florentine           n=15 k=6 m= 20 opt=  7 (#opt  22) ILP=ok 0.04s greedy=1.000 | mean ratio unif 0.408 deg 0.585 nbar 0.630 maxent 0.578 GBS 0.717 thr 0.789 | P(opt) unif 4.40e-03 GBS 1.09e-01 | P_cf_k 0.0251 | 2.9s
+matchless-0          n=16 k=6 m= 26 opt=  9 (#opt  15) ILP=ok 0.02s greedy=0.889 | mean ratio unif 0.361 deg 0.458 nbar 0.520 maxent 0.465 GBS 0.601 thr 0.712 | P(opt) unif 1.87e-03 GBS 0.00e+00 | P_cf_k 0.0301 | 3.8s
+matchless-1          n=16 k=6 m= 26 opt=  9 (#opt  15) ILP=ok 0.02s greedy=0.889 | mean ratio unif 0.361 deg 0.458 nbar 0.502 maxent 0.463 GBS 0.607 thr 0.707 | P(opt) unif 1.87e-03 GBS 0.00e+00 | P_cf_k 0.0321 | 4.0s
+matchless-2          n=16 k=6 m= 26 opt=  9 (#opt  15) ILP=ok 0.04s greedy=0.889 | mean ratio unif 0.361 deg 0.458 nbar 0.502 maxent 0.463 GBS 0.607 thr 0.707 | P(opt) unif 1.87e-03 GBS 0.00e+00 | P_cf_k 0.0321 | 3.9s
+matchless-3          n=16 k=6 m= 26 opt=  9 (#opt  15) ILP=ok 0.02s greedy=0.889 | mean ratio unif 0.361 deg 0.458 nbar 0.502 maxent 0.463 GBS 0.607 thr 0.707 | P(opt) unif 1.87e-03 GBS 0.00e+00 | P_cf_k 0.0321 | 3.3s
+matchless-4          n=16 k=6 m= 26 opt=  9 (#opt  15) ILP=ok 0.02s greedy=0.889 | mean ratio unif 0.361 deg 0.458 nbar 0.520 maxent 0.465 GBS 0.601 thr 0.712 | P(opt) unif 1.87e-03 GBS 0.00e+00 | P_cf_k 0.0301 | 2.9s
+matchless-5          n=16 k=6 m= 25 opt=  9 (#opt  15) ILP=ok 0.01s greedy=0.778 | mean ratio unif 0.347 deg 0.443 nbar 0.530 maxent 0.445 GBS 0.590 thr 0.715 | P(opt) unif 1.87e-03 GBS 0.00e+00 | P_cf_k 0.0297 | 3.2s
+matchless-6          n=16 k=6 m= 26 opt=  9 (#opt  15) ILP=ok 0.04s greedy=0.889 | mean ratio unif 0.361 deg 0.458 nbar 0.502 maxent 0.463 GBS 0.607 thr 0.707 | P(opt) unif 1.87e-03 GBS 0.00e+00 | P_cf_k 0.0321 | 3.0s
+matchless-7          n=16 k=6 m= 25 opt=  9 (#opt  15) ILP=ok 0.01s greedy=0.778 | mean ratio unif 0.347 deg 0.443 nbar 0.530 maxent 0.445 GBS 0.590 thr 0.715 | P(opt) unif 1.87e-03 GBS 0.00e+00 | P_cf_k 0.0297 | 3.3s
+[planted-block] GBS mean ratio 0.715 vs unif 0.449; max-ent first-moment control explains 0.87 [0.85, 0.89] of the gain
+[planted-clique] GBS mean ratio 0.634 vs unif 0.378; max-ent first-moment control explains 0.79 [0.75, 0.83] of the gain
+[er16] GBS mean ratio 0.725 vs unif 0.516; max-ent first-moment control explains 0.68 [0.63, 0.72] of the gain
+[er12] GBS mean ratio 0.716 vs unif 0.489; max-ent first-moment control explains 0.52 [0.43, 0.60] of the gain
+[named] GBS mean ratio 0.758 vs unif 0.600; max-ent first-moment control explains 0.21 [0.00, 0.39] of the gain
+[matchless] GBS mean ratio 0.601 vs unif 0.358; max-ent first-moment control explains 0.42 [0.41, 0.42] of the gain
+[all] GBS mean ratio 0.694 vs unif 0.470; max-ent first-moment control explains 0.60 [0.53, 0.66] of the gain
+[timing] hafnian / GBS-distribution cost vs n ...
+  power_trace: n=4: 0.0001s, n=6: 0.0002s, n=8: 0.0003s, n=10: 0.0006s, n=12: 0.0015s, n=14: 0.0047s, n=16: 0.0083s, n=18: 0.0197s, n=20: 0.0602s, n=22: 0.1614s, n=24: 0.2938s, n=26: 0.9874s, n=28: 2.2365s
+  subset_dp_all: n=8: 0.0003s, n=10: 0.0005s, n=12: 0.0008s, n=14: 0.0017s, n=16: 0.0052s, n=18: 0.0210s, n=20: 0.1277s, n=22: 0.5252s
+  bruteforce: n=4: 0.0000s, n=6: 0.0000s, n=8: 0.0001s, n=10: 0.0014s, n=12: 0.0170s, n=14: 0.3454s
+  threshold_all: n=8: 0.0008s, n=10: 0.0017s, n=12: 0.0074s, n=14: 0.0352s, n=16: 0.2735s, n=18: 1.4552s
+  pnr_all: n=8: 0.0004s, n=10: 0.0006s, n=12: 0.0025s, n=14: 0.0020s, n=16: 0.0130s, n=18: 0.0352s
+[timing] exact solvers vs n (G(n, 0.3), k = 8) ...
+  n=16: ILP 14 (optimal, bound 14.0) 0.13s | greedy 14 0.09 ms | LS 10k evals 14 0.01s | enum 14 0.01s
+  n=20: ILP 17 (optimal, bound 17.00000000000001) 0.28s | greedy 17 0.14 ms | LS 10k evals 17 0.01s | enum 17 0.07s
+  n=24: ILP 18 (optimal, bound 18.0) 1.34s | greedy 18 0.10 ms | LS 10k evals 18 0.01s | enum 18 0.55s
+  n=28: ILP 21 (optimal, bound 21.000000000019323) 4.90s | greedy 20 0.11 ms | LS 10k evals 21 0.01s | enum 21 3.23s
+  n=32: ILP 22 (optimal, bound 22.000000000000053) 8.25s | greedy 20 0.60 ms | LS 10k evals 22 0.01s
+  n=40: ILP 21 (optimal, bound 21.0) 29.55s | greedy 21 0.28 ms | LS 10k evals 21 0.01s
+  n=48: ILP 23 (optimal, bound 23.000000000000046) 44.31s | greedy 21 0.38 ms | LS 10k evals 23 0.01s
+  n=64: ILP 24 (time limit, bound 27.0) 60.06s | greedy 23 1.06 ms | LS 10k evals 23 0.01s
+  n=80: ILP 23 (time limit, bound 27.99999999999999) 60.02s | greedy 22 0.43 ms | LS 10k evals 25 0.01s
+  n=96: ILP 25 (time limit, bound 27.999999999999986) 60.03s | greedy 24 1.32 ms | LS 10k evals 25 0.01s
+[exp55] done in 465.3s -> results/results.json

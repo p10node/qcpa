@@ -1,0 +1,245 @@
+[setup] backend=aer seed=0 quick=False
+[setup] n= 4: 0 non-trivial solver instances (pool 1)
+[setup] n= 5: 0 non-trivial solver instances (pool 1)
+[setup] n= 6: 0 non-trivial solver instances (pool 2)
+[setup] n= 7: 0 non-trivial solver instances (pool 3)
+[setup] n= 8: 2 non-trivial solver instances (pool 6)
+[setup] n= 9: 1 non-trivial solver instances (pool 9)
+[setup] n=10: 5 non-trivial solver instances (pool 20)
+[setup] n=11: 5 non-trivial solver instances (pool 28)
+[setup] n=12: 5 non-trivial solver instances (pool 40)
+[setup] n=13: 5 non-trivial solver instances (pool 40)
+[setup] n=14: 5 non-trivial solver instances (pool 40)
+[setup] n=15: 5 non-trivial solver instances (pool 40)
+[setup] n=16: 5 non-trivial solver instances (pool 40)
+[setup] n=17: 5 non-trivial solver instances (pool 40)
+[setup] n=18: 5 non-trivial solver instances (pool 40)
+[setup] n=19: 5 non-trivial solver instances (pool 40)
+[setup] n=20: 5 non-trivial solver instances (pool 40)
+[setup] n=21: 5 non-trivial solver instances (pool 40)
+[setup] n=22: 5 non-trivial solver instances (pool 40)
+[setup] n=23: 5 non-trivial solver instances (pool 40)
+[setup] n=24: 5 non-trivial solver instances (pool 40)
+[setup] n=25: 5 non-trivial solver instances (pool 40)
+[setup] n=26: 5 non-trivial solver instances (pool 40)
+[pilot] lam=0.25: mean P(success)/read = 0.0950, geometric mean (Jeffreys) 0.0245 (n=9, 128 sweeps)
+[pilot] lam=0.5: mean P(success)/read = 0.0958, geometric mean (Jeffreys) 0.0251 (n=9, 128 sweeps)
+[pilot] lam=1.0: mean P(success)/read = 0.0920, geometric mean (Jeffreys) 0.0244 (n=9, 128 sweeps)
+[pilot] lam=2.0: mean P(success)/read = 0.0892, geometric mean (Jeffreys) 0.0208 (n=9, 128 sweeps)
+[pilot] lam=4.0: mean P(success)/read = 0.0724, geometric mean (Jeffreys) 0.0167 (n=9, 128 sweeps)
+[pilot] chosen lam = 0.5
+[encoding] n= 4: direct=1 table=1 table+elim=0 block2+elim=0 direct+elim=0 | free pq bits 0/1
+[encoding] n= 5: direct=1 table=4 table+elim=0 block2+elim=0 direct+elim=0 | free pq bits 0/1
+[encoding] n= 6: direct=4 table=8 table+elim=0.5 block2+elim=0.5 direct+elim=0.5 table+elim+sym=2 | free pq bits 0.5/2.5
+[encoding] n= 7: direct=5 table=10 table+elim=0 block2+elim=0 direct+elim=0 | free pq bits 0/3
+[encoding] n= 8: direct=11 table=21 table+elim=1 block2+elim=1 direct+elim=1 table+elim+sym=3 | free pq bits 1/5
+[encoding] n= 9: direct=11 table=21 table+elim=0 block2+elim=0 direct+elim=0 table+elim+sym=4 | free pq bits 0/5
+[encoding] n=10: direct=19 table=33 table+elim=10 block2+elim=9 direct+elim=8 | free pq bits 4/7
+[encoding] n=11: direct=19 table=35 table+elim=26 block2+elim=23 direct+elim=14 table+elim+sym=34.5 | free pq bits 5/7
+[encoding] n=12: direct=29 table=46 table+elim=32 block2+elim=29 direct+elim=18 table+elim+sym=29 | free pq bits 6/9
+[encoding] n=13: direct=29 table=49 table+elim=23 block2+elim=20 direct+elim=11 table+elim+sym=54 | free pq bits 5/9
+[encoding] n=14: direct=41 table=66 table+elim=46 block2+elim=42 direct+elim=30 table+elim+sym=41 | free pq bits 8/11
+[encoding] n=15: direct=41 table=68 table+elim=52 block2+elim=48 direct+elim=30 table+elim+sym=52.5 | free pq bits 8/11
+[encoding] n=16: direct=55 table=86 table+elim=63 block2+elim=57 direct+elim=37 table+elim+sym=69 | free pq bits 9/13
+[encoding] n=17: direct=55 table=89 table+elim=69 block2+elim=64 direct+elim=44 | free pq bits 10/13
+[encoding] n=18: direct=71 table=107 table+elim=97 block2+elim=91 direct+elim=66 table+elim+sym=87.5 | free pq bits 13/15
+[encoding] n=19: direct=71 table=110 table+elim=101 block2+elim=94 direct+elim=66 table+elim+sym=117 | free pq bits 13/15
+[encoding] n=20: direct=89 table=133 table+elim=124 block2+elim=116 direct+elim=84 table+elim+sym=123 | free pq bits 15/17
+[encoding] n=21: direct=89 table=135 table+elim=126 block2+elim=118 direct+elim=84 table+elim+sym=144 | free pq bits 15/17
+[encoding] n=22: direct=109 table=159 table+elim=129 block2+elim=120 direct+elim=88 table+elim+sym=138.5 | free pq bits 15/19
+[encoding] n=23: direct=109 table=160 table+elim=148 block2+elim=140 direct+elim=104 table+elim+sym=164 | free pq bits 17/19
+[encoding] n=24: direct=131 table=187 table+elim=161 block2+elim=152 direct+elim=114 table+elim+sym=157 | free pq bits 17/21
+[encoding] n=25: direct=143 table=201 table+elim=172 block2+elim=163 direct+elim=120 table+elim+sym=141 | free pq bits 18/22
+[encoding] n=26: direct=155 table=218 table+elim=181 block2+elim=170 direct+elim=126 table+elim+sym=203 | free pq bits 19/23
+[encoding] n=27: direct=155 table=220 table+elim=207 block2+elim=197 direct+elim=150 table+elim+sym=221.5 | free pq bits 21/23
+[encoding] n=28: direct=168 table=236 table+elim=219 block2+elim=207 direct+elim=157 table+elim+sym=231 | free pq bits 21/24
+[encoding] n=29: direct=181 table=254 table+elim=242 block2+elim=230 direct+elim=176 table+elim+sym=255 | free pq bits 22/25
+[encoding] n=30: direct=209 table=289 table+elim=273 block2+elim=261 direct+elim=198 table+elim+sym=276 | free pq bits 24/27
+[encoding] n=31: direct=209 table=290 table+elim=272 block2+elim=260 direct+elim=198 table+elim+sym=306.5 | free pq bits 24/27
+[encoding] n=32: direct=224 table=310 table+elim=281 block2+elim=268 direct+elim=207 table+elim+sym=303.5 | free pq bits 24/28
+[audit] n= 6: 1 exhaustive table+elim instances, ground states all factors: True, spurious minima median 0, basin(GS) median 1.0000
+[audit] n= 8: 3 exhaustive table+elim instances, ground states all factors: True, spurious minima median 3, basin(GS) median 0.3594
+[audit] n= 9: 2 exhaustive table+elim instances, ground states all factors: True, spurious minima median 22.5, basin(GS) median 0.5468
+[audit] n=10: 2 exhaustive table+elim instances, ground states all factors: True, spurious minima median 82, basin(GS) median 0.0931
+[audit] n=11: 1 exhaustive table+elim instances, ground states all factors: True, spurious minima median 1468, basin(GS) median 0.0119
+[audit] n=13: 2 exhaustive table+elim instances, ground states all factors: True, spurious minima median 1448, basin(GS) median 0.0079
+[solvers] n= 8 N=      247 vars=  6 F= 3 | SA16=1592/4096 SA128=261/512 SA1024=40/64 LS=1467/4096 dSB=167/256 SQA=63/64 | U p=1.25e-01 [0.3s]
+[solvers] n= 8 N=      209 vars= 11 F= 3 | SA16=2172/4096 SA128=330/512 SA1024=53/64 LS=1548/4096 dSB=188/256 SQA=58/64 | U p=1.25e-01 [0.4s]
+[solvers] n= 9 N=      377 vars= 13 F= 3 | SA16=1438/4096 SA128=221/512 SA1024=31/64 LS=1306/4096 dSB=127/256 SQA=41/64 | U p=1.25e-01 [0.4s]
+[solvers] n=10 N=      817 vars= 25 F= 5 | SA16=606/4096 SA128=132/512 SA1024=51/128 LS=273/4096 dSB=56/256 SQA=48/128 | U p=3.12e-02 [1.6s]
+[solvers] n=10 N=      851 vars= 17 F= 4 | SA16=829/4096 SA128=136/512 SA1024=44/128 LS=635/4096 dSB=70/256 SQA=50/128 | U p=6.25e-02 [1.1s]
+[solvers] n=10 N=     1003 vars= 10 F= 4 | SA16=1211/4096 SA128=204/512 SA1024=42/64 LS=737/4096 dSB=127/256 SQA=59/64 | U p=6.25e-02 [0.3s]
+[solvers] n=10 N=      799 vars= 22 F= 5 | SA16=368/4096 SA128=66/512 SA1024=34/128 LS=165/4096 dSB=33/256 SQA=43/192 | U p=3.12e-02 [1.7s]
+[solvers] n=10 N=      697 vars= 12 F= 3 | SA16=1651/4096 SA128=238/512 SA1024=35/64 LS=1007/4096 dSB=112/256 SQA=34/64 | U p=1.25e-01 [0.3s]
+[solvers] n=11 N=     1591 vars= 29 F= 6 | SA16=468/4096 SA128=126/512 SA1024=33/64 LS=188/4096 dSB=40/256 SQA=39/192 | U p=3.12e-02 [2.0s]
+[solvers] n=11 N=     1121 vars= 26 F= 5 | SA16=374/4096 SA128=78/512 SA1024=33/128 LS=289/4096 dSB=37/512 SQA=37/256 | U p=3.12e-02 [2.2s]
+[solvers] n=11 N=     1961 vars= 32 F= 6 | SA16=124/4096 SA128=44/1024 SA1024=30/384 LS=99/4096 dSB=35/1024 SQA=5/256 | U p=3.12e-02 [2.8s]
+[solvers] n=11 N=     1159 vars= 23 F= 5 | SA16=401/4096 SA128=71/512 SA1024=37/192 LS=323/4096 dSB=35/256 SQA=29/256 | U p=3.12e-02 [1.6s]
+[solvers] n=11 N=     1333 vars= 17 F= 4 | SA16=904/4096 SA128=116/512 SA1024=43/192 LS=739/4096 dSB=38/256 SQA=30/128 | U p=6.25e-02 [0.9s]
+[solvers] n=12 N=     3763 vars= 32 F= 6 | SA16=79/4096 SA128=31/512 SA1024=31/384 LS=46/4096 dSB=23/1024 SQA=6/256 | U p=1.56e-02 [3.9s]
+[solvers] n=12 N=     4087 vars= 36 F= 7 | SA16=76/4096 SA128=31/1536 SA1024=18/512 LS=102/4096 dSB=22/1024 SQA=8/256 | U p=7.81e-03 [2.9s]
+[solvers] n=12 N=     3827 vars= 31 F= 6 | SA16=197/4096 SA128=36/512 SA1024=33/320 LS=113/4096 dSB=43/768 SQA=15/256 | U p=1.56e-02 [2.1s]
+[solvers] n=12 N=     3977 vars= 41 F= 7 | SA16=31/12288 SA128=9/4096 SA1024=7/512 LS=35/16384 dSB=3/1024 SQA=0/256 | U p=7.81e-03 [4.2s]
+[solvers] n=12 N=     2419 vars= 25 F= 5 | SA16=593/4096 SA128=123/512 SA1024=40/128 LS=436/4096 dSB=33/256 SQA=30/192 | U p=6.25e-02 [1.3s]
+[solvers] n=13 N=     6497 vars= 49 F= 8 | SA16=34/4096 SA128=40/2048 SA1024=13/512 LS=54/8192 dSB=5/1024 SQA=1/256 | U p=7.81e-03 [4.9s]
+[solvers] n=13 N=     6161 vars= 42 F= 7 | SA16=118/4096 SA128=36/1024 SA1024=20/512 LS=81/4096 dSB=18/1024 SQA=3/256 | U p=7.81e-03 [3.9s]
+[solvers] n=13 N=     4429 vars= 23 F= 5 | SA16=410/4096 SA128=66/512 SA1024=32/128 LS=331/4096 dSB=33/256 SQA=31/192 | U p=3.12e-02 [1.4s]
+[solvers] n=13 N=     4717 vars= 23 F= 5 | SA16=261/4096 SA128=42/512 SA1024=37/320 LS=206/4096 dSB=38/512 SQA=13/256 | U p=3.12e-02 [1.9s]
+[solvers] n=13 N=     7519 vars= 45 F= 8 | SA16=53/4096 SA128=34/1536 SA1024=26/512 LS=37/4096 dSB=13/1024 SQA=2/256 | U p=7.81e-03 [5.5s]
+[solvers] n=14 N=    16259 vars= 51 F= 8 | SA16=33/4096 SA128=34/2560 SA1024=13/512 LS=52/8192 dSB=2/1024 SQA=1/256 | U p=3.91e-03 [5.5s]
+[solvers] n=14 N=    10573 vars= 31 F= 6 | SA16=346/4096 SA128=64/512 SA1024=35/320 LS=219/4096 dSB=33/512 SQA=15/256 | U p=3.12e-02 [2.0s]
+[solvers] n=14 N=    11413 vars= 41 F= 7 | SA16=87/4096 SA128=34/1024 SA1024=25/512 LS=64/4096 dSB=16/1024 SQA=3/256 | U p=1.56e-02 [3.7s]
+[solvers] n=14 N=    13703 vars= 55 F= 9 | SA16=41/16384 SA128=29/4096 SA1024=1/512 LS=32/28672 dSB=1/1024 SQA=0/256 | U p=1.95e-03 [4.7s]
+[solvers] n=14 N=    15707 vars= 46 F= 8 | SA16=34/12288 SA128=13/4096 SA1024=6/512 LS=37/24576 dSB=1/1024 SQA=1/256 | U p=3.91e-03 [4.4s]
+[solvers] n=15 N=    17009 vars= 59 F= 9 | SA16=22/32768 SA128=3/4096 SA1024=0/512 LS=27/32768 dSB=1/1024 | U p=1.95e-03 [2.3s]
+[solvers] n=15 N=    32231 vars= 64 F=10 | SA16=19/32768 SA128=9/4096 SA1024=3/512 LS=20/32768 dSB=0/1024 | U p=1.95e-03 [2.5s]
+[solvers] n=15 N=    21733 vars= 52 F= 8 | SA16=49/4096 SA128=35/2048 SA1024=14/512 LS=33/4096 dSB=5/1024 | U p=3.91e-03 [1.4s]
+[solvers] n=15 N=    23213 vars= 29 F= 6 | SA16=375/4096 SA128=77/512 SA1024=41/192 LS=232/4096 dSB=44/512 | U p=3.12e-02 [0.3s]
+[solvers] n=15 N=    23587 vars= 52 F= 8 | SA16=57/4096 SA128=31/1536 SA1024=12/512 LS=40/4096 dSB=8/1024 | U p=3.91e-03 [1.0s]
+[solvers] n=16 N=    32899 vars= 63 F= 9 | SA16=38/16384 SA128=17/4096 SA1024=3/512 LS=30/12288 dSB=5/1024 | U p=3.91e-03 [1.9s]
+[solvers] n=16 N=    53491 vars= 71 F=10 | SA16=30/28672 SA128=14/4096 SA1024=5/512 LS=14/32768 dSB=0/1024 | U p=9.77e-04 [3.0s]
+[solvers] n=16 N=    59947 vars= 68 F=10 | SA16=29/32768 SA128=8/4096 SA1024=1/512 LS=19/32768 dSB=0/1024 | U p=9.77e-04 [3.1s]
+[solvers] n=16 N=    60653 vars= 60 F= 9 | SA16=17/32768 SA128=5/4096 SA1024=1/512 LS=18/32768 dSB=0/1024 | U p=1.95e-03 [2.4s]
+[solvers] n=16 N=    42607 vars= 56 F= 9 | SA16=30/16384 SA128=23/4096 SA1024=6/512 LS=30/28672 dSB=2/1024 | U p=1.95e-03 [1.8s]
+[solvers] n=17 N=    67513 vars= 80 F=11 | SA16=30/24576 SA128=12/4096 SA1024=4/512 LS=19/32768 dSB=2/1024 | U p=4.88e-04 [3.5s]
+[solvers] n=17 N=    67721 vars= 80 F=11 | SA16=2/32768 SA128=0/4096 SA1024=0/512 LS=5/32768 dSB=0/1024 | U p=4.88e-04 [3.7s]
+[solvers] n=17 N=    74141 vars= 61 F= 9 | SA16=31/4096 SA128=34/3072 SA1024=14/512 LS=33/8192 dSB=8/1024 | U p=1.95e-03 [1.5s]
+[solvers] n=17 N=    78971 vars= 69 F=10 | SA16=71/8192 SA128=31/2560 SA1024=6/512 LS=47/8192 dSB=3/1024 | U p=9.77e-04 [1.7s]
+[solvers] n=17 N=   122237 vars= 59 F= 9 | SA16=204/4096 SA128=51/1024 SA1024=37/384 LS=159/4096 dSB=38/1024 | U p=1.95e-03 [1.0s]
+[solvers] n=18 N=   137971 vars= 82 F=11 | SA16=24/32768 SA128=5/4096 SA1024=1/512 LS=26/32768 dSB=0/1024 | U p=9.77e-04 [3.2s]
+[solvers] n=18 N=   202511 vars= 98 F=13 | SA16=0/32768 SA128=0/4096 SA1024=0/512 LS=0/32768 dSB=0/1024 | U p=1.22e-04 [4.5s]
+[solvers] n=18 N=   242623 vars= 97 F=13 | SA16=7/32768 SA128=4/4096 SA1024=1/512 LS=9/32768 dSB=0/1024 | U p=1.22e-04 [3.8s]
+[solvers] n=18 N=   160763 vars= 79 F=11 | SA16=39/8192 SA128=31/3584 SA1024=7/512 LS=41/8192 dSB=2/1024 | U p=9.77e-04 [2.0s]
+[solvers] n=18 N=   243697 vars=100 F=13 | SA16=9/32768 SA128=3/4096 SA1024=0/512 LS=0/32768 dSB=0/1024 | U p=1.22e-04 [3.7s]
+[solvers] n=19 N=   308201 vars=101 F=13 | SA16=36/32768 SA128=7/4096 SA1024=3/512 LS=16/32768 dSB=1/1024 | U p=1.22e-04 [3.8s]
+[solvers] n=19 N=   281341 vars= 83 F=11 | SA16=1/32768 SA128=0/4096 SA1024=0/512 LS=0/32768 dSB=0/1024 | U p=4.88e-04 [3.8s]
+[solvers] n=19 N=   416777 vars=103 F=13 | SA16=13/32768 SA128=0/4096 SA1024=3/512 LS=20/32768 dSB=0/1024 | U p=1.22e-04 [4.2s]
+[solvers] n=19 N=   477703 vars=109 F=14 | SA16=7/32768 SA128=1/4096 SA1024=0/512 LS=5/32768 dSB=1/1024 | U p=1.22e-04 [4.5s]
+[solvers] n=19 N=   300983 vars= 99 F=13 | SA16=2/32768 SA128=0/4096 SA1024=1/512 LS=6/32768 dSB=0/1024 | U p=1.22e-04 [4.2s]
+[solvers] n=20 N=  1043789 vars=106 F=13 | SA16=12/32768 SA128=6/4096 SA1024=3/512 LS=5/32768 dSB=0/1024 | U p=1.22e-04 [4.7s]
+[solvers] n=20 N=  1041193 vars=124 F=15 | SA16=4/32768 SA128=2/4096 SA1024=0/512 LS=2/32768 dSB=0/1024 | U p=3.05e-05 [6.1s]
+[solvers] n=20 N=   790081 vars=126 F=15 | SA16=0/32768 SA128=0/4096 SA1024=0/512 LS=0/32768 dSB=0/1024 | U p=3.05e-05 [5.6s]
+[solvers] n=20 N=   828353 vars=125 F=15 | SA16=5/32768 SA128=0/4096 SA1024=0/512 LS=6/32768 dSB=0/1024 | U p=3.05e-05 [6.1s]
+[solvers] n=20 N=   630601 vars=115 F=14 | SA16=0/32768 SA128=0/4096 SA1024=0/512 LS=0/32768 dSB=0/1024 | U p=1.22e-04 [5.6s]
+[solvers] n=21 N=  1108249 vars=126 F=15 | SA16=0/32768 SA128=0/4096 SA1024=0/512 LS=0/32768 | U p=3.05e-05 [5.3s]
+[solvers] n=21 N=  1637959 vars=135 F=16 | SA16=0/32768 SA128=0/4096 SA1024=0/512 LS=1/32768 | U p=3.05e-05 [7.5s]
+[solvers] n=21 N=  1428487 vars=122 F=15 | SA16=2/32768 SA128=1/4096 SA1024=0/512 LS=1/32768 | U p=3.05e-05 [7.2s]
+[solvers] n=21 N=  1400657 vars=127 F=15 | SA16=6/32768 SA128=3/4096 SA1024=0/512 LS=2/32768 | U p=3.05e-05 [7.0s]
+[solvers] n=21 N=  1113839 vars=122 F=15 | SA16=0/32768 SA128=0/4096 SA1024=0/512 LS=0/32768 | U p=3.05e-05 [5.6s]
+[solvers] n=22 N=  3434507 vars=129 F=15 | SA16=4/32768 SA128=0/4096 SA1024=0/512 LS=3/32768 | U p=6.10e-05 [6.3s]
+[solvers] n=22 N=  2891923 vars=120 F=14 | SA16=15/32768 SA128=3/4096 SA1024=0/512 LS=11/32768 | U p=6.10e-05 [6.3s]
+[solvers] n=22 N=  3115747 vars=130 F=15 | SA16=8/32768 SA128=3/4096 SA1024=2/512 LS=4/32768 | U p=6.10e-05 [6.9s]
+[solvers] n=22 N=  3002063 vars=123 F=15 | SA16=0/32768 SA128=0/4096 SA1024=0/512 LS=0/32768 | U p=3.05e-05 [8.9s]
+[solvers] n=22 N=  3617941 vars=142 F=16 | SA16=0/32768 SA128=0/4096 SA1024=0/512 LS=0/32768 | U p=1.53e-05 [9.4s]
+[solvers] n=23 N=  7335451 vars=154 F=17 | SA16=0/32768 SA128=0/4096 SA1024=0/512 LS=1/32768 | U p=1.53e-05 [12.6s]
+[solvers] n=23 N=  4814389 vars=144 F=16 | SA16=0/32768 SA128=0/4096 SA1024=0/512 LS=0/32768 | U p=1.53e-05 [8.3s]
+[solvers] n=23 N=  6317791 vars=149 F=17 | SA16=0/32768 SA128=0/4096 SA1024=0/512 LS=1/32768 | U p=7.63e-06 [11.0s]
+[solvers] n=23 N=  4432237 vars=133 F=15 | SA16=0/32768 SA128=0/4096 SA1024=0/512 LS=0/32768 | U p=3.05e-05 [7.7s]
+[solvers] n=23 N=  4941791 vars=148 F=17 | SA16=0/32768 SA128=0/4096 SA1024=0/512 LS=0/32768 | U p=7.63e-06 [8.2s]
+[solvers] n=24 N= 12116477 vars=147 F=16 | SA16=0/32768 SA128=0/4096 SA1024=0/512 LS=0/32768 | U p=3.05e-05 [10.3s]
+[solvers] n=24 N= 15862579 vars=171 F=18 | SA16=0/32768 SA128=0/4096 SA1024=0/512 LS=0/32768 | U p=3.81e-06 [13.5s]
+[solvers] n=24 N= 13272199 vars=175 F=19 | SA16=0/32768 SA128=0/4096 SA1024=0/512 LS=0/32768 | U p=1.91e-06 [12.1s]
+[solvers] n=24 N= 13135453 vars=159 F=17 | SA16=1/32768 SA128=0/4096 SA1024=0/512 LS=0/32768 | U p=7.63e-06 [9.8s]
+[solvers] n=24 N= 16244621 vars=161 F=17 | SA16=1/32768 SA128=1/4096 SA1024=0/512 LS=0/32768 | U p=7.63e-06 [12.2s]
+[solvers] SA1024: no success at 2 consecutive sizes -> stopped after n=24
+[solvers] n=25 N= 33224929 vars=193 F=20 | SA16=0/32768 SA128=0/4096 LS=0/32768 | U p=1.91e-06 [10.0s]
+[solvers] n=25 N= 18347327 vars=112 F=14 | SA16=0/32768 SA128=0/4096 LS=0/32768 | U p=1.22e-04 [5.4s]
+[solvers] n=25 N= 19123271 vars=177 F=19 | SA16=0/32768 SA128=0/4096 LS=0/32768 | U p=1.91e-06 [9.6s]
+[solvers] n=25 N= 20045813 vars=172 F=18 | SA16=0/32768 SA128=0/4096 LS=0/32768 | U p=3.81e-06 [11.7s]
+[solvers] n=25 N= 20776123 vars=130 F=15 | SA16=0/32768 SA128=0/4096 LS=0/32768 | U p=6.10e-05 [6.9s]
+[solvers] LS: no success at 2 consecutive sizes -> stopped after n=25
+[solvers] n=26 N= 45709061 vars=172 F=18 | SA16=0/32768 SA128=0/4096 | U p=3.81e-06 [8.0s]
+[solvers] n=26 N= 63406531 vars=189 F=19 | SA16=4/32768 SA128=2/4096 | U p=3.81e-06 [8.9s]
+[solvers] n=26 N= 48615163 vars=170 F=18 | SA16=0/32768 SA128=0/4096 | U p=3.81e-06 [8.7s]
+[solvers] n=26 N= 40058153 vars=195 F=20 | SA16=0/32768 SA128=0/4096 | U p=1.91e-06 [7.5s]
+[solvers] n=26 N= 43771529 vars=181 F=19 | SA16=0/32768 SA128=0/4096 | U p=1.91e-06 [7.1s]
+[variants] n= 8: table+elim: P=0.5762 block2+elim: P=0.5527 direct+elim: P=0.5332
+[variants] n= 9: table+elim: P=0.4355 block2+elim: P=0.4395 direct+elim: P=0.5527
+[variants] n=10: table+elim: P=0.2852 block2+elim: P=0.2441 direct+elim: P=0.1992
+[variants] n=11: table+elim: P=0.1367 block2+elim: P=0.1602 direct+elim: P=0.0684 table+elim+sym: P=0.0347
+[variants] n=12: table+elim: P=0.0342 block2+elim: P=0.0225 direct+elim: P=0.0146 table+elim+sym: P=0.1191
+[variants] n=13: table+elim: P=0.0332 block2+elim: P=0.0439 direct+elim: P=0.0332 table+elim+sym: P=0.0024
+[variants] n=14: table+elim: P=0.0117 block2+elim: P=0.0059 direct+elim: P=0.0049 table+elim+sym: P=0.0215
+[variants] n=15: table+elim: P=0.0156 block2+elim: P=0.0117 direct+elim: P=0.0137 table+elim+sym: P=0.0356
+[variants] n=16: table+elim: P=0.0049 block2+elim: P=0.0010 direct+elim: P=0.0010 table+elim+sym: P=0.0010
+[variants] n=17: table+elim: P=0.0059 block2+elim: P=0.0068 direct+elim: P=0.0020
+[variants] n=18: table+elim: P=0.0020 block2+elim: P=0.0000 direct+elim: P=0.0000 table+elim+sym: P=0.0015
+[variants] n=19: table+elim: P=0.0010 block2+elim: P=0.0000 direct+elim: P=0.0000 table+elim+sym: P=0.0000
+[variants] n=20: table+elim: P=0.0000 block2+elim: P=0.0000 direct+elim: P=0.0000 table+elim+sym: P=0.0000
+[variants] n=21: table+elim: P=0.0000 block2+elim: P=0.0000 direct+elim: P=0.0000 table+elim+sym: P=0.0000
+[variants] n=22: table+elim: P=0.0010 block2+elim: P=0.0000 direct+elim: P=0.0000 table+elim+sym: P=0.0000
+[classical] n= 4: trial 1 div (0.2 us), rho 5 evals (18.5 us), fermat 1 it, MILP 0.10 s solved 1/1
+[classical] n= 5: trial 1 div (0.3 us), rho 2 evals (15.0 us), fermat 1 it, MILP 0.00 s solved 1/1
+[classical] n= 6: trial 2 div (0.3 us), rho 4 evals (11.4 us), fermat 1 it, MILP 0.00 s solved 2/2
+[classical] n= 7: trial 3 div (0.3 us), rho 2 evals (11.2 us), fermat 1 it, MILP 0.00 s solved 3/3
+[classical] n= 8: trial 5 div (0.4 us), rho 6 evals (10.7 us), fermat 1 it, MILP 0.00 s solved 3/3
+[classical] n= 9: trial 6 div (0.4 us), rho 6 evals (9.8 us), fermat 2 it, MILP 0.00 s solved 3/3
+[classical] n=10: trial 9 div (0.5 us), rho 14 evals (10.2 us), fermat 3 it, MILP 0.00 s solved 3/3
+[classical] n=11: trial 9 div (0.8 us), rho 14 evals (21.0 us), fermat 6 it, MILP 0.00 s solved 3/3
+[classical] n=12: trial 21 div (1.2 us), rho 14 evals (19.5 us), fermat 1 it, MILP 0.02 s solved 3/3
+[classical] n=13: trial 29 div (1.2 us), rho 14 evals (10.9 us), fermat 3 it, MILP 0.00 s solved 3/3
+[classical] n=14: trial 48 div (2.0 us), rho 14 evals (12.3 us), fermat 1 it, MILP 0.02 s solved 3/3
+[classical] n=15: trial 51 div (3.0 us), rho 14 evals (12.9 us), fermat 10 it, MILP 0.01 s solved 3/3
+[classical] n=16: trial 74 div (3.0 us), rho 30 evals (13.0 us), fermat 23 it, MILP 0.03 s solved 3/3
+[classical] n=17: trial 90 div (3.9 us), rho 30 evals (14.5 us), fermat 20 it, MILP 0.12 s solved 3/3
+[classical] n=18: trial 165 div (6.7 us), rho 30 evals (14.7 us), fermat 18 it, MILP 0.16 s solved 3/3
+[classical] n=19: trial 215 div (9.9 us), rho 30 evals (14.3 us), fermat 45 it, MILP 0.16 s solved 3/3
+[classical] n=20: trial 350 div (17.3 us), rho 62 evals (16.7 us), fermat 23 it, MILP 0.54 s solved 3/3
+[classical] n=21: trial 354 div (15.7 us), rho 62 evals (21.3 us), fermat 105 it, MILP 0.29 s solved 3/3
+[classical] n=22: trial 798 div (39.7 us), rho 62 evals (17.7 us), fermat 13 it, MILP 0.56 s solved 3/3
+[classical] n=23: trial 848 div (45.5 us), rho 62 evals (16.8 us), fermat 96 it, MILP 0.56 s solved 3/3
+[classical] n=24: trial 1278 div (72.9 us), rho 129 evals (25.2 us), fermat 425 it, MILP 0.94 s solved 3/3
+[classical] n=25: trial 2105 div (118.5 us), rho 126 evals (27.8 us), fermat 163 it, MILP 1.39 s solved 3/3
+[classical] n=26: trial 2406 div (128.0 us), rho 62 evals (24.8 us), fermat 395 it, MILP 0.84 s solved 3/3
+[classical] n=27: trial 3210 div (166.9 us), rho 126 evals (24.1 us), fermat 680 it, MILP 2.42 s solved 3/3
+[classical] n=28: trial 5501 div (297.7 us), rho 222 evals (32.3 us), fermat 236 it, MILP 3.52 s solved 2/3
+[classical] n=29: trial 6813 div (356.9 us), rho 254 evals (37.5 us), fermat 676 it, MILP 3.35 s solved 2/3
+[classical] n=30: trial 11571 div (668.7 us), rho 222 evals (35.8 us), fermat 1121 it, MILP 10.04 s solved 0/3
+[classical] n=31: trial 16034 div (1223.3 us), rho 261 evals (57.3 us), fermat 1454 it, MILP 4.23 s solved 2/3
+[classical] n=32: trial 23220 div (1426.6 us), rho 222 evals (58.0 us), fermat 251 it, MILP 10.01 s solved 0/3
+[named] 143 = 11 x 13 (8 bits): vars 1 (b2 1, direct 1), SA16 4096/4096, LS 4096/4096, U p=1.0e+00, Fermat 1 it, trial 5 div (0.4 us)
+[named] 56153 = 233 x 241 (16 bits): vars 71 (b2 64, direct 43), SA16 34/12288, LS 31/16384, U p=2.0e-03, Fermat 1 it, trial 116 div (4.3 us)
+[named] 59989 = 239 x 251 (16 bits): vars 61 (b2 55, direct 37), SA16 185/4096, LS 78/4096, U p=3.9e-03, Fermat 1 it, trial 119 div (4.5 us)
+[named] 376289 = 571 x 659 (19 bits): vars 91 (b2 84, direct 58), SA16 30/65536, LS 7/32768, U p=4.9e-04, Fermat 2 it, trial 285 div (13.8 us)
+[named] 1005973 = 997 x 1009 (20 bits): vars 85 (b2 79, direct 52), SA16 57/8192, LS 55/8192, U p=9.8e-04, Fermat 1 it, trial 498 div (26.2 us)
+[named] 1028171 = 1009 x 1019 (20 bits): vars 103 (b2 95, direct 69), SA16 80/4096, LS 44/4096, U p=2.4e-04, Fermat 1 it, trial 504 div (27.2 us)
+[named] 2269753 SA16: 2/131072 reads, R99 3.02e+05, TTS99 24.6 s
+[named] 2269753 SA128: 0/16384 reads, R99 >2.51e+04, TTS99 >14.7 s
+[named] 2269753 SA1024: 0/2048 reads, R99 >3.14e+03, TTS99 >13.1 s
+[named] 2269753 = 1471 x 1543 (22 bits): vars 139 (b2 129, direct 94), SA16 2/65536, LS 1/32768, U p=3.1e-05, Fermat 1 it, trial 735 div (41.9 us)
+[named] 8219999 = 251 x 32749 (23 bits): vars 137 (b2 129, direct 92), SA1024 0/1024, LS 20/32768, U p=7.6e-06, Fermat 13633 it, trial 125 div (5.8 us)
+[qaoa] N=697 (12 qubits): uniform 0.125, p=1: P=0.147 (E=0.566), p=2: P=0.167 (E=0.433), p=1 oracle-angle P=0.128; SA16 per read 0.377; LS per restart 0.246 [19.3s]
+[fit] SA*_E99: log2 cost ~ 1.123 n  [0.885, 1.349] over n = 12..22
+[fit] SA*_R99: log2 cost ~ 0.913 n  [0.696, 1.098] over n = 12..22
+[fit] LS_E99: log2 cost ~ 1.308 n  [1.061, 1.523] over n = 12..22
+[fit] LS_R99: log2 cost ~ 0.948 n  [0.704, 1.075] over n = 12..22
+[fit] dSB_E99: log2 cost ~ 0.804 n  [0.038, 1.382] over n = 12..17
+[fit] dSB_R99: log2 cost ~ 0.602 n  [-0.106, 1.068] over n = 12..17
+[fit] uniform_E99: log2 cost ~ 0.908 n  [0.797, 1.041] over n = 12..26
+[fit] uniform_R99: log2 cost ~ 0.908 n  [0.797, 1.041] over n = 12..26
+[fit] SA16_E99: log2 cost ~ 1.123 n  [0.885, 1.349] over n = 12..22
+[fit] SA16_R99: log2 cost ~ 0.913 n  [0.696, 1.098] over n = 12..22
+[fit] SA128_E99: log2 cost ~ 1.064 n  [0.533, 1.520] over n = 12..18
+[fit] SA128_R99: log2 cost ~ 0.833 n  [0.335, 1.214] over n = 12..18
+[fit] SA1024_E99: log2 cost ~ 0.800 n  [0.524, 1.127] over n = 12..19
+[fit] SA1024_R99: log2 cost ~ 0.572 n  [0.326, 0.844] over n = 12..19
+[fit] trial_divisions: log2 cost ~ 0.506 n  [0.493, 0.518] over n = 12..32
+[fit] rho_evals: log2 cost ~ 0.233 n  [0.176, 0.282] over n = 12..32
+[fit] milp_time_s: log2 cost ~ 0.523 n  [0.461, 0.595] over n = 12..32
+[done] wall-clock 818.1 s; sections pilot 16s, encoding 3s, audit 59s, solvers 424s, variants 65s, classical 136s, named 49s, qaoa 20s
+[reaggregate] summaries recomputed from results/results.json details
+[reaggregate] summaries recomputed from results/results.json details
+[named] 143 = 11 x 13 (8 bits): vars 1 (b2 1, direct 1), SA16 4096/4096, LS 4096/4096, U p=1.0e+00, Fermat 1 it, trial 5 div (0.5 us)
+[named] 56153 = 233 x 241 (16 bits): vars 71 (b2 64, direct 43), SA16 34/12288, LS 31/16384, U p=2.0e-03, Fermat 1 it, trial 116 div (4.6 us)
+[named] 59989 = 239 x 251 (16 bits): vars 61 (b2 55, direct 37), SA16 185/4096, LS 78/4096, U p=3.9e-03, Fermat 1 it, trial 119 div (4.7 us)
+[named] 376289 = 571 x 659 (19 bits): vars 91 (b2 84, direct 58), SA16 30/65536, LS 7/32768, U p=4.9e-04, Fermat 2 it, trial 285 div (11.5 us)
+[named] 1005973 = 997 x 1009 (20 bits): vars 85 (b2 79, direct 52), SA16 57/8192, LS 55/8192, U p=9.8e-04, Fermat 1 it, trial 498 div (22.0 us)
+[named] 1028171 = 1009 x 1019 (20 bits): vars 103 (b2 95, direct 69), SA16 80/4096, LS 44/4096, U p=2.4e-04, Fermat 1 it, trial 504 div (22.3 us)
+[named] 2269753 SA16: 2/131072 reads, R99 3.02e+05, TTS99 14.1 s
+[named] 2269753 SA128: 0/16384 reads, R99 >2.51e+04, TTS99 >7.45 s
+[named] 2269753 SA1024: 0/2048 reads, R99 >3.14e+03, TTS99 >6.94 s
+[named] 2269753 = 1471 x 1543 (22 bits): vars 139 (b2 129, direct 94), SA16 2/65536, LS 1/32768, U p=3.1e-05, Fermat 1 it, trial 735 div (39.4 us)
+[named] 8219999 = 251 x 32749 (23 bits): vars 137 (b2 129, direct 92), SA16 32/32768, LS 20/32768, U p=7.6e-06, Fermat 13633 it, trial 125 div (4.7 us)
+[rerun-named] literature integers re-run with anneal lengths [16]
+[reaggregate] summaries recomputed from results/results.json details
+[reaggregate] summaries recomputed from results/results.json details

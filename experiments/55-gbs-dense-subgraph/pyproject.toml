@@ -1,0 +1,28 @@
+[project]
+name = "55-gbs-dense-subgraph"
+version = "0.1.0"
+description = "Gaussian boson sampling for densest-k-subgraph at n <= 16: own hafnian (subset DP + power-trace), exact pure-state PNR and threshold GBS distributions, against first-moment-matched / degree-biased classical samplers, greedy peeling, local search and exact ILP"
+requires-python = ">=3.12,<3.15"
+dependencies = [
+    "qcore[aer]",
+    "numpy>=2.0",
+    "scipy>=1.14",
+    "networkx>=3.3",
+    "matplotlib>=3.9",
+]
+
+[tool.uv.sources]
+qcore = { path = "../../qcore", editable = true }
+
+[dependency-groups]
+dev = ["pytest>=8"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/gbs_subgraph"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

@@ -1,0 +1,46 @@
+exp50 Shor resources | Ns=[15, 21, 33, 35] shots=2000 backend=aer quick=False seed=0
+[A] N=15 n=4: 8 blocks of 16 qubits all equal the permutation matrix; Toffoli/block [372, 468], depth [901, 940]; aer check on 8 blocks: max|amp err| = 8.3e-17 (1.8 s)
+[A] N=21 n=5: 12 blocks of 19 qubits all equal the permutation matrix; Toffoli/block [565, 649], depth [1377, 1421]; aer check on 12 blocks: max|amp err| = 8.3e-17 (19.3 s)
+[A] N=33 n=6: 20 blocks of 22 qubits all equal the permutation matrix; Toffoli/block [798, 930], depth [1951, 2018]; aer check on 3 blocks: max|amp err| = 6.9e-17 (52.4 s)
+[A] N=35 n=6: 24 blocks of 22 qubits all equal the permutation matrix; Toffoli/block [798, 942], depth [1951, 2022]; aer check on 3 blocks: max|amp err| = 6.9e-17 (83.8 s)
+[B] gate-level full QFT N=15 a=7 m=8: 23 qubits, 9841 gates, aer 165.0 s; max|P_gate - P_table| = 8.3e-17, max|P_gate - P_theory| = 8.3e-17
+[B] gate-level full QFT N=15 a=11 m=6: 21 qubits, 7399 gates, aer 38.0 s; max|P_gate - P_table| = 1.1e-16, max|P_gate - P_theory| = 1.1e-16
+[B] gate-level full QFT N=21 a=2 m=3: 21 qubits, 5408 gates, aer 31.8 s; max|P_gate - P_table| = 2.8e-17, max|P_gate - P_theory| = 1.7e-16
+[B] gate-level full QFT N=21 a=4 m=3: 21 qubits, 5408 gates, aer 47.5 s; max|P_gate - P_table| = 2.8e-17, max|P_gate - P_theory| = 1.6e-16
+[B] gate-level full QFT N=35 a=2 m=1: 22 qubits, 2517 gates, aer 35.7 s; max|P_gate - P_table| = 0.0e+00, max|P_gate - P_theory| = 0.0e+00
+[C] N=15: 7 bases, orders [2, 4]; good 6/7 (bound 0.50); max|P_table - P_theory| over m = 1.4e-27; max TV(semiclassical, full) = 0.0e+00; mean P(r | one run, m=2n) = 0.500 vs uniform 0.037; P(factor | one run) = 0.769 vs uniform-y 0.591 vs gcd luck 0.462; CI coverage 1.00/0.96
+[C] N=21: 11 bases, orders [2, 3, 6]; good 6/11 (bound 0.50); max|P_table - P_theory| over m = 6.7e-14; max TV(semiclassical, full) = 1.1e-16; mean P(r | one run, m=2n) = 0.431 vs uniform 0.023; P(factor | one run) = 0.596 vs uniform-y 0.569 vs gcd luck 0.421; CI coverage 1.00/0.98
+[C] N=33: 19 bases, orders [2, 5, 10]; good 10/19 (bound 0.50); max|P_table - P_theory| over m = 7.2e-13; max TV(semiclassical, full) = 1.8e-16; mean P(r | one run, m=2n) = 0.494 vs uniform 0.018; P(factor | one run) = 0.561 vs uniform-y 0.560 vs gcd luck 0.387; CI coverage 0.93/0.89
+[C] N=35: 23 bases, orders [2, 3, 4, 6, 12]; good 18/23 (bound 0.50); max|P_table - P_theory| over m = 3.3e-13; max TV(semiclassical, full) = 9.1e-17; mean P(r | one run, m=2n) = 0.409 vs uniform 0.014; P(factor | one run) = 0.654 vs uniform-y 0.472 vs gcd luck 0.303; CI coverage 1.00/0.98
+[D] 6-bit semiprimes: uniform-y luck P(factor) = 0.4828 [0.4673, 0.4982], P(a^d = 1) = 0.0747, gcd luck 0.3093
+[D] 8-bit semiprimes: uniform-y luck P(factor) = 0.3900 [0.3750, 0.4052], P(a^d = 1) = 0.0350, gcd luck 0.2177
+[D] 10-bit semiprimes: uniform-y luck P(factor) = 0.3400 [0.3255, 0.3548], P(a^d = 1) = 0.0152, gcd luck 0.1878
+[D] 12-bit semiprimes: uniform-y luck P(factor) = 0.1022 [0.0932, 0.1120], P(a^d = 1) = 0.0065, gcd luck 0.0400
+[D] 16-bit semiprimes: uniform-y luck P(factor) = 0.0333 [0.0281, 0.0393], P(a^d = 1) = 0.0005, gcd luck 0.0115
+[D] 20-bit semiprimes: uniform-y luck P(factor) = 0.0090 [0.0065, 0.0124], P(a^d = 1) = 0.0000, gcd luck 0.0030
+[D] 24-bit semiprimes: uniform-y luck P(factor) = 0.0025 [0.0014, 0.0046], P(a^d = 1) = 0.0000, gcd luck 0.0008
+[D] 32-bit semiprimes: uniform-y luck P(factor) = 0.0000 [0.0000, 0.0010], P(a^d = 1) = 0.0000, gcd luck 0.0000
+[D] 48-bit semiprimes: uniform-y luck P(factor) = 0.0000 [0.0000, 0.0010], P(a^d = 1) = 0.0000, gcd luck 0.0000
+[D] 64-bit semiprimes: uniform-y luck P(factor) = 0.0000 [0.0000, 0.0010], P(a^d = 1) = 0.0000, gcd luck 0.0000
+[E] N=15: trial division 0.17 us, Pollard-Brent 3.12 us, brute-force order of 2 (4) 0.29 us
+[E] N=21: trial division 0.17 us, Pollard-Brent 3.10 us, brute-force order of 2 (6) 0.38 us
+[E] N=33: trial division 0.17 us, Pollard-Brent 3.02 us, brute-force order of 2 (10) 0.58 us
+[E] N=35: trial division 0.25 us, Pollard-Brent 3.12 us, brute-force order of 2 (12) 0.67 us
+[E] Pollard-Brent 16-bit semiprimes: median 0.01 ms
+[E] Pollard-Brent 24-bit semiprimes: median 0.01 ms
+[E] Pollard-Brent 32-bit semiprimes: median 0.09 ms
+[E] Pollard-Brent 40-bit semiprimes: median 0.30 ms
+[E] Pollard-Brent 48-bit semiprimes: median 0.64 ms
+[E] Pollard-Brent 56-bit semiprimes: median 3.07 ms
+[E] Pollard-Brent 64-bit semiprimes: median 19.63 ms
+[E] Pollard-Brent 72-bit semiprimes: median 137.64 ms
+[E] Pollard-Brent 80-bit semiprimes: median 191.52 ms
+[E] GNFS L[1/3] from RSA-250 (829 bits, 2 700 core-years): RSA-260 6951 core-years (authors' CPU-equivalent estimate 7 010), 1024 bits 5.40e+05, 2048 bits 6.29e+14 core-years
+[F] N=15: modexp (2n = 8 blocks) Toffoli 3031 (mean over bases), full circuit depth 7236, Toffoli depth 2675, CX-equivalent 24068; logical qubits 16 (semiclassical) / 23 (full QFT)
+[F] N=21: modexp (2n = 10 blocks) Toffoli 5862 (mean over bases), full circuit depth 13917, Toffoli depth 5357, CX-equivalent 46845; logical qubits 19 (semiclassical) / 28 (full QFT)
+[F] N=33: modexp (2n = 12 blocks) Toffoli 10516 (mean over bases), full circuit depth 23944, Toffoli depth 9501, CX-equivalent 82554; logical qubits 22 (semiclassical) / 33 (full QFT)
+[F] N=35: modexp (2n = 12 blocks) Toffoli 10419 (mean over bases), full circuit depth 23760, Toffoli depth 9447, CX-equivalent 83094; logical qubits 22 (semiclassical) / 33 (full QFT)
+[F] audited blocks at n = [4, 5, 6, 7, 8, 9, 10, 12, 14, 16, 20, 24, 32, 40, 48]: model == counted and arithmetic verified on every one; modexp Toffoli fit = 51.81 n^3 + -4.49 n^2 (max rel. residual 0.095); block depth = 51.7 n^2 + 18.2 n; Toffoli depth/block = 21.9 n^2 + 0.8 n
+[F] ours at 2048 bits: 6148 logical qubits, 4.45e+11 Toffolis, Toffoli depth 3.76e+11; naive surface code d = 33, 1.42e+07 physical (data patches), 44 days | GE2019 2.62e+09 Toffolis, Gidney 2025 6.5e+09
+[F] gap (log10) qubits: size 2.45 + construction -0.64 + QEC 2.81 = 4.61; Toffolis: size 7.63, construction to G25 -1.84 / to GE19 -2.23; crossover vs GNFS: 1 core 416 bits, 1e6 cores 896 bits
+done in 501.3 s

@@ -1,0 +1,25 @@
+[project]
+name = "quantum-counting-cardinality"
+version = "0.1.0"
+description = "Quantum counting (Grover-operator QPE, MLAE, IQAE) vs HyperLogLog and sampling for cardinality / selectivity estimation at equal predicate-evaluation budgets"
+requires-python = ">=3.12,<3.15"
+dependencies = [
+    "qcore[aer]",
+    "matplotlib>=3.9",
+]
+
+[tool.uv.sources]
+qcore = { path = "../../qcore", editable = true }
+
+[dependency-groups]
+dev = ["pytest>=8"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/quantum_counting"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

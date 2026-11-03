@@ -1,0 +1,95 @@
+experiment 57 quantum counting | backend=aer seed=0 quick=False
+[    0.5 s] [0] circuit-level verification (qcore IR on the backend)
+  oracle marks: 15 instances (range/hash/lookup, n = 8), mismatched rows = 0
+  Grover powers k <= 4 at n = 10: max |P_circuit - sin^2((2k+1)theta)| = 1.33e-15
+  eigenphases: n=4 M=3: |phase - (+-2theta)| <= 1.0e-15; n=5 M=7: |phase - (+-2theta)| <= 1.0e-15; n=5 M=4: |phase - (+-2theta)| <= 1.2e-15
+  QPE n=6 t=6 range M=13: 16 qubits, 5013 gates, TV(circuit, closed form) = 8.9e-15 (0.5 s)
+  QPE n=6 t=6 hash M=13: 16 qubits, 7785 gates, TV(circuit, closed form) = 8.7e-15 (1.5 s)
+  QPE n=6 t=6 lookup M=13: 16 qubits, 13581 gates, TV(circuit, closed form) = 3.0e-14 (1.6 s)
+  QPE n=7 t=7 hash M=9: 19 qubits, 16555 gates, TV(circuit, closed form) = 8.9e-15 (11.9 s)
+  QPE n=8 t=8 hash M=11: 22 qubits, 45701 gates, TV(circuit, closed form) = 1.2e-14 (116.6 s)
+  QPE shots (4000, backend.run, seed 1576043906): TV = 0.029 vs multinomial reference 0.027 (95% 0.035); median M_hat = 14.22 (M = 13)
+[  136.4 s] [1] equal-budget scaling study
+  n=12 M=    1: scan=1 (Q=4096), binary search exact in 13 evals; QPE5 med err at Q=81915: 1.25e-02; MLAE last med 4.20e-03 (4.1 s)
+  n=12 M=    4: scan=4 (Q=4096), binary search exact in 12 evals; QPE5 med err at Q=81915: 1.47e-05; MLAE last med 2.24e-03 (4.0 s)
+  n=12 M=   16: scan=16 (Q=4096), binary search exact in 12 evals; QPE5 med err at Q=81915: 9.91e-04; MLAE last med 1.00e-03 (4.2 s)
+  n=12 M=   64: scan=64 (Q=4096), binary search exact in 12 evals; QPE5 med err at Q=81915: 1.19e-03; MLAE last med 3.76e-04 (3.9 s)
+  n=12 M=  256: scan=256 (Q=4096), binary search exact in 12 evals; QPE5 med err at Q=81915: 3.34e-04; MLAE last med 2.04e-04 (4.1 s)
+  n=12 M= 1024: scan=1024 (Q=4096), binary search exact in 12 evals; QPE5 med err at Q=81915: 2.21e-04; MLAE last med 6.87e-05 (4.2 s)
+  n=12 M= 2048: scan=2048 (Q=4096), binary search exact in 12 evals; QPE5 med err at Q=81915: 2.22e-16; MLAE last med 4.81e-05 (4.1 s)
+  n=14 M=    1: scan=1 (Q=16384), binary search exact in 15 evals; QPE5 med err at Q=327675: 2.91e-04; MLAE last med 3.45e-03 (4.7 s)
+  n=14 M=    4: scan=4 (Q=16384), binary search exact in 14 evals; QPE5 med err at Q=327675: 2.30e-04; MLAE last med 2.03e-03 (4.6 s)
+  n=14 M=   16: scan=16 (Q=16384), binary search exact in 14 evals; QPE5 med err at Q=327675: 1.47e-05; MLAE last med 1.27e-03 (4.9 s)
+  n=14 M=   64: scan=64 (Q=16384), binary search exact in 14 evals; QPE5 med err at Q=327675: 5.40e-04; MLAE last med 6.70e-04 (4.8 s)
+  n=14 M=  256: scan=256 (Q=16384), binary search exact in 14 evals; QPE5 med err at Q=327675: 3.30e-04; MLAE last med 2.65e-04 (5.2 s)
+  n=14 M= 1024: scan=1024 (Q=16384), binary search exact in 14 evals; QPE5 med err at Q=327675: 3.76e-05; MLAE last med 1.20e-04 (5.8 s)
+  n=14 M= 4096: scan=4096 (Q=16384), binary search exact in 14 evals; QPE5 med err at Q=327675: 5.54e-05; MLAE last med 4.26e-05 (4.7 s)
+  n=14 M= 8192: scan=8192 (Q=16384), binary search exact in 14 evals; QPE5 med err at Q=327675: 2.22e-16; MLAE last med 2.40e-05 (4.6 s)
+[  204.4 s] [2] slopes and crossover
+  n=12 pooled slope qpe1     : median -1.056 [-1.0594250354376324, -1.0556771319585234]  rms -0.915 [-1.0214858172494272, -0.8612616192117514]
+  n=12 pooled slope qpe5     : median -1.058 [-1.059225683386725, -1.0584662999199839]  rms -1.064 [-1.070319669153861, -1.0560876311631948]
+  n=12 pooled slope mlae     : median -0.972 [-0.9910644004216341, -0.9610810891868782]  rms -0.681 [-0.7267694099357929, -0.6622539407114626]
+  n=12 pooled slope iqae     : median -1.069 [-1.0835768729597348, -1.0548098748944106]  rms -0.788 [-0.9663972721610429, -0.7620888055718661]
+  n=12 pooled slope samp_wr  : median -0.495 [-0.509660530035133, -0.48771549424399063]  rms -0.501 [-0.5042760728824962, -0.4973932059992866]
+  n=12 pooled slope samp_wor : median -0.572 [-0.5816031694198766, -0.508036754979539]  rms -0.533 [-0.5463734181344216, -0.5178534903017192]
+  n=14 pooled slope qpe1     : median -1.138 [-1.1417540103895525, -1.1363116148936019]  rms -1.204 [-1.2571745928240379, -1.1392756331658822]
+  n=14 pooled slope qpe5     : median -1.140 [-1.140509322981375, -1.1402657231931135]  rms -1.145 [-1.148838736006523, -1.1413327712244634]
+  n=14 pooled slope mlae     : median -0.980 [-0.9922109880906728, -0.9685688149381404]  rms -0.608 [-0.6533716507700429, -0.597211620524863]
+  n=14 pooled slope iqae     : median -1.054 [-1.0665231605771297, -1.044496488976123]  rms -0.857 [-0.9621274710976466, -0.8422080486072642]
+  n=14 pooled slope samp_wr  : median -0.502 [-0.5083700960741584, -0.49491666034424897]  rms -0.498 [-0.5001885099345985, -0.4954326054141433]
+  n=14 pooled slope samp_wor : median -0.539 [-0.5510374390909657, -0.5042660909703355]  rms -0.529 [-0.5369989471886467, -0.5216264012797677]
+  n12_M1: Q(0.1) qpe5=5115.0 mlae=4320.0 iqae=5242.88 wor=3752.0 wr=None | win qpe5 [1275.0, 2555.0] mlae [640.0, 2240.0]
+  n12_M4: Q(0.1) qpe5=2555.0 mlae=2240.0 iqae=1733.92 wor=3752.0 wr=None | win qpe5 [635.0, 2555.0] mlae [352.0, 2240.0]
+  n12_M16: Q(0.1) qpe5=1275.0 mlae=640.0 iqae=1460.64 wor=3318.0 wr=11334.0 | win qpe5 [315.0, 2555.0] mlae [192.0, 2240.0]
+  n12_M64: Q(0.1) qpe5=635.0 mlae=352.0 iqae=474.72 wor=2030.0 wr=3318.0 | win qpe5 [635.0, 2555.0] mlae [192.0, 2240.0]
+  n12_M256: Q(0.1) qpe5=315.0 mlae=192.0 iqae=326.56 wor=672.0 wr=672.0 | win qpe5 [315.0, 2555.0] mlae [192.0, 2240.0]
+  n12_M1024: Q(0.1) qpe5=315.0 mlae=96.0 iqae=128.16 wor=136.0 wr=136.0 | win qpe5 [635.0, 2555.0] mlae [96.0, 2240.0]
+  n12_M2048: Q(0.1) qpe5=15.0 mlae=96.0 iqae=64.0 wor=65.0 wr=51.0 | win qpe5 [15.0, 2555.0] mlae [96.0, 2240.0]
+  n14_M1: Q(0.1) qpe5=10235.0 mlae=4320.0 iqae=6870.72 wor=16099.0 wr=None | win qpe5 [2555.0, 10235.0] mlae [1184.0, 8448.0]
+  n14_M4: Q(0.1) qpe5=5115.0 mlae=4320.0 iqae=5463.68 wor=16099.0 wr=None | win qpe5 [1275.0, 10235.0] mlae [640.0, 8448.0]
+  n14_M16: Q(0.1) qpe5=2555.0 mlae=1184.0 iqae=1766.88 wor=12158.0 wr=37377.0 | win qpe5 [635.0, 10235.0] mlae [352.0, 8448.0]
+  n14_M64: Q(0.1) qpe5=1275.0 mlae=640.0 iqae=1403.36 wor=7979.0 wr=12158.0 | win qpe5 [315.0, 10235.0] mlae [192.0, 8448.0]
+  n14_M256: Q(0.1) qpe5=635.0 mlae=352.0 iqae=473.44 wor=2595.0 wr=3437.0 | win qpe5 [635.0, 10235.0] mlae [96.0, 8448.0]
+  n14_M1024: Q(0.1) qpe5=315.0 mlae=192.0 iqae=300.96 wor=844.0 wr=844.0 | win qpe5 [315.0, 10235.0] mlae [192.0, 8448.0]
+  n14_M4096: Q(0.1) qpe5=315.0 mlae=96.0 iqae=425.92 wor=157.0 wr=157.0 | win qpe5 [635.0, 10235.0] mlae [96.0, 8448.0]
+  n14_M8192: Q(0.1) qpe5=15.0 mlae=96.0 iqae=64.0 wor=44.0 wr=44.0 | win qpe5 [15.0, 10235.0] mlae [96.0, 8448.0]
+[  205.9 s] [3] QPE estimator bias near M/N = 0 and 1/2 (exact distributions)
+  t=6: E[M_hat] at M=1 = 45.39 (median 0.000); at M=N/2 bias 0.00e+00
+  t=8: E[M_hat] at M=1 = 9.91 (median 0.617); at M=N/2 bias 0.00e+00
+  t=10: E[M_hat] at M=1 = 1.30 (median 0.964); at M=N/2 bias 0.00e+00
+  t=12: E[M_hat] at M=1 = 1.84 (median 0.964); at M=N/2 bias 0.00e+00
+  min BHMT coverage over all (t, M) = 0.811 (guarantee 0.811)
+  exact band M = 1..32 (N = 4096): RMS slope 1 readout -0.459, median of 5 -1.107; at Q = 16383 RMS 4.506 vs sampling 0.155
+  exact band M = 16..47 (N = 4096): RMS slope 1 readout -0.521, median of 5 -1.047; at Q = 16383 RMS 0.584 vs sampling 0.092
+  exact band M = 256..287 (N = 4096): RMS slope 1 readout -0.508, median of 5 -1.007; at Q = 16383 RMS 0.059 vs sampling 0.029
+[  206.4 s] [4] HyperLogLog
+  m=   16: Ertl rel RMSE 0.2671 [0.23681565722495826, 0.3014514491448423] bias +0.0392 [0.0012398498573708127, 0.07829358828230563] theory 0.2600
+  m=   32: Ertl rel RMSE 0.1723 [0.1524048987102938, 0.19183030137015641] bias +0.0156 [-0.00798650665523799, 0.040007944259779674] theory 0.1838
+  m=   64: Ertl rel RMSE 0.1331 [0.12015366117504585, 0.1464380395239357] bias +0.0244 [0.00698428771316622, 0.04151470424618757] theory 0.1300
+  m=  128: Ertl rel RMSE 0.0918 [0.08320574224934973, 0.09923451669716843] bias +0.0130 [0.0005394219526531253, 0.025074504123099653] theory 0.0919
+  m=  256: Ertl rel RMSE 0.0641 [0.05783114492391869, 0.07090203873200475] bias +0.0077 [-0.0008176554643715281, 0.01678508978504325] theory 0.0650
+  m=  512: Ertl rel RMSE 0.0456 [0.0410299696215128, 0.049948660745544333] bias -0.0010 [-0.007299945142314871, 0.005465790479801176] theory 0.0460
+  m= 1024: Ertl rel RMSE 0.0300 [0.027209644715455984, 0.033030771703163424] bias +0.0027 [-0.0015263863808536965, 0.006963181492429476] theory 0.0325
+  m= 2048: Ertl rel RMSE 0.0204 [0.018614433161493926, 0.022239123603657453] bias +0.0017 [-0.0010470632282073412, 0.004618219560238701] theory 0.0230
+  m= 4096: Ertl rel RMSE 0.0154 [0.01387032802792041, 0.016942476634676983] bias +0.0005 [-0.001666769602890157, 0.00263886631667504] theory 0.0163
+[  216.7 s] [5] timing and circuit costs
+  QPE build check n=12 t=8: formula matches build = True
+  deepest QPE n=12 t=14: 36 qubits, 6.684e+06 CX-equiv, depth <= 1.262e+06
+  deepest QPE n=14 t=16: 42 qubits, 3.106e+07 CX-equiv, depth <= 5.374e+06
+  n=12 M=1: cheapest quantum qpe1 Q=1023.0 CX=515592.0 | sampling evals 3752.0 | break-even gate 5.155887912714531e-10 s, layer 3.0571382447154395e-09 s vs a 2.66e-04 s scan
+  n=12 M=4: cheapest quantum qpe1 Q=511.0 CX=245280.0 | sampling evals 3752.0 | break-even gate 1.083795890693212e-09 s, layer 5.9795635348591e-09 s vs a 2.66e-04 s scan
+  n=12 M=16: cheapest quantum qpe1 Q=255.0 CX=116280.0 | sampling evals 3318.0 | break-even gate 2.286149432999923e-09 s, layer 1.303105176809956e-08 s vs a 2.66e-04 s scan
+  n=12 M=64: cheapest quantum qpe1 Q=127.0 CX=54864.0 | sampling evals 2030.0 | break-even gate 4.845316711673065e-09 s, layer 2.6835600249266207e-08 s vs a 2.66e-04 s scan
+  n=12 M=256: cheapest quantum qpe1 Q=63.0 CX=25704.0 | sampling evals 672.0 | break-even gate 1.0342104577856795e-08 s, layer 5.479972295799444e-08 s vs a 2.66e-04 s scan
+  n=12 M=1024: cheapest quantum qpe1 Q=63.0 CX=24192.0 | sampling evals 136.0 | break-even gate 1.0988486113972844e-08 s, layer 6.1153314025588e-08 s vs a 2.66e-04 s scan
+  n=12 M=2048: cheapest quantum qpe1 Q=3.0 CX=1137.0 | sampling evals 65.0 | break-even gate 2.3380251193424014e-07 s, layer 1.2480443946912255e-06 s vs a 2.66e-04 s scan
+  n=14 M=1: cheapest quantum qpe1 Q=2047.0 CX=1215918.0 | sampling evals 16099.0 | break-even gate 8.833860513137669e-10 s, layer 5.300316307882601e-09 s vs a 1.07e-03 s scan
+  n=14 M=4: cheapest quantum qpe1 Q=1023.0 CX=583110.0 | sampling evals 16099.0 | break-even gate 1.8420623908719328e-09 s, layer 1.1290059815021524e-08 s vs a 1.07e-03 s scan
+  n=14 M=16: cheapest quantum qpe1 Q=511.0 CX=279006.0 | sampling evals 12158.0 | break-even gate 3.849827604930835e-09 s, layer 2.2361764598853577e-08 s vs a 1.07e-03 s scan
+  n=14 M=64: cheapest quantum qpe1 Q=255.0 CX=133110.0 | sampling evals 7979.0 | break-even gate 8.069453840743241e-09 s, layer 4.8416723044459446e-08 s vs a 1.07e-03 s scan
+  n=14 M=256: cheapest quantum qpe1 Q=127.0 CX=63246.0 | sampling evals 2595.0 | break-even gate 1.6983287492352604e-08 s, layer 1.0572096463989496e-07 s vs a 1.07e-03 s scan
+  n=14 M=1024: cheapest quantum qpe1 Q=63.0 CX=29862.0 | sampling evals 844.0 | break-even gate 3.59696269754649e-08 s, layer 2.0792199007768734e-07 s vs a 1.07e-03 s scan
+  n=14 M=4096: cheapest quantum qpe1 Q=63.0 CX=28350.0 | sampling evals 157.0 | break-even gate 3.7888007080823024e-08 s, layer 2.2732804248493814e-07 s vs a 1.07e-03 s scan
+  n=14 M=8192: cheapest quantum qpe1 Q=3.0 CX=1335.0 | sampling evals 44.0 | break-even gate 8.045880155365789e-07 s, layer 4.313755023057561e-06 s vs a 1.07e-03 s scan
+[  223.3 s] [6] figures
+[  226.1 s] done; wall clock 225.98 s

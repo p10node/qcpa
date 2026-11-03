@@ -1,0 +1,91 @@
+backend aer, seed 0, quick=False
+[A] rzz θ=-1.5708: γ=3.0000 (1+2|sinθ|=3.0000) Choi err 0.0e+00
+[A] rzz θ=+1.5708: γ=3.0000 (1+2|sinθ|=3.0000) Choi err 0.0e+00
+[A] rzz θ=-0.7854: γ=2.4142 (1+2|sinθ|=2.4142) Choi err 0.0e+00
+[A] rzz θ=-0.3927: γ=1.7654 (1+2|sinθ|=1.7654) Choi err 0.0e+00
+[A] rzz θ=-0.1963: γ=1.3902 (1+2|sinθ|=1.3902) Choi err 0.0e+00
+[A] rzz θ=+0.3000: γ=1.5910 (1+2|sinθ|=1.5910) Choi err 0.0e+00
+[A] rzz θ=+1.1000: γ=2.7824 (1+2|sinθ|=2.7824) Choi err 0.0e+00
+[A] rzz θ=+2.5000: γ=2.1969 (1+2|sinθ|=2.1969) Choi err 0.0e+00
+[A] wire: γ=4.0 8 terms, identity-channel err 4.4e-16
+[B] chain16_th0.4_tc-1.5708_k1: Γ=3.00 decomp err 8.0e-15 | ZZ exact +0.9770 cut bias -0.031 [-0.056,-0.005] var 8.1 (th 8.0) uncut var 0.049 | t_sv 0.01s tree 0.01s
+[B] chain16_th0.4_tc-1.5708_k2: Γ=9.00 decomp err 6.7e-16 | ZZ exact +0.8874 cut bias -0.042 [-0.116,+0.031] var 80.3 (th 80.2) uncut var 0.216 | t_sv 0.01s tree 0.01s
+[B] chain16_th0.4_tc-1.5708_k3: Γ=27.00 decomp err 5.6e-16 | ZZ exact +0.9333 cut bias +0.092 [-0.048,+0.232] var 728.2 (th 728.1) uncut var 0.127 | t_sv 0.01s tree 0.03s
+[B] chain16_th0.4_tc-1.5708_k4: Γ=81.00 decomp err 1.2e-15 | ZZ exact +0.9244 cut bias -0.212 [-0.847,+0.419] var 6561.3 (th 6560.1) uncut var 0.145 | t_sv 0.02s tree 0.12s
+[B] chain16_th0.4_tc-1.5708_k5: Γ=243.00 decomp err 2.9e-15 | ZZ exact +0.9107 cut bias -1.964 [-3.777,-0.131] var 59057.6 (th 59048.2) uncut var 0.169 | t_sv 0.05s tree 0.51s
+[B] chain16_th0.4_tc-1.5708_k6: Γ=729.00 decomp err 4.0e-15 | ZZ exact +0.9307 cut bias -2.875 [-9.315,+3.170] var 531463.1 (th 531440.1) uncut var 0.131 | t_sv 0.08s tree 2.90s
+[B] chain16_th0.8_tc-1.5708_k1: Γ=3.00 decomp err 5.4e-15 | ZZ exact +0.7352 cut bias -0.013 [-0.036,+0.008] var 8.5 (th 8.5) uncut var 0.462 | t_sv 0.01s tree 0.01s
+[B] chain16_th0.8_tc-1.5708_k2: Γ=9.00 decomp err 7.8e-16 | ZZ exact +0.7425 cut bias -0.078 [-0.169,+0.017] var 80.5 (th 80.4) uncut var 0.446 | t_sv 0.01s tree 0.02s
+[B] chain16_th0.8_tc-1.5708_k3: Γ=27.00 decomp err 1.1e-15 | ZZ exact +0.6803 cut bias -0.013 [-0.253,+0.219] var 728.6 (th 728.5) uncut var 0.535 | t_sv 0.01s tree 0.03s
+[B] chain16_th0.8_tc-1.5708_k4: Γ=81.00 decomp err 8.9e-16 | ZZ exact +0.6748 cut bias +0.031 [-0.584,+0.638] var 6561.5 (th 6560.5) uncut var 0.550 | t_sv 0.01s tree 0.16s
+[B] chain16_th0.8_tc-1.5708_k5: Γ=243.00 decomp err 1.1e-15 | ZZ exact +0.7057 cut bias +0.611 [-1.637,+2.808] var 59046.4 (th 59048.5) uncut var 0.511 | t_sv 0.01s tree 0.52s
+[B] chain16_th0.8_tc-1.5708_k6: Γ=729.00 decomp err 3.3e-15 | ZZ exact +0.7102 cut bias +5.061 [-2.442,+12.018] var 531360.9 (th 531440.5) uncut var 0.500 | t_sv 0.01s tree 2.37s
+[B] chain20_th0.4_tc-1.5708_k1: Γ=3.00 decomp err 1.6e-13 | ZZ exact +0.9770 cut bias -0.011 [-0.038,+0.016] var 8.1 (th 8.0) uncut var 0.044 | t_sv 0.07s tree 0.02s
+[B] chain20_th0.4_tc-1.5708_k2: Γ=9.00 decomp err 8.9e-16 | ZZ exact +0.8874 cut bias -0.015 [-0.092,+0.065] var 80.2 (th 80.2) uncut var 0.200 | t_sv 0.09s tree 0.02s
+[B] chain20_th0.4_tc-1.5708_k3: Γ=27.00 decomp err 7.1e-15 | ZZ exact +0.9333 cut bias -0.022 [-0.234,+0.200] var 728.3 (th 728.1) uncut var 0.129 | t_sv 0.20s tree 0.04s
+[B] chain20_th0.4_tc-1.5708_k4: Γ=81.00 decomp err 2.1e-14 | ZZ exact +0.9244 cut bias +0.085 [-0.688,+0.827] var 6559.5 (th 6560.1) uncut var 0.147 | t_sv 0.16s tree 0.16s
+[B] chain20_th0.4_tc-1.5708_k5: Γ=243.00 decomp err 2.0e-15 | ZZ exact +0.9107 cut bias -0.890 [-3.209,+1.135] var 59049.1 (th 59048.2) uncut var 0.168 | t_sv 0.20s tree 0.70s
+[B] chain20_th0.4_tc-1.5708_k6: Γ=729.00 decomp err 5.7e-15 | ZZ exact +0.9307 cut bias -6.246 [-13.205,+1.530] var 531329.8 (th 531440.1) uncut var 0.131 | t_sv 0.32s tree 3.94s
+[B] chain20_th0.8_tc-1.5708_k1: Γ=3.00 decomp err 6.1e-14 | ZZ exact +0.7352 cut bias -0.032 [-0.050,-0.013] var 8.5 (th 8.5) uncut var 0.461 | t_sv 0.22s tree 0.02s
+[B] chain20_th0.8_tc-1.5708_k2: Γ=9.00 decomp err 1.6e-15 | ZZ exact +0.7425 cut bias +0.033 [-0.030,+0.096] var 80.4 (th 80.4) uncut var 0.446 | t_sv 0.14s tree 0.02s
+[B] chain20_th0.8_tc-1.5708_k3: Γ=27.00 decomp err 1.0e-15 | ZZ exact +0.6803 cut bias +0.036 [-0.164,+0.237] var 728.6 (th 728.5) uncut var 0.536 | t_sv 0.41s tree 0.07s
+[B] chain20_th0.8_tc-1.5708_k4: Γ=81.00 decomp err 1.5e-15 | ZZ exact +0.6748 cut bias -0.226 [-1.097,+0.618] var 6559.6 (th 6560.5) uncut var 0.534 | t_sv 0.24s tree 0.15s
+[B] chain20_th0.8_tc-1.5708_k5: Γ=243.00 decomp err 3.1e-15 | ZZ exact +0.7057 cut bias +0.671 [-1.810,+3.051] var 59039.4 (th 59048.5) uncut var 0.505 | t_sv 0.23s tree 0.78s
+[B] chain20_th0.8_tc-1.5708_k6: Γ=729.00 decomp err 3.6e-15 | ZZ exact +0.7102 cut bias -0.437 [-6.544,+5.943] var 531462.5 (th 531440.5) uncut var 0.497 | t_sv 0.34s tree 3.77s
+[B] chain24_th0.4_tc-1.5708_k1: Γ=3.00 decomp err 1.3e-12 | ZZ exact +0.9770 cut bias -0.014 [-0.042,+0.011] var 8.1 (th 8.0) uncut var 0.044 | t_sv 1.49s tree 0.02s mps(χ=2) err 1.3e-12
+[B] chain24_th0.4_tc-1.5708_k2: Γ=9.00 decomp err 3.0e-13 | ZZ exact +0.8874 cut bias +0.006 [-0.067,+0.082] var 80.2 (th 80.2) uncut var 0.215 | t_sv 1.74s tree 0.04s mps(χ=4) err 2.9e-13
+[B] chain24_th0.4_tc-1.5708_k3: Γ=27.00 decomp err 9.5e-13 | ZZ exact +0.9333 cut bias -0.166 [-0.439,+0.060] var 728.4 (th 728.1) uncut var 0.127 | t_sv 2.35s tree 0.16s mps(χ=8) err 9.4e-13
+[B] chain24_th0.4_tc-1.5708_k4: Γ=81.00 decomp err 1.0e-12 | ZZ exact +0.9244 cut bias +0.520 [-0.070,+1.155] var 6559.8 (th 6560.1) uncut var 0.143 | t_sv 5.21s tree 0.47s mps(χ=16) err 2.2e-12
+[B] chain24_th0.4_tc-1.5708_k5: Γ=243.00 decomp err 2.1e-13 | ZZ exact +0.9107 cut bias +1.216 [-0.719,+3.028] var 59052.2 (th 59048.2) uncut var 0.172 | t_sv 4.78s tree 2.12s mps(χ=32) err 4.4e-11
+[B] chain24_th0.4_tc-1.5708_k6: Γ=729.00 decomp err 7.4e-13 | ZZ exact +0.9307 cut bias -5.031 [-9.861,+0.345] var 531526.3 (th 531440.1) uncut var 0.134 | t_sv 4.09s tree 17.86s mps(χ=64) err 8.1e-11
+[B] chain24_th0.8_tc-1.5708_k1: Γ=3.00 decomp err 4.5e-13 | ZZ exact +0.7352 cut bias -0.022 [-0.048,+0.003] var 8.5 (th 8.5) uncut var 0.459 | t_sv 2.37s tree 0.02s mps(χ=2) err 4.5e-13
+[B] chain24_th0.8_tc-1.5708_k2: Γ=9.00 decomp err 1.4e-15 | ZZ exact +0.7425 cut bias +0.032 [-0.041,+0.105] var 80.4 (th 80.4) uncut var 0.446 | t_sv 2.87s tree 0.07s mps(χ=4) err 3.1e-15
+[B] chain24_th0.8_tc-1.5708_k3: Γ=27.00 decomp err 2.3e-15 | ZZ exact +0.6803 cut bias -0.138 [-0.374,+0.104] var 728.7 (th 728.5) uncut var 0.546 | t_sv 4.23s tree 0.23s mps(χ=8) err 3.9e-15
+[B] chain24_th0.8_tc-1.5708_k4: Γ=81.00 decomp err 1.0e-14 | ZZ exact +0.6748 cut bias +0.344 [-0.324,+1.050] var 6560.4 (th 6560.5) uncut var 0.545 | t_sv 4.06s tree 0.63s mps(χ=16) err 1.2e-14
+[B] chain24_th0.8_tc-1.5708_k5: Γ=243.00 decomp err 8.8e-15 | ZZ exact +0.7057 cut bias -0.878 [-3.217,+1.310] var 59047.9 (th 59048.5) uncut var 0.499 | t_sv 6.33s tree 3.93s mps(χ=32) err 9.3e-15
+[B] chain24_th0.8_tc-1.5708_k6: Γ=729.00 decomp err 5.1e-15 | ZZ exact +0.7102 cut bias -3.991 [-12.133,+3.269] var 531318.4 (th 531440.5) uncut var 0.510 | t_sv 7.72s tree 16.92s mps(χ=64) err 3.7e-11
+[B] chain24_th0.8_tc-0.7854_k1: Γ=2.41 decomp err 1.6e-13 | ZZ exact +0.5889 cut bias +0.013 [-0.007,+0.035] var 5.5 (th 5.5) uncut var 0.659 | t_sv 2.02s tree 0.04s
+[B] chain24_th0.8_tc-0.7854_k2: Γ=5.83 decomp err 7.8e-15 | ZZ exact +0.7676 cut bias +0.006 [-0.051,+0.061] var 33.4 (th 33.4) uncut var 0.412 | t_sv 2.72s tree 0.11s
+[B] chain24_th0.8_tc-0.7854_k3: Γ=14.07 decomp err 4.1e-15 | ZZ exact +0.7469 cut bias +0.050 [-0.087,+0.187] var 197.3 (th 197.4) uncut var 0.440 | t_sv 3.45s tree 0.15s
+[B] chain24_th0.8_tc-0.7854_k4: Γ=33.97 decomp err 3.1e-15 | ZZ exact +0.7029 cut bias -0.128 [-0.447,+0.186] var 1153.6 (th 1153.5) uncut var 0.506 | t_sv 5.06s tree 0.81s
+[B] chain24_th0.8_tc-0.7854_k5: Γ=82.01 decomp err 4.7e-15 | ZZ exact +0.6594 cut bias +0.075 [-0.530,+0.718] var 6726.5 (th 6725.6) uncut var 0.565 | t_sv 5.79s tree 3.83s
+[B] chain24_th0.8_tc-0.7854_k6: Γ=197.99 decomp err 8.0e-15 | ZZ exact +0.6971 cut bias +0.722 [-0.796,+2.174] var 39204.5 (th 39201.5) uncut var 0.510 | t_sv 6.36s tree 16.74s
+[B] chain24_th0.8_tc-0.3927_k1: Γ=1.77 decomp err 2.6e-13 | ZZ exact +0.4268 cut bias -0.000 [-0.017,+0.019] var 2.9 (th 2.9) uncut var 0.819 | t_sv 1.92s tree 0.03s
+[B] chain24_th0.8_tc-0.3927_k2: Γ=3.12 decomp err 2.0e-14 | ZZ exact +0.6984 cut bias +0.017 [-0.012,+0.048] var 9.2 (th 9.2) uncut var 0.511 | t_sv 2.98s tree 0.04s
+[B] chain24_th0.8_tc-0.3927_k3: Γ=5.50 decomp err 4.1e-15 | ZZ exact +0.7145 cut bias -0.005 [-0.065,+0.056] var 29.8 (th 29.8) uncut var 0.495 | t_sv 4.47s tree 0.14s
+[B] chain24_th0.8_tc-0.3927_k4: Γ=9.71 decomp err 9.3e-15 | ZZ exact +0.6543 cut bias -0.030 [-0.112,+0.043] var 94.0 (th 93.9) uncut var 0.577 | t_sv 4.07s tree 0.58s
+[B] chain24_th0.8_tc-0.3927_k5: Γ=17.15 decomp err 7.3e-15 | ZZ exact +0.6054 cut bias -0.091 [-0.254,+0.083] var 293.7 (th 293.6) uncut var 0.634 | t_sv 4.32s tree 2.40s
+[B] chain24_th0.8_tc-0.3927_k6: Γ=30.27 decomp err 4.2e-15 | ZZ exact +0.5561 cut bias +0.097 [-0.129,+0.324] var 916.0 (th 916.0) uncut var 0.684 | t_sv 4.62s tree 12.98s
+[B] chain24_th0.8_tc-0.1963_k1: Γ=1.39 decomp err 2.3e-13 | ZZ exact +0.3331 cut bias +0.002 [-0.010,+0.014] var 1.8 (th 1.8) uncut var 0.889 | t_sv 1.62s tree 0.03s
+[B] chain24_th0.8_tc-0.1963_k2: Γ=1.93 decomp err 1.1e-15 | ZZ exact +0.6117 cut bias -0.009 [-0.027,+0.008] var 3.4 (th 3.4) uncut var 0.623 | t_sv 2.38s tree 0.06s
+[B] chain24_th0.8_tc-0.1963_k3: Γ=2.69 decomp err 4.7e-15 | ZZ exact +0.6470 cut bias -0.011 [-0.033,+0.011] var 6.8 (th 6.8) uncut var 0.587 | t_sv 3.39s tree 0.20s
+[B] chain24_th0.8_tc-0.1963_k4: Γ=3.73 decomp err 1.8e-15 | ZZ exact +0.5865 cut bias +0.034 [+0.009,+0.058] var 13.6 (th 13.6) uncut var 0.660 | t_sv 3.74s tree 0.94s
+[B] chain24_th0.8_tc-0.1963_k5: Γ=5.19 decomp err 5.1e-15 | ZZ exact +0.5889 cut bias +0.033 [-0.007,+0.070] var 26.6 (th 26.6) uncut var 0.654 | t_sv 7.43s tree 4.37s
+[B] chain24_th0.8_tc-0.1963_k6: Γ=7.22 decomp err 5.7e-15 | ZZ exact +0.5042 cut bias +0.006 [-0.051,+0.065] var 51.8 (th 51.8) uncut var 0.751 | t_sv 8.07s tree 16.19s
+[B] fit 16|0.4|-1.5708: 2lnγ=2.197; slopes Z0=2.209, Z7=2.213, Z8=2.213, Z7Z8=2.213, M=2.176; k_max(bound, 1e6 shots)=2
+[B] fit 16|0.8|-1.5708: 2lnγ=2.197; slopes Z0=2.201, Z7=2.207, Z8=2.206, Z7Z8=2.206, M=2.082; k_max(bound, 1e6 shots)=2
+[B] fit 20|0.4|-1.5708: 2lnγ=2.197; slopes Z0=2.210, Z9=2.214, Z10=2.214, Z9Z10=2.214, M=2.178; k_max(bound, 1e6 shots)=2
+[B] fit 20|0.8|-1.5708: 2lnγ=2.197; slopes Z0=2.202, Z9=2.206, Z10=2.206, Z9Z10=2.206, M=2.079; k_max(bound, 1e6 shots)=2
+[B] fit 24|0.4|-1.5708: 2lnγ=2.197; slopes Z0=2.210, Z11=2.214, Z12=2.214, Z11Z12=2.214, M=2.180; k_max(bound, 1e6 shots)=2
+[B] fit 24|0.8|-1.5708: 2lnγ=2.197; slopes Z0=2.202, Z11=2.206, Z12=2.206, Z11Z12=2.206, M=2.073; k_max(bound, 1e6 shots)=2
+[B] fit 24|0.8|-0.7854: 2lnγ=1.763; slopes Z0=1.770, Z11=1.775, Z12=1.776, Z11Z12=1.774, M=1.657; k_max(bound, 1e6 shots)=3
+[B] fit 24|0.8|-0.3927: 2lnγ=1.137; slopes Z0=1.153, Z11=1.159, Z12=1.159, Z11Z12=1.150, M=1.081; k_max(bound, 1e6 shots)=5
+[B] fit 24|0.8|-0.1963: 2lnγ=0.659; slopes Z0=0.687, Z11=0.694, Z12=0.694, Z11Z12=0.675, M=0.675; k_max(bound, 1e6 shots)=9
+[C] k=1 Γ²=9: per-shot var ZZ S=1: 8.5 (th 8.5), S=4: 7.7 (th 7.7), S=16: 15.3 (th 15.3), S=64: 49.0 (th 48.1); exhaustive(S'=4, 20 shots/rep): 3.9 (th 3.9) | M: S=1 4.2, exhaustive 0.1
+[C] k=2 Γ²=81: per-shot var ZZ S=1: 80.4 (th 80.4), S=4: 75.6 (th 76.3), S=16: 163.3 (th 168.1), S=64: 548.6 (th 562.3); exhaustive(S'=4, 100 shots/rep): 22.0 (th 24.2) | M: S=1 34.2, exhaustive 2.6
+[C] k=3 Γ²=729: per-shot var ZZ S=1: 728.5 (th 728.5), S=4: 558.7 (th 560.3), S=16: 1048.1 (th 1046.6), S=64: 3258.9 (th 3281.6); exhaustive(S'=4, 500 shots/rep): 209.0 (th 139.9) | M: S=1 253.6, exhaustive 25.9
+[C] k=4 Γ²=6561: per-shot var ZZ S=1: 6560.6 (th 6560.5), S=4: 4273.0 (th 4258.5), S=16: 6811.8 (th 6788.2), S=64: 19477.9 (th 19841.9); exhaustive(S'=4, 2500 shots/rep): 993.2 (th 891.1) | M: S=1 2028.0, exhaustive 272.8
+[C] k=5 Γ²=59049: per-shot var ZZ S=1: 59046.8 (th 59048.5), S=4: 33061.4 (th 33080.4), S=16: 45241.6 (th 44905.9), S=64: 120576.5 (th 121132.1); exhaustive(S'=4, 12500 shots/rep): 4227.5 (th 5980.4) | M: S=1 16863.5, exhaustive 1043.4
+[C] k=6 Γ²=531441: per-shot var ZZ S=1: 531420.3 (th 531440.5), S=4: 262595.1 (th 262500.4), S=16: 302998.0 (th 304104.6), S=64: 752206.7 (th 749862.5); exhaustive(S'=4, 62500 shots/rep): 45633.5 (th 42141.9) | M: S=1 135159.3, exhaustive 10167.5
+[D] qaoa24_sep1: γ_qaoa=0.596 β=0.382 γ_cut=2.122 Γ=2.12 cut frac exact 0.6806 (analytic 0.6806) decomp err 1.7e-15 bias -0.0003 [-0.0030,+0.0028] var 0.120 vs uncut 0.0046; shots(SE .02) 300 vs 12; maxcut 32 (1.7s), ratio 0.787
+[D] qaoa24_sep2: γ_qaoa=0.586 β=0.382 γ_cut=2.105 Γ=4.43 cut frac exact 0.6775 (analytic 0.6775) decomp err 1.0e-15 bias +0.0072 [+0.0005,+0.0132] var 0.549 vs uncut 0.0046; shots(SE .02) 1371 vs 11; maxcut 33 (1.6s), ratio 0.780
+[D] qaoa24_sep3: γ_qaoa=0.576 β=0.382 γ_cut=2.090 Γ=9.12 cut frac exact 0.6746 (analytic 0.6746) decomp err 1.8e-15 bias +0.0131 [-0.0006,+0.0253] var 2.101 vs uncut 0.0046; shots(SE .02) 5252 vs 12; maxcut 34 (1.9s), ratio 0.774
+[D] qaoa24_sep4: γ_qaoa=0.569 β=0.383 γ_cut=2.078 Γ=18.64 cut frac exact 0.6724 (analytic 0.6724) decomp err 4.4e-16 bias +0.0099 [-0.0132,+0.0340] var 7.857 vs uncut 0.0045; shots(SE .02) 19642 vs 11; maxcut 35 (1.7s), ratio 0.768
+[E] θ_h=0.4: per-shot var gate (γ=3) vs wire (γ=4): Z11 8.08/15.05, Z12 8.04/15.09, Z11Z12 8.03/15.08, M 7.34/12.72; decomp err wire 1.3e-12
+[E] θ_h=0.8: per-shot var gate (γ=3) vs wire (γ=4): Z11 8.49/15.48, Z12 8.43/15.44, Z11Z12 8.46/15.46, M 4.15/7.39; decomp err wire 4.5e-13
+[F] aerdev24_k1: aer 0.2s (5+5 circuits, ≤ 13 qubits deferred) vs tree 0.04s; Z11: z=+1.47, var ratio 0.994, Z11Z12: z=+0.43, var ratio 0.998, M: z=+0.02, var ratio 0.998
+[F] aerdev24_k2: aer 0.3s (25+25 circuits, ≤ 14 qubits deferred) vs tree 0.05s; Z11: z=-0.01, var ratio 1.000, Z11Z12: z=+0.16, var ratio 1.000, M: z=-0.86, var ratio 0.999
+[F] aerdev24_k3: aer 3.3s (125+125 circuits, ≤ 15 qubits deferred) vs tree 0.13s; Z11: z=-1.34, var ratio 1.000, Z11Z12: z=+1.59, var ratio 0.999, M: z=-0.43, var ratio 0.999
+[F] aerdev24_k4: aer 9.6s (625+625 circuits, ≤ 16 qubits deferred) vs tree 0.41s; Z11: z=+0.08, var ratio 1.000, Z11Z12: z=-1.01, var ratio 1.000, M: z=-0.94, var ratio 0.997
+headline {"max_decomposition_err": 1.3200551762793111e-12, "bias_ci_covers_zero": "264/282", "bias_z_scores": {"n": 282, "mean": -0.08565947595704522, "sd": 1.0271151716310756, "frac_abs_gt_1.96": 0.0673758865248227}, "allocation_budget": {"Z11Z12": {"k_max_exhaustive": 3, "k_max_sampled_S1": 2}, "M": {"k_max_exhaustive": 4, "k_max_sampled_S1": 3}}, "fits_nmax_thmax": {"24|0.8|-1.5708": {"two_ln_gamma": 2.1972245773362196, "slope_ZZ": 2.206149092157908, "slope_M": 2.0734783044148895, "gamma_eff_ZZ": 3.013416684319595, "gamma_eff_M": 2.8200063936731796}, "24|0.8|-0.7854": {"two_ln_gamma": 1.7627471740390859, "slope_ZZ": 1.7735534243408628, "slope_M": 1.657295807143486, "gamma_eff_ZZ": 2.427293163933431, "gamma_eff_M": 2.2902200475243863}, "24|0.8|-0.3927": {"two_ln_gamma": 1.136717048315064, "slope_ZZ": 1.1502311252166142, "slope_M": 1.0809454421549318, "gamma_eff_ZZ": 1.7773359086200249, "gamma_eff_M": 1.7168182465618282}, "24|0.8|-0.1963": {"two_ln_gamma": 0.6588673968680036, "slope_ZZ": 0.6750963828843911, "slope_M": 0.6746117275859466, "gamma_eff_ZZ": 1.40150714741524, "gamma_eff_M": 1.4011675646296495}}, "budget_nmax_thmax": {"24|0.8|-1.5708": {"k_max_bound": 2, "k_max_measured_ZZ": 2, "k_max_measured_M": 3}, "24|0.8|-0.7854": {"k_max_bound": 3, "k_max_measured_ZZ": 3, "k_max_measured_M": 4}, "24|0.8|-0.3927": {"k_max_bound": 5, "k_max_measured_ZZ": 5, "k_max_measured_M": 6}, "24|0.8|-0.1963": {"k_max_bound": 9, "k_max_measured_ZZ": 6, "k_max_measured_M": 6}}, "kmax_point": {"k": 6, "full_statevector_s": 7.72238000005018, "cut_exact_enumeration_s": 13.756313125020824, "mps_exact_s": 0.3764230420347303, "shots_for_se_0.02_ZZ": 1328295993.1534517, "uncut_shots_for_se_0.02_ZZ": 1274.6107428714356}, "controls_max_abs_exact_bias": {"control_no_meas_sign": {"1": 0.15151734956128482, "2": 0.07797079189441847, "3": 0.09243614208568818, "4": 0.12937928843841362, "5": 0.15072334538675936, "6": 0.15695573193565227}, "control_no_sign": {"1": 1.3662963187418793, "2": 4.7909604729944775, "3": 13.396080633531943, "4": 36.64818631515561, "5": 100.32209846781896, "6": 265.3376046778452}, "control_random_sign": {"1": 0.7351870858236966, "2": 0.7424807424324984, "3": 0.6803002447999189, "4": 0.6748408849981437, "5": 0.7056920177670123, "6": 0.7102272550440742}}, "allocation_best": {"1": {"best": "exhaustive", "gain_over_S1": 2.1649817945688135, "Gamma2": 9.0}, "2": {"best": "exhaustive", "gain_over_S1": 3.659053547054726, "Gamma2": 81.0}, "3": {"best": "exhaustive", "gain_over_S1": 3.48601556060263, "Gamma2": 729.0}, "4": {"best": "exhaustive", "gain_over_S1": 6.605678604589608, "Gamma2": 6561.0}, "5": {"best": "exhaustive", "gain_over_S1": 13.967438402378967, "Gamma2": 59049.0}, "6": {"best": "exhaustive", "gain_over_S1": 11.6453926158041, "Gamma2": 531441.0}}}
+wall clock 632.6 s

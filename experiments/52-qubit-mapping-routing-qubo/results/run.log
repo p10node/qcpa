@@ -1,0 +1,158 @@
+config: {'devices': ['heavyhex21', 'grid5x5', 'line21'], 'sizes': [8, 12, 16, 20], 'qaoa_per_n': 2, 'random_per_n': 2, 'kicked_steps': 4, 'random_depth': [5, 10], 'reads': 100, 'sa_sweeps': 1000, 'sabre_trials': 20, 'sabre_iterations': 4, 'router_seed': 11, 'router_trials': 4, 'perm_restarts': 8, 'perm_steps_per_P': 1000, 'milp_max_n': 8, 'milp_kicked_all': True, 'milp_time_limit': 40.0, 'milp_node_limit': 3000, 'noise_seeds': 8, 'tau_frac': 0.5, 'calib_factors': [0.05, 0.1, 0.2, 0.3, 0.5, 1.0], 'calib_sizes': [12], 'calib_devices': ['heavyhex21', 'grid5x5', 'line21'], 'calib_reads': 100, 'tiny_devices': ['line6', 'grid2x3', 'falcon7'], 'tiny_n': 6, 'tiny_reads': 100, 'tiny_exact_sample': 60, 'bfs_max_states': 3000000, 'bfs_time_limit': 60.0, 'qaoa_instances': [('kicked', 4, 'line4', 3), ('random', 4, 'grid2x2', 5), ('random', 3, 'line5', 6), ('random', 4, 'line4', 6)], 'qaoa_p': [1, 2], 'qaoa_maxiter': 80, 'qaoa_shots': 2000, 'warm_eps': 0.1, 'qaoa_lams': ['safe', 'tuned']}
+calib lam= 0.05: best-repaired ratio 0.607, mean-repaired 0.375, raw feasible 0.00, argmin feasible 0.00
+calib lam=  0.1: best-repaired ratio 0.706, mean-repaired 0.406, raw feasible 0.01, argmin feasible 0.11
+calib lam=  0.2: best-repaired ratio 0.943, mean-repaired 0.621, raw feasible 0.17, argmin feasible 0.33
+calib lam=  0.3: best-repaired ratio 0.945, mean-repaired 0.772, raw feasible 0.79, argmin feasible 0.89
+calib lam=  0.5: best-repaired ratio 0.790, mean-repaired 0.622, raw feasible 1.00, argmin feasible 1.00
+calib lam=  1.0: best-repaired ratio 0.643, mean-repaired 0.449, raw feasible 1.00, argmin feasible 1.00
+chosen lambda factor 0.3 (40.6 s)
+heavyhex21 qaoa_n8_s3257            P=21 2q= 12 SABRE=  8 k1= 12 QUBO-SA best=  8 argmin= 12 (raw feas 0.76) permSA= 10 exact=13(opt) rand best= 17 mean=27.5 HC= 10 rho=0.85/0.21 proxy*=23->10.6
+heavyhex21 qaoa_n8_s8600            P=21 2q= 12 SABRE=  6 k1=  6 QUBO-SA best=  6 argmin= 11 (raw feas 0.97) permSA= 10 exact=10(opt) rand best= 11 mean=27.0 HC=  7 rho=0.89/0.28 proxy*=20->10.2
+heavyhex21 kicked_n8_k4             P=21 2q= 28 SABRE=  0 k1=  0 QUBO-SA best=  0 argmin=  0 (raw feas 1.00) permSA=  0 exact=0(opt) rand best= 17 mean=31.6 HC=  3 rho=0.85/0.59 proxy*=28->0.0
+heavyhex21 random_n8_d8_s4501       P=21 2q= 32 SABRE= 13 k1= 13 QUBO-SA best= 14 argmin= 18 (raw feas 0.88) permSA= 15 rand best= 25 mean=37.7 HC= 16 rho=0.87/0.32 proxy*=58->15.4
+heavyhex21 random_n8_d6_s9490       P=21 2q= 24 SABRE= 14 k1= 15 QUBO-SA best= 16 argmin= 20 (raw feas 0.76) permSA= 17 exact=19(opt) rand best= 26 mean=37.1 HC= 23 rho=0.85/0.44 proxy*=46->18.1
+heavyhex21 qaoa_n12_s1292           P=21 2q= 18 SABRE= 11 k1= 12 QUBO-SA best= 16 argmin= 22 (raw feas 0.42) permSA= 19 rand best= 29 mean=41.8 HC= 19 rho=0.90/0.67 proxy*=34->18.0
+heavyhex21 qaoa_n12_s7433           P=21 2q= 18 SABRE= 12 k1= 11 QUBO-SA best= 11 argmin= 12 (raw feas 0.86) permSA= 16 rand best= 29 mean=42.0 HC= 19 rho=0.92/0.30 proxy*=32->12.8
+heavyhex21 kicked_n12_k4            P=21 2q= 44 SABRE=  0 k1=  4 QUBO-SA best=  1 argmin=  1 (raw feas 0.86) permSA=  0 exact=0(opt) rand best= 31 mean=53.8 HC= 15 rho=0.77/0.45 proxy*=44->0.0
+heavyhex21 random_n12_d5_s6883      P=21 2q= 30 SABRE= 19 k1= 19 QUBO-SA best= 20 argmin= 20 (raw feas 0.60) permSA= 23 rand best= 38 mean=55.5 HC= 38 rho=0.81/0.73 proxy*=56->20.8
+heavyhex21 random_n12_d5_s296       P=21 2q= 30 SABRE= 23 k1= 22 QUBO-SA best= 22 argmin= 27 (raw feas 0.34) permSA= 28 rand best= 44 mean=59.3 HC= 25 rho=0.80/0.81 proxy*=62->26.7
+heavyhex21 qaoa_n16_s2514           P=21 2q= 24 SABRE= 20 k1= 23 QUBO-SA best= 19 argmin= 25 (raw feas 0.14) permSA= 21 rand best= 44 mean=59.0 HC= 36 rho=0.92/0.47 proxy*=43->21.0
+heavyhex21 qaoa_n16_s5883           P=21 2q= 24 SABRE= 18 k1= 20 QUBO-SA best= 20 argmin= 27 (raw feas 0.03) permSA= 24 rand best= 37 mean=57.9 HC= 33 rho=0.89/0.24 proxy*=46->22.5
+heavyhex21 kicked_n16_k4            P=21 2q= 60 SABRE=  0 k1=  0 QUBO-SA best=  5 argmin= 15 (raw feas 0.77) permSA=  0 exact=0(opt) rand best= 46 mean=76.7 HC=  9 rho=0.82/0.37 proxy*=60->0.0
+heavyhex21 random_n16_d6_s5848      P=21 2q= 48 SABRE= 56 k1= 58 QUBO-SA best= 61 argmin= 80 (raw feas 0.00) permSA= 68 rand best= 76 mean=98.3 HC= 67 rho=0.55/0.39 proxy*=114->64.5
+heavyhex21 random_n16_d8_s7609      P=21 2q= 64 SABRE= 74 k1= 91 QUBO-SA best= 77 argmin= 81 (raw feas 0.00) permSA= 91 rand best= 97 mean=124.4 HC= 89 rho=0.66/0.44 proxy*=160->91.0
+heavyhex21 qaoa_n20_s6773           P=21 2q= 30 SABRE= 25 k1= 30 QUBO-SA best= 26 argmin= 35 (raw feas 0.10) permSA= 33 rand best= 47 mean=69.0 HC= 41 rho=0.89/0.56 proxy*=55->33.0
+heavyhex21 qaoa_n20_s1697           P=21 2q= 30 SABRE= 24 k1= 26 QUBO-SA best= 34 argmin= 46 (raw feas 0.00) permSA= 30 rand best= 53 mean=69.2 HC= 49 rho=0.77/0.36 proxy*=62->30.0
+heavyhex21 kicked_n20_k4            P=21 2q= 76 SABRE=  0 k1=  0 QUBO-SA best=  4 argmin= 19 (raw feas 0.28) permSA=  0 exact=0(opt) rand best= 57 mean=89.4 HC= 30 rho=0.74/0.57 proxy*=76->0.0
+heavyhex21 random_n20_d6_s9147      P=21 2q= 60 SABRE= 67 k1= 86 QUBO-SA best= 77 argmin= 91 (raw feas 0.00) permSA= 82 rand best= 94 mean=119.9 HC= 87 rho=0.61/0.45 proxy*=146->79.0
+heavyhex21 random_n20_d7_s2563      P=21 2q= 70 SABRE= 78 k1= 89 QUBO-SA best= 99 argmin=125 (raw feas 0.00) permSA=106 rand best=105 mean=132.0 HC=109 rho=0.32/0.38 proxy*=181->106.0
+grid5x5    qaoa_n8_s3257            P=25 2q= 12 SABRE=  4 k1=  5 QUBO-SA best=  4 argmin=  6 (raw feas 1.00) permSA=  4 exact=6(opt) rand best= 10 mean=15.7 HC=  6 rho=0.91/0.42 proxy*=16->5.0
+grid5x5    qaoa_n8_s8600            P=25 2q= 12 SABRE=  2 k1=  3 QUBO-SA best=  2 argmin=  5 (raw feas 1.00) permSA=  5 exact=3(opt) rand best=  9 mean=15.6 HC=  5 rho=0.95/0.38 proxy*=16->3.1
+grid5x5    kicked_n8_k4             P=25 2q= 28 SABRE=  0 k1=  0 QUBO-SA best=  0 argmin=  0 (raw feas 1.00) permSA=  0 exact=0(opt) rand best=  6 mean=15.3 HC=  1 rho=0.87/0.75 proxy*=28->0.0
+grid5x5    random_n8_d8_s4501       P=25 2q= 32 SABRE=  5 k1=  8 QUBO-SA best=  5 argmin=  8 (raw feas 1.00) permSA=  7 exact=7(opt) rand best= 14 mean=20.1 HC= 10 rho=0.90/0.41 proxy*=44->6.5
+grid5x5    random_n8_d6_s9490       P=25 2q= 24 SABRE=  7 k1=  7 QUBO-SA best=  7 argmin= 10 (raw feas 1.00) permSA= 10 exact=10(opt) rand best= 15 mean=20.7 HC= 12 rho=0.90/0.33 proxy*=34->9.3
+grid5x5    qaoa_n12_s1292           P=25 2q= 18 SABRE=  5 k1=  7 QUBO-SA best=  5 argmin=  5 (raw feas 0.91) permSA=  7 rand best= 16 mean=24.5 HC= 14 rho=0.92/0.19 proxy*=24->5.8
+grid5x5    qaoa_n12_s7433           P=25 2q= 18 SABRE=  6 k1=  7 QUBO-SA best=  4 argmin=  7 (raw feas 0.93) permSA=  7 rand best= 16 mean=24.4 HC= 11 rho=0.94/0.39 proxy*=24->5.5
+grid5x5    kicked_n12_k4            P=25 2q= 44 SABRE=  0 k1=  0 QUBO-SA best=  0 argmin=  0 (raw feas 0.99) permSA=  0 exact=0(opt) rand best= 17 mean=26.5 HC=  6 rho=0.89/0.58 proxy*=44->0.0
+grid5x5    random_n12_d5_s6883      P=25 2q= 30 SABRE= 10 k1=  9 QUBO-SA best= 10 argmin= 12 (raw feas 0.91) permSA= 12 rand best= 20 mean=31.4 HC= 23 rho=0.88/0.21 proxy*=42->11.5
+grid5x5    random_n12_d5_s296       P=25 2q= 30 SABRE= 12 k1= 12 QUBO-SA best= 12 argmin= 15 (raw feas 0.80) permSA= 15 rand best= 21 mean=33.2 HC= 17 rho=0.91/0.28 proxy*=44->15.0
+grid5x5    qaoa_n16_s2514           P=25 2q= 24 SABRE=  8 k1= 12 QUBO-SA best= 10 argmin= 16 (raw feas 0.72) permSA= 12 rand best= 23 mean=34.0 HC= 21 rho=0.93/0.43 proxy*=31->14.0
+grid5x5    qaoa_n16_s5883           P=25 2q= 24 SABRE=  7 k1= 11 QUBO-SA best=  9 argmin= 10 (raw feas 0.65) permSA= 11 rand best= 22 mean=33.4 HC= 16 rho=0.95/0.50 proxy*=32->11.0
+grid5x5    kicked_n16_k4            P=25 2q= 60 SABRE=  0 k1=  0 QUBO-SA best=  1 argmin=  4 (raw feas 0.96) permSA=  0 exact=0(opt) rand best= 20 mean=37.6 HC= 11 rho=0.88/0.50 proxy*=60->0.0
+grid5x5    random_n16_d6_s5848      P=25 2q= 48 SABRE= 30 k1= 35 QUBO-SA best= 30 argmin= 38 (raw feas 0.09) permSA= 35 rand best= 45 mean=55.4 HC= 38 rho=0.87/0.55 proxy*=82->35.0
+grid5x5    random_n16_d8_s7609      P=25 2q= 64 SABRE= 42 k1= 51 QUBO-SA best= 43 argmin= 49 (raw feas 0.04) permSA= 46 rand best= 56 mean=68.9 HC= 54 rho=0.83/0.33 proxy*=112->46.0
+grid5x5    qaoa_n20_s6773           P=25 2q= 30 SABRE= 11 k1= 13 QUBO-SA best= 13 argmin= 17 (raw feas 0.42) permSA= 10 rand best= 32 mean=42.9 HC= 28 rho=0.87/0.60 proxy*=39->10.0
+grid5x5    qaoa_n20_s1697           P=25 2q= 30 SABRE= 12 k1= 20 QUBO-SA best= 15 argmin= 20 (raw feas 0.18) permSA= 20 rand best= 29 mean=41.5 HC= 31 rho=0.90/0.57 proxy*=42->20.0
+grid5x5    kicked_n20_k4            P=25 2q= 76 SABRE=  0 k1=  0 QUBO-SA best=  5 argmin=  9 (raw feas 0.79) permSA=  0 exact=0(opt) rand best= 33 mean=51.1 HC= 23 rho=0.91/0.50 proxy*=76->0.0
+grid5x5    random_n20_d6_s9147      P=25 2q= 60 SABRE= 38 k1= 49 QUBO-SA best= 41 argmin= 47 (raw feas 0.02) permSA= 31 rand best= 58 mean=72.1 HC= 54 rho=0.89/0.46 proxy*=104->31.0
+grid5x5    random_n20_d7_s2563      P=25 2q= 70 SABRE= 47 k1= 53 QUBO-SA best= 51 argmin= 54 (raw feas 0.00) permSA= 65 rand best= 63 mean=79.3 HC= 59 rho=0.71/0.39 proxy*=130->60.0
+line21     qaoa_n8_s3257            P=21 2q= 12 SABRE=  9 k1=  9 QUBO-SA best= 11 argmin= 21 (raw feas 1.00) permSA= 16 exact=14(opt) rand best= 25 mean=45.6 HC= 16 rho=0.90/0.37 proxy*=26->16.0
+line21     qaoa_n8_s8600            P=21 2q= 12 SABRE=  8 k1=  8 QUBO-SA best= 11 argmin= 11 (raw feas 1.00) permSA= 10 exact=13(opt) rand best= 22 mean=45.6 HC= 13 rho=0.93/0.61 proxy*=22->9.9
+line21     kicked_n8_k4             P=21 2q= 28 SABRE=  0 k1=  0 QUBO-SA best=  5 argmin= 13 (raw feas 1.00) permSA=  0 exact=0(opt) rand best= 23 mean=53.5 HC=  5 rho=0.68/0.45 proxy*=28->0.0
+line21     random_n8_d8_s4501       P=21 2q= 32 SABRE= 13 k1= 13 QUBO-SA best= 16 argmin= 19 (raw feas 1.00) permSA= 16 rand best= 33 mean=55.4 HC= 21 rho=0.91/0.36 proxy*=60->16.0
+line21     random_n8_d6_s9490       P=21 2q= 24 SABRE= 15 k1= 15 QUBO-SA best= 18 argmin= 19 (raw feas 1.00) permSA= 18 exact=20(opt) rand best= 38 mean=57.1 HC= 21 rho=0.91/0.48 proxy*=48->19.0
+line21     qaoa_n12_s1292           P=21 2q= 18 SABRE= 21 k1= 21 QUBO-SA best= 23 argmin= 27 (raw feas 1.00) permSA= 27 rand best= 44 mean=72.2 HC= 38 rho=0.93/0.54 proxy*=42->25.0
+line21     qaoa_n12_s7433           P=21 2q= 18 SABRE= 19 k1= 23 QUBO-SA best= 24 argmin= 30 (raw feas 0.99) permSA= 28 rand best= 53 mean=74.1 HC= 36 rho=0.91/0.41 proxy*=46->27.0
+line21     kicked_n12_k4            P=21 2q= 44 SABRE=  0 k1=  0 QUBO-SA best=  4 argmin=  4 (raw feas 1.00) permSA=  0 exact=0(opt) rand best= 52 mean=89.5 HC= 18 rho=0.76/0.49 proxy*=44->0.0
+line21     random_n12_d5_s6883      P=21 2q= 30 SABRE= 32 k1= 33 QUBO-SA best= 34 argmin= 37 (raw feas 0.99) permSA= 46 rand best= 70 mean=94.9 HC= 47 rho=0.92/0.27 proxy*=72->46.0
+line21     random_n12_d5_s296       P=21 2q= 30 SABRE= 37 k1= 40 QUBO-SA best= 44 argmin= 53 (raw feas 0.97) permSA= 56 rand best= 70 mean=97.2 HC= 55 rho=0.87/0.29 proxy*=82->53.0
+line21     qaoa_n16_s2514           P=21 2q= 24 SABRE= 31 k1= 35 QUBO-SA best= 38 argmin= 42 (raw feas 0.86) permSA= 37 rand best= 66 mean=103.6 HC= 59 rho=0.90/0.40 proxy*=56->36.5
+line21     qaoa_n16_s5883           P=21 2q= 24 SABRE= 31 k1= 30 QUBO-SA best= 37 argmin= 37 (raw feas 0.79) permSA= 45 rand best= 71 mean=103.5 HC= 53 rho=0.93/0.44 proxy*=62->42.5
+line21     kicked_n16_k4            P=21 2q= 60 SABRE=  0 k1=  0 QUBO-SA best= 16 argmin= 23 (raw feas 0.82) permSA=  0 exact=0(opt) rand best= 73 mean=129.1 HC= 38 rho=0.71/0.52 proxy*=60->0.0
+line21     random_n16_d6_s5848      P=21 2q= 48 SABRE= 82 k1= 96 QUBO-SA best=109 argmin=116 (raw feas 0.28) permSA=122 rand best=123 mean=168.1 HC=127 rho=0.75/0.29 proxy*=158->121.5
+line21     random_n16_d8_s7609      P=21 2q= 64 SABRE=109 k1=129 QUBO-SA best=126 argmin=144 (raw feas 0.23) permSA=144 rand best=163 mean=206.7 HC=146 rho=0.72/0.27 proxy*=214->139.0
+line21     qaoa_n20_s6773           P=21 2q= 30 SABRE= 30 k1= 31 QUBO-SA best= 41 argmin= 64 (raw feas 0.58) permSA= 39 rand best= 84 mean=130.0 HC= 50 rho=0.93/0.52 proxy*=68->39.0
+line21     qaoa_n20_s1697           P=21 2q= 30 SABRE= 50 k1= 56 QUBO-SA best= 68 argmin= 90 (raw feas 0.05) permSA= 81 rand best= 97 mean=131.2 HC= 73 rho=0.79/0.29 proxy*=90->77.5
+line21     kicked_n20_k4            P=21 2q= 76 SABRE=  0 k1=  0 QUBO-SA best=  8 argmin=  8 (raw feas 0.57) permSA=  0 exact=0(opt) rand best= 99 mean=172.5 HC= 63 rho=0.62/0.63 proxy*=76->0.0
+line21     random_n20_d6_s9147      P=21 2q= 60 SABRE=117 k1=118 QUBO-SA best=134 argmin=138 (raw feas 0.05) permSA=128 rand best=160 mean=224.9 HC=163 rho=0.83/0.52 proxy*=208->127.5
+line21     random_n20_d7_s2563      P=21 2q= 70 SABRE=140 k1=168 QUBO-SA best=185 argmin=203 (raw feas 0.00) permSA=210 rand best=201 mean=255.0 HC=182 rho=0.15/0.41 proxy*=272->210.0
+tiny line6    qaoa_n6_s9005          exact=6 (4240 states, 0.0 s) SABRE=6 (layout exact 6) proxy-opt: 72 layouts, router 7-13, exact 7 | rho(proxy, exact) 0.14 rho(router, exact) 0.80 QUBO-SA 6 rand 6 HC 6
+tiny line6    qaoa_n6_s9957          exact=5 (4369 states, 0.0 s) SABRE=5 (layout exact 5) proxy-opt: 72 layouts, router 6-13, exact 6 | rho(proxy, exact) 0.29 rho(router, exact) 0.71 QUBO-SA 5 rand 6 HC 5
+tiny line6    kicked_n6_k3           exact=0 (719 states, 0.0 s) SABRE=0 (layout exact 0) proxy-opt: 2 layouts, router 0-0, exact 0 | rho(proxy, exact) 0.60 rho(router, exact) 0.75 QUBO-SA 0 rand 0 HC 0
+tiny line6    random_n6_d5_s353      exact=6 (7275 states, 0.1 s) SABRE=6 (layout exact 6) proxy-opt: 16 layouts, router 6-11, exact 6 | rho(proxy, exact) 0.80 rho(router, exact) 0.88 QUBO-SA 7 rand 6 HC 6
+tiny line6    random_n6_d6_s7036     exact=10 (11496 states, 0.1 s) SABRE=11 (layout exact 10) proxy-opt: 32 layouts, router 12-15, exact 10 | rho(proxy, exact) 0.57 rho(router, exact) 0.74 QUBO-SA 11 rand 11 HC 11
+tiny line6    random_n6_d7_s3312     exact=10 (12027 states, 0.1 s) SABRE=10 (layout exact 10) proxy-opt: 8 layouts, router 11-13, exact 11 | rho(proxy, exact) 0.58 rho(router, exact) 0.91 QUBO-SA 10 rand 10 HC 10
+tiny grid2x3  qaoa_n6_s9005          exact=2 (1999 states, 0.0 s) SABRE=2 (layout exact 2) proxy-opt: 12 layouts, router 2-3, exact 2 | rho(proxy, exact) 0.71 rho(router, exact) 0.85 QUBO-SA 2 rand 2 HC 2
+tiny grid2x3  qaoa_n6_s9957          exact=2 (1928 states, 0.0 s) SABRE=2 (layout exact 2) proxy-opt: 12 layouts, router 2-4, exact 2 | rho(proxy, exact) 0.59 rho(router, exact) 0.90 QUBO-SA 2 rand 2 HC 2
+tiny grid2x3  kicked_n6_k3           exact=0 (705 states, 0.0 s) SABRE=0 (layout exact 0) proxy-opt: 16 layouts, router 0-0, exact 0 | rho(proxy, exact) 0.83 rho(router, exact) 0.93 QUBO-SA 0 rand 0 HC 0
+tiny grid2x3  random_n6_d5_s353      exact=2 (2139 states, 0.0 s) SABRE=2 (layout exact 2) proxy-opt: 24 layouts, router 2-6, exact 2 | rho(proxy, exact) 0.73 rho(router, exact) 0.79 QUBO-SA 2 rand 2 HC 2
+tiny grid2x3  random_n6_d6_s7036     exact=3 (4535 states, 0.0 s) SABRE=4 (layout exact 4) proxy-opt: 16 layouts, router 4-6, exact 4 | rho(proxy, exact) 0.57 rho(router, exact) 0.75 QUBO-SA 4 rand 4 HC 4
+tiny grid2x3  random_n6_d7_s3312     exact=2 (2675 states, 0.0 s) SABRE=2 (layout exact 2) proxy-opt: 4 layouts, router 6-6, exact 5 | rho(proxy, exact) 0.34 rho(router, exact) 0.64 QUBO-SA 3 rand 3 HC 2
+tiny falcon7  qaoa_n6_s9005          exact=5 (26601 states, 0.2 s) SABRE=5 (layout exact 5) proxy-opt: 288 layouts, router 6-10, exact 6 | rho(proxy, exact) 0.46 rho(router, exact) 0.84 QUBO-SA 6 rand 6 HC 5
+tiny falcon7  qaoa_n6_s9957          exact=4 (27017 states, 0.2 s) SABRE=4 (layout exact 4) proxy-opt: 288 layouts, router 5-10, exact 5 | rho(proxy, exact) 0.46 rho(router, exact) 0.90 QUBO-SA 5 rand 5 HC 5
+tiny falcon7  kicked_n6_k3           exact=3 (19456 states, 0.1 s) SABRE=3 (layout exact 3) proxy-opt: 32 layouts, router 3-4, exact 3 | rho(proxy, exact) 0.87 rho(router, exact) 0.92 QUBO-SA 3 rand 4 HC 3
+tiny falcon7  random_n6_d5_s353      exact=6 (55773 states, 0.5 s) SABRE=6 (layout exact 6) proxy-opt: 48 layouts, router 6-8, exact 6 | rho(proxy, exact) 0.84 rho(router, exact) 0.90 QUBO-SA 6 rand 7 HC 7
+tiny falcon7  random_n6_d6_s7036     exact=8 (75994 states, 0.9 s) SABRE=8 (layout exact 8) proxy-opt: 96 layouts, router 10-12, exact 10 | rho(proxy, exact) 0.69 rho(router, exact) 0.78 QUBO-SA 10 rand 9 HC 9
+tiny falcon7  random_n6_d7_s3312     exact=9 (87095 states, 0.9 s) SABRE=9 (layout exact 9) proxy-opt: 96 layouts, router 9-15, exact 9 | rho(proxy, exact) 0.69 rho(router, exact) 0.93 QUBO-SA 9 rand 10 HC 9
+qaoa kicked_n4_k3 on line4: 16 qubits, ground state feasible {'safe': True, 'tuned': False}, greedy warm start {'proxy': 9.0, 'swaps': 0, 'proxy_optimal': True}
+qaoa kicked_n4_k3           line4   safe/p1_uniform          P(feas)=0.017 P(opt)=0.003 lowest-E swaps=0 best-of-shots=0 (router opt 0)
+qaoa kicked_n4_k3           line4   safe/p1_warm             P(feas)=0.581 P(opt)=0.581 lowest-E swaps=0 best-of-shots=0 (router opt 0)
+qaoa kicked_n4_k3           line4   safe/p2_uniform          P(feas)=0.018 P(opt)=0.002 lowest-E swaps=0 best-of-shots=0 (router opt 0)
+qaoa kicked_n4_k3           line4   safe/p2_warm             P(feas)=0.686 P(opt)=0.685 lowest-E swaps=0 best-of-shots=0 (router opt 0)
+qaoa kicked_n4_k3           line4   safe/p0_warm_product     P(feas)=0.183 P(opt)=0.183 lowest-E swaps=0 best-of-shots=0 (router opt 0)
+qaoa kicked_n4_k3           line4   safe/uniform_bits        P(feas)=0.000 P(opt)=0.000 lowest-E swaps=0 best-of-shots=0 (router opt 0)
+qaoa kicked_n4_k3           line4   tuned/p1_uniform         P(feas)=0.004 P(opt)=0.002 lowest-E swaps=2 best-of-shots=0 (router opt 0)
+qaoa kicked_n4_k3           line4   tuned/p1_warm            P(feas)=0.504 P(opt)=0.504 lowest-E swaps=1 best-of-shots=0 (router opt 0)
+qaoa kicked_n4_k3           line4   tuned/p2_uniform         P(feas)=0.004 P(opt)=0.001 lowest-E swaps=1 best-of-shots=0 (router opt 0)
+qaoa kicked_n4_k3           line4   tuned/p2_warm            P(feas)=0.551 P(opt)=0.551 lowest-E swaps=6 best-of-shots=0 (router opt 0)
+qaoa kicked_n4_k3           line4   tuned/p0_warm_product    P(feas)=0.183 P(opt)=0.183 lowest-E swaps=0 best-of-shots=0 (router opt 0)
+qaoa kicked_n4_k3           line4   tuned/uniform_bits       P(feas)=0.000 P(opt)=0.000 lowest-E swaps=2 best-of-shots=0 (router opt 0)
+qaoa random_n4_d5_s4046 on grid2x2: 16 qubits, ground state feasible {'safe': True, 'tuned': False}, greedy warm start {'proxy': 12.0, 'swaps': 2, 'proxy_optimal': True}
+qaoa random_n4_d5_s4046     grid2x2 safe/p1_uniform          P(feas)=0.013 P(opt)=0.004 lowest-E swaps=2 best-of-shots=1 (router opt 1)
+qaoa random_n4_d5_s4046     grid2x2 safe/p1_warm             P(feas)=0.554 P(opt)=0.554 lowest-E swaps=2 best-of-shots=1 (router opt 1)
+qaoa random_n4_d5_s4046     grid2x2 safe/p2_uniform          P(feas)=0.011 P(opt)=0.005 lowest-E swaps=2 best-of-shots=1 (router opt 1)
+qaoa random_n4_d5_s4046     grid2x2 safe/p2_warm             P(feas)=0.625 P(opt)=0.625 lowest-E swaps=2 best-of-shots=1 (router opt 1)
+qaoa random_n4_d5_s4046     grid2x2 safe/p0_warm_product     P(feas)=0.178 P(opt)=0.178 lowest-E swaps=2 best-of-shots=1 (router opt 1)
+qaoa random_n4_d5_s4046     grid2x2 safe/uniform_bits        P(feas)=0.000 P(opt)=0.000 lowest-E swaps=2 best-of-shots=1 (router opt 1)
+qaoa random_n4_d5_s4046     grid2x2 tuned/p1_uniform         P(feas)=0.002 P(opt)=0.001 lowest-E swaps=1 best-of-shots=1 (router opt 1)
+qaoa random_n4_d5_s4046     grid2x2 tuned/p1_warm            P(feas)=0.423 P(opt)=0.423 lowest-E swaps=1 best-of-shots=1 (router opt 1)
+qaoa random_n4_d5_s4046     grid2x2 tuned/p2_uniform         P(feas)=0.001 P(opt)=0.001 lowest-E swaps=1 best-of-shots=1 (router opt 1)
+qaoa random_n4_d5_s4046     grid2x2 tuned/p2_warm            P(feas)=0.407 P(opt)=0.407 lowest-E swaps=1 best-of-shots=1 (router opt 1)
+qaoa random_n4_d5_s4046     grid2x2 tuned/p0_warm_product    P(feas)=0.178 P(opt)=0.178 lowest-E swaps=1 best-of-shots=1 (router opt 1)
+qaoa random_n4_d5_s4046     grid2x2 tuned/uniform_bits       P(feas)=0.000 P(opt)=0.000 lowest-E swaps=1 best-of-shots=1 (router opt 1)
+qaoa random_n3_d6_s5793 on line5: 15 qubits, ground state feasible {'safe': True, 'tuned': True}, greedy warm start {'proxy': 7.0, 'swaps': 2, 'proxy_optimal': True}
+qaoa random_n3_d6_s5793     line5   safe/p1_uniform          P(feas)=0.112 P(opt)=0.012 lowest-E swaps=2 best-of-shots=1 (router opt 1)
+qaoa random_n3_d6_s5793     line5   safe/p1_warm             P(feas)=0.606 P(opt)=0.567 lowest-E swaps=2 best-of-shots=1 (router opt 1)
+qaoa random_n3_d6_s5793     line5   safe/p2_uniform          P(feas)=0.126 P(opt)=0.017 lowest-E swaps=2 best-of-shots=1 (router opt 1)
+qaoa random_n3_d6_s5793     line5   safe/p2_warm             P(feas)=0.728 P(opt)=0.700 lowest-E swaps=2 best-of-shots=1 (router opt 1)
+qaoa random_n3_d6_s5793     line5   safe/p0_warm_product     P(feas)=0.228 P(opt)=0.208 lowest-E swaps=2 best-of-shots=1 (router opt 1)
+qaoa random_n3_d6_s5793     line5   safe/uniform_bits        P(feas)=0.003 P(opt)=0.000 lowest-E swaps=2 best-of-shots=1 (router opt 1)
+qaoa random_n3_d6_s5793     line5   tuned/p1_uniform         P(feas)=0.049 P(opt)=0.011 lowest-E swaps=2 best-of-shots=1 (router opt 1)
+qaoa random_n3_d6_s5793     line5   tuned/p1_warm            P(feas)=0.595 P(opt)=0.575 lowest-E swaps=2 best-of-shots=1 (router opt 1)
+qaoa random_n3_d6_s5793     line5   tuned/p2_uniform         P(feas)=0.050 P(opt)=0.009 lowest-E swaps=2 best-of-shots=1 (router opt 1)
+qaoa random_n3_d6_s5793     line5   tuned/p2_warm            P(feas)=0.641 P(opt)=0.626 lowest-E swaps=2 best-of-shots=1 (router opt 1)
+qaoa random_n3_d6_s5793     line5   tuned/p0_warm_product    P(feas)=0.228 P(opt)=0.208 lowest-E swaps=2 best-of-shots=1 (router opt 1)
+qaoa random_n3_d6_s5793     line5   tuned/uniform_bits       P(feas)=0.003 P(opt)=0.000 lowest-E swaps=3 best-of-shots=1 (router opt 1)
+qaoa random_n4_d6_s4046 on line4: 16 qubits, ground state feasible {'safe': True, 'tuned': False}, greedy warm start {'proxy': 20.0, 'swaps': 4, 'proxy_optimal': True}
+qaoa random_n4_d6_s4046     line4   safe/p1_uniform          P(feas)=0.013 P(opt)=0.013 lowest-E swaps=4 best-of-shots=4 (router opt 4)
+qaoa random_n4_d6_s4046     line4   safe/p1_warm             P(feas)=0.552 P(opt)=0.552 lowest-E swaps=4 best-of-shots=4 (router opt 4)
+qaoa random_n4_d6_s4046     line4   safe/p2_uniform          P(feas)=0.011 P(opt)=0.011 lowest-E swaps=5 best-of-shots=4 (router opt 4)
+qaoa random_n4_d6_s4046     line4   safe/p2_warm             P(feas)=0.628 P(opt)=0.628 lowest-E swaps=4 best-of-shots=4 (router opt 4)
+qaoa random_n4_d6_s4046     line4   safe/p0_warm_product     P(feas)=0.199 P(opt)=0.199 lowest-E swaps=4 best-of-shots=4 (router opt 4)
+qaoa random_n4_d6_s4046     line4   safe/uniform_bits        P(feas)=0.001 P(opt)=0.001 lowest-E swaps=4 best-of-shots=4 (router opt 4)
+qaoa random_n4_d6_s4046     line4   tuned/p1_uniform         P(feas)=0.003 P(opt)=0.003 lowest-E swaps=5 best-of-shots=4 (router opt 4)
+qaoa random_n4_d6_s4046     line4   tuned/p1_warm            P(feas)=0.419 P(opt)=0.419 lowest-E swaps=5 best-of-shots=4 (router opt 4)
+qaoa random_n4_d6_s4046     line4   tuned/p2_uniform         P(feas)=0.001 P(opt)=0.001 lowest-E swaps=6 best-of-shots=4 (router opt 4)
+qaoa random_n4_d6_s4046     line4   tuned/p2_warm            P(feas)=0.407 P(opt)=0.407 lowest-E swaps=4 best-of-shots=4 (router opt 4)
+qaoa random_n4_d6_s4046     line4   tuned/p0_warm_product    P(feas)=0.199 P(opt)=0.199 lowest-E swaps=4 best-of-shots=4 (router opt 4)
+qaoa random_n4_d6_s4046     line4   tuned/uniform_bits       P(feas)=0.001 P(opt)=0.001 lowest-E swaps=4 best-of-shots=4 (router opt 4)
+
+== overall (Δ SWAPs vs SABRE k=20: mean [95% CI]; W/T/L) ==
+sabre                  mean swaps   24.30  Δ   +0.00 [+0.00, +0.00]  0/60/0  median time       2.0 ms
+sabre_k1               mean swaps   27.73  Δ   +3.43 [+2.08, +5.00]  4/21/35  median time       1.0 ms
+sabre_layout+router    mean swaps   25.43  Δ   +1.13 [+0.60, +1.75]  1/38/21  median time       2.6 ms
+qubo_sa_best           mean swaps   29.25  Δ   +4.95 [+3.13, +7.10]  4/13/43  median time     791.1 ms
+qubo_sa_argmin         mean swaps   35.30  Δ  +11.00 [+8.08, +14.53]  0/5/55  median time     762.1 ms
+qubo_sa_time_best      mean swaps   27.92  Δ   +3.62 [+2.22, +5.22]  8/11/41  median time     734.8 ms
+qubo_sa_time_argmin    mean swaps   32.00  Δ   +7.70 [+5.62, +10.12]  4/4/52  median time     705.7 ms
+qubo_sa_safe_best      mean swaps   41.27  Δ  +16.97 [+14.20, +19.88]  0/0/60  median time     722.9 ms
+perm_sa_argmin         mean swaps   31.88  Δ   +7.58 [+4.95, +11.05]  2/13/45  median time     590.8 ms
+perm_sa_best           mean swaps   29.13  Δ   +4.83 [+2.68, +7.52]  6/15/39  median time     594.1 ms
+exact_proxy            mean swaps    5.23  Δ   +1.68 [+0.86, +2.55]  0/12/10  median time    2455.7 ms
+greedy                 mean swaps   43.57  Δ  +19.27 [+14.20, +24.80]  0/5/55  median time       1.0 ms
+random_best            mean swaps   50.25  Δ  +25.95 [+21.83, +30.38]  0/0/60  median time      59.0 ms
+hc_real                mean swaps   39.82  Δ  +15.52 [+12.55, +18.78]  0/0/60  median time      57.3 ms
+audit overall: {'rho_count_all': [0.8254272216899012, 0.7859815380212614, 0.8595699620720654], 'rho_time_all': [0.8438769207397141, 0.8074294535645453, 0.875630140941154], 'rho_count_random': [0.4768617266289974, 0.4374545586765609, 0.5129719315184281], 'rho_time_random': [0.5056402414519531, 0.46646189373884395, 0.5439940683187193], 'rho_count_sa_reads': [0.550387533652346, 0.5174139830965555, 0.583188142606896], 'rho_time_sa_reads': [0.6174010643225087, 0.5955004202697188, 0.6390352788320748], 'rho_count_lowest_quartile': [0.4397095852771903, 0.4057107204708677, 0.4747836856745377], 'rho_time_lowest_quartile': [0.5561145813302218, 0.5302973176499259, 0.5831513924876489], 'proxy_best_minus_sabre': [6.928550986050985, 4.397018999518999, 10.26611679292929], 'proxy_best_le_sabre_frac': 0.25, 'proxy_best_minus_best_found': [7.461884319384319, 4.938887445887445, 10.819412037037038]}
+tiny exact: {'instances': 18, 'exact_complete': 18, 'sabre_minus_exact': [0.1111111111111111, 0.0, 0.2777777777777778], 'sabre_optimal_frac': 0.8888888888888888, 'proxyopt_router_mean_minus_exact': [2.0727237654320985, 1.4460165895061725, 2.7312885802469133], 'proxyopt_exact_min_minus_exact': [0.6111111111111112, 0.2777777777777778, 1.0], 'proxyopt_exact_min_equals_exact_frac': 0.5555555555555556, 'best_router_layout_minus_exact': [0.1111111111111111, 0.0, 0.2777777777777778], 'qubo_sa_minus_exact': [0.4444444444444444, 0.16666666666666666, 0.7222222222222222], 'random_minus_exact': [0.5555555555555556, 0.3333333333333333, 0.7777777777777778], 'hc_minus_exact': [0.2777777777777778, 0.10972222222222229, 0.5], 'rho_proxy_router_all_layouts': [0.43131671646013997, 0.38997248696253917, 0.47397848474315896], 'rho_proxy_exact_sampled': [0.5984641294271305, 0.5039731394579825, 0.6843945297081213], 'rho_router_exact_sampled': [0.8298229173576979, 0.787562285653373, 0.8677152153530682], 'router_minus_exact_per_layout': [0.8882173084832349, 0.6411016949152543, 1.2045660703075955], 'sabre_layout_cost_optimal_frac': 0.3333333333333333, 'sabre_layout_cost_over_optimum': [1.0898795007519637, 1.0533907947051329, 1.1277339365881032], 'qubo_exact_min_feasible_tuned_frac': 0.05555555555555555, 'qubo_exact_min_feasible_safe_frac': 1.0, 'qubo_exact_min_optimal_frac': 1.0, 'qubo_exact_min_time_s_max': 2.0443734580185264, 'bfs_time_s_max': 0.9108692080480978, 'bfs_states_max': 87095}
+timing: {'calibration_s': 40.62093941599596, 'main_s': 493.63530270801857, 'tiny_s': 83.65403133293148, 'qaoa_s': 58.82439229206648, 'total_s': 757.8178764160257}
+wrote results/results.json (wall-clock 762.9 s)

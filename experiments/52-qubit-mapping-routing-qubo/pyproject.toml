@@ -1,0 +1,28 @@
+[project]
+name = "qubit-mapping-routing-qubo"
+version = "0.1.0"
+description = "Qubit mapping and routing as a QUBO: one-hot quadratic-assignment layouts (SA, tiny QAOA) vs SABRE vs exact (HiGHS MILP, BFS SWAP-optimal routing), all routed by the same SabreSwap pass, with a proxy-vs-real SWAP-count audit"
+requires-python = ">=3.12,<3.15"
+dependencies = [
+    "qcore[aer,anneal]",
+    "numpy>=2.0",
+    "scipy>=1.14",
+    "networkx>=3.3",
+    "matplotlib>=3.9",
+]
+
+[tool.uv.sources]
+qcore = { path = "../../qcore", editable = true }
+
+[dependency-groups]
+dev = ["pytest>=8"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/qubit_routing"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
