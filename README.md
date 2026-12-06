@@ -152,5 +152,5 @@ Optional: an IBM Quantum account for the `ibm` backend (see [docs/05](docs/05-ha
 
 ## License
 
-Code: [Apache License 2.0](LICENSE). Write-ups, docs and figures: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) (see [NOTICE](NOTICE)).
+Code: [Apache License 2.0](LICENSE). Write-ups, docs, and figures: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) (see [NOTICE](NOTICE)).
 Please cite the repository if you build on it ([CITATION.cff](CITATION.cff)). Research code; each experiment README states its own limitations.
