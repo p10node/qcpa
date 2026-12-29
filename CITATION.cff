@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this repository, please cite it as below."
-title: "qcpa: Quantum Computing — Practical Applications (57 experiments with honest classical baselines, 11 of them on IBM hardware)"
+title: "qcpa: Quantum Computing — Practical Applications (57 experiments with honest classical baselines, 16 of them on IBM hardware)"
 authors:
   - name: "p10node"
 type: software

@@ -142,7 +142,8 @@ One line per experiment, taken from its abstract; the full tables, confidence in
 scripts/run_all_tests.sh          # qcore + every experiment: uv sync + pytest -q + run.py --quick
 ```
 
-Full runs take 20 s – 22 min each on an Apple Silicon laptop (median ≈ 4 min); the wall-clock is in each README §4.
+Full runs take 7 s – 27 min each on an Apple Silicon laptop (median ≈ 8 min), except experiments 44 (54 min) and
+39 (2.1 h); the wall-clock is in each README §4.
 Experiment 28 needs Homebrew LLVM's `opt` only for new pass sets (its evaluation cache is committed).
 
 ## Requirements
